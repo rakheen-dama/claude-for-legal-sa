@@ -80,10 +80,11 @@ Each plugin learns your playbook through a setup interview, writes it to a pract
 
 ## Verify your ZA setup
 
-**SA-readiness matrix:** Full per-plugin ZA status at [`jurisdictions/za/README.md`](jurisdictions/za/README.md).
+**SA overlay status:** The ZA overlay is a draft, under verification by South African practitioners; verify every statement of law. Per-plugin status is at [`jurisdictions/za/README.md`](jurisdictions/za/README.md).
 
 After setup, confirm the overlay is active:
 
 - [ ] Your company profile (`~/.claude/plugins/config/claude-for-legal/company-profile.md`) contains `Primary jurisdiction: South Africa`.
 - [ ] Your practice profile (`~/.claude/plugins/config/claude-for-legal/<plugin>/CLAUDE.md`) was written from the ZA template — it should contain an instruction to read the router at `jurisdictions/za/<plugin>/router.md`.
+- [ ] That profile contains `OVERLAY LOCATION`. A profile written before this change does not; regenerate it with `/<plugin>:cold-start-interview`.
 - [ ] Run `/employment-legal:termination-review` on a test fact pattern and confirm the output cites SA statutes (LRA, BCEA) and CCMA procedure — not FMLA, at-will employment, or US state rules.

@@ -159,7 +159,7 @@ def validate_practice_area(area: dict) -> int:
     return 0
 
 
-PATH_REF = re.compile(r"jurisdictions/za/[^\s`'\"()\[\]<>,;|]+")
+PATH_REF = re.compile(r"jurisdictions/za/[^\s`'\"()\[\]>,;|]+")
 
 
 def check_path_refs() -> int:
@@ -175,10 +175,9 @@ def check_path_refs() -> int:
             continue
         for lineno, line in enumerate(f.read_text().splitlines(), 1):
             for m in PATH_REF.finditer(line):
-                ref = m.group(0)
+                ref = m.group(0).rstrip(".:!?*_")
                 if any(c in ref for c in "{<*"):
                     continue
-                ref = ref.rstrip(".:!?")
                 if not (REPO_ROOT / ref).exists():
                     errors.append(f"{f.relative_to(REPO_ROOT)}:{lineno}: dead path reference: {ref}")
     if errors:

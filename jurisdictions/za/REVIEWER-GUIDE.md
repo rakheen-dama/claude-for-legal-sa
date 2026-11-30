@@ -54,10 +54,10 @@ Instead of rewriting the entire system for SA, we've added a **South African ove
 
 The US content stays intact underneath — it's not deleted or broken. The SA layer sits on top and activates when the user's jurisdiction is South Africa.
 
-**Currently adapted for SA (9 practice areas — see [jurisdictions/za/README.md](README.md) for the full readiness matrix):**
-- Employment law (complete — 7 skills adapted, 11 high-risk dismissal flags, 6 practice guides)
-- Commercial law (complete — 5 skills adapted, 12 high-risk flags, 6 practice guides)
-- Privacy / POPIA, Corporate, Litigation, IP, Product, Regulatory, Legal Clinic (each has a full ZA overlay: router, topic files, statute library, and ZA cold-start interview fork)
+**Currently adapted for SA (9 practice areas — see [jurisdictions/za/README.md](README.md) for per-plugin status):**
+- Employment law (drafted, not yet practitioner-verified — 7 skills adapted, 11 high-risk dismissal flags, 6 practice guides)
+- Commercial law (drafted, not yet practitioner-verified — 5 skills adapted, 12 high-risk flags, 6 practice guides)
+- Privacy / POPIA, Corporate, Litigation, IP, Product, Regulatory, Legal Clinic (each has a draft ZA overlay, not yet practitioner-verified: router, topic files, statute library, and ZA cold-start interview fork)
 
 ---
 

@@ -18,11 +18,11 @@ This is the South African adaptation of [claude-for-legal](https://github.com/an
 - Companies Act 71 of 2008, CIPC, B-BBEE, and Takeover Regulation Panel for corporate work
 - Consumer Protection Act (CPA), VAT Act, exchange-control, and POPIA operator clauses for commercial work
 - Temporally-versioned statute library (~50 YAML files) with staleness windows keyed to Government Gazette volatility
-- SA cold-start interviews for the 9 ZA-ready plugins that write SA practice profiles
+- SA cold-start interviews for the 9 plugins with a ZA overlay (draft, under verification) that write SA practice profiles
 
-**SA-readiness matrix and per-plugin status:** [jurisdictions/za/README.md](jurisdictions/za/README.md)
+**SA overlay status per plugin:** [jurisdictions/za/README.md](jurisdictions/za/README.md)
 
-Volatile employment and commercial statute values re-verified July 2026; per-file `last_confirmed` dates and confidence tags in `jurisdictions/za/statutes/`; see the readiness matrix for per-plugin status and refresh cadence.
+**Status: draft, under verification.** The ZA overlay has not been verified by a South African practitioner. An audit of the best-checked areas found about 88 of about 218 entries wrong, stale, mis-cited or materially incomplete, with 67 high-severity rows; some findings are agent-reported and awaiting sign-off (see [project/za-audit-2026-11-30.md](project/za-audit-2026-11-30.md)). Per-file `last_confirmed` dates in `jurisdictions/za/statutes/` record when a file was last edited or checked, not that it was verified. Verify every statement of law before relying on it.
 
 ## Getting started in Cowork
 - [Install Claude Desktop](https://claude.com/download)

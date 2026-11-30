@@ -8,6 +8,7 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 ROOT="$(dirname "$SCRIPT_DIR")"
 ERRORS=0
+SKIPPED=0
 
 echo "=== ZA Overlay Validation ==="
 echo ""
@@ -146,14 +147,43 @@ if [ "$INSTALL_RC" -ne 0 ]; then
     ERRORS=$((ERRORS + 1))
 elif echo "$INSTALL_OUT" | grep -q '^SKIP:'; then
     echo "SKIP: install test (claude CLI not found)"
+    SKIPPED=$((SKIPPED + 1))
 else
     echo "PASS: install test"
 fi
 echo ""
 
+echo "--- 9. No readiness claims (status wording) ---"
+# The overlay has not had practitioner verification, so docs must not say it is ready or verified.
+CLAIM_FAIL=0
+ZA_README="$ROOT/jurisdictions/za/README.md"
+READY_ROWS=$(grep -nE '^\|.*\| *Ready *\|' "$ZA_README" || true)
+if [ -n "$READY_ROWS" ]; then
+    echo "FAIL: '| Ready |' status rows in jurisdictions/za/README.md:"
+    echo "$READY_ROWS"
+    CLAIM_FAIL=1
+fi
+CLAIM_HITS=$(grep -nE 'ZA-ready|SA-readiness|re-verified July 2026|Last verified:' \
+    "$ROOT/README.md" "$ROOT/QUICKSTART.md" "$ZA_README" || true)
+if [ -n "$CLAIM_HITS" ]; then
+    echo "FAIL: readiness/verification claims found:"
+    echo "$CLAIM_HITS"
+    CLAIM_FAIL=1
+fi
+if [ "$CLAIM_FAIL" -eq 0 ]; then
+    echo "PASS: no readiness claims"
+else
+    ERRORS=$((ERRORS + 1))
+fi
+echo ""
+
 echo "=== Results ==="
 if [ "$ERRORS" -eq 0 ]; then
-    echo "ALL CHECKS PASSED"
+    if [ "$SKIPPED" -gt 0 ]; then
+        echo "ALL CHECKS PASSED ($SKIPPED SKIPPED)"
+    else
+        echo "ALL CHECKS PASSED"
+    fi
     exit 0
 else
     echo "$ERRORS CHECK(S) FAILED"

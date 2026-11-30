@@ -72,6 +72,12 @@ def check_links(plugin: str, errors: list[str]) -> None:
             errors.append(f"{plugin}/jurisdictions/za/{name} must not be linked in (only {sorted(expected)})")
 
 
+COPY_SENTENCE = (
+    "Copy the template's JURISDICTION OVERLAY, OVERLAY LOCATION, "
+    "IF THE ROUTER CANNOT BE READ and OVERLAY STATUS paragraphs"
+)
+
+
 def check_skill(plugin: str, errors: list[str]) -> None:
     path = REPO_ROOT / plugin / "skills" / "cold-start-interview" / "SKILL.md"
     rel = path.relative_to(REPO_ROOT)
@@ -84,13 +90,11 @@ def check_skill(plugin: str, errors: list[str]) -> None:
         errors.append(f"{rel} missing literal {needle}")
     if "/../../../jurisdictions" in text:
         errors.append(f"{rel} still contains /../../../jurisdictions")
-    if "JURISDICTION OVERLAY" not in text:
-        errors.append(f"{rel} does not instruct the writer to keep the JURISDICTION OVERLAY block")
+    if COPY_SENTENCE not in text:
+        errors.append(f"{rel} missing the instruction to copy the overlay paragraphs: {COPY_SENTENCE!r}")
     # Occurrences inside the overlay block text (quoted) are allowed unprefixed.
     scan = text.replace(OVERLAY_BLOCK.replace("<plugin>", plugin), "")
     for lineno, line in enumerate(scan.splitlines(), 1):
-        if "JURISDICTION OVERLAY" in line and "jurisdictions/za/" in line:
-            continue
         for m in re.finditer(r"jurisdictions/za/", line):
             if line[: m.start()].endswith(ROOT_VAR):
                 continue
