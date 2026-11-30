@@ -4,7 +4,7 @@ Tick one box per item. Nothing is applied until you decide.
 
 | ID | Item | Finding | Confidence | Question for you |
 |---|---|---|---|---|
-| C02 | Prescription periods in contract prose: 3 years, not 6, for "other" claims | confirmed | high | yes |
+| C02 | Prescription periods in contract prose: 3 years, not 6, for "other" claims | confirmed | high |  |
 | C03 | Arbitration award: set aside under s33, six weeks, excess of powers | confirmed | high |  |
 | C12 | Appraisal rights timeline (s164) | confirmed | high |  |
 | P04 | Operator must notify the responsible party immediately (s21(2)) | confirmed | high |  |
@@ -13,21 +13,21 @@ Tick one box per item. Nothing is applied until you decide.
 | E01 | Conduct and capacity dismissals above the earnings threshold: arbitration, not Labour Court | confirmed | high |  |
 | E02 | Con-arb: no earnings test | confirmed | high |  |
 | E03 | Retrenchment disputes: arbitration election under s191(12) | confirmed | high |  |
-| E04 | s189A: two tracks, who may vary, and separate procedure and substance routes | partly | high | yes |
+| E04 | s189A: two tracks, who may vary, and separate procedure and substance routes | partly | high |  |
 | E06 | Unfair labour practice referral: 90 days | confirmed | high |  |
-| L01 | Tax debts: 30 years under s11(a)(iii), but SARS recovery stops at 15 years under the TAA | partly | high | yes |
+| L01 | Tax debts: 30 years under s11(a)(iii), but SARS recovery stops at 15 years under the TAA | partly | high |  |
 | L02 | Judicial interruption lapses unless the claim is prosecuted to final judgment | confirmed | high |  |
-| L03 | Delay of prescription: one year after the impediment ceases; s13(1)(f) is arbitration | confirmed | high | yes |
+| L03 | Delay of prescription: one year after the impediment ceases; s13(1)(f) is arbitration | confirmed | high |  |
 | L04 | Leave to appeal: court days do not exclude recess; one month to the SCA | confirmed | high |  |
-| L05 | MC Rules: 16 Dec-15 Jan exclusion covers pleadings only; weekends never count | confirmed | high | yes |
-| L06 | RAF: five years from cause of action, served; hit-and-run two years even under disability | confirmed | high | yes |
+| L05 | MC Rules: 16 Dec-15 Jan exclusion covers pleadings only; weekends never count | confirmed | high |  |
+| L06 | RAF: five years from cause of action, served; hit-and-run two years even under disability | confirmed | high |  |
 | L07 | Asylum appeals: 10 working days to the Refugee Appeals Authority (s24B) | confirmed | high |  |
 | L08 | Criminal appeals from lower courts: leave within 14 days, petition within 21 | confirmed | high |  |
 | L09 | PAJA 180 days: from end of internal remedies, else knowledge of action and reasons | confirmed | high |  |
 | L12 | Maintenance default: up to three years since 9 September 2015 | confirmed | high |  |
 | L15 | MC summary judgment: within 15 days after service of the plea | confirmed | high |  |
-| L16 | Prescribed rate path 2025: overlay followed the SARS table, not the Act | confirmed | high | yes |
-| L17 | Prescribed rate now: 10.50% from 1 July 2026, 10.75% from 1 November 2026 by formula, no notice | confirmed | high | yes |
+| L16 | Prescribed rate path 2025: overlay followed the SARS table, not the Act | confirmed | high |  |
+| L17 | Prescribed rate now: 10.50% from 1 July 2026, 10.75% from 1 November 2026 by formula, no notice | confirmed | high |  |
 | L18 | Small Claims Court limit R30,000 from 1 August 2026 | confirmed | high |  |
 | L19 | COIDA: right lapses after 3 years (s44), but the s43 12-month lodging text remains | partly | medium | yes |
 
@@ -37,7 +37,7 @@ Tick one box per item. Nothing is applied until you decide.
 
 **Finding:** confirmed · **Confidence:** high
 
-**Rule:** Any debt not listed in s11(a)-(c) prescribes after three years unless an Act of Parliament provides otherwise (s11(d)). Six years applies only to a debt from a bill of exchange, other negotiable instrument or notarial contract (s11(c)). Section 11 applies only to a "debt": an obligation to pay money, deliver goods or render services (Makate; Mounthaven), so a claim to transfer property is a 3-year debt, while a claim outside that meaning is not caught by s11.
+**Rule:** Any debt not listed in s11(a)-(c) prescribes after three years unless an Act of Parliament provides otherwise (s11(d)). Six years applies only to a debt from a bill of exchange, other negotiable instrument or notarial contract (s11(c)). Section 11 applies only to a 'debt': an obligation to pay money, deliver goods or render services (Makate; Mounthaven), so a claim to transfer property is a 3-year debt. Interdicts and declaratory orders are not exempt by form: the question is whether the claim, characterised by the legal provision it is based on, enforces such an obligation (Off-Beat paras 32-34, 53).
 
 **Source:** [Prescription Act 68 of 1969](https://www.justice.gov.za/legislation/acts/1969-068.pdf) s11(c)-(d)
 
@@ -62,6 +62,30 @@ Tick one box per item. Nothing is applied until you decide.
 > delivery.
 
 *Current because:* Followed in Mounthaven para 8. Para 92 leaves the exact meaning of "debt" open.
+
+**Source:** [Off-Beat Holiday Club v Sanbonani Holiday Spa Shareblock [2017] ZACC 15](https://collections.concourt.org.za/server/api/core/bitstreams/7bbdb3e4-e6b7-4084-84c0-e61921889ce6/content) para 32 (majority, Mhlantla J)
+
+> where declaratory relief immediately precedes a claim that practically is a “debt” 
+> under the narrow construction of the term in Escom.  In this sense, the declarator 
+> would be a mere litigatory framing technique that fetters even the narrow application 
+> of the Act.
+
+*Current because:* Constitutional Court, 23 May 2017; majority [1]-[56]. No later contrary Constitutional Court ruling searched for.
+
+**Source:** [Off-Beat Holiday Club v Sanbonani Holiday Spa Shareblock [2017] ZACC 15](https://collections.concourt.org.za/server/api/core/bitstreams/7bbdb3e4-e6b7-4084-84c0-e61921889ce6/content) para 34 (majority)
+
+> the correct characterisation of a claim for purposes of the 
+> Prescription Act is the characterisation arising from the relevant legal provisions on 
+> which the claim is based.
+
+*Current because:* As above.
+
+**Source:** [Off-Beat Holiday Club v Sanbonani Holiday Spa Shareblock [2017] ZACC 15](https://collections.concourt.org.za/server/api/core/bitstreams/7bbdb3e4-e6b7-4084-84c0-e61921889ce6/content) para 53 (majority)
+
+> Not only does their claim fall 
+> outside of the scope of “debt” under Makate and Escom
+
+*Current because:* As above; the holding concerns s252 of the Companies Act 61 of 1973 and no wider.
 
 `jurisdictions/za/commercial-legal/practice-profile-template.md:85`
 
@@ -90,7 +114,7 @@ Tick one box per item. Nothing is applied until you decide.
 - | Any other claim (including specific performance, interdict) | 6 years |
 + | Any other debt (including a claim to deliver goods, render services or transfer property) | 3 years (s11(d)) |
 + | Debt arising from a bill of exchange, other negotiable instrument or notarial contract | 6 years (s11(c)) |
-+ | Claim that is not a "debt" (not an obligation to pay money, deliver goods or render services — *Makate v Vodacom*) | s11 does not apply |
++ | Interdict, declaratory order or other claim | Not exempt by form. Prescribes as a debt only if the claim, read by the legal provision it rests on, enforces an obligation to pay money, deliver goods or render services; otherwise s11 does not apply (*Makate v Vodacom* [2016] ZACC 13 paras 92–93; *Off-Beat Holiday Club* [2017] ZACC 15 paras 32–34, 53) |
 ````
 
 `jurisdictions/za/commercial-legal/topics/dispute-resolution.md:171`
@@ -99,7 +123,7 @@ Tick one box per item. Nothing is applied until you decide.
 - | Other claims (specific performance, interdict, declaratory order) | 6 years |
 + | Other contractual debts (including a claim to deliver goods, render services or transfer property) | 3 years (s11(d)) |
 + | Debt arising from a bill of exchange, other negotiable instrument or notarial contract | 6 years (s11(c)) |
-+ | Claim that is not a "debt" (not an obligation to pay money, deliver goods or render services — *Makate v Vodacom*) | s11 does not apply |
++ | Interdict, declaratory order or other claim | Not exempt by form. Prescribes as a debt only if the claim, read by the legal provision it rests on, enforces an obligation to pay money, deliver goods or render services; otherwise s11 does not apply (*Makate v Vodacom* [2016] ZACC 13 paras 92–93; *Off-Beat Holiday Club* [2017] ZACC 15 paras 32–34, 53) |
 ````
 
 `jurisdictions/za/commercial-legal/topics/dispute-resolution.md:208`
@@ -111,7 +135,7 @@ Tick one box per item. Nothing is applied until you decide.
 
 **Also affects:** Same tables: "claims against the state: 3 years" omits the Act 40 of 2002 notice; not changed here; liability-and-penalties.md:180 (negotiations listed under s13) and dispute-resolution.md s15 passage (restart on interruption; see L02) are also doubtful; outside this item; REVIEWER-GUIDE.md:129 wording is acceptable; No commercial eval asserts the 6-year period; kazi mirror prescription.yaml already has s11(c)-(d) right; no mirror change
 
-**Question for you:** The old text put interdicts and declaratory orders at 6 years. The draft says s11 does not apply to a claim that is not a "debt" and does not name interdicts, because Makate para 92 left the outer limit open. Do you want interdicts or declaratory relief named?
+**Second opinions:** Perplexity (asked again on 1 December 2026; the first answer was not in the working files) and Fable agree that form does not decide and that the question is whether a debt is being enforced; Perplexity misreported Makate as holding the claim prescribed, whereas para 93 says it did not. Fable points out that Off-Beat is tied to s252 of the 1973 Companies Act. We verified paras 32, 34 and 53: para 34 characterises the claim by the legal provision relied on and rejects looking to the ultimate effects or aims of the relief, so the row says so.
 
 - [ ] Approve  - [ ] Approve with changes  - [ ] Reject
 
@@ -693,7 +717,7 @@ Notes:
 
 **Finding:** partly · **Confidence:** high
 
-**Rule:** With a facilitator, no notice of termination until 60 days after the s189(3) notice (LRA s189A(7)(a)); without one, 30 days before referral and then the s64(1)(a) periods (s189A(8)). Only the consulting parties may vary the periods (s189A(2)(c)). The reason for dismissal goes to a strike or the Labour Court, not both (s189A(7)(b), (8)(b)(ii), (10)), within 90 days of the notice of termination; procedure goes by s189A(13) application within 30 days, condonable (s189A(17)), and not through s191(5)(b)(ii) (s189A(18)).
+**Rule:** With a facilitator, no notice of termination until 60 days after the s189(3) notice (LRA s189A(7)(a)); without one, 30 days before referral and then the s64(1)(a) periods (s189A(8)), which do not begin unless a party refers. Only the consulting parties may vary the periods (s189A(2)(c)). The reason for dismissal goes to a strike or the Labour Court, not both (s189A(7)(b), (8)(b)(ii), (10)), within 90 days of the notice of termination and without conciliation of the dismissal dispute: ratio in Industrial Oleo for s189A(7), considered obiter for s189A(8). Procedure goes by s189A(13) application within 30 days, condonable (s189A(17)), and not through s191(5)(b)(ii) (s189A(18)).
 
 **Source:** [NUMSA v Industrial Oleo Chemical Products [2026] ZACC 22](https://collections.concourt.org.za/server/api/core/bitstreams/3cb7ba0d-7723-4c87-806e-f796fdd9f643/content) fn 2, quoting s189A(7)
 
@@ -761,6 +785,33 @@ Notes:
 
 *Current because:* Still cited as in force in Industrial Oleo (2026) fn 8; no power to shorten the 60 days anywhere in the 12 regulations.
 
+**Source:** [NUMSA v Industrial Oleo Chemical Products [2026] ZACC 22](https://collections.concourt.org.za/server/api/core/bitstreams/3cb7ba0d-7723-4c87-806e-f796fdd9f643/content) para 51
+
+> And even in section 189A(8), there is no requirement 
+> of conciliation in respect of a dismissal dispute
+
+*Current because:* Constitutional Court, 29 May 2026; obiter for s189A(8), since the facts concerned a facilitated retrenchment under s189A(7).
+
+**Source:** [NUMSA v Industrial Oleo Chemical Products [2026] ZACC 22](https://collections.concourt.org.za/server/api/core/bitstreams/3cb7ba0d-7723-4c87-806e-f796fdd9f643/content) para 58 (s189A(8))
+
+> The 90-day period is similarly computed in the case of section 189A(8).
+
+*Current because:* As above; obiter for s189A(8).
+
+**Source:** [NUMSA v Industrial Oleo Chemical Products [2026] ZACC 22](https://collections.concourt.org.za/server/api/core/bitstreams/3cb7ba0d-7723-4c87-806e-f796fdd9f643/content) fn 33, quoting s189A(8)(a)
+
+> a party may not refer a dispute to a council or the [CCMA] unless a period of 30 days 
+> has lapsed from the date on which notice was given in terms of section 189(3)
+
+*Current because:* As above; quotes the current LRA text.
+
+**Source:** [NUMSA v Industrial Oleo Chemical Products [2026] ZACC 22](https://collections.concourt.org.za/server/api/core/bitstreams/3cb7ba0d-7723-4c87-806e-f796fdd9f643/content) fn 43, quoting s64(1)(a)(ii)
+
+> a period of 30 days, or any extension of that period agreed to between 
+> the parties to the dispute, has elapsed since the referral was received
+
+*Current because:* As above; the period runs only from receipt of a referral.
+
 `jurisdictions/za/employment-legal/topics/dismissal.md:145`
 
 ````diff
@@ -770,9 +821,9 @@ Notes:
 - - **Labour Court application** — employees may apply to the Labour Court to challenge the substantive or procedural fairness of the dismissal.
 + - **Facilitator** — the CCMA must appoint a facilitator if the employer asks for one in the s189(3) notice, or if consulting parties representing the majority of the affected employees ask for one and notify the CCMA within 15 days of that notice (LRA s189A(3)); the parties may also agree to appoint one (s189A(4)). Facilitation is not automatic.
 + - **Facilitator appointed: 60 days** — the employer may not give notice of termination until 60 days have elapsed from the s189(3) notice (s189A(7)(a)).
-+ - **No facilitator: 30 days, then the s64(1)(a) periods** — a dispute may not be referred to the CCMA or council until 30 days after the s189(3) notice. Notice of termination may be given only once the s64(1)(a) periods have then elapsed: a certificate of non-resolution, or 30 days (or an agreed extension) from receipt of the referral (s189A(8)). The Constitutional Court treats the two periods as a cumulative 60 days (*NUMSA v Industrial Oleo* [2026] ZACC 22 paras 47, 51).
++ - **No facilitator: 30 days, then the s64(1)(a) periods** — a dispute may not be referred to the CCMA or council until 30 days after the s189(3) notice. Notice of termination may be given only once the s64(1)(a) periods have then elapsed: a certificate of non-resolution, or 30 days (or an agreed extension) from receipt of the referral (s189A(8)). The Constitutional Court treats the two periods as a cumulative 60 days (*NUMSA v Industrial Oleo* [2026] ZACC 22 paras 47, 51). If no party refers, the s64(1)(a) periods do not begin: an employer wishing to give notice should itself refer once 30 days have lapsed from the s189(3) notice and then wait (textual reading of ss189A(8) and 64(1)(a); see *Industrial Oleo* para 47).
 + - **Varying the periods** — the consulting parties may agree to vary them (s189A(2)(c)) and may not unreasonably refuse an extension needed for meaningful consultation (s189A(2)(d)). Neither the Act nor the Facilitation Regulations (GN R1445 of 2003) lets a facilitator shorten them.
-+ - **Reason for dismissal: strike or Labour Court, not both** — after notice of termination, the union or employees may give strike notice or refer whether there is a fair reason to the Labour Court (s189A(7)(b), (8)(b)(ii), (10)). The employer may lock out only if strike notice has been issued (s189A(11)(a)(ii)). The referral is due within **90 days of receipt of the notice of termination**; no conciliation of the dismissal dispute is needed first (*Industrial Oleo* paras 43, 55–58).
++ - **Reason for dismissal: strike or Labour Court, not both** — after notice of termination, the union or employees may give strike notice or refer whether there is a fair reason to the Labour Court (s189A(7)(b), (8)(b)(ii), (10)). The employer may lock out only if strike notice has been issued (s189A(11)(a)(ii)). The referral is due within **90 days of receipt of the notice of termination**; no conciliation of the dismissal dispute is needed first (*Industrial Oleo* paras 43, 55, 58: ratio for the facilitator track, s189A(7); considered obiter for the no-facilitator track, s189A(8), paras 51, 55, 58).
 + - **Procedure: s189A(13) application** — a consulting party must apply to the Labour Court within **30 days** of the notice of termination or, if none, of dismissal (s189A(17)(a)); late applications need condonation on good cause (s189A(17)(b)). Procedural fairness of a s189A dismissal cannot be raised in a s191(5)(b)(ii) referral (s189A(18); *Regenesys v Ilunga* [2024] ZACC 8 para 219).
 ````
 
@@ -807,7 +858,7 @@ Notes:
 +     unit: "days from s189(3) notice before referral, then the s64(1)(a) periods"
 +     effective_from: null
 +     effective_until: null
-+     effect: "Where no facilitator is appointed, a party may not refer a dispute to a council or the CCMA until 30 days after the s189(3) notice, and the employer may give notice of termination only once the s64(1)(a) periods have then elapsed (certificate of non-resolution, or 30 days or an agreed extension from receipt of the referral). NUMSA v Industrial Oleo [2026] ZACC 22 paras 47 and 51 treats the two periods as a cumulative 60 days."
++     effect: "Where no facilitator is appointed, a party may not refer a dispute to a council or the CCMA until 30 days after the s189(3) notice, and the employer may give notice of termination only once the s64(1)(a) periods have then elapsed (certificate of non-resolution, or 30 days or an agreed extension from receipt of the referral). NUMSA v Industrial Oleo [2026] ZACC 22 paras 47 and 51 treats the two periods as a cumulative 60 days. If no party refers, the s64(1)(a) periods do not begin; an employer wishing to give notice should refer after day 30 and wait (textual reading; see para 47)."
 + 
 +   large_scale_retrenchment_procedure_application:
 +     ref: "LRA s189A(13), (17), (18)"
@@ -823,7 +874,7 @@ Notes:
 +     unit: "days from receipt of notice of termination"
 +     effective_from: null
 +     effective_until: null
-+     effect: "A union or employees electing adjudication rather than a strike refer whether there is a fair reason for a s189A dismissal directly to the Labour Court within 90 days of receiving the notice of termination, without conciliation of the dismissal dispute (NUMSA v Industrial Oleo [2026] ZACC 22 paras 43 and 55-58)."
++     effect: "A union or employees electing adjudication rather than a strike refer whether there is a fair reason for a s189A dismissal directly to the Labour Court within 90 days of receiving the notice of termination, without conciliation of the dismissal dispute (NUMSA v Industrial Oleo [2026] ZACC 22 paras 43, 55 and 58: ratio for s189A(7); considered obiter for s189A(8), paras 51, 55 and 58)."
 ````
 
 `jurisdictions/za/evals/employment-legal/termination-review/case-02-retrenchment-large-scale.yaml:25`
@@ -841,9 +892,9 @@ Notes:
 +   30 days after that notice plus the s64(1)(a) periods (s189A(8)).
 ````
 
-**Also affects:** eval termination-review/case-02 (edited above); its closing sentence on s41(2) is also wrong and its expected_statutes cite LRA s41(2) (BCEA s41, separate MED row); dismissal.md:133, 137, 192, practice-profile-template.md:433 and employment-legal/skills/cold-start-interview/SKILL.md:253 say 50+ where s189A(1) says more than 50, and omit the 12-month aggregation (separate MED row); corporate-legal/topics/diligence-sa.md:277 '60-day minimum' is acceptable under Industrial Oleo para 51; no change; watchlist.yaml LRA Amendment Bill status (separate row); kazi-legal-za mirror: no lra.yaml copy
+**Also affects:** verdict is partly because the audit row omits Industrial Oleo (no conciliation; 90 days from the termination notice) and the s189A(17)(b) condonation, and states s189A(18) without its s191(5)(b)(ii) limit; eval termination-review/case-02 (edited above); its closing sentence on s41(2) is also wrong and its expected_statutes cite LRA s41(2) (BCEA s41, separate MED row); dismissal.md:133, 137, 192, practice-profile-template.md:433 and employment-legal/skills/cold-start-interview/SKILL.md:253 say 50+ where s189A(1) says more than 50, and omit the 12-month aggregation (separate MED row); corporate-legal/topics/diligence-sa.md:277 '60-day minimum' is acceptable under Industrial Oleo para 51; no change; watchlist.yaml LRA Amendment Bill status (separate row); kazi-legal-za mirror: no lra.yaml copy
 
-**Question for you:** Verdict is partly because the audit row omits Industrial Oleo (no conciliation; 90 days from the termination notice) and the s189A(17)(b) condonation, and states s189A(18) without its s191(5)(b)(ii) limit. (1) Industrial Oleo decided s189A(7); its s189A(8) statements (paras 46-58) were not needed for the order. Are you content to state the no-conciliation and 90-day rule for both tracks? (2) If no one refers a dispute in the no-facilitator track, s64(1)(a) never starts to run on its text; the draft does not say what then applies. Add your view if you want one.
+**Second opinions:** Perplexity and Fable agree that Industrial Oleo is ratio for s189A(7) and obiter for s189A(8), and that without a referral the s64(1)(a) periods never start, so an employer wishing to give notice should refer after day 30 and wait. We verified paras 47, 51, 55 and 58 and the quoted s189A(8) and s64(1)(a). The refer-and-wait step is a textual reading; Steenkamp v Edcon [2016] ZACC 1 and the LAC cases Fable mentions were not read and are not relied on.
 
 - [ ] Approve  - [ ] Approve with changes  - [ ] Reject
 
@@ -888,7 +939,7 @@ Notes:
 
 **Finding:** partly · **Confidence:** high
 
-**Rule:** Prescription Act s11(a)(iii) gives 30 years for any debt in respect of taxation; s11(b) (15 years) covers State loans and State sales or leases of land. But proceedings to recover a tax debt under the Tax Administration Act may not be initiated after 15 years from the assessment becoming final (TAA s171), so replacing 15 with a bare 30 would be wrong for SARS debts.
+**Rule:** Prescription Act s11(a)(iii) gives 30 years for any debt in respect of taxation; s11(b) (15 years) covers State loans and State sales or leases of land. For a SARS debt under a tax Act, recovery proceedings may not be initiated after 15 years from the assessment becoming final (TAA s171); the definition of 'tax Act' excludes customs and excise legislation, and s171 does not reach municipal rates. Municipal rates appear to be taxation (30 years) and water and electricity charges prescribe in three years; sewerage and refuse are unsettled (Jordaan fn 59).
 
 **Source:** [Prescription Act 68 of 1969](https://www.justice.gov.za/legislation/acts/1969-068.pdf) s11(a)(iii), (b)
 
@@ -908,6 +959,46 @@ Notes:
 
 *Current because:* As-enacted text. Searched every Tax Administration Laws Amendment Act 2012-2023 in LawCodex for 'section 171': none amends s171 of this Act. The 2024 and 2025 amending Acts were not in LawCodex and were not read.
 
+**Source:** [Tax Administration Laws Amendment Act 23 of 2015](https://www.gov.za/documents/tax-administration-laws-amendment-act-23-2015) s33(c): definition of 'tax Act' (omitted words in square brackets)
+
+> ‘tax Act’ means this Act or an Act, or portion of an Act, referred to in section 4 of the SARS Act, excluding [the Customs and Excise Act, the Customs Control Act, 2014 (Act No. 31 of 2014), and the Customs Duty Act, 2014 (Act No. 30 of 2014)] customs and excise legislation;
+
+*Current because:* Latest substitution found in the LawCodex amending Acts to 2023; the 2011 and 2014 texts also exclude the Customs and Excise Act. The 2024 and 2025 amending Acts were not read.
+
+**Source:** [CSARS v Africa Cash and Carry (Crown Mines) (Pty) Ltd, GP case 42076/2022](https://www.sars.gov.za/wp-content/uploads/Legal/Judgments/HC/Legal-DRJ-HC-2026-22-CSARS-v-Africa-Cash-and-Carry-Crown-Mines-Pty-Ltd-and-Another-42076-2022-2026-ZAGPPHC-2-October-2026.pdf) para 119
+
+> We conclude thats 171 of the TAA applies, such that an established tax debt 
+> prescribes only after 15 years of it not being claimed by SARS
+
+*Current because:* Gauteng Division, Pretoria (Malindi J, Amien AJ), handed down 2 October 2026, marked reportable; no neutral citation on the document. The word search shows no reference to s11(a)(iii) or 30 years.
+
+**Source:** [CSARS v Africa Cash and Carry (Crown Mines) (Pty) Ltd, GP case 42076/2022](https://www.sars.gov.za/wp-content/uploads/Legal/Judgments/HC/Legal-DRJ-HC-2026-22-CSARS-v-Africa-Cash-and-Carry-Crown-Mines-Pty-Ltd-and-Another-42076-2022-2026-ZAGPPHC-2-October-2026.pdf) para 120
+
+> Whether a 15-year or a three-year prescription period applies, on our analysis 
+> the debt has, in either event, not prescribed.
+
+*Current because:* As above; shows the 15-year finding was one of two sufficient grounds.
+
+**Source:** [Jordaan v City of Tshwane Metropolitan Municipality [2017] ZACC 31](https://collections.concourt.org.za/server/api/core/bitstreams/40e0c744-f4ae-49d4-a648-89fda9884514/content) fn 59 to para 25
+
+> (section 11(a)(iii) of the Prescription Act 68 of 1969), which appears to include municipal rates and, possibly, 
+> sewer and refuse charges
+
+*Current because:* Constitutional Court, 29 August 2017; footnote, obiter; no later decision searched for.
+
+**Source:** [Jordaan v City of Tshwane Metropolitan Municipality [2017] ZACC 31](https://collections.concourt.org.za/server/api/core/bitstreams/40e0c744-f4ae-49d4-a648-89fda9884514/content) fn 59 to para 25
+
+> three years in respect of electricity and 
+> water charges (section 11(d) of that Act).
+
+*Current because:* As above.
+
+**Source:** [Tax Administration Act 28 of 2011](https://www.gov.za/sites/default/files/gcis_document/201409/a282011.pdf) s174
+
+> must be treated as a civil judgment lawfully given in the relevant court in favour of SARS for a liquid debt
+
+*Current because:* As-enacted; no amendment of s174 found in the LawCodex amending Acts to 2023.
+
 `jurisdictions/za/statutes/prescription.yaml:23`
 
 ````diff
@@ -919,12 +1010,20 @@ Notes:
 -     effective_until: null
 -     effect: "Debts owed to the state in respect of taxes, levies, or similar impositions prescribe after 15 years."
 +   tax_debt_prescription:
-+     ref: "Prescription Act s11(a)(iii); Tax Administration Act 28 of 2011 s171"
++     ref: "Prescription Act s11(a)(iii)"
 +     value: 30
 +     unit: "years"
 +     effective_from: null
 +     effective_until: null
-+     effect: "Debts in respect of any taxation imposed or levied by or under any law prescribe after 30 years. For a tax debt under the Tax Administration Act, however, proceedings for recovery may not be initiated after 15 years from the date the assessment, or the s104(2) decision giving rise to the liability, becomes final (TAA s171)."
++     effect: "Debts in respect of any taxation imposed or levied by or under any law prescribe after 30 years. For SARS debts under a tax Act see sars_tax_debt_recovery. Municipal rates appear to be taxation (30 years); municipal water and electricity charges prescribe after 3 years; sewerage and refuse charges are unsettled (Jordaan v City of Tshwane [2017] ZACC 31 fn 59, obiter)."
++ 
++   sars_tax_debt_recovery:
++     ref: "Tax Administration Act 28 of 2011 s171"
++     value: 15
++     unit: "years"
++     effective_from: null
++     effective_until: null
++     effect: "Proceedings for recovery of a tax debt under a tax Act may not be initiated after 15 years from the date the assessment, or the s104(2) decision giving rise to the liability, becomes final. Excludes customs and excise; does not cover municipal rates. Applied instead of the three-year period in CSARS v Africa Cash and Carry (Crown Mines) (GP case 42076/2022, 2 October 2026) paras 114 and 119 (not prescribed on either period, para 120). Whether a statement filed under s172, treated as a civil judgment by s174, then attracts 30 years as a judgment debt is unsettled."
 + 
 +   state_loan_and_land_debt_prescription:
 +     ref: "Prescription Act s11(b)"
@@ -946,7 +1045,7 @@ Notes:
 
 ````diff
 -    - 30 years — judgment debts (s11(a))
-+    - 30 years — judgment debts, debts secured by mortgage bond, taxation (s11(a)); but recovery of a tax debt under the Tax Administration Act may not be initiated after 15 years from the assessment becoming final (TAA s171)
++    - 30 years — judgment debts, debts secured by mortgage bond, taxation (s11(a)); SARS debts under a tax Act (not customs and excise): no recovery proceedings after 15 years from the assessment becoming final (TAA s171)
 ````
 
 `jurisdictions/za/litigation-legal/practice-profile-template.md:490`
@@ -960,12 +1059,12 @@ Notes:
 
 ````diff
 - - **30 years** — judgment debts, debts secured by mortgage (s11(a))
-+ - **30 years** — judgment debts, debts secured by mortgage, taxation (s11(a)); but recovery of a tax debt under the Tax Administration Act may not be initiated after 15 years from the assessment becoming final (TAA s171)
++ - **30 years** — judgment debts, debts secured by mortgage, taxation (s11(a)); SARS debts under a tax Act (not customs and excise): no recovery proceedings after 15 years from the assessment becoming final (TAA s171)
 ````
 
 **Also affects:** kazi-legal-za/data/za/statutes/prescription.yaml mirror (run scripts/sync-kazi-knowledge.py)
 
-**Question for you:** TAA s171 limits the initiation of recovery proceedings; it does not say the debt prescribes. Are you content to state both rules side by side (as drafted), or do you want the clinic/litigation lists to show only the operative 15 years for SARS debts?
+**Second opinions:** Perplexity found CSARS v Africa Cash and Carry and treated it as settling 15 years against 30; the judgment rejects three years and never mentions s11(a)(iii) or 30 years, and para 120 says the debt survived on either period. Fable agreed with the draft from the text and asked for the customs and municipal limits and a value that does not give 30 for SARS debts; all three are now in. We verified the 'tax Act' definition and Jordaan fn 59, which says rates 'appear' to be taxation and sewer and refuse only 'possibly'.
 
 - [ ] Approve  - [ ] Approve with changes  - [ ] Reject
 
@@ -1053,7 +1152,7 @@ Notes:
 
 **Finding:** confirmed · **Confidence:** high
 
-**Rule:** Section 13 does not stop prescription running. Where the period would be completed before, on, or within a year after the day an impediment in s13(1)(a)-(h) ceases, it is not completed until a year after that day. Paragraph (f) is a dispute subjected to arbitration, not a claim lodged with a court. Under s12(2) prescription does not start while the debtor wilfully hides the debt, and s12(4) suspends its start for sexual-offence and trafficking debts while the creditor is unable to sue.
+**Rule:** Section 13 does not stop prescription running. Where the period would be completed before, on, or within a year after the day an impediment in s13(1)(a)-(h) ceases, it is not completed until a year after that day. Paragraph (f) is a dispute subjected to arbitration, not a claim lodged with a court. Under s12(2) prescription does not start while the debtor wilfully hides the debt. Section 12(4) delays its start for sexual-offence and trafficking debts alike only while the creditor is unable to sue: the closing phrase limits both paragraphs.
 
 **Source:** [Prescription Act 68 of 1969](https://www.justice.gov.za/legislation/acts/1969-068.pdf) s13(1)(f) and closing words
 
@@ -1079,11 +1178,27 @@ Notes:
 
 *Current because:* justice.gov.za consolidation downloaded 29 May 2025, amended to Act 15 of 2020, the last amending Act on the gov.za list for this Act; a search of gov.za and parliament.gov.za found no later amendment
 
+**Source:** [Prescription in Civil and Criminal Matters (Sexual Offences) Amendment Act 15 of 2020, GG 44034, 23 December 2020](https://www.gov.za/sites/default/files/gcis_document/202012/44034gon1416.pdf) s1, substituting s12(4) (closing words; omitted words in square brackets)
+
+> Prevention and Combating of Trafficking in Persons Act, 2013,
+> during the time in which the creditor is unable to institute proceedings because of
+> his or her mental or [psychological condition] intellectual disability, disorder or
+> incapacity, or because of any other factor that the court deems appropriate.
+
+*Current because:* Last amendment of s12(4). On the gazette page the closing words start at the same margin as the opening words, not under paragraph (b).
+
+**Source:** [Prescription in Civil and Criminal Matters (Sexual Offences) Amendment Act 15 of 2020](https://www.gov.za/sites/default/files/gcis_document/202012/44034gon1416.pdf) s2, substituting s13(1)(a)
+
+> court deems appropriate with regard to any offence referred to in section
+> 12(4)
+
+*Current because:* Treats the court-appropriate factor as applying to any s12(4) offence, sexual offences included.
+
 `jurisdictions/za/statutes/prescription.yaml:44`
 
 ````diff
 -     effect: "Prescription begins to run as soon as the debt is due."
-+     effect: "Prescription begins to run as soon as the debt is due, subject to s12(2)-(4). If the debtor wilfully prevents the creditor from learning of the debt, prescription does not begin until the creditor becomes aware of it (s12(2)). It does not begin for a debt based on the alleged commission of any sexual offence, or of specified trafficking offences, during the time the creditor is unable to institute proceedings because of mental or intellectual disability, disorder or incapacity, or any other factor the court deems appropriate (s12(4))."
++     effect: "Prescription begins to run as soon as the debt is due, subject to s12(2)-(4). If the debtor wilfully prevents the creditor from learning of the debt, prescription does not begin until the creditor becomes aware of it (s12(2)). It does not begin for a debt based on the alleged commission of any sexual offence, or of specified trafficking offences, during the time the creditor is unable to institute proceedings because of mental or intellectual disability, disorder or incapacity, or any other factor the court deems appropriate; that limit governs both kinds of debt (s12(4))."
 ````
 
 `jurisdictions/za/statutes/prescription.yaml:59`
@@ -1132,7 +1247,7 @@ Notes:
 
 **Also affects:** kazi-legal-za/data/za/statutes/prescription.yaml mirror; liability-and-penalties.md:162 and dispute-resolution.md:171,208 (wrong 6-year period) belong to the commercial batch
 
-**Question for you:** The overlay says s12(4) applies only while the creditor is unable to sue. The comma before 'during the time' leaves it open whether that limit also governs paragraph (a) (sexual offences). Approve that reading?
+**Second opinions:** Perplexity and Fable both read the closing phrase as limiting paragraphs (a) and (b). We checked the Act 15 of 2020 gazette: the phrase is set at the margin of the opening words, the long title says prescription does not run 'under certain circumstances', and s13(1)(a) refers to 'any offence referred to in section 12(4)'. The question is closed.
 
 - [ ] Approve  - [ ] Approve with changes  - [ ] Reject
 
@@ -1226,7 +1341,7 @@ Notes:
 
 **Finding:** confirmed · **Confidence:** high
 
-**Rule:** MCR 21B(3) excludes 16 December to 15 January from the time allowed for delivery of any pleading, not 'documents'; rule 13(1) separately excludes the same days for the notice of intention to defend. Saturdays, Sundays and public holidays are excluded by rule 2(2), not rule 1(2). Excluded days are skipped, so the unexpired balance runs on after 15 January.
+**Rule:** MCR 21B(3) excludes 16 December to 15 January from the time allowed for delivery of any pleading, not 'documents', but only 'for the purposes of this rule' (barring). No authority was found on whether it extends every pleading period, so the safe course is to diarise the un-extended date and treat the exclusion as protection against barring only. Rule 13(1) separately excludes the same days for the notice of intention to defend, without that limit. Saturdays, Sundays and public holidays are excluded by rule 2(2), not rule 1(2).
 
 **Source:** [GN R2, GG 39715, 19 February 2016 (MCR amendment)](https://www.justice.gov.za/legislation/notices/2016/20160219-gg39715_rg10566_gon2-rulesboard-eng.pdf) rule 21B(3)
 
@@ -1284,8 +1399,9 @@ Notes:
 + Rule 21B(3) provides that, for the purposes of that rule, the days from **16 December to 15 January** (both dates inclusive) are not counted in the time allowed for the delivery of any **pleading**. Rule 13(1) separately excludes the same days from the 10 days allowed for a notice of intention to defend.
 + 
 + **Practical effect:**
-+ - The excluded days are skipped: whatever part of the period is unexpired on 15 December is counted from the first court day after 15 January. The plea is not simply due on the first day after the exclusion.
-+ - Example: notice of intention to defend (combined summons) is delivered on Tuesday 1 December 2026. Ten of the 20 court days fall on 2–15 December. Counting resumes on Monday 18 January 2027 and the plea is due on Friday 29 January 2027.
++ - Diarise the un-extended date and work to it. Rule 21B(3) applies "for the purposes of this rule" (barring) and no authority has been located on whether it extends every pleading period, so treat it as protection against barring only. Rule 13(1) is not limited in that way.
++ - To work out the bar-protection date, skip the excluded days: whatever part of the period is unexpired on 15 December is counted from the first court day after 15 January. It is not simply the first day after the exclusion.
++ - Example: notice of intention to defend (combined summons) is delivered on Tuesday 1 December 2026. Diarise the plea for Thursday 31 December 2026 (20 court days, un-extended). For barring, ten of the 20 court days fall on 2–15 December, counting resumes on Monday 18 January 2027 and the period ends on Friday 29 January 2027.
 ````
 
 `jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md:28`
@@ -1306,7 +1422,7 @@ Notes:
 
 ````diff
 - | December deadline approaching | Rule 21B recess may extend deadline into January — or attorney may miss it | Calculate actual deadline with recess; calendar diarised under both actual and recess-extended date |
-+ | December deadline approaching | Rule 21B skips 16 December–15 January for pleadings only (rule 13(1) does so for the notice of intention to defend); other deadlines keep running | Calculate actual deadline with the excluded days; calendar diarised under both the actual and the extended date |
++ | December deadline approaching | Rule 21B skips 16 December–15 January for pleadings only (rule 13(1) does so for the notice of intention to defend); other deadlines keep running | Diarise the un-extended date as the deadline; record the extended date only as protection against barring |
 ````
 
 `jurisdictions/za/legal-clinic/topics/sa-court-system.md:238`
@@ -1315,9 +1431,9 @@ Notes:
 - **December–January recess:** The Magistrates' Courts Rules Rule 21B excludes the days between 16 December and 15 January (inclusive) from the calculation of any period of time prescribed in the Rules for the delivery of a pleading or document. A deadline falling within the recess extends to the first business day after 15 January.
 - 
 - **Practical effect:** A plea that would otherwise be due on 20 December is not due until the court re-opens after 15 January. Attorneys must calendar this carefully to avoid defaults.
-+ **16 December–15 January:** The Magistrates' Courts Rules Rule 21B(3) excludes the days from 16 December to 15 January (inclusive) from the time allowed for the delivery of a pleading; Rule 13(1) does the same for the notice of intention to defend. Other documents are not covered unless their own rule says so.
++ **16 December–15 January:** The Magistrates' Courts Rules Rule 21B(3) excludes the days from 16 December to 15 January (inclusive) from the time allowed for the delivery of a pleading, for the purposes of that rule (barring); Rule 13(1) excludes the same days for the notice of intention to defend. Other documents are not covered unless their own rule says so.
 + 
-+ **Practical effect:** The days of the period still unexpired on 15 December are counted from the first court day after 15 January (see sa-procedural-rules.md §1.2). Attorneys must calendar this carefully to avoid defaults.
++ **Practical effect:** Diarise the un-extended date for every pleading and treat the Rule 21B exclusion as protection against barring only; the extended date counts the days still unexpired on 15 December from the first court day after 15 January (see sa-procedural-rules.md §1.2).
 ````
 
 `jurisdictions/za/legal-clinic/topics/sa-court-system.md:262`
@@ -1329,7 +1445,7 @@ Notes:
 
 **Also affects:** sa-procedural-rules.md:91-92 cite rules 11 and 12(b); correct pinpoints are 13(1) and 17(1) (LOW finding); rule 13(2): 20 days where the State is defendant is missing (audit GAPS 3); other rules carry their own exclusion, e.g. rule 33(15)(c) taxation; audit LOW claim that no 07:00-19:00 service hours exist looks wrong: GN R1055 of 2017 inserted rule 9(2)(b) (as near as possible between 7:00 and 19:00); sa-procedural-rules.md:48-50 cites rule 9(3)(b) and calls late service irregular
 
-**Question for you:** The proviso is worded 'for the purposes of this rule' (barring). Do you accept the reading that it excludes the days from every pleading period, or should the overlay tell users to diarise the un-extended date as the safe date and treat the exclusion only as a defence to barring?
+**Second opinions:** Perplexity read the proviso narrowly; Fable preferred the wider reading for barring (any pleading, but only to decide default). Neither found authority. We adopted the cautious position: diarise the un-extended date and treat the exclusion as protection against barring only. Rule 13(1) is a separate, unqualified proviso for the notice of intention to defend, so that caution is not applied to it.
 
 - [ ] Approve  - [ ] Approve with changes  - [ ] Reject
 
@@ -1341,7 +1457,7 @@ Notes:
 
 **Finding:** confirmed · **Confidence:** high
 
-**Rule:** A claim lodged in time prescribes five years from the date the cause of action arose (RAF Act s23(3); reg 2(1)(c) for hit-and-run); there is no 'two years from lodgement' alternative. Where neither owner nor driver is identified, the claim must be lodged within two years irrespective of legal disability (RAF Regulations 2008 reg 2(1)-(2)); if either is identified, three years (s23(1)).
+**Rule:** A claim lodged in time prescribes five years from the date the cause of action arose (RAF Act s23(3); reg 2(1)(c) for hit-and-run); there is no 'two years from lodgement' alternative. Where neither owner nor driver is identified, the claim must be lodged within two years irrespective of legal disability (RAF Regulations 2008 reg 2(1)-(2)); if either is identified, three years (s23(1)). Section 23(1) does not exclude the impossibility maxim, so an incapacitated claimant without a curator may be excused while compliance was impossible (Van Zyl [2021] ZACC 44); that has not been decided for reg 2.
 
 **Source:** [Road Accident Fund Regulations 2008, GN R770, GG 31249, 21 July 2008](https://www.gov.za/sites/default/files/gcis_document/201409/312497701.pdf) reg 2(2)
 
@@ -1380,6 +1496,21 @@ Notes:
 
 *Current because:* Set aside on other grounds in Van Zyl v RAF [2021] ZACC 44 (impossibility excused non-compliance); the ordinary service date was not in issue
 
+**Source:** [Van Zyl NO v RAF [2021] ZACC 44](https://collections.concourt.org.za/server/api/core/bitstreams/d4a7feb2-5221-45b6-b15d-9f8b39642fa1/content) para 118 (majority, Jafta J)
+
+> Therefore, section 23(1) does not exclude the operation of the lex non cogit ad
+> impossibilia maxim, applied in various decisions of our courts.
+
+*Current because:* Constitutional Court, 19 November 2021; majority [91]-[127], five concurring. No later contrary Constitutional Court ruling searched for.
+
+**Source:** [Van Zyl NO v RAF [2021] ZACC 44](https://collections.concourt.org.za/server/api/core/bitstreams/d4a7feb2-5221-45b6-b15d-9f8b39642fa1/content) para 126 (majority, Jafta J)
+
+> By parity of reasoning, the maxim equally applies to this matter and for as long
+> as the disability arising from Mr Jacobs’ mental condition persisted, prescription did
+> not begin to run.
+
+*Current because:* As above. Pillay AJ reached the same order on other reasoning (main judgment, three judges).
+
 `jurisdictions/za/legal-clinic/topics/clinic-practice-areas.md:172`
 
 ````diff
@@ -1391,7 +1522,7 @@ Notes:
 
 ````diff
 - - RAF Act 56 of 1996 s23: lodgement within 3 years of accident (2 years for hit-and-run or where driver unknown)
-+ - RAF Act 56 of 1996 s23(1): lodgement within 3 years of the cause of action arising where the owner or the driver is identified; prescription does not run against a minor, a detained mental health patient or a person under curatorship (s23(2)). Where **neither** is identified, lodgement within 2 years irrespective of legal disability, so minority does not help (RAF Regulations 2008 reg 2(1)–(2))
++ - RAF Act 56 of 1996 s23(1): lodgement within 3 years of the cause of action arising where the owner or the driver is identified; prescription does not run against a minor, a detained mental health patient or a person under curatorship (s23(2)). Rescue only, never a planning date: where a mentally incapacitated claimant had no curator, lateness may be excused for as long as compliance was impossible (*Van Zyl NO v RAF* [2021] ZACC 44 paras 118, 126). Where **neither** is identified, lodgement within 2 years irrespective of legal disability, so minority does not help (RAF Regulations 2008 reg 2(1)–(2)); treat the 2 years as absolute, as *Van Zyl* was a s23(1) case and did not decide reg 2
 ````
 
 `jurisdictions/za/legal-clinic/topics/clinic-practice-areas.md:183`
@@ -1431,7 +1562,7 @@ Notes:
 
 **Also affects:** the 2008 Regulations contain no police-report requirement (word search of the gazette OCR), so the "reported to police within 2 years" note is dropped; sa-procedural-rules.md:269 ("RAF must make an offer" within 120 days) is not what s24(6) says; not changed; audit cite Majake [2023] ZAFSHC 457 could not be opened and is not relied on; RAF Act s24(6) sourced from LawCodex 1996 OCR (garbled), not quoted
 
-**Question for you:** Van Zyl v RAF [2021] ZACC 44 excused late lodgement by an incapacitated claimant not formally under curatorship. Add a cross-reference to it, or leave it out of the clinic checklist?
+**Second opinions:** Perplexity (asked again on 1 December 2026; the first answer was not in the working files) said the case saves identified-vehicle claims where compliance was impossible and found no authority applying it to reg 2; it also named Mdunjana v RAF [2022] ZAGPPHC 618, which we did not open and do not rely on. Fable agreed and thought an extension to reg 2 arguable but undecided. We verified paras 118 and 126 as the majority's reasoning and kept two years as absolute for hit-and-run.
 
 - [ ] Approve  - [ ] Approve with changes  - [ ] Reject
 
@@ -1747,7 +1878,7 @@ Notes:
 
 **Finding:** confirmed · **Confidence:** high
 
-**Rule:** Under s1(2)(a) and (c) the rate is repo plus 3.5%, effective from the first day of the second month after the month of the SARB decision: 11.25% from 1 January 2025, 11.00% from 1 March 2025, 10.75% from 1 July 2025, 10.50% from 1 September 2025. The overlay's dates are SARS's, which add a further lag under tax law. The formula took effect on publication of Act 24 of 2015 (8 January 2016), not 1 September 2015.
+**Rule:** Under s1(2)(a) and (c) the rate is repo plus 3.5%, effective by force of the statute from the first day of the second month after the month of the SARB decision, whether or not the Minister publishes it (RAF v Sheriff [2026] ZASCA 37 paras 41-43): 11.25% from 1 January 2025, 11.00% from 1 March 2025, 10.75% from 1 July 2025, 10.50% from 1 September 2025. The rate is fixed at the time interest begins to run (s1(1)). The overlay's dates are SARS's, which add a further lag under tax law. The formula took effect on publication of Act 24 of 2015 (8 January 2016), not 1 September 2015.
 
 **Source:** [Prescribed Rate of Interest Act 55 of 1975](https://www.justice.gov.za/legislation/acts/1975-055.pdf) s1(2)(a)
 
@@ -1818,6 +1949,25 @@ Notes:
 
 *Current because:* Different statute (PFMA), same formula and dates; support only
 
+**Source:** [Road Accident Fund v Sheriff of the High Court, Pretoria East [2026] ZASCA 37](https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/101-judgements-2026/4634-road-accident-fund-v-sheriff-of-the-high-court-pretoria-east-and-others-and-road-accident-fund-v-stoffels-and-another-268-2025-and-1182-2024-2026-zasca-37-24-march-2026?Itemid=0) para 41 (issue (f))
+
+> the rate contemplated in s 1(2)(a), the repurchase rate plus
+> 3.5 per cent, is not dependent upon the Minister's publication for its operation.
+> Section 1(2)(c) links the effective date of the prescribed rate to the SARB
+> determination, not to the date of ministerial publication. The failure to publish does not
+> have the effect of freezing the rate at its last published value indefinitely.
+
+*Current because:* SCA, 24 March 2026, unanimous. Decided as issue (f), a separate ground on which the Sheriff appeal was dismissed, and applied to Stoffels (para 43). Judgment predates GenN 3887 (17 April 2026), which it did not consider.
+
+**Source:** [Road Accident Fund v Sheriff of the High Court, Pretoria East [2026] ZASCA 37](https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/101-judgements-2026/4634-road-accident-fund-v-sheriff-of-the-high-court-pretoria-east-and-others-and-road-accident-fund-v-stoffels-and-another-268-2025-and-1182-2024-2026-zasca-37-24-march-2026?Itemid=0) para 42
+
+> The prescribed
+> rate takes effect on the first day of the second month following the SARB's
+> determination, by force of the statute itself. The Minister's publication serves a
+> confirmatory and informational function;
+
+*Current because:* SCA, 24 March 2026, unanimous. Decided as issue (f), a separate ground on which the Sheriff appeal was dismissed, and applied to Stoffels (para 43). Judgment predates GenN 3887 (17 April 2026), which it did not consider.
+
 `jurisdictions/za/statutes/prescribed-rate-of-interest.yaml:8`
 
 ````diff
@@ -1868,7 +2018,7 @@ Notes:
 +     value: "SARB repurchase (repo) rate + 3.5% per annum"
 +     effective_from: "2016-01-08"
 +     effective_until: null
-+     effect: "Since the 2015 amendment, the prescribed rate of interest is the SARB repo rate plus 3.5% per annum (s1(2)(a)). The Minister must publish the amended rate by notice in the Gazette when the repo rate is adjusted (s1(2)(b)); the rate takes effect from the first day of the second month following the month in which the repo rate is determined (s1(2)(c)). Notices are sometimes late, missing, or dated differently from s1(2)(c). The rate is the one in force when interest begins to run, unless a court orders otherwise on the ground of special circumstances (s1(1)). Do not use the SARS interest tables for this purpose: they follow a different, later cycle."
++     effect: "Since the 2015 amendment, the prescribed rate of interest is the SARB repo rate plus 3.5% per annum (s1(2)(a)). The Minister must publish the amended rate by notice in the Gazette when the repo rate is adjusted (s1(2)(b)); the rate takes effect from the first day of the second month following the month in which the repo rate is determined (s1(2)(c)). Notices are sometimes late, missing, or dated differently from s1(2)(c), but the rate operates by force of the statute and publication is confirmatory (RAF v Sheriff of the High Court, Pretoria East [2026] ZASCA 37 paras 41-43). The rate is fixed at the time interest begins to run, unless a court orders otherwise on the ground of special circumstances (s1(1)). Do not use the SARS interest tables for this purpose: they follow a different, later cycle."
 + 
 +   prescribed_rate_2025_01:
 +     ref: "Prescribed Rate of Interest Act s1(2); SARB repo 7.75% determined 21 November 2024"
@@ -1901,12 +2051,12 @@ Notes:
 +     effective_from: "2025-09-01"
 +     effective_until: "2025-12-31"
 +     effect: "Prescribed rate of interest of 10.50% per annum. Closed historical entry: applies to interest that began to run in this window."
-+     note: "GN R6668, GG 53424 (26 Sep 2025) published 10.5% as from 1 September 2025, the s1(2)(c) date; it was withdrawn by GenN 3887, GG 54520 (17 Apr 2026), which dates the next rate (10.25%) from 1 March 2026. The end date here follows s1(2)(c)."
++     note: "GN R6668, GG 53424 (26 Sep 2025) published 10.5% as from 1 September 2025, the s1(2)(c) date; it was withdrawn by GenN 3887, GG 54520 (17 Apr 2026), which dates the next rate (10.25%) from 1 March 2026. The end date here follows s1(2)(c). 1 October 2025 is not used for 10.50%: the SARB determined the rate on 31 July 2025 (effective 1 August), and s1(2)(c) counts from the month of determination, so the second month following is September."
 ````
 
 **Also affects:** entry keys renamed to match start dates; no other file refers to the old keys; L17 must be decided together with this item (the 31 December 2025 end date depends on the 10.25% start date); audit claim that the 2025-01-01 window applies is right; earlier windows are not in the overlay
 
-**Question for you:** GenN 3887 dates 10.25% from 1 March 2026, s1(2)(c) gives 1 January 2026. If you prefer the notice's date, change the last effective_until here to 2026-02-28 and the L17 start to 2026-03-01.
+**Second opinions:** Perplexity found RAF v Sheriff [2026] ZASCA 37; Fable did not, but reached the same reading of s1(2) from the text. We read paras 40-44 and the order: the rate takes effect by force of the statute and publication is confirmatory. Fable's count of every change from November 2024 matches the dates here, and it raised 1 October 2025 only to reject it.
 
 - [ ] Approve  - [ ] Approve with changes  - [ ] Reject
 
@@ -1918,7 +2068,7 @@ Notes:
 
 **Finding:** confirmed · **Confidence:** high
 
-**Rule:** SARB raised the repo rate to 7.00% on 28 May 2026 and 7.25% on 23 September 2026 and held it on 19 November 2026, so s1(2)(a) and (c) give 10.50% from 1 July 2026 and 10.75% from 1 November 2026. GenN 3887 (10.25%) is the latest notice found; the gov.za notice list and searches to 30 November 2026 show no Justice notice of either later rate.
+**Rule:** SARB cut the repo rate to 6.75% on 20 November 2025, raised it to 7.00% on 28 May 2026 and 7.25% on 23 September 2026, and held it on 19 November 2026, so s1(2)(a) and (c) give 10.25% from 1 January 2026, 10.50% from 1 July 2026 and 10.75% from 1 November 2026. These take effect by force of the statute, without a notice (RAF v Sheriff [2026] ZASCA 37 paras 41-43). GenN 3887 says 1 March 2026 for 10.25%; it postdates the judgment, which did not consider it. The rate is fixed at the time interest begins to run (s1(1)). No Justice notice of either later rate was found to 30 November 2026.
 
 **Source:** [GenN 3887, GG 54520, 17 April 2026](https://www.gov.za/sites/default/files/gcis_document/202604/54520gen3887.pdf) paras (1)-(2)
 
@@ -1956,13 +2106,32 @@ Notes:
 
 > the South African Reserve Bank, publish the amended rate of interest
 
-*Current because:* Publication is a duty; s1(2) does not say the rate depends on it
+*Current because:* Publication is a duty; the rate does not depend on it (RAF v Sheriff paras 41-42)
 
 **Source:** [Deneys, Prescribed rate of interest is 10.75% from 1 November 2026](https://www.deneys.co.za/thinking/prescribed-rate-interest-1075-1-november-2026) support only
 
 > Gazetting is not a requirement for the change, and such notices are not always published on time, or at all, by the Minister.
 
 *Current because:* Law-firm note, 28 October 2026; support only
+
+**Source:** [Road Accident Fund v Sheriff of the High Court, Pretoria East [2026] ZASCA 37](https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/101-judgements-2026/4634-road-accident-fund-v-sheriff-of-the-high-court-pretoria-east-and-others-and-road-accident-fund-v-stoffels-and-another-268-2025-and-1182-2024-2026-zasca-37-24-march-2026?Itemid=0) para 41 (issue (f))
+
+> the rate contemplated in s 1(2)(a), the repurchase rate plus
+> 3.5 per cent, is not dependent upon the Minister's publication for its operation.
+> Section 1(2)(c) links the effective date of the prescribed rate to the SARB
+> determination, not to the date of ministerial publication. The failure to publish does not
+> have the effect of freezing the rate at its last published value indefinitely.
+
+*Current because:* SCA, 24 March 2026, unanimous. Decided as issue (f), a separate ground on which the Sheriff appeal was dismissed, and applied to Stoffels (para 43). Judgment predates GenN 3887 (17 April 2026), which it did not consider.
+
+**Source:** [Road Accident Fund v Sheriff of the High Court, Pretoria East [2026] ZASCA 37](https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/101-judgements-2026/4634-road-accident-fund-v-sheriff-of-the-high-court-pretoria-east-and-others-and-road-accident-fund-v-stoffels-and-another-268-2025-and-1182-2024-2026-zasca-37-24-march-2026?Itemid=0) para 42
+
+> The prescribed
+> rate takes effect on the first day of the second month following the SARB's
+> determination, by force of the statute itself. The Minister's publication serves a
+> confirmatory and informational function;
+
+*Current because:* SCA, 24 March 2026, unanimous. Decided as issue (f), a separate ground on which the Sheriff appeal was dismissed, and applied to Stoffels (para 43). Judgment predates GenN 3887 (17 April 2026), which it did not consider.
 
 `jurisdictions/za/statutes/prescribed-rate-of-interest.yaml:51`
 
@@ -1984,7 +2153,7 @@ Notes:
 +     effective_until: "2026-06-30"
 +     effect: "Prescribed rate of interest (mora interest under s1 and judgment interest) of 10.25% per annum, based on the SARB repo rate of 6.75% plus 3.5%. Closed historical entry: applies to interest that began to run in this window."
 +     gazette_date: "2026-04-17"
-+     note: "General Notice 3887 of 2026 publishes 10.25% as from 1 March 2026 under s1(2)(b) and withdraws GN R.6668 of 26 Sep 2025. The start date here follows s1(2)(c) (first day of the second month after November 2025); for interest that began to run between 1 January and 28 February 2026 the notice date and the Act differ."
++     note: "General Notice 3887 of 2026 publishes 10.25% as from 1 March 2026 under s1(2)(b) and withdraws GN R.6668 of 26 Sep 2025. The start date here follows s1(2)(c) (first day of the second month after November 2025), which takes effect by force of the statute, publication being confirmatory (RAF v Sheriff of the High Court, Pretoria East [2026] ZASCA 37 paras 41-43, 24 March 2026). The notice postdates that judgment and was not considered in it; for interest that began to run between 1 January and 28 February 2026 the notice date and the Act differ."
 + 
 +   prescribed_rate_2026_07:
 +     ref: "Prescribed Rate of Interest Act s1(2); SARB repo 7.00% determined 28 May 2026"
@@ -1993,7 +2162,7 @@ Notes:
 +     effective_from: "2026-07-01"
 +     effective_until: "2026-10-31"
 +     effect: "Prescribed rate of interest of 10.50% per annum. Closed historical entry: applies to interest that began to run in this window."
-+     note: "By formula under s1(2)(a) and (c). No Gazette notice located as at 30 November 2026."
++     note: "By force of s1(2)(a) and (c), without a notice (RAF v Sheriff of the High Court, Pretoria East [2026] ZASCA 37 paras 41-43). No Gazette notice located as at 30 November 2026."
 + 
 +   prescribed_rate_2026_11:
 +     ref: "Prescribed Rate of Interest Act s1(2); SARB repo 7.25% determined 23 September 2026 (held 19 November 2026)"
@@ -2001,20 +2170,20 @@ Notes:
 +     unit: "percent per annum"
 +     effective_from: "2026-11-01"
 +     effective_until: null
-+     effect: "Current prescribed rate of interest (mora interest under s1 and judgment interest) of 10.75% per annum, based on the SARB repo rate of 7.25% plus 3.5%. Applied to unliquidated debts and to judgment debts unless a contract or statute fixes a different rate."
-+     note: "By formula under s1(2)(a) and (c). No Gazette notice located as at 30 November 2026; check for one before relying on a gazetted rate in pleadings."
++     effect: "Current prescribed rate of interest (mora interest under s1 and judgment interest) of 10.75% per annum, based on the SARB repo rate of 7.25% plus 3.5%. Applies to interest that begins to run on or after 1 November 2026; the rate is fixed at the time interest begins to run (s1(1)). Applied to unliquidated debts and to judgment debts unless a contract or statute fixes a different rate."
++     note: "By force of s1(2)(a) and (c), without a notice (RAF v Sheriff of the High Court, Pretoria East [2026] ZASCA 37 paras 41-43). No Gazette notice located as at 30 November 2026."
 ````
 
 `jurisdictions/za/litigation-legal/topics/demands-and-settlement.md:19`
 
 ````diff
 - (repo + 3.5%; currently 10.25% p.a. from 1 March 2026)
-+ (repo + 3.5%; currently 10.75% p.a. from 1 November 2026, by formula), at the rate in force when interest began to run (s1(1))
++ (repo + 3.5%; currently 10.75% p.a. from 1 November 2026, by force of s1(2) without a notice: *RAF v Sheriff* [2026] ZASCA 37 paras 41–43), fixed at the time interest began to run (s1(1))
 ````
 
 **Also affects:** scripts/test-za-overlays.sh RETIRED_LITERALS: add the 10.25% prose literal; decide with L16; refresh after the 28 January 2027 MPC decision
 
-**Question for you:** (1) The rate follows by formula without a notice: s1(2)(c) speaks of 'the interest rate contemplated in paragraph (b)', i.e. the one to be published, so a debtor could argue publication is needed. No court authority on the point was found. Do you accept closing 10.25% on 30 June 2026 on the formula (as drafted), or keep 10.25% open as the last gazetted rate with the formula rates in a note? (2) Start 10.25% on 1 January 2026 (Act) or 1 March 2026 (GenN 3887)?
+**Second opinions:** Perplexity found RAF v Sheriff [2026] ZASCA 37, which decides that the rate does not depend on publication; Fable did not find it and called the point undecided, but reached the same result from the text. Fable also dates 10.25% from 1 January 2026; Perplexity's date was not in the working files. We read paras 40-44 and the order, and confirmed that GenN 3887 (17 April 2026) is later than the judgment (24 March 2026).
 
 - [ ] Approve  - [ ] Approve with changes  - [ ] Reject
 
@@ -2146,7 +2315,7 @@ Notes:
 
 **Finding:** partly · **Confidence:** medium
 
-**Rule:** Since 23 January 2026 a right to benefits lapses if the accident is not brought to the Commissioner's attention within three years (COIDA s44, as substituted by Act 10 of 2022), and GN R7205 (6 March 2026) applies three years to claims reported under ss38, 39, 43, 44 and 65, including earlier accidents. But Act 10 of 2022 changed only the heading of s43, so s43(1)(a) still requires lodging within 12 months unless the accident was reported under s39: 12 months stays the safe date.
+**Rule:** Since 23 January 2026 a right to benefits lapses if the accident is not brought to the Commissioner's attention within three years (COIDA s44, as substituted by Act 10 of 2022); s44 now names only the Commissioner, so notice to the employer alone no longer stops the lapse. GN R7205 (6 March 2026) applies three years to claims reported under ss38, 39, 43, 44 and 65, including earlier accidents. Act 10 of 2022 changed only the heading of s43, so s43(1)(a) still requires lodging within 12 months unless the accident was reported under s39: 12 months stays the safe date. Domestic employees have three years from 23 January 2026 for earlier accidents (Act 10 of 2022 s63(1); reg 2(4)).
 
 **Source:** [COID Amendment Act 10 of 2022](https://www.parliament.gov.za/storage/app/media/Acts/2022/Act_No_10_of_2022_Compensation_for_Occupational_Injuries_and_Diseases_Amendment_Act.pdf) s24, substituting s44
 
@@ -2175,18 +2344,37 @@ Notes:
 
 *Current because:* As-enacted text. Word searches of Act 61 of 1997 found no amendment of s43 other than terminology; Act 10 of 2022 s23 substituted the heading only. Amending Acts between were not individually read
 
+**Source:** [COID Amendment Act 10 of 2022](https://www.parliament.gov.za/storage/app/media/Acts/2022/Act_No_10_of_2022_Compensation_for_Occupational_Injuries_and_Diseases_Amendment_Act.pdf) s24, substituting s44 (omitted words in square brackets)
+
+> [commissioner or of the employer or mutual association concerned, as the case may be,] Commissioner within [12 months after] three years from the date of such accident.
+
+*Current because:* Shows the deletion of notice to the employer or mutual association; in force 23 January 2026.
+
+**Source:** [COID Amendment Act 10 of 2022](https://www.parliament.gov.za/storage/app/media/Acts/2022/Act_No_10_of_2022_Compensation_for_Occupational_Injuries_and_Diseases_Amendment_Act.pdf) s63(1)
+
+> Domestic employees and employers must report or submit a claim in the prescribed manner within three years from the date of the commencement of the Compensation for Occupational Injuries and Diseases Amendment Act, 2022, for any accident that had occured prior to the commencement of this Act.
+
+*Current because:* s63 is not among the sections excepted or deferred by Proc 306, so it commenced 23 January 2026.
+
+**Source:** [GN R7205, GG 54273, 6 March 2026](https://www.gov.za/sites/default/files/gcis_document/202603/54273rg11951gon7205.pdf) reg 2(4)
+
+> (4) Claims for Domestic Employees shall be considered retrospectively to 27 April 1994,
+> whether they were reported or not
+
+*Current because:* In force on publication, 6 March 2026.
+
 `jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md:255`
 
 ````diff
 - | COIDA workplace injury compensation | 12 months from date of accident | Accident must be reported to employer within 12 months | COIDA 130 of 1993 s39 |
-+ | COIDA workplace injury compensation | Right to benefits lapses if the accident is not brought to the Commissioner's attention within 3 years (s44, from 23 January 2026; previously 12 months) | Diarise 12 months as the safe date: s43(1)(a) still requires the claim to be lodged within 12 months of the accident (or death) unless the accident was reported under s39 (s43(1)(b)). Employee notifies employer as soon as possible (s38) | COIDA 130 of 1993 ss38–39, 43–44; GN R7205 of 6 March 2026 reg 2 |
++ | COIDA workplace injury compensation | Right to benefits lapses if the accident is not brought to the Commissioner's attention within 3 years (s44, from 23 January 2026; previously 12 months) | Diarise 12 months as the safe date: s43(1)(a) still requires the claim to be lodged within 12 months of the accident (or death) unless the accident was reported under s39 (s43(1)(b)). Employee notifies employer as soon as possible (s38), but notice to the employer alone no longer stops the lapse: s44 names only the Commissioner. Domestic employees: accidents before 23 January 2026 may be claimed within 3 years from that date (Act 10 of 2022 s63(1)) | COIDA 130 of 1993 ss38–39, 43–44; Act 10 of 2022 s63; GN R7205 of 6 March 2026 reg 2 |
 ````
 
 `jurisdictions/za/legal-clinic/topics/clinic-practice-areas.md:172`
 
 ````diff
 - COIDA claims — 12 months from date of accident to lodge with Compensation Fund
-+ COIDA claims — right lapses 3 years from date of accident if not brought to the Commissioner's attention (s44, from 23 January 2026); lodge within 12 months as the safe date (s43(1)(a))
++ COIDA claims — right lapses 3 years from date of accident if not brought to the Commissioner's attention (s44, from 23 January 2026; telling the employer is not enough); lodge within 12 months as the safe date (s43(1)(a))
 ````
 
 `jurisdictions/za/legal-clinic/topics/clinic-practice-areas.md:237`
@@ -2196,9 +2384,11 @@ Notes:
 + COIDA (3yr lapse, 12-month safe date)
 ````
 
-**Also affects:** occupational diseases (s65), domestic employees (claims back to 27 April 1994, three years from commencement: GN R7205 reg 2(4)) are not in the overlay
+**Also affects:** occupational diseases (s65) are not in the overlay
 
-**Question for you:** Regulation 2(3) and s44 ('notwithstanding any provision in this Act') say three years; s43(1) still bars a claim not lodged within 12 months unless reported under s39. Do you accept 3 years as the lapse date with 12 months as the safe diary date, and is a pre-23 January 2026 accident already past 12 months revived by reg 2(2)?
+**Second opinions:** Perplexity (asked again on 1 December 2026; the first answer was not in the working files) and Fable agree that s44 now requires notice to the Commissioner, that the 12-month text of s43 survives, and that no authority revives a right that had lapsed before 23 January 2026. Perplexity framed the safe date as before the three-year anniversary but also said to comply with the 12 months; Fable takes 12 months as the safe date, as we do. We verified s44, s63(1) and reg 2(4) in the primary text; s63(1) is an express provision for domestic employees, and no like provision for others was found.
+
+**Question for you:** Is the right revived where the accident was before 23 January 2026 and had already lapsed under the old 12-month s44? Unsettled: reg 2(2) covers earlier accidents, but Act 10 of 2022 has no revival clause except s63(1) for domestic employees. The overlay does not promise revival.
 
 - [ ] Approve  - [ ] Approve with changes  - [ ] Reject
 

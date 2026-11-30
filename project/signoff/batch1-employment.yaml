@@ -179,7 +179,8 @@
 - id: E04
   title: 's189A: two tracks, who may vary, and separate procedure and substance routes'
   verdict: partly
-  law: With a facilitator, no notice of termination until 60 days after the s189(3) notice (LRA s189A(7)(a)); without one, 30 days before referral and then the s64(1)(a) periods (s189A(8)). Only the consulting parties may vary the periods (s189A(2)(c)). The reason for dismissal goes to a strike or the Labour Court, not both (s189A(7)(b), (8)(b)(ii), (10)), within 90 days of the notice of termination; procedure goes by s189A(13) application within 30 days, condonable (s189A(17)), and not through s191(5)(b)(ii) (s189A(18)).
+  law: |-
+    With a facilitator, no notice of termination until 60 days after the s189(3) notice (LRA s189A(7)(a)); without one, 30 days before referral and then the s64(1)(a) periods (s189A(8)), which do not begin unless a party refers. Only the consulting parties may vary the periods (s189A(2)(c)). The reason for dismissal goes to a strike or the Labour Court, not both (s189A(7)(b), (8)(b)(ii), (10)), within 90 days of the notice of termination and without conciliation of the dismissal dispute: ratio in Industrial Oleo for s189A(7), considered obiter for s189A(8). Procedure goes by s189A(13) application within 30 days, condonable (s189A(17)), and not through s191(5)(b)(ii) (s189A(18)).
   edits:
   - path: jurisdictions/za/employment-legal/topics/dismissal.md
     line: 145
@@ -191,9 +192,9 @@
     proposed: |-
       - **Facilitator** — the CCMA must appoint a facilitator if the employer asks for one in the s189(3) notice, or if consulting parties representing the majority of the affected employees ask for one and notify the CCMA within 15 days of that notice (LRA s189A(3)); the parties may also agree to appoint one (s189A(4)). Facilitation is not automatic.
       - **Facilitator appointed: 60 days** — the employer may not give notice of termination until 60 days have elapsed from the s189(3) notice (s189A(7)(a)).
-      - **No facilitator: 30 days, then the s64(1)(a) periods** — a dispute may not be referred to the CCMA or council until 30 days after the s189(3) notice. Notice of termination may be given only once the s64(1)(a) periods have then elapsed: a certificate of non-resolution, or 30 days (or an agreed extension) from receipt of the referral (s189A(8)). The Constitutional Court treats the two periods as a cumulative 60 days (*NUMSA v Industrial Oleo* [2026] ZACC 22 paras 47, 51).
+      - **No facilitator: 30 days, then the s64(1)(a) periods** — a dispute may not be referred to the CCMA or council until 30 days after the s189(3) notice. Notice of termination may be given only once the s64(1)(a) periods have then elapsed: a certificate of non-resolution, or 30 days (or an agreed extension) from receipt of the referral (s189A(8)). The Constitutional Court treats the two periods as a cumulative 60 days (*NUMSA v Industrial Oleo* [2026] ZACC 22 paras 47, 51). If no party refers, the s64(1)(a) periods do not begin: an employer wishing to give notice should itself refer once 30 days have lapsed from the s189(3) notice and then wait (textual reading of ss189A(8) and 64(1)(a); see *Industrial Oleo* para 47).
       - **Varying the periods** — the consulting parties may agree to vary them (s189A(2)(c)) and may not unreasonably refuse an extension needed for meaningful consultation (s189A(2)(d)). Neither the Act nor the Facilitation Regulations (GN R1445 of 2003) lets a facilitator shorten them.
-      - **Reason for dismissal: strike or Labour Court, not both** — after notice of termination, the union or employees may give strike notice or refer whether there is a fair reason to the Labour Court (s189A(7)(b), (8)(b)(ii), (10)). The employer may lock out only if strike notice has been issued (s189A(11)(a)(ii)). The referral is due within **90 days of receipt of the notice of termination**; no conciliation of the dismissal dispute is needed first (*Industrial Oleo* paras 43, 55–58).
+      - **Reason for dismissal: strike or Labour Court, not both** — after notice of termination, the union or employees may give strike notice or refer whether there is a fair reason to the Labour Court (s189A(7)(b), (8)(b)(ii), (10)). The employer may lock out only if strike notice has been issued (s189A(11)(a)(ii)). The referral is due within **90 days of receipt of the notice of termination**; no conciliation of the dismissal dispute is needed first (*Industrial Oleo* paras 43, 55, 58: ratio for the facilitator track, s189A(7); considered obiter for the no-facilitator track, s189A(8), paras 51, 55, 58).
       - **Procedure: s189A(13) application** — a consulting party must apply to the Labour Court within **30 days** of the notice of termination or, if none, of dismissal (s189A(17)(a)); late applications need condonation on good cause (s189A(17)(b)). Procedural fairness of a s189A dismissal cannot be raised in a s191(5)(b)(ii) referral (s189A(18); *Regenesys v Ilunga* [2024] ZACC 8 para 219).
   - path: jurisdictions/za/statutes/lra.yaml
     line: 89
@@ -226,7 +227,7 @@
           unit: "days from s189(3) notice before referral, then the s64(1)(a) periods"
           effective_from: null
           effective_until: null
-          effect: "Where no facilitator is appointed, a party may not refer a dispute to a council or the CCMA until 30 days after the s189(3) notice, and the employer may give notice of termination only once the s64(1)(a) periods have then elapsed (certificate of non-resolution, or 30 days or an agreed extension from receipt of the referral). NUMSA v Industrial Oleo [2026] ZACC 22 paras 47 and 51 treats the two periods as a cumulative 60 days."
+          effect: "Where no facilitator is appointed, a party may not refer a dispute to a council or the CCMA until 30 days after the s189(3) notice, and the employer may give notice of termination only once the s64(1)(a) periods have then elapsed (certificate of non-resolution, or 30 days or an agreed extension from receipt of the referral). NUMSA v Industrial Oleo [2026] ZACC 22 paras 47 and 51 treats the two periods as a cumulative 60 days. If no party refers, the s64(1)(a) periods do not begin; an employer wishing to give notice should refer after day 30 and wait (textual reading; see para 47)."
 
         large_scale_retrenchment_procedure_application:
           ref: "LRA s189A(13), (17), (18)"
@@ -242,7 +243,7 @@
           unit: "days from receipt of notice of termination"
           effective_from: null
           effective_until: null
-          effect: "A union or employees electing adjudication rather than a strike refer whether there is a fair reason for a s189A dismissal directly to the Labour Court within 90 days of receiving the notice of termination, without conciliation of the dismissal dispute (NUMSA v Industrial Oleo [2026] ZACC 22 paras 43 and 55-58)."
+          effect: "A union or employees electing adjudication rather than a strike refer whether there is a fair reason for a s189A dismissal directly to the Labour Court within 90 days of receiving the notice of termination, without conciliation of the dismissal dispute (NUMSA v Industrial Oleo [2026] ZACC 22 paras 43, 55 and 58: ratio for s189A(7); considered obiter for s189A(8), paras 51, 55 and 58)."
   - path: jurisdictions/za/evals/employment-legal/termination-review/case-02-retrenchment-large-scale.yaml
     line: 25
     current: |-
@@ -335,14 +336,51 @@
     quote: |-
       A decision by a facilitator in respect of any matter concerning the procedure for conducting the facilitation, including the date and time of meetings, is final and binding.
     currency: Still cited as in force in Industrial Oleo (2026) fn 8; no power to shorten the 60 days anywhere in the 12 regulations.
+  - title: 'NUMSA v Industrial Oleo Chemical Products [2026] ZACC 22'
+    locator: 'para 51'
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/3cb7ba0d-7723-4c87-806e-f796fdd9f643/content
+    file: emp/cc-oleo/cc-oleo.txt
+    quote: |-
+      And even in section 189A(8), there is no requirement 
+      of conciliation in respect of a dismissal dispute
+    currency: |-
+      Constitutional Court, 29 May 2026; obiter for s189A(8), since the facts concerned a facilitated retrenchment under s189A(7).
+  - title: 'NUMSA v Industrial Oleo Chemical Products [2026] ZACC 22'
+    locator: 'para 58 (s189A(8))'
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/3cb7ba0d-7723-4c87-806e-f796fdd9f643/content
+    file: emp/cc-oleo/cc-oleo.txt
+    quote: |-
+      The 90-day period is similarly computed in the case of section 189A(8).
+    currency: |-
+      As above; obiter for s189A(8).
+  - title: 'NUMSA v Industrial Oleo Chemical Products [2026] ZACC 22'
+    locator: 'fn 33, quoting s189A(8)(a)'
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/3cb7ba0d-7723-4c87-806e-f796fdd9f643/content
+    file: emp/cc-oleo/cc-oleo.txt
+    quote: |-
+      a party may not refer a dispute to a council or the [CCMA] unless a period of 30 days 
+      has lapsed from the date on which notice was given in terms of section 189(3)
+    currency: |-
+      As above; quotes the current LRA text.
+  - title: 'NUMSA v Industrial Oleo Chemical Products [2026] ZACC 22'
+    locator: 'fn 43, quoting s64(1)(a)(ii)'
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/3cb7ba0d-7723-4c87-806e-f796fdd9f643/content
+    file: emp/cc-oleo/cc-oleo.txt
+    quote: |-
+      a period of 30 days, or any extension of that period agreed to between 
+      the parties to the dispute, has elapsed since the referral was received
+    currency: |-
+      As above; the period runs only from receipt of a referral.
   knock_on:
+  - 'verdict is partly because the audit row omits Industrial Oleo (no conciliation; 90 days from the termination notice) and the s189A(17)(b) condonation, and states s189A(18) without its s191(5)(b)(ii) limit'
   - eval termination-review/case-02 (edited above); its closing sentence on s41(2) is also wrong and its expected_statutes cite LRA s41(2) (BCEA s41, separate MED row)
   - dismissal.md:133, 137, 192, practice-profile-template.md:433 and employment-legal/skills/cold-start-interview/SKILL.md:253 say 50+ where s189A(1) says more than 50, and omit the 12-month aggregation (separate MED row)
   - corporate-legal/topics/diligence-sa.md:277 '60-day minimum' is acceptable under Industrial Oleo para 51; no change
   - watchlist.yaml LRA Amendment Bill status (separate row)
   - 'kazi-legal-za mirror: no lra.yaml copy'
   confidence: high
-  question: Verdict is partly because the audit row omits Industrial Oleo (no conciliation; 90 days from the termination notice) and the s189A(17)(b) condonation, and states s189A(18) without its s191(5)(b)(ii) limit. (1) Industrial Oleo decided s189A(7); its s189A(8) statements (paras 46-58) were not needed for the order. Are you content to state the no-conciliation and 90-day rule for both tracks? (2) If no one refers a dispute in the no-facilitator track, s64(1)(a) never starts to run on its text; the draft does not say what then applies. Add your view if you want one.
+  second_opinion: |-
+    Perplexity and Fable agree that Industrial Oleo is ratio for s189A(7) and obiter for s189A(8), and that without a referral the s64(1)(a) periods never start, so an employer wishing to give notice should refer after day 30 and wait. We verified paras 47, 51, 55 and 58 and the quoted s189A(8) and s64(1)(a). The refer-and-wait step is a textual reading; Steenkamp v Edcon [2016] ZACC 1 and the LAC cases Fable mentions were not read and are not relied on.
 - id: E06
   title: 'Unfair labour practice referral: 90 days'
   verdict: confirmed

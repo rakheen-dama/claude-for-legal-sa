@@ -1,7 +1,8 @@
 - id: C02
   title: 'Prescription periods in contract prose: 3 years, not 6, for "other" claims'
   verdict: confirmed
-  law: 'Any debt not listed in s11(a)-(c) prescribes after three years unless an Act of Parliament provides otherwise (s11(d)). Six years applies only to a debt from a bill of exchange, other negotiable instrument or notarial contract (s11(c)). Section 11 applies only to a "debt": an obligation to pay money, deliver goods or render services (Makate; Mounthaven), so a claim to transfer property is a 3-year debt, while a claim outside that meaning is not caught by s11.'
+  law: |-
+    Any debt not listed in s11(a)-(c) prescribes after three years unless an Act of Parliament provides otherwise (s11(d)). Six years applies only to a debt from a bill of exchange, other negotiable instrument or notarial contract (s11(c)). Section 11 applies only to a 'debt': an obligation to pay money, deliver goods or render services (Makate; Mounthaven), so a claim to transfer property is a 3-year debt. Interdicts and declaratory orders are not exempt by form: the question is whether the claim, characterised by the legal provision it is based on, enforces such an obligation (Off-Beat paras 32-34, 53).
   edits:
   - path: jurisdictions/za/commercial-legal/practice-profile-template.md
     line: 85
@@ -28,7 +29,7 @@
     proposed: |-
       | Any other debt (including a claim to deliver goods, render services or transfer property) | 3 years (s11(d)) |
       | Debt arising from a bill of exchange, other negotiable instrument or notarial contract | 6 years (s11(c)) |
-      | Claim that is not a "debt" (not an obligation to pay money, deliver goods or render services — *Makate v Vodacom*) | s11 does not apply |
+      | Interdict, declaratory order or other claim | Not exempt by form. Prescribes as a debt only if the claim, read by the legal provision it rests on, enforces an obligation to pay money, deliver goods or render services; otherwise s11 does not apply (*Makate v Vodacom* [2016] ZACC 13 paras 92–93; *Off-Beat Holiday Club* [2017] ZACC 15 paras 32–34, 53) |
   - path: jurisdictions/za/commercial-legal/topics/dispute-resolution.md
     line: 171
     current: |-
@@ -36,7 +37,7 @@
     proposed: |-
       | Other contractual debts (including a claim to deliver goods, render services or transfer property) | 3 years (s11(d)) |
       | Debt arising from a bill of exchange, other negotiable instrument or notarial contract | 6 years (s11(c)) |
-      | Claim that is not a "debt" (not an obligation to pay money, deliver goods or render services — *Makate v Vodacom*) | s11 does not apply |
+      | Interdict, declaratory order or other claim | Not exempt by form. Prescribes as a debt only if the claim, read by the legal provision it rests on, enforces an obligation to pay money, deliver goods or render services; otherwise s11 does not apply (*Makate v Vodacom* [2016] ZACC 13 paras 92–93; *Off-Beat Holiday Club* [2017] ZACC 15 paras 32–34, 53) |
   - path: jurisdictions/za/commercial-legal/topics/dispute-resolution.md
     line: 208
     current: |-
@@ -71,13 +72,44 @@
       obligation to do something or refrain from doing something apart from payment or
       delivery.
     currency: Followed in Mounthaven para 8. Para 92 leaves the exact meaning of "debt" open.
+  - title: 'Off-Beat Holiday Club v Sanbonani Holiday Spa Shareblock [2017] ZACC 15'
+    locator: 'para 32 (majority, Mhlantla J)'
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/7bbdb3e4-e6b7-4084-84c0-e61921889ce6/content
+    file: com/offbeat.txt
+    quote: |-
+      where declaratory relief immediately precedes a claim that practically is a “debt” 
+      under the narrow construction of the term in Escom.  In this sense, the declarator 
+      would be a mere litigatory framing technique that fetters even the narrow application 
+      of the Act.
+    currency: |-
+      Constitutional Court, 23 May 2017; majority [1]-[56]. No later contrary Constitutional Court ruling searched for.
+  - title: 'Off-Beat Holiday Club v Sanbonani Holiday Spa Shareblock [2017] ZACC 15'
+    locator: 'para 34 (majority)'
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/7bbdb3e4-e6b7-4084-84c0-e61921889ce6/content
+    file: com/offbeat.txt
+    quote: |-
+      the correct characterisation of a claim for purposes of the 
+      Prescription Act is the characterisation arising from the relevant legal provisions on 
+      which the claim is based.
+    currency: |-
+      As above.
+  - title: 'Off-Beat Holiday Club v Sanbonani Holiday Spa Shareblock [2017] ZACC 15'
+    locator: 'para 53 (majority)'
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/7bbdb3e4-e6b7-4084-84c0-e61921889ce6/content
+    file: com/offbeat.txt
+    quote: |-
+      Not only does their claim fall 
+      outside of the scope of “debt” under Makate and Escom
+    currency: |-
+      As above; the holding concerns s252 of the Companies Act 61 of 1973 and no wider.
   knock_on:
   - 'Same tables: "claims against the state: 3 years" omits the Act 40 of 2002 notice; not changed here'
   - liability-and-penalties.md:180 (negotiations listed under s13) and dispute-resolution.md s15 passage (restart on interruption; see L02) are also doubtful; outside this item
   - REVIEWER-GUIDE.md:129 wording is acceptable
   - No commercial eval asserts the 6-year period; kazi mirror prescription.yaml already has s11(c)-(d) right; no mirror change
   confidence: high
-  question: The old text put interdicts and declaratory orders at 6 years. The draft says s11 does not apply to a claim that is not a "debt" and does not name interdicts, because Makate para 92 left the outer limit open. Do you want interdicts or declaratory relief named?
+  second_opinion: |-
+    Perplexity (asked again on 1 December 2026; the first answer was not in the working files) and Fable agree that form does not decide and that the question is whether a debt is being enforced; Perplexity misreported Makate as holding the claim prescribed, whereas para 93 says it did not. Fable points out that Off-Beat is tied to s252 of the 1973 Companies Act. We verified paras 32, 34 and 53: para 34 characterises the claim by the legal provision relied on and rejects looking to the ultimate effects or aims of the relief, so the row says so.
 - id: C03
   title: 'Arbitration award: set aside under s33, six weeks, excess of powers'
   verdict: confirmed
