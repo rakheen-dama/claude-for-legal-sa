@@ -204,6 +204,6 @@ Clause 5 encourages (but does not strictly require) practitioners to report unpr
 ## 7. Cross-References
 
 - Supervision obligations in practice: see `supervision-and-ethics.md` in this topics directory.
-- Statute inventory: `jurisdictions/za/legal-clinic/statutes/lpa-s34.yaml` (LPA s34(8) text and annotations), `jurisdictions/za/legal-clinic/statutes/lpc-rules-part-ix.yaml` (Rules 36–37 full text).
+- Statute inventory: `jurisdictions/za/statutes/lpa.yaml` (LPA s34(8)), `jurisdictions/za/statutes/lpc-rules.yaml` (LPC Rules 36–37).
 - Community service guidelines: LPC Practice Note on Community Service (January 2024).
 - Candidate admission requirements: LPA s26(1); LPC Practical Vocational Training Regulations.

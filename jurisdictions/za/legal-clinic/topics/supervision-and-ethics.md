@@ -218,7 +218,7 @@ The clinic must not retain personal information beyond the period necessary for 
 ## 7. Cross-References
 
 - Regulatory framework and LPC Rules: see `clinic-regulatory-framework.md` in this topics directory.
-- POPIA full conditions: `jurisdictions/za/legal-clinic/statutes/popia-s4-s27.yaml`.
-- LPA supervision requirements: `jurisdictions/za/legal-clinic/statutes/lpa-s34.yaml`.
-- LPC Code of Conduct: `jurisdictions/za/legal-clinic/statutes/lpc-code-of-conduct.yaml`.
-- Privilege case law: `jurisdictions/za/legal-clinic/case-law/privilege-cases.yaml` (includes *Ibex RSA Holdco*, *Mohamed v President*, *Mavundla v MEC*, *Northbound Processing v SA Diamond Regulator*).
+- POPIA conditions: `jurisdictions/za/statutes/popia.yaml`.
+- LPA supervision requirements: `jurisdictions/za/statutes/lpa.yaml`.
+- LPC Code of Conduct: `jurisdictions/za/statutes/lpc-rules.yaml`.
+- Privilege case law: *Ibex RSA Holdco*, *Mohamed v President*, *Mavundla v MEC*, *Northbound Processing v SA Diamond Regulator* [no source file - verify].
