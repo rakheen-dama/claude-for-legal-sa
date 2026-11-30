@@ -1,14 +1,17 @@
 # SA overlay: make it reachable, make it right, keep it right
 
-Status: PROPOSED 2026-11-30, awaiting sign-off. Evidence: `project/za-audit-2026-11-30.md`.
+Status: Phase 0 done on branch `fix/za-overlay-delivery` except the open items below; PR not yet opened. Phases 1-3 PROPOSED 2026-11-30, awaiting sign-off. Evidence: `project/za-audit-2026-11-30.md`.
 
 ## Phase 0: Delivery and honesty (about a day)
-- [ ] Symlink `<plugin>/jurisdictions -> ../jurisdictions` in the 9 ZA plugins (tested: installer copies the target into the cache). Check a Windows clone and the GitHub-marketplace route.
-- [ ] Replace the `${CLAUDE_PLUGIN_ROOT}/../../../jurisdictions` and bare `jurisdictions/za` paths in 9 cold-start skills with `${CLAUDE_PLUGIN_ROOT}/jurisdictions/za`. Decide how the written practice profile finds the overlay (it lives outside the plugin, and the cache path changes with each version).
-- [ ] Smoke test in `test-za-overlays.sh`: install into a temporary CLAUDE_CONFIG_DIR, assert router, topics and statutes resolve.
-- [ ] Route unrouted topics: investigation-privilege, content-and-minors, fintech-and-credit.
-- [ ] Downgrade "Ready" to "Draft, under verification" in `jurisdictions/za/README.md`, README and QUICKSTART until Phase 1 closes.
-- [ ] Merge upstream/main (1 commit, 0 conflicts) and PR #13.
+- [x] Two nested relative links in each of the 9 ZA plugins: `<plugin>/jurisdictions/za/statutes` and `<plugin>/jurisdictions/za/<plugin>`, each to the matching folder in the repo-root `jurisdictions/za/` (tested from a local marketplace: the installer copies the targets into the cache).
+- [ ] Check a Windows clone and a remote install from the GitHub marketplace (both untested).
+- [x] Replace the `${CLAUDE_PLUGIN_ROOT}/../../../jurisdictions` and bare `jurisdictions/za` paths in 9 cold-start skills with `${CLAUDE_PLUGIN_ROOT}/jurisdictions/za`. The written practice profile carries an overlay block that resolves paths from the installed plugin root.
+- [x] Smoke test in `test-za-overlays.sh`: install into a temporary CLAUDE_CONFIG_DIR, assert router, topics and statutes resolve.
+- [x] Route unrouted topics: investigation-privilege, content-and-minors, fintech-and-credit.
+- [x] Downgrade "Ready" to "Draft, under verification" in `jurisdictions/za/README.md`, README and QUICKSTART until Phase 1 closes.
+- [x] Merge upstream/main (1 commit, 0 conflicts) and PR #13.
+- [x] Bump the 9 ZA plugins and law-student to 1.0.3 so existing installs get the overlay; the delivery validator checks the bump.
+- [ ] Open the PR.
 
 ## Phase 1: Correct the law (67 HIGH error rows first)
 - [ ] Deadlines and forums: LRA s191, s189A, PAJA s7, prescription ss11/13/15, RAF, asylum, CPA s309B, PAIA s75, Arbitration s33, MCR summary judgment.

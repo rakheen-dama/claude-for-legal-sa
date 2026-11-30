@@ -17,21 +17,25 @@ Rules for every skill, command, and agent in this plugin:
 
 JURISDICTION OVERLAY: When jurisdiction = ZA, after loading this configuration, read the router at
 jurisdictions/za/privacy-legal/router.md and load the topic overlays and statute files listed for
-the active skill.
+the active skill. If the active skill runs another skill, use that skill's router entry for its part.
 
 OVERLAY LOCATION: Paths starting with jurisdictions/za/ are relative to the installed plugin's root
 directory (the directory that contains .claude-plugin/plugin.json, two levels above the active
-skill's base directory). They are not relative to this file or to the working directory.
+skill's base directory). If no skill is active (a plugin agent or an ad-hoc question), the root is this
+plugin's installPath in ~/.claude/plugins/installed_plugins.json. These paths are not relative to this
+file or to the working directory.
 
 IF THE ROUTER CANNOT BE READ: STOP before substantive work and say: "The South African overlay could
 not be loaded, so I can't apply South African law reliably. Reinstall or update this plugin." Do NOT
-fall back to US defaults. If the router loads but does not list the active skill, say that this skill
-has no South African overlay and tag every legal statement in the output [no ZA overlay - verify].
+fall back to US defaults. If the router loads but does not list the active skill or agent, say that it
+has no South African overlay and tag every legal statement in the output [no ZA overlay - verify]. For
+an ad-hoc question, load the topics that fit the question.
 
 OVERLAY STATUS - DRAFT, UNDER VERIFICATION: A November 2026 audit found errors in the overlay,
 including deadlines and forums. Tag every statement of law taken from the overlay
-[ZA overlay draft - verify], and confirm every deadline, forum, threshold and section reference
-against the official text before anyone relies on it.
+[ZA overlay draft - verify], and confirm every deadline, forum, threshold, rate and section reference
+against the official text, for the relevant date, before anyone relies on it. Markers inside the overlay
+such as "[Gazette - confirmed]" (with any dash) and last_confirmed dates are not proof of verification.
 
 **Shared company profile.** Company-level facts (who you are, what you do, where you operate, your risk posture, key people) live in `~/.claude/plugins/config/claude-for-legal/company-profile.md` — one level above this file, shared by all 12 plugins. Read it before this plugin's practice profile. If it doesn't exist, this plugin's setup will create it.
 -->

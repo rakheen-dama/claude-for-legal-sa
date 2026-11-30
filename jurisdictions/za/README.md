@@ -20,7 +20,7 @@ Status of the South African jurisdiction overlay across all plugins in this fork
 | `ai-governance-legal` | US defaults | No SA overlay — AI governance frameworks are largely US/EU-based; usable with manual SA calibration | No |
 | `law-student` | US defaults | No SA overlay — MBE/bar prep is US-specific; SA LLB students can use Socratic drilling and outlining skills with manual jurisdiction context | No |
 | `legal-builder-hub` | US defaults | No SA overlay — skill discovery and trust layer are jurisdiction-neutral; functions as-is | No |
-| `kazi-legal-za` | Kazi-tenant-required | SA-native Kazi practice management integration (fee notes, trust reconciliation, FICA, correspondence) — requires a Kazi tenant | N/A |
+| `kazi-legal-za` | Kazi-tenant-required | SA-native Kazi practice management integration (fee notes, trust reconciliation, FICA, correspondence) — requires a Kazi tenant; bundles copies of seven of the same unverified statute files | N/A |
 | `cocounsel-legal` | Vendor–US | Thomson Reuters / Westlaw Deep Research; US research tooling only; not adapted for SA | N/A |
 
 ## What Exists and What Does Not
@@ -36,7 +36,7 @@ The router, topics and statute files are shipped inside each plugin (`jurisdicti
 
 What does not exist yet: practitioner verification of the content. The validators in `scripts/` check structure (schema, cross-references, links, template wording). They do not check that the law is correct.
 
-**Audit result.** A November 2026 audit checked the areas that had been checked most closely. Of about 218 entries, about 88 (40%) were wrong, stale, mis-cited or materially incomplete, including 67 high-severity rows. Some of the findings were reported by agents and are awaiting practitioner sign-off. The full list is in [project/za-audit-2026-11-30.md](../../project/za-audit-2026-11-30.md). Corrections are planned and will need practitioner sign-off.
+**Audit result (November 2026).** The audit compared the best-covered areas with statute text and official sources. Of about 218 statute entries there, about 88 (40%) were wrong, stale, mis-cited or materially incomplete. Separately, 67 rows in the audit's error tables, which also cover topic files, are rated HIGH. Some of the findings were reported by agents and are awaiting practitioner sign-off. The full list is in [project/za-audit-2026-11-30.md](../../project/za-audit-2026-11-30.md). Corrections are planned and will need practitioner sign-off.
 
 ## What "US defaults" Means
 

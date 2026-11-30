@@ -73,6 +73,13 @@ overlay plus the shared statutes, and nothing else (no other plugin's overlay, n
 `evals/`). `jurisdictions/za/` at the repo root remains the single source of truth; never
 edit through the links in a way that creates a second copy.
 
+**Version bump.** Installed plugins are only replaced when the version in `plugin.json`
+changes. Any overlay or statute edit therefore needs a version bump in every affected plugin,
+or installs will not receive it: the plugin itself for `<plugin>/` or
+`jurisdictions/za/<plugin>/`, and all ZA plugins for `jurisdictions/za/statutes/`.
+`scripts/validate-za-delivery.py` fails if the version is not greater than at the merge base
+with `origin/main` (or `main`).
+
 **Windows caveat.** Git only creates symlinks when `core.symlinks=true` (and the OS allows
 it). Otherwise the links check out as small text files, the overlay is missing from the
 plugin, and `scripts/validate-za-delivery.py` fails. Clone with
@@ -148,7 +155,7 @@ Statute names resolve to `jurisdictions/za/statutes/{name}.yaml`.
 ```yaml
 statute: "Basic Conditions of Employment Act 75 of 1997"  # Full Act name and number
 authority: "Department of Employment and Labour"            # Governing body
-last_confirmed: "2025-03-01"                                # When values were last verified
+last_confirmed: "2025-03-01"                                # When the file was last edited or checked; not proof of verification
 source_url: "https://www.labour.gov.za/..."                 # Authoritative source for verification
 volatility: annual                                          # annual | statutory | stable (tunes staleness window)
 
@@ -268,7 +275,15 @@ Replace US-specific sections with SA equivalents. Keep jurisdiction-neutral sect
 
 If the plugin's cold-start interview hasn't been forked for ZA yet, add a jurisdiction branch after Part 0 that asks SA-specific configuration questions and writes to the ZA practice profile template.
 
-### Step 8: Add tests
+### Step 8: Ship the overlay inside the plugin
+
+1. Link: create the two relative symlinks `<plugin>/jurisdictions/za/statutes` and `<plugin>/jurisdictions/za/<plugin>` (see "Shipping the overlay inside each plugin").
+2. Block: put the overlay block from `scripts/validate-za-delivery.py` (`OVERLAY_BLOCK`) in the practice profile template, verbatim, and add the copy sentence and quick-start sentence the same script checks to the cold-start SKILL.md.
+3. Version: raise the version in the plugin's `plugin.json`. Append " SA overlay: draft, unverified." to its description in `plugin.json` and `marketplace.json`.
+
+The delivery validator and install test pick up the plugin from its `router.md`.
+
+### Step 9: Add tests
 
 - Structural: YAML schema validation, router cross-references, template completeness
 - Scenario evals: 3-5 golden-path cases per overlaid skill
@@ -284,7 +299,7 @@ Run before every PR using the orchestrator script:
 bash scripts/test-za-overlays.sh
 ```
 
-This runs all eight checks:
+This runs all nine checks:
 
 ```bash
 python3 scripts/validate-za-statutes.py     # Statute YAML schema + staleness
@@ -293,11 +308,12 @@ python3 scripts/validate-za-templates.py    # Template completeness
 # US-concept leak check (grep inline in test-za-overlays.sh)
 python3 scripts/validate-za-watchlist.py    # Watchlist schema + statute refs
 # Retired-literal check (grep against RETIRED_LITERALS in test-za-overlays.sh)
-python3 scripts/validate-za-delivery.py     # Check 7: links, ${CLAUDE_PLUGIN_ROOT} paths, template block
+python3 scripts/validate-za-delivery.py     # Check 7: links, ${CLAUDE_PLUGIN_ROOT} paths, template block, version bump
 bash scripts/test-za-install.sh             # Check 8: real install into a temp CLAUDE_CONFIG_DIR
+# Check 9: no readiness or verification claims in README, QUICKSTART, za/README and REVIEWER-GUIDE (grep inline)
 ```
 
-Check 8 installs all nine plugins into a throwaway config dir and asserts the router,
+Check 8 installs every ZA plugin into a throwaway config dir and asserts the router,
 template, topics and statutes are real files in the cache, that no cached symlink points
 outside the plugin, that no `evals/` ships, and that every router reference resolves. It
 prints `SKIP` (not PASS) when the `claude` CLI is absent. Pass a path or git URL as the
@@ -412,7 +428,7 @@ maintainer refresh loop:
 3. Append-only temporal edits (close+append pattern, bump `last_confirmed` only for verified values)
 4. Prose sweep — retire old literals in topic files and cold-start SKILL.md files; update evals
 5. Watchlist pass — update status, promote enacted items
-6. Exit gate — `bash scripts/test-za-overlays.sh` + reviewer-facing change summary
+6. Exit gate — version bump in every affected plugin, `bash scripts/test-za-overlays.sh` + reviewer-facing change summary
 
 ### Review Cadence
 

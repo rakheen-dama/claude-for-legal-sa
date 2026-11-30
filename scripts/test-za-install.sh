@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Install the nine ZA plugins from this checkout into a throwaway Claude config
+# Install the ZA plugins (each jurisdictions/za/*/router.md) from this checkout into a throwaway Claude config
 # dir and assert the overlay is present and self-contained in the cache.
 # Usage: bash scripts/test-za-install.sh [marketplace-source]
 # The optional argument is a path or git URL (default: this repo).
@@ -16,7 +16,14 @@ if ! command -v claude >/dev/null 2>&1; then
     exit 0
 fi
 
-PLUGINS=(commercial-legal corporate-legal employment-legal ip-legal legal-clinic litigation-legal privacy-legal product-legal regulatory-legal)
+PLUGINS=()
+for r in "$ROOT"/jurisdictions/za/*/router.md; do
+    [ -f "$r" ] && PLUGINS+=("$(basename "$(dirname "$r")")")
+done
+if [ "${#PLUGINS[@]}" -eq 0 ]; then
+    echo "FAIL: no jurisdictions/za/*/router.md found"
+    exit 1
+fi
 MARKET=$(python3 -c "import json,sys; print(json.load(open(sys.argv[1]))['name'])" "$ROOT/.claude-plugin/marketplace.json")
 
 TMP="$(mktemp -d "${TMPDIR:-/tmp}/za-install.XXXXXX")"

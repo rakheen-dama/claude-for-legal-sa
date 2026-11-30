@@ -130,7 +130,7 @@ else
 fi
 echo ""
 
-echo "--- 7. Overlay delivery (links, plugin-root paths, template block) ---"
+echo "--- 7. Overlay delivery (links, plugin-root paths, template block, version bump) ---"
 if python3 "$SCRIPT_DIR/validate-za-delivery.py"; then
     echo "PASS: delivery validation"
 else
@@ -163,8 +163,8 @@ if [ -n "$READY_ROWS" ]; then
     echo "$READY_ROWS"
     CLAIM_FAIL=1
 fi
-CLAIM_HITS=$(grep -nE 'ZA-ready|SA-readiness|re-verified July 2026|Last verified:' \
-    "$ROOT/README.md" "$ROOT/QUICKSTART.md" "$ZA_README" || true)
+CLAIM_HITS=$(grep -nE 'ZA-ready|SA-readiness|re-verified July 2026|Last verified:|under verification by South African practitioners' \
+    "$ROOT/README.md" "$ROOT/QUICKSTART.md" "$ZA_README" "$ROOT/jurisdictions/za/REVIEWER-GUIDE.md" || true)
 if [ -n "$CLAIM_HITS" ]; then
     echo "FAIL: readiness/verification claims found:"
     echo "$CLAIM_HITS"

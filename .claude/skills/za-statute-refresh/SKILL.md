@@ -138,8 +138,14 @@ For each item in `jurisdictions/za/watchlist.yaml`:
 bash scripts/test-za-overlays.sh
 ```
 
-All six checks must pass: statute schema, router cross-references, template
-completeness, US-concept leak check, watchlist validation, and retired-literal check.
+All nine checks must pass: statute schema, router cross-references, template
+completeness, US-concept leak check, watchlist validation, retired-literal check, overlay
+delivery, install test, and status wording.
+
+**Version bump.** Any overlay or statute edit needs a version bump in the `plugin.json` of
+every affected plugin, or installs will not receive it. An edit in `jurisdictions/za/statutes/`
+affects all ZA plugins; an edit in `jurisdictions/za/<plugin>/` affects that plugin. The
+delivery check fails without it.
 
 **Do not declare the refresh done without a reviewer-facing change summary.** Format
 per `jurisdictions/za/REVIEWER-GUIDE.md`. For each value changed:
