@@ -129,6 +129,28 @@ else
 fi
 echo ""
 
+echo "--- 7. Overlay delivery (links, plugin-root paths, template block) ---"
+if python3 "$SCRIPT_DIR/validate-za-delivery.py"; then
+    echo "PASS: delivery validation"
+else
+    echo "FAIL: delivery validation"
+    ERRORS=$((ERRORS + 1))
+fi
+echo ""
+
+echo "--- 8. Install test (overlay present in plugin cache) ---"
+INSTALL_OUT=$(bash "$SCRIPT_DIR/test-za-install.sh" 2>&1) && INSTALL_RC=0 || INSTALL_RC=$?
+echo "$INSTALL_OUT"
+if [ "$INSTALL_RC" -ne 0 ]; then
+    echo "FAIL: install test"
+    ERRORS=$((ERRORS + 1))
+elif echo "$INSTALL_OUT" | grep -q '^SKIP:'; then
+    echo "SKIP: install test (claude CLI not found)"
+else
+    echo "PASS: install test"
+fi
+echo ""
+
 echo "=== Results ==="
 if [ "$ERRORS" -eq 0 ]; then
     echo "ALL CHECKS PASSED"

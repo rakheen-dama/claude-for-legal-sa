@@ -200,7 +200,7 @@ After writing the Part 0 sections, check the company profile for jurisdiction:
 - Read `~/.claude/plugins/config/claude-for-legal/company-profile.md` → `Primary jurisdiction`
 - If the primary jurisdiction is **South Africa** (or ZA, or the user's company is SA-based based on the company profile answers):
 
-**Fork to the SA interview path.** The SA-specific questions below replace the US-default module questions. The output writes to the ZA practice profile template sourced from `jurisdictions/za/corporate-legal/practice-profile-template.md` instead of the US template.
+**Fork to the SA interview path.** The SA-specific questions below replace the US-default module questions. The output writes to the ZA practice profile template sourced from `${CLAUDE_PLUGIN_ROOT}/jurisdictions/za/corporate-legal/practice-profile-template.md` instead of the US template. Copy the template's JURISDICTION OVERLAY, OVERLAY LOCATION, IF THE ROUTER CANNOT BE READ and OVERLAY STATUS paragraphs into the written profile unchanged.
 
 If the primary jurisdiction is NOT South Africa, continue with the US interview path below (Part 0.5 onwards as written).
 
@@ -247,7 +247,7 @@ Ask for these (must-have first, then nice-to-have):
 
 #### SA Part 3: Build configuration
 
-- Use the ZA practice profile template at `jurisdictions/za/corporate-legal/practice-profile-template.md`
+- Use the ZA practice profile template at `${CLAUDE_PLUGIN_ROOT}/jurisdictions/za/corporate-legal/practice-profile-template.md`
 - Populate from interview answers + seed documents
 - Write to `~/.claude/plugins/config/claude-for-legal/corporate-legal/CLAUDE.md`
 - Show tailored capability summary listing the 8 SA-overlaid skills: board-minutes, closing-checklist, diligence-issue-extraction, entity-compliance, integration-management, material-contract-schedule, written-consent (plus cold-start-interview itself for re-configuration)

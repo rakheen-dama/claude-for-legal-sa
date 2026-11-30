@@ -243,7 +243,7 @@ Write `## Who's using this` and `## Available integrations` sections immediately
 
 **Trigger:** If the company profile's `jurisdiction` field is `ZA`, or the user indicates South African jurisdiction during Part 0, run Part 0.5 before proceeding to Part 1.
 
-**Purpose:** Capture SA-specific configuration that the commercial-legal overlay needs. The overlay lives in `jurisdictions/za/commercial-legal/` and the practice profile template at `jurisdictions/za/commercial-legal/practice-profile-template.md` requires these fields populated.
+**Purpose:** Capture SA-specific configuration that the commercial-legal overlay needs. The overlay lives in `${CLAUDE_PLUGIN_ROOT}/jurisdictions/za/commercial-legal/` and the practice profile template at `${CLAUDE_PLUGIN_ROOT}/jurisdictions/za/commercial-legal/practice-profile-template.md` requires these fields populated.
 
 **Questions (must-have — ask all 7):**
 
@@ -268,7 +268,7 @@ Write `## Who's using this` and `## Available integrations` sections immediately
 7. "Is your company VAT-registered? Do your foreign SaaS/service providers charge SA VAT, or do you account for imported services VAT under reverse charge?"
    → Writes to: `## SA contract fundamentals` (VAT posture)
 
-**After Part 0.5:** Use `jurisdictions/za/commercial-legal/practice-profile-template.md` instead of the US template when writing `~/.claude/plugins/config/claude-for-legal/commercial-legal/CLAUDE.md`. Proceed to Part 1 (practice setting, role, integrations) as normal.
+**After Part 0.5:** Use `${CLAUDE_PLUGIN_ROOT}/jurisdictions/za/commercial-legal/practice-profile-template.md` instead of the US template when writing `~/.claude/plugins/config/claude-for-legal/commercial-legal/CLAUDE.md`. Proceed to Part 1 (practice setting, role, integrations) as normal. Copy the template's JURISDICTION OVERLAY, OVERLAY LOCATION, IF THE ROUTER CANNOT BE READ and OVERLAY STATUS paragraphs into the written profile unchanged.
 
 **Nice-to-have questions** are folded into Part 2 (playbook interview) where they fit naturally:
 - Q8 (penalty clause posture) during liability discussion

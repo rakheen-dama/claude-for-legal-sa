@@ -271,10 +271,10 @@ After Part 0, check the company profile's primary jurisdiction:
 
 ### Part 2: Build the configuration
 
-- Use ZA practice profile template from `jurisdictions/za/litigation-legal/practice-profile-template.md`
+- Use ZA practice profile template from `${CLAUDE_PLUGIN_ROOT}/jurisdictions/za/litigation-legal/practice-profile-template.md`
 - Populate sections from interview answers
 - Write to `~/.claude/plugins/config/claude-for-legal/litigation-legal/CLAUDE.md`
-- Include the overlay loading instruction: "After loading context, read `jurisdictions/za/litigation-legal/router.md` and load the listed overlays for this skill."
+- Copy the template's JURISDICTION OVERLAY, OVERLAY LOCATION, IF THE ROUTER CANNOT BE READ and OVERLAY STATUS paragraphs into the written profile unchanged.
 
 ---
 

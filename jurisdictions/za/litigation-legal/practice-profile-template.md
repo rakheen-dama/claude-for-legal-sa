@@ -19,6 +19,20 @@ JURISDICTION OVERLAY: When jurisdiction = ZA, after loading this configuration, 
 jurisdictions/za/litigation-legal/router.md and load the topic overlays and statute files listed for
 the active skill.
 
+OVERLAY LOCATION: Paths starting with jurisdictions/za/ are relative to the installed plugin's root
+directory (the directory that contains .claude-plugin/plugin.json, two levels above the active
+skill's base directory). They are not relative to this file or to the working directory.
+
+IF THE ROUTER CANNOT BE READ: STOP before substantive work and say: "The South African overlay could
+not be loaded, so I can't apply South African law reliably. Reinstall or update this plugin." Do NOT
+fall back to US defaults. If the router loads but does not list the active skill, say that this skill
+has no South African overlay and tag every legal statement in the output [no ZA overlay - verify].
+
+OVERLAY STATUS - DRAFT, UNDER VERIFICATION: A November 2026 audit found errors in the overlay,
+including deadlines and forums. Tag every statement of law taken from the overlay
+[ZA overlay draft - verify], and confirm every deadline, forum, threshold and section reference
+against the official text before anyone relies on it.
+
 **Shared company profile.** Company-level facts (who you are, what you do, where you operate, your risk posture, key people) live in `~/.claude/plugins/config/claude-for-legal/company-profile.md` — one level above this file, shared by all 12 plugins. Read it before this plugin's practice profile. If it doesn't exist, this plugin's setup will create it.
 -->
 
