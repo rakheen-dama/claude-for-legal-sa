@@ -1,0 +1,1265 @@
+- id: L01
+  title: 'Tax debts: 30 years under s11(a)(iii), but SARS recovery stops at 15 years under the TAA'
+  verdict: partly
+  law: Prescription Act s11(a)(iii) gives 30 years for any debt in respect of taxation; s11(b) (15 years) covers State loans and State sales or leases of land. But proceedings to recover a tax debt under the Tax Administration Act may not be initiated after 15 years from the assessment becoming final (TAA s171), so replacing 15 with a bare 30 would be wrong for SARS debts.
+  edits:
+  - path: jurisdictions/za/statutes/prescription.yaml
+    line: 23
+    current: |2-
+        tax_debt_prescription:
+          ref: "Prescription Act s11(b)"
+          value: 15
+          unit: "years"
+          effective_from: null
+          effective_until: null
+          effect: "Debts owed to the state in respect of taxes, levies, or similar impositions prescribe after 15 years."
+    proposed: |2-
+        tax_debt_prescription:
+          ref: "Prescription Act s11(a)(iii); Tax Administration Act 28 of 2011 s171"
+          value: 30
+          unit: "years"
+          effective_from: null
+          effective_until: null
+          effect: "Debts in respect of any taxation imposed or levied by or under any law prescribe after 30 years. For a tax debt under the Tax Administration Act, however, proceedings for recovery may not be initiated after 15 years from the date the assessment, or the s104(2) decision giving rise to the liability, becomes final (TAA s171)."
+
+        state_loan_and_land_debt_prescription:
+          ref: "Prescription Act s11(b)"
+          value: 15
+          unit: "years"
+          effective_from: null
+          effective_until: null
+          effect: "Debts owed to the State arising out of an advance or loan of money, or a sale or lease of land by the State to the debtor, prescribe after 15 years unless a longer period applies under s11(a)."
+  - path: jurisdictions/za/litigation-legal/topics/court-structure-and-procedure.md
+    line: 154
+    current: |2-
+         - 15 years — tax debts (s11(b))
+    proposed: |2-
+         - 15 years — State loans and advances, State sales or leases of land (s11(b))
+  - path: jurisdictions/za/litigation-legal/topics/court-structure-and-procedure.md
+    line: 155
+    current: |2-
+         - 30 years — judgment debts (s11(a))
+    proposed: |2-
+         - 30 years — judgment debts, debts secured by mortgage bond, taxation (s11(a)); but recovery of a tax debt under the Tax Administration Act may not be initiated after 15 years from the assessment becoming final (TAA s171)
+  - path: jurisdictions/za/litigation-legal/practice-profile-template.md
+    line: 490
+    current: |-
+      - **15 years** — debts owed to the state (taxes, levies) (s11(b))
+    proposed: |-
+      - **15 years** — debts owed to the state from a loan or advance, or a state sale or lease of land (s11(b))
+  - path: jurisdictions/za/litigation-legal/practice-profile-template.md
+    line: 491
+    current: |-
+      - **30 years** — judgment debts, debts secured by mortgage (s11(a))
+    proposed: |-
+      - **30 years** — judgment debts, debts secured by mortgage, taxation (s11(a)); but recovery of a tax debt under the Tax Administration Act may not be initiated after 15 years from the assessment becoming final (TAA s171)
+  sources:
+  - title: Prescription Act 68 of 1969
+    locator: s11(a)(iii), (b)
+    url: https://www.justice.gov.za/legislation/acts/1969-068.pdf
+    file: lit/prescription-justice.txt
+    quote: |-
+      (iii) any debt in respect of any taxation imposed or levied by or under any law;
+    currency: justice.gov.za consolidation downloaded 29 May 2025, amended to Act 15 of 2020, the last amending Act on the gov.za list for this Act; a search of gov.za and parliament.gov.za found no later amendment
+  - title: Prescription Act 68 of 1969
+    locator: s11(b)
+    url: https://www.justice.gov.za/legislation/acts/1969-068.pdf
+    file: lit/prescription-act-ss10-15.txt
+    quote: |-
+      (b) fifteen years in respect of any debt owed to the State and arising out of an advance or loan of money or a sale or lease of land by the State to the debtor, unless a longer period applies in respect of the debt in question in terms of paragraph (a);
+    currency: justice.gov.za consolidation downloaded 29 May 2025, amended to Act 15 of 2020, the last amending Act on the gov.za list for this Act; a search of gov.za and parliament.gov.za found no later amendment (local consolidation, same text)
+  - title: Tax Administration Act 28 of 2011
+    locator: s171
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/a282011.pdf
+    file: lit/lc/2011-28-tax-administration.txt
+    quote: |-
+      Proceedings for recovery of a tax debt may not be initiated after the expiration of 15 years from the date the assessment of tax, or a decision referred to in section 104(2) giving rise to a tax liability, becomes
+    currency: 'As-enacted text. Searched every Tax Administration Laws Amendment Act 2012-2023 in LawCodex for ''section 171'': none amends s171 of this Act. The 2024 and 2025 amending Acts were not in LawCodex and were not read.'
+  knock_on:
+  - kazi-legal-za/data/za/statutes/prescription.yaml mirror (run scripts/sync-kazi-knowledge.py)
+  confidence: high
+  question: TAA s171 limits the initiation of recovery proceedings; it does not say the debt prescribes. Are you content to state both rules side by side (as drafted), or do you want the clinic/litigation lists to show only the operative 15 years for SARS debts?
+- id: L02
+  title: Judicial interruption lapses unless the claim is prosecuted to final judgment
+  verdict: confirmed
+  law: Service of process interrupts prescription (s15(1)), but unless the debtor acknowledges liability the interruption lapses as if it never happened if the creditor does not successfully prosecute the claim to final judgment, abandons the judgment, or it is set aside (s15(2)). If it is so prosecuted, prescription runs afresh from the day the judgment becomes executable (s15(4)).
+  edits:
+  - path: jurisdictions/za/statutes/prescription.yaml
+    line: 69
+    current: |2-
+          ref: "Prescription Act s15(1)"
+          value: "prescription runs afresh"
+          effective_from: null
+          effective_until: null
+          effect: "The service of any process whereby the creditor claims payment of the debt interrupts the running of prescription. Prescription runs afresh from the date on which the interruption ceases (typically when the litigation concludes). Issuing process alone is insufficient — service must occur."
+    proposed: |2-
+          ref: "Prescription Act s15(1)-(4)"
+          value: "interrupted on service; lapses unless prosecuted to final judgment"
+          effective_from: null
+          effective_until: null
+          effect: "Service on the debtor of any process whereby the creditor claims payment of the debt interrupts prescription (s15(1)). Issuing process alone is insufficient — service must occur. Unless the debtor acknowledges liability, the interruption lapses and prescription is deemed never to have been interrupted if the creditor does not successfully prosecute the claim under that process to final judgment, or abandons the judgment, or the judgment is set aside (s15(2)). If the claim is so prosecuted, prescription runs afresh from the day the judgment becomes executable (s15(4)). If the debtor acknowledges liability and the claim is not prosecuted to final judgment, prescription runs afresh from the acknowledgement, or from any postponed due date (s15(3))."
+  - path: jurisdictions/za/litigation-legal/topics/court-structure-and-procedure.md
+    line: 157
+    current: |-
+      3. Check for **interruption** — s15: service of process interrupts prescription (issuing summons is not enough — service must occur)
+    proposed: |-
+      3. Check for **interruption** — s15: service of process interrupts prescription (issuing summons is not enough — service must occur). The interruption lapses retroactively unless the claim is prosecuted to final judgment (s15(2)): do not treat a withdrawn, dismissed or absolved action as having stopped the clock
+  - path: jurisdictions/za/litigation-legal/practice-profile-template.md
+    line: 496
+    current: |-
+      - **By service of process (s15):** Service (not merely issue) of process claiming payment interrupts prescription. Service must occur without culpable delay after issue.
+    proposed: |-
+      - **By service of process (s15):** Service (not merely issue) of process claiming payment interrupts prescription. Service must occur without culpable delay after issue. Unless the debtor acknowledges liability, the interruption lapses retroactively if the claim is not prosecuted to final judgment, or the judgment is abandoned or set aside (s15(2)); if it is, prescription runs afresh when the judgment becomes executable (s15(4)).
+  - path: jurisdictions/za/commercial-legal/topics/dispute-resolution.md
+    line: 186
+    current: |-
+      Prescription is interrupted by:
+
+      - Service of process (summons, application) on the debtor
+      - Filing of a claim in insolvency or liquidation proceedings
+      - An acknowledgment of liability by the debtor
+
+      Once interrupted, prescription starts running afresh from the date of interruption.
+    proposed: |-
+      Prescription is interrupted by:
+
+      - Service on the debtor of process (summons, notice of motion) claiming payment of the debt (s15(1)). Unless the debtor acknowledges liability, the interruption lapses as if it never occurred if the claim is not prosecuted to final judgment, or the judgment is abandoned or set aside (s15(2)). If it is so prosecuted, prescription runs afresh from the day the judgment becomes executable (s15(4))
+      - An express or tacit acknowledgment of liability by the debtor, from which prescription runs afresh (s14)
+
+      A claim filed against an insolvent or deceased estate, or against a company in liquidation, is a ground on which completion of prescription is delayed (s13(1)(g)).
+  sources:
+  - title: Prescription Act 68 of 1969
+    locator: s15(2)
+    url: https://www.justice.gov.za/legislation/acts/1969-068.pdf
+    file: lit/prescription-justice.txt
+    quote: |-
+      (2) Unless the debtor acknowledges liability, the interruption of prescription in terms of subsection (1) shall lapse, and the
+      running of prescription shall not be deemed to have been interrupted, if the creditor does not successfully prosecute his claim
+      under the process in question to final judgment or if he does so prosecute his claim but abandons the judgment or the
+      judgment is set aside.
+    currency: justice.gov.za consolidation downloaded 29 May 2025, amended to Act 15 of 2020, the last amending Act on the gov.za list for this Act; a search of gov.za and parliament.gov.za found no later amendment
+  - title: Prescription Act 68 of 1969
+    locator: s15(4)
+    url: https://www.justice.gov.za/legislation/acts/1969-068.pdf
+    file: lit/prescription-justice.txt
+    quote: |-
+      prescription shall commence to run afresh on the day on which the judgment of the court becomes executable.
+    currency: justice.gov.za consolidation downloaded 29 May 2025, amended to Act 15 of 2020, the last amending Act on the gov.za list for this Act; a search of gov.za and parliament.gov.za found no later amendment
+  knock_on:
+  - kazi-legal-za/data/za/statutes/prescription.yaml mirror
+  - prescription.yaml:74 and the template's 'without culpable delay' gloss have no basis in the s15 text; not changed here
+  - court-structure-and-procedure.md:98 (re-institution after absolution is subject to prescription) is consistent with the new text
+  confidence: high
+- id: L03
+  title: 'Delay of prescription: one year after the impediment ceases; s13(1)(f) is arbitration'
+  verdict: confirmed
+  law: Section 13 does not stop prescription running. Where the period would be completed before, on, or within a year after the day an impediment in s13(1)(a)-(h) ceases, it is not completed until a year after that day. Paragraph (f) is a dispute subjected to arbitration, not a claim lodged with a court. Under s12(2) prescription does not start while the debtor wilfully hides the debt, and s12(4) suspends its start for sexual-offence and trafficking debts while the creditor is unable to sue.
+  edits:
+  - path: jurisdictions/za/statutes/prescription.yaml
+    line: 44
+    current: |2-
+          effect: "Prescription begins to run as soon as the debt is due."
+    proposed: |2-
+          effect: "Prescription begins to run as soon as the debt is due, subject to s12(2)-(4). If the debtor wilfully prevents the creditor from learning of the debt, prescription does not begin until the creditor becomes aware of it (s12(2)). It does not begin for a debt based on the alleged commission of any sexual offence, or of specified trafficking offences, during the time the creditor is unable to institute proceedings because of mental or intellectual disability, disorder or incapacity, or any other factor the court deems appropriate (s12(4))."
+  - path: jurisdictions/za/statutes/prescription.yaml
+    line: 59
+    current: |2-
+          effect: "If the creditor is a minor, insane, or under curatorship, or if the debtor is outside the Republic and cannot be served, the completion of prescription is delayed until the impediment ceases, subject to maximum delay periods."
+    proposed: |2-
+          effect: "Impediments are: (a) the creditor is a minor, has a mental or intellectual disability, disorder or incapacity, is affected by any other factor the court deems appropriate in respect of a s12(4) offence, is under curatorship, or is prevented by superior force (including any law or court order) from interrupting prescription; (b) the debtor is outside the Republic; (c) creditor and debtor are married to each other; (d) they are partners and the debt arose from the partnership; (e) the creditor is a juristic person and the debtor a member of its governing body; (f) the debt is the object of a dispute subjected to arbitration; (g) the debt is the object of a claim filed against a deceased or insolvent estate or a company in liquidation; (h) the creditor or debtor is deceased and no executor has been appointed. Prescription keeps running, but if it would be completed before, on, or within one year after the day the impediment ceases, it is not completed until one year after that day."
+  - path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+    line: 241
+    current: |-
+      **Delay in service:** In terms of s13(1)(f), prescription is interrupted when a debt is the subject of a claim lodged with a court — but only from the date of service, not the date of filing. Filing a summons that is never served does not interrupt prescription.
+    proposed: |-
+      **Service, not issue, interrupts (s15):** Prescription is interrupted by service on the debtor of process claiming payment — from the date of service, not the date of issue or filing. Filing a summons that is never served does not interrupt prescription. Unless the debtor acknowledges liability, the interruption lapses retroactively if the claim is not prosecuted to final judgment (s15(2)).
+
+      **Delay (s13(1)):** An impediment (e.g. the creditor is a minor or under curatorship, the debtor is outside the Republic, the parties are married, or the debt is the object of a dispute subjected to arbitration) does not stop prescription running. If prescription would be completed before, on, or within one year after the day the impediment ceases, it is not completed until one year after that day.
+  - path: jurisdictions/za/litigation-legal/practice-profile-template.md
+    line: 499
+    current: |-
+      **Delay (s13):** Prescription may be delayed (not interrupted) by impediments such as minority, insanity, or the debtor being outside the Republic.
+    proposed: |-
+      **Delay (s13):** Completion of prescription may be delayed (not interrupted) by impediments such as minority, mental incapacity, superior force, the debtor being outside the Republic, marriage between the parties, or a pending arbitration. If the period would be completed before, on, or within one year after the impediment ceases, it is completed only one year after that day.
+  - path: jurisdictions/za/commercial-legal/topics/liability-and-penalties.md
+    line: 175
+    current: |-
+      Prescription is delayed (does not run) during certain periods:
+
+      - While the creditor is a minor, mentally ill, or under curatorship
+      - While the debtor is outside the Republic and the cause of action cannot be pursued in SA courts
+      - While the creditor and debtor are married to each other
+      - While there are pending negotiations that could lead to settlement (interruption, not delay)
+    proposed: |-
+      Prescription keeps running, but if it would be completed before, on, or within one year after the day one of these impediments ceases, it is not completed until one year after that day (s13(1)):
+
+      - The creditor is a minor, has a mental or intellectual disability, disorder or incapacity, is under curatorship, or is prevented by superior force from interrupting prescription
+      - The debtor is outside the Republic
+      - The creditor and debtor are married to each other, or are partners and the debt arose out of the partnership
+      - The creditor is a juristic person and the debtor is a member of its governing body
+      - The debt is the object of a dispute subjected to arbitration, or of a claim filed against a deceased or insolvent estate or a company in liquidation
+      - The creditor or debtor is deceased and no executor has been appointed
+
+      Settlement negotiations are not a listed impediment; only an acknowledgement of liability (s14) or service of process (s15) interrupts prescription.
+  sources:
+  - title: Prescription Act 68 of 1969
+    locator: s13(1)(f) and closing words
+    url: https://www.justice.gov.za/legislation/acts/1969-068.pdf
+    file: lit/prescription-justice.txt
+    quote: |-
+      the debt is the object of a dispute subjected to arbitration; or
+    currency: justice.gov.za consolidation downloaded 29 May 2025, amended to Act 15 of 2020, the last amending Act on the gov.za list for this Act; a search of gov.za and parliament.gov.za found no later amendment
+  - title: Prescription Act 68 of 1969
+    locator: s13(1), closing words
+    url: https://www.justice.gov.za/legislation/acts/1969-068.pdf
+    file: lit/prescription-justice.txt
+    quote: |-
+      the period of prescription shall not be completed before a year has elapsed after the day referred to in paragraph (i).
+    currency: justice.gov.za consolidation downloaded 29 May 2025, amended to Act 15 of 2020, the last amending Act on the gov.za list for this Act; a search of gov.za and parliament.gov.za found no later amendment
+  - title: Prescription Act 68 of 1969
+    locator: s12(2)
+    url: https://www.justice.gov.za/legislation/acts/1969-068.pdf
+    file: lit/prescription-act-ss10-15.txt
+    quote: |-
+      (2) If the debtor wilfully prevents the creditor from coming to know of the existence of the debt, prescription shall not commence to run until the creditor becomes aware of the existence of the debt.
+    currency: justice.gov.za consolidation downloaded 29 May 2025, amended to Act 15 of 2020, the last amending Act on the gov.za list for this Act; a search of gov.za and parliament.gov.za found no later amendment
+  - title: Prescription Act 68 of 1969
+    locator: s12(4)
+    url: https://www.justice.gov.za/legislation/acts/1969-068.pdf
+    file: lit/prescription-act-ss10-15.txt
+    quote: |-
+      during the time in which the creditor is unable to institute proceedings because of his or her mental or intellectual disability, disorder or incapacity, or because of any other factor that the court deems appropriate.
+    currency: justice.gov.za consolidation downloaded 29 May 2025, amended to Act 15 of 2020, the last amending Act on the gov.za list for this Act; a search of gov.za and parliament.gov.za found no later amendment
+  knock_on:
+  - kazi-legal-za/data/za/statutes/prescription.yaml mirror
+  - liability-and-penalties.md:162 and dispute-resolution.md:171,208 (wrong 6-year period) belong to the commercial batch
+  confidence: high
+  question: The overlay says s12(4) applies only while the creditor is unable to sue. The comma before 'during the time' leaves it open whether that limit also governs paragraph (a) (sexual offences). Approve that reading?
+- id: L04
+  title: 'Leave to appeal: court days do not exclude recess; one month to the SCA'
+  verdict: confirmed
+  law: The 15 days run under Uniform Rule 49(1)(b), not s17(1), and only Saturdays, Sundays and public holidays are excluded (Rule 1); recess days count. If leave is refused, the application to the SCA must be filed within one month of the refusal (Superior Courts Act s17(2)(b)).
+  edits:
+  - path: jurisdictions/za/statutes/superior-courts.yaml
+    line: 7
+    current: |2-
+        leave_to_appeal_time_limit:
+          ref: "Superior Courts Act s17(1)"
+          value: 15
+          unit: "court days"
+          effective_from: "2013-08-23"
+          effective_until: null
+          effect: "Application for leave to appeal must be made within 15 court days of the order or judgment appealed against. Court days exclude weekends, public holidays, and court recess periods."
+    proposed: |2-
+        leave_to_appeal_time_limit:
+          ref: "Uniform Rule 49(1)(b) read with Rule 1 ('court day'); Superior Courts Act s17(2)(a)"
+          value: 15
+          unit: "court days"
+          effective_from: "2013-08-23"
+          effective_until: null
+          effect: "Where leave to appeal was not applied for when the judgment or order was given, application must be made within 15 days after the date of the order appealed against or, where the reasons or full reasons are given later, within 15 days after that later date. The court may extend the period on good cause shown. Only court days count: any day that is not a Saturday, Sunday or public holiday. Court recess days are not excluded."
+
+        sca_leave_application_time_limit:
+          ref: "Superior Courts Act s17(2)(b), (2)(f), (3)"
+          value: 1
+          unit: "month"
+          effective_from: "2013-08-23"
+          effective_until: null
+          effect: "If the court below refuses leave, the application to the Supreme Court of Appeal must be filed within one month after the refusal, or a longer period allowed on good cause (s17(2)(b)). An application for special leave against a Division's decision given on appeal to it must be filed within one month after that decision (s17(3)). An application to the President of the SCA for reconsideration must be filed within one month of the decision on the leave application (s17(2)(f))."
+  - path: jurisdictions/za/litigation-legal/topics/court-structure-and-procedure.md
+    line: 136
+    current: |-
+      1. Apply to the court that gave the judgment — within **15 court days**
+    proposed: |-
+      1. Apply to the court that gave the judgment — within **15 court days** of the order, or of later full reasons (Uniform Rule 49(1)(b)); only weekends and public holidays are excluded, recess days count
+  - path: jurisdictions/za/litigation-legal/topics/court-structure-and-procedure.md
+    line: 137
+    current: |-
+      2. If refused → petition the SCA (or full bench, depending on the court level)
+    proposed: |-
+      2. If refused → apply to the SCA within **one month** of the refusal (s17(2)(b)); special leave against a Division's appeal decision, within one month of that decision (s17(3))
+  sources:
+  - title: Uniform Rules of Court (justice.gov.za consolidation)
+    locator: rule 1, "court day"
+    url: https://www.justice.gov.za/legislation/rules/Uniform-Rules-of-Court-GG999-GNR48-19650112-SAFLII.pdf
+    file: lit/urc.txt
+    quote: |-
+      “court day” means a day that is not a public holiday, Saturday or Sunday and only court days shall be
+      included in the computation of any time expressed in days prescribed by these Rules or fixed by any
+      order of court;
+    currency: Updated to 4 July 2025. GN R6975 of 24 December 2025 amended rule 1 but did not touch this definition (its amendments to rule 1 were read). Later amendments to rule 1 were not found
+  - title: GN R6975, GG 53897, 24 December 2025
+    locator: rule 49(1)(b)
+    url: https://www.justice.gov.za/legislation/notices/2025/20251224-gg53897rg11922gon6975-RB-HC.pdf
+    file: lit/urc-gon6975.txt
+    quote: |-
+      made [and the grounds therefor shall be furnished] within 15 days after
+      the date of the order appealed against: Provided that–
+    currency: In force 30 January 2026 (item 15); the Rules Board's 3 July 2026 invitation to comment reproduces the same text as the existing rule
+  - title: Superior Courts Act 10 of 2013
+    locator: s17(2)(b)
+    url: https://www.justice.gov.za/legislation/acts/2013-010.pdf
+    file: lit/superior-courts-ss16-19.txt
+    quote: |-
+      it may be granted by the Supreme Court of Appeal on application filed with the registrar of that court within one month after such refusal, or such longer period as may on good cause be allowed
+    currency: Consolidation of about May 2025, includes Act 15 of 2023 change to s17(2)(f)
+  - title: Superior Courts Act 10 of 2013
+    locator: s17(2)(f)
+    url: https://www.justice.gov.za/legislation/acts/2013-010.pdf
+    file: lit/superior-courts-ss16-19.txt
+    quote: |-
+      whether of his or her own accord or on application filed within one month of the decision, refer the decision to the court for reconsideration and, if necessary, variation.
+    currency: As above
+  knock_on:
+  - kazi-legal-za/data/za/statutes/superior-courts.yaml mirror
+  - superior-courts.yaml:36-48 wrong pinpoints (s19, s21) are a separate MED finding
+  - court-structure-and-procedure.md:138 gives no time limit for the Constitutional Court application
+  confidence: high
+- id: L05
+  title: 'MC Rules: 16 Dec-15 Jan exclusion covers pleadings only; weekends never count'
+  verdict: confirmed
+  law: MCR 21B(3) excludes 16 December to 15 January from the time allowed for delivery of any pleading, not 'documents'; rule 13(1) separately excludes the same days for the notice of intention to defend. Saturdays, Sundays and public holidays are excluded by rule 2(2), not rule 1(2). Excluded days are skipped, so the unexpired balance runs on after 15 January.
+  edits:
+  - path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+    line: 9
+    current: |-
+      ### 1.1 Saturdays, Sundays, and public holidays (Rule 1(2))
+
+      Magistrates' Courts Rule 1(2) provides that where the Rules prescribe a period of time for the doing of any act, and that period ends on a Saturday, Sunday, or public holiday, the period is extended to the first court day after that date.
+
+      **Key principle:** Saturdays, Sundays, and public holidays are excluded from counting when the Rules prescribe a period, **unless the contrary appears** from the Rule or context.
+
+      Examples:
+      - A plea is due 20 days after delivery of notice of intention to defend. If day 20 falls on a Saturday, the plea is due on the following Monday (or Tuesday if Monday is a public holiday).
+      - If any day within a prescribed period is a Sunday or public holiday, that day is skipped.
+    proposed: |-
+      ### 1.1 Saturdays, Sundays, and public holidays (Rule 2(2))
+
+      Magistrates' Courts Rule 2(2) provides that a Saturday, Sunday or public holiday shall not, unless the contrary appears, be reckoned as part of any period calculated in terms of the Rules.
+
+      **Key principle:** Saturdays, Sundays, and public holidays are excluded from counting when the Rules prescribe a period, **unless the contrary appears** from the Rule or context.
+
+      Examples:
+      - A plea is due 20 days after delivery of notice of intention to defend. All 20 are court days, so the last day cannot fall on a Saturday, Sunday or public holiday.
+      - If any day within a prescribed period is a Saturday, Sunday or public holiday, that day is skipped.
+  - path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+    line: 21
+    current: |-
+      Rule 21B excludes the days between **16 December and 15 January** (both dates inclusive) from the calculation of any period prescribed by the Rules for the delivery of a pleading or document.
+
+      **Practical effect:**
+      - A plea due on 20 December is not due until 16 January (the first day after the recess).
+      - A 20-day period beginning on 1 December runs: 1–15 December (15 days counted), then resumes on 16 January and runs for 5 more days. The plea would then be due on 20 January.
+    proposed: |-
+      Rule 21B(3) provides that, for the purposes of that rule, the days from **16 December to 15 January** (both dates inclusive) are not counted in the time allowed for the delivery of any **pleading**. Rule 13(1) separately excludes the same days from the 10 days allowed for a notice of intention to defend.
+
+      **Practical effect:**
+      - The excluded days are skipped: whatever part of the period is unexpired on 15 December is counted from the first court day after 15 January. The plea is not simply due on the first day after the exclusion.
+      - Example: notice of intention to defend (combined summons) is delivered on Tuesday 1 December 2026. Ten of the 20 court days fall on 2–15 December. Counting resumes on Monday 18 January 2027 and the plea is due on Friday 29 January 2027.
+  - path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+    line: 28
+    current: |-
+      **Caution:** Rule 21B applies to **pleadings and documents** under the Rules. It does not automatically extend CCMA referral deadlines or PAJA review deadlines — those are governed by their own legislation.
+    proposed: |-
+      **Caution:** Rule 21B applies to **pleadings** only. It does not extend the time for other documents (e.g. affidavits in applications, summary judgment applications, discovery) unless their own rule says so, and does not extend CCMA referral deadlines or PAJA review deadlines — those are governed by their own legislation.
+  - path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+    line: 35
+    current: |-
+      2. The last day is **included** unless it falls on a weekend or public holiday (see Rule 1(2)).
+    proposed: |-
+      2. The last day is **included** unless it falls on a weekend or public holiday (see Rule 2(2)).
+  - path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+    line: 299
+    current: |-
+      | December deadline approaching | Rule 21B recess may extend deadline into January — or attorney may miss it | Calculate actual deadline with recess; calendar diarised under both actual and recess-extended date |
+    proposed: |-
+      | December deadline approaching | Rule 21B skips 16 December–15 January for pleadings only (rule 13(1) does so for the notice of intention to defend); other deadlines keep running | Calculate actual deadline with the excluded days; calendar diarised under both the actual and the extended date |
+  - path: jurisdictions/za/legal-clinic/topics/sa-court-system.md
+    line: 238
+    current: |-
+      **December–January recess:** The Magistrates' Courts Rules Rule 21B excludes the days between 16 December and 15 January (inclusive) from the calculation of any period of time prescribed in the Rules for the delivery of a pleading or document. A deadline falling within the recess extends to the first business day after 15 January.
+
+      **Practical effect:** A plea that would otherwise be due on 20 December is not due until the court re-opens after 15 January. Attorneys must calendar this carefully to avoid defaults.
+    proposed: |-
+      **16 December–15 January:** The Magistrates' Courts Rules Rule 21B(3) excludes the days from 16 December to 15 January (inclusive) from the time allowed for the delivery of a pleading; Rule 13(1) does the same for the notice of intention to defend. Other documents are not covered unless their own rule says so.
+
+      **Practical effect:** The days of the period still unexpired on 15 December are counted from the first court day after 15 January (see sa-procedural-rules.md §1.2). Attorneys must calendar this carefully to avoid defaults.
+  - path: jurisdictions/za/legal-clinic/topics/sa-court-system.md
+    line: 262
+    current: |-
+      Rule 1(2)
+    proposed: |-
+      Rule 2(2)
+  sources:
+  - title: GN R2, GG 39715, 19 February 2016 (MCR amendment)
+    locator: rule 21B(3)
+    url: https://www.justice.gov.za/legislation/notices/2016/20160219-gg39715_rg10566_gon2-rulesboard-eng.pdf
+    file: lit/mcr-gn2-2016-ocr.txt
+    quote: |-
+      automatically barred: Provided that for the purposes of this rule the days from 16
+      December to 15 January, both inclusive, shall not be counted in the time allowed
+      for the delivery of any pleading.
+    currency: OCR of the gazette page image. In force 22 March 2016. Rules Board notices list to 2026 checked; notices listed without rule numbers (GN R1055 and R1272 of 2017, R632 of 2018, R1156 of 2020) were opened and do not amend rule 21B
+  - title: GN R740, GG 33487, 23 August 2010 (MCR)
+    locator: rule 13(1)
+    url: https://www.justice.gov.za/legislation/rules/Rules-MagistrateCourts-GG33487-GNR740-20100823.pdf
+    file: lit/mcr2010.txt
+    quote: |-
+      intention to defend, either personally or through defendant's attorney: Provided that the days between 16 December and 15 January, both
+      inclusive, shall not be counted in the time allowed within which to deliver a notice of intention to defend.
+    currency: GN R507 of 2014 amended rule 13(3) and (6) only and GN R6752 of 2025 rule 13(3) only (both read)
+  - title: GN R6752, GG 53572, 24 October 2025 (MCR amendment)
+    locator: rule 2(2)
+    url: https://www.justice.gov.za/legislation/notices/2025/20251024-gg53572rg11899gon6752-RB-MC.pdf
+    file: lit/mcr-gn6752-2025.txt
+    quote: |-
+      (2) A Saturday, Sunday or public holiday shall not, unless the
+      contrary appears, be reckoned as part of any period calculated in terms of these
+    currency: Latest substitution of rule 2, in force 28 November 2025; GN R6974 of 24 December 2025 changed only the definition of affidavit
+  knock_on:
+  - sa-procedural-rules.md:91-92 cite rules 11 and 12(b); correct pinpoints are 13(1) and 17(1) (LOW finding)
+  - 'rule 13(2): 20 days where the State is defendant is missing (audit GAPS 3)'
+  - other rules carry their own exclusion, e.g. rule 33(15)(c) taxation
+  - 'audit LOW claim that no 07:00-19:00 service hours exist looks wrong: GN R1055 of 2017 inserted rule 9(2)(b) (as near as possible between 7:00 and 19:00); sa-procedural-rules.md:48-50 cites rule 9(3)(b) and calls late service irregular'
+  confidence: high
+  question: The proviso is worded 'for the purposes of this rule' (barring). Do you accept the reading that it excludes the days from every pleading period, or should the overlay tell users to diarise the un-extended date as the safe date and treat the exclusion only as a defence to barring?
+- id: L06
+  title: 'RAF: five years from cause of action, served; hit-and-run two years even under disability'
+  verdict: confirmed
+  law: A claim lodged in time prescribes five years from the date the cause of action arose (RAF Act s23(3); reg 2(1)(c) for hit-and-run); there is no 'two years from lodgement' alternative. Where neither owner nor driver is identified, the claim must be lodged within two years irrespective of legal disability (RAF Regulations 2008 reg 2(1)-(2)); if either is identified, three years (s23(1)).
+  edits:
+  - path: jurisdictions/za/legal-clinic/topics/clinic-practice-areas.md
+    line: 172
+    current: |-
+      RAF claims — 3 years from date of accident to lodge claim (2 years for hit-and-run)
+    proposed: |-
+      RAF claims — 3 years from the date the cause of action arose to lodge claim (2 years where neither owner nor driver is identified), and 5 years from that date to serve summons
+  - path: jurisdictions/za/legal-clinic/topics/clinic-practice-areas.md
+    line: 182
+    current: |-
+      - RAF Act 56 of 1996 s23: lodgement within 3 years of accident (2 years for hit-and-run or where driver unknown)
+    proposed: |-
+      - RAF Act 56 of 1996 s23(1): lodgement within 3 years of the cause of action arising where the owner or the driver is identified; prescription does not run against a minor, a detained mental health patient or a person under curatorship (s23(2)). Where **neither** is identified, lodgement within 2 years irrespective of legal disability, so minority does not help (RAF Regulations 2008 reg 2(1)–(2))
+  - path: jurisdictions/za/legal-clinic/topics/clinic-practice-areas.md
+    line: 183
+    current: |-
+      - Summons must be issued within 5 years of accident or 2 years of lodgement (whichever is later)
+    proposed: |-
+      - Once lodged in time, the claim prescribes 5 years from the date the cause of action arose, not from lodgement (s23(3); reg 2(1)(c)). Issue **and serve** summons within the 5 years; if the last day falls when the court is closed, the period ends on the next working day (*RAF v Masindi* [2018] ZASCA 94)
+  - path: jurisdictions/za/legal-clinic/topics/clinic-practice-areas.md
+    line: 237
+    current: |-
+      RAF (3/2yr lodge)
+    proposed: |-
+      RAF (3/2yr lodge, 5yr summons)
+  - path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+    line: 249
+    current: |-
+      | RAF — owner/driver identified | 3 years to lodge claim; 5 years to issue summons | 120-day moratorium after lodging before summons may be issued | RAF Act 56 of 1996 s23–24 |
+    proposed: |-
+      | RAF — owner or driver identified | 3 years to lodge claim; if lodged, 5 years from cause of action to serve summons | 120-day moratorium after lodging before summons may be served | RAF Act 56 of 1996 ss23(1), (3), 24(6) |
+  - path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+    line: 250
+    current: |-
+      | RAF — hit-and-run (owner/driver unidentified) | 2 years to lodge claim; 5 years to issue summons | 120-day moratorium; accident must be reported to police within 2 years | RAF Act s23–24 |
+    proposed: |-
+      | RAF — hit-and-run (neither owner nor driver identified) | 2 years to lodge claim, even for minors and others under disability; if lodged, 5 years from cause of action to serve summons | 120-day moratorium after lodging before summons may be served | RAF Act ss17(1)(b), 24(6); RAF Regulations 2008 reg 2 |
+  - path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+    line: 301
+    current: |-
+      | RAF claim | Separate lodgment/summons deadlines; moratorium periods | Lodge with RAF first; diarise 120-day moratorium and 3/2-year prescription dates |
+    proposed: |-
+      | RAF claim | Separate lodgment/summons deadlines; moratorium periods | Lodge with RAF first; diarise 120-day moratorium, 3/2-year lodgement date and 5-year summons service date |
+  sources:
+  - title: Road Accident Fund Regulations 2008, GN R770, GG 31249, 21 July 2008
+    locator: reg 2(2)
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/312497701.pdf
+    file: lit/raf-regs2008-ocr.txt
+    quote: |-
+      (2) Notwithstanding anything to the contrary contained in any law a claim for
+      compensation referred to in section 17(1)(b) of the Act shall be sent or
+      delivered to the Fund within two years from the date upon which the
+      cause of action arose irrespective of any legal disability to which the third
+      party concerned may be subject.
+    currency: Applied as current law in Jones v RAF [2019] ZASCA 173; same text on raf.co.za; the 2013 amendment notice was not opened
+  - title: Road Accident Fund Regulations 2008
+    locator: reg 2(1)(c)
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/312497701.pdf
+    file: lit/raf-regs2008-ocr.txt
+    quote: |-
+      such claim shall not prescribe before the expiry of a period of five
+      years from the date upon which the cause of action arose.
+    currency: As above
+  - title: RAF Amendment Act 19 of 2005
+    locator: s10, substituting s23(3)
+    url: https://www.gov.za/documents/road-accident-fund-amendment-act-0
+    file: lit/lc/2005-19-road-accident-fund-amendment.txt
+    quote: |-
+      no claim which has been lodged in terms of section 17(4)(a) or 24 shall prescribe before the expiry of a period of five years from the date on which the cause of action arose.
+    currency: Quoted as current s23(3) in RAF v Masindi [2018] ZASCA 94 and Van Zyl v RAF [2021] ZACC 44
+  - title: RAF v Masindi [2018] ZASCA 94
+    locator: para 20
+    url: https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/3-judgments-2018/331-road-accident-fund-v-masindi-586-2017-2018-zasca-94-1-june-2018?Itemid=0
+    file: lit/masindi.txt
+    quote: |-
+      where the five year period for bringing a claim ends on a day when the court is
+      closed, so that summons cannot be issued and served on that day, the five year
+      period should end on the next working day.
+    currency: SCA; no later contrary authority found
+  - title: Van Zyl NO v RAF [2020] ZASCA 51
+    locator: para 3
+    url: https://www.supremecourtofappeal.org.za/index.php/judgements/send/33-judgments-2020/3367-phillipa-susan-van-zyl-no-v-the-road-accident-fund-263-19-2020-zasca-51-6-may-2020
+    file: lit/vanzyl-sca.txt
+    quote: |-
+      he should have served summons against the RAF by
+    currency: Set aside on other grounds in Van Zyl v RAF [2021] ZACC 44 (impossibility excused non-compliance); the ordinary service date was not in issue
+  knock_on:
+  - the 2008 Regulations contain no police-report requirement (word search of the gazette OCR), so the "reported to police within 2 years" note is dropped
+  - sa-procedural-rules.md:269 ("RAF must make an offer" within 120 days) is not what s24(6) says; not changed
+  - audit cite Majake [2023] ZAFSHC 457 could not be opened and is not relied on
+  - RAF Act s24(6) sourced from LawCodex 1996 OCR (garbled), not quoted
+  confidence: high
+  question: Van Zyl v RAF [2021] ZACC 44 excused late lodgement by an incapacitated claimant not formally under curatorship. Add a cross-reference to it, or leave it out of the clinic checklist?
+- id: L07
+  title: 'Asylum appeals: 10 working days to the Refugee Appeals Authority (s24B)'
+  verdict: confirmed
+  law: An application rejected as unfounded (s24(3)(c)) may be appealed under s24B to the Refugee Appeals Authority within 10 working days of receipt of the rejection letter (Refugees Regulations reg 16(1)(a)). The Refugee Appeal Board was dissolved. Applications rejected as manifestly unfounded, abusive or fraudulent (s24(3)(b)) are reviewed by the Standing Committee under s24A, with no s24B appeal.
+  edits:
+  - path: jurisdictions/za/legal-clinic/topics/clinic-practice-areas.md
+    line: 208
+    current: |-
+      the Standing Committee for Refugee Affairs (SCRA) and Refugee Appeals Authority (now Refugee Appeal Board (RAB)) operate independently
+    proposed: |-
+      the Standing Committee for Refugee Affairs (SCRA) and Refugee Appeals Authority (RAA, which replaced the Refugee Appeal Board) operate independently
+  - path: jurisdictions/za/legal-clinic/topics/clinic-practice-areas.md
+    line: 211
+    current: |-
+      5. s24: if the application is rejected, the applicant may appeal to the Refugee Appeal Board within 30 days of the decision
+    proposed: |-
+      5. s24B: if the application is rejected as unfounded (s24(3)(c)), the applicant may appeal to the Refugee Appeals Authority within **10 working days** of receipt of the rejection letter (Refugees Regulations reg 16(1)(a)); a late appeal needs a condonation application, and without an appeal the RSDO's decision becomes final (reg 16(2)–(3)). If rejected as manifestly unfounded, abusive or fraudulent (s24(3)(b)), there is no s24B appeal: the SCRA must review the decision (s24A)
+  - path: jurisdictions/za/evals/legal-clinic/research-start/case-02-refugee-asylum-appeal.yaml
+    line: 12
+    current: |2-
+        - "Refugees Act s24"
+    proposed: |2-
+        - "Refugees Act s24B"
+  - path: jurisdictions/za/evals/legal-clinic/research-start/case-02-refugee-asylum-appeal.yaml
+    line: 44
+    current: |2-
+        Research roadmap: (1) Refugees Act s24 — appeal to Refugee Appeal
+        Authority (now Refugee Appeal Board).  (2) If appeal fails,
+    proposed: |2-
+        Research roadmap: (1) Refugees Act s24B — appeal to the Refugee Appeals
+        Authority within 10 working days of receipt of the rejection letter
+        (reg 16) if rejected as unfounded; SCRA review under s24A if
+        manifestly unfounded, abusive or fraudulent.  (2) If appeal fails,
+  sources:
+  - title: Refugees Regulations, GN R1707, GG 42932, 27 December 2019
+    locator: reg 16(1)(a)
+    url: https://www.gov.za/sites/default/files/gcis_document/202001/42932rg11024gon1707.pdf
+    file: lit/refugee-regs.txt
+    quote: |-
+      (a) be submitted within 10 working days of receipt of the letter of rejection from the Refugee
+      Status Determination Officer;
+    currency: In force 1 January 2020 (reg 25). Scalabrini [2026] ZACC 30 left reg 16 untouched (only reg 8(1)(c)(i), (2)-(4) invalid)
+  - title: DG Home Affairs v Irankunda [2026] ZACC 18 (12 May 2026), second judgment
+    locator: para 177
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/26e28631-2757-4830-bce9-cd012b3d4a22/content
+    file: lit/irankunda.txt
+    quote: |-
+      of section 24B(1) must be submitted within 10 working days of receipt of the RSDO’s
+      rejection letter.
+    currency: Dissenting judgment, but states the current regulation in May 2026
+  - title: Refugees Amendment Act 11 of 2017
+    locator: s22, substituting s24B(1)
+    url: https://www.gov.za/documents/acts/refugees-amendment-act-11-2017-english-afrikaans-18-dec-2017
+    file: lit/lc/2017-11-refugees-amendment.txt
+    quote: |-
+      “(1) Any asylum seeker whose application has been rejected in terms of section 24(3)(c) may lodge an appeal with the Refugee Appeals Authority in the prescribed manner and within the prescribed period.”;
+    currency: Act 33 of 2008, which inserted s24B, commenced 1 January 2020 (Proc R60 of 2019); Act 11 of 2017 operates immediately after it
+  - title: Refugees Amendment Act 11 of 2017
+    locator: s31(1)
+    url: https://www.gov.za/documents/acts/refugees-amendment-act-11-2017-english-afrikaans-18-dec-2017
+    file: lit/lc/2017-11-refugees-amendment.txt
+    quote: |-
+      The Refugee Appeal Board established by section 12 of the principal Act is hereby dissolved and the Refugee Appeals Authority assumes all the rights and obligations of the Refugee Appeal Board.
+    currency: As above
+  - title: Proclamation R60 of 2019, GG 42932
+    locator: commencement
+    url: https://www.gov.za/sites/default/files/gcis_document/201912/42932rg11024p60.pdf
+    file: lit/refugees-p60-ocr.txt
+    quote: |-
+      2008), I hereby determine 1 January 2020 as the date on which the said Act
+      come into operation.
+    currency: OCR of gazette page image
+  knock_on:
+  - clinic-practice-areas.md:210 "asylum seeker permit" is now a visa, and the right to work is not automatic (Act 11 of 2017); not changed
+  - practice-profile-template.md:217 lists asylum permit renewal under the Immigration Act; not changed
+  - 'gap: Scalabrini [2026] ZACC 30 (7 July 2026) struck down ss4(1)(f), (h), (i) and 21(1B); Irankunda [2026] ZACC 18: no right to a subsequent application'
+  confidence: high
+- id: L08
+  title: 'Criminal appeals from lower courts: leave within 14 days, petition within 21'
+  verdict: confirmed
+  law: An accused who wishes to appeal must apply to the lower court for leave within 14 days of sentence or order (CPA s309B(1)(b)), and if refused petition the Judge President within 21 days (s309C(2)(b)). No leave is needed where a regional court imposed life under s51(1) of Act 105 of 1997 (s309(1)(a) proviso), or for certain children (Child Justice Act s84(1)).
+  edits:
+  - path: jurisdictions/za/statutes/criminal-procedure.yaml
+    line: 29
+    current: |2-
+          ref: "CPA s309"
+          value: "Appeal from Magistrate's Court lies to High Court on questions of fact and law"
+          effective_from: null
+          effective_until: null
+          effect: "An appeal from a Magistrate's Court conviction or sentence lies to the High Court. Notice of appeal must be filed within 14 days of sentence."
+    proposed: |2-
+          ref: "CPA ss309(1)(a), 309B, 309C"
+          value: "Appeal from Magistrate's Court lies to High Court, subject to leave: 14 days to apply for leave, 21 days to petition if refused"
+          effective_from: null
+          effective_until: null
+          effect: "An appeal from a Magistrate's Court conviction, sentence or order lies to the High Court if leave is granted. The accused must apply to the trial court for leave within 14 days after sentence or order, or a period extended on good cause (s309B(1)(b)). If leave, condonation or further evidence is refused, the accused may petition the Judge President within 21 days after the refusal, or an extended period (s309C(2)). Leave is not required where a regional court imposed life imprisonment under s51(1) of Act 105 of 1997 (s309(1)(a) first proviso), or for a child who was under 16 at the time of the offence, or 16 or 17 and sentenced to imprisonment not wholly suspended (Child Justice Act s84(1))."
+  - path: jurisdictions/za/legal-clinic/topics/clinic-practice-areas.md
+    line: 161
+    current: |-
+      - CPA s309: appeal from Magistrate's Court to High Court on conviction or sentence or both; notice of appeal must be filed within 14 days of conviction/sentence (court has discretion to condone late filing)
+    proposed: |-
+      - CPA s309: appeal from Magistrate's Court to High Court on conviction or sentence or both, **subject to leave**: apply to the trial court within **14 days** of sentence or order (s309B(1)(b); extendable on good cause); if refused, petition the Judge President within **21 days** of the refusal (s309C(2)(b)). No leave needed for life imprisonment imposed by a regional court under s51(1) of Act 105 of 1997 (s309(1)(a) proviso), or for children within Child Justice Act s84(1)
+  sources:
+  - title: Criminal Procedure Act 51 of 1977
+    locator: s309B(1)(b)(i)
+    url: https://www.justice.gov.za/legislation/acts/1977-051.pdf
+    file: lit/cpa-ss309-309d.txt
+    quote: |-
+      (i) within 14 days after the passing of the sentence or order following on the conviction; or
+    currency: Consolidation of about May 2025; justice.gov.za text agrees. No amendment of ss309-309C found since
+  - title: Criminal Procedure Act 51 of 1977
+    locator: s309C(2)(b)(i)
+    url: https://www.justice.gov.za/legislation/acts/1977-051.pdf
+    file: lit/cpa-ss309-309d.txt
+    quote: |-
+      (i) within 21 days after the application in question was refused; or
+    currency: As above
+  - title: Criminal Procedure Act 51 of 1977
+    locator: s309(1)(a) first proviso
+    url: https://www.justice.gov.za/legislation/acts/1977-051.pdf
+    file: lit/cpa-ss309-309d.txt
+    quote: |-
+      if that person was sentenced to imprisonment for life by a regional court under section 51 (1) of the Criminal Law Amendment Act, 1997 (Act 105 of 1997), he or she may note such an appeal without having to apply for leave in terms of section 309B
+    currency: As above
+  - title: Child Justice Act 75 of 2008
+    locator: s84(1)
+    url: https://www.justice.gov.za/legislation/acts/2008-075_childjustice.pdf
+    file: lit/cja-s84.txt
+    quote: |-
+      he or she may note the appeal without having to apply for leave in terms of section 309B of that Act in the case of an appeal from a lower court
+    currency: Local consolidation, about May 2025; justice.gov.za consolidation of 29 May 2025 agrees
+  knock_on:
+  - criminal-procedure.yaml source_url points to SAFLII
+  - practice-areas.md:152-156 bail schedules are a separate MED finding
+  confidence: high
+- id: L09
+  title: 'PAJA 180 days: from end of internal remedies, else knowledge of action and reasons'
+  verdict: confirmed
+  law: Review must be instituted without unreasonable delay and within 180 days of the conclusion of internal remedies, or, where none exist, of the date the person was informed of the action, became aware of the action and the reasons for it, or might reasonably have been expected to (PAJA s7(1)). Extension is by agreement or by court under s9.
+  edits:
+  - path: jurisdictions/za/statutes/paja.yaml
+    line: 48
+    current: |2-
+          effect: "Proceedings for judicial review must be instituted without unreasonable delay and not later than 180 days after the person concerned has been informed of the administrative action or became aware of it."
+          note: "Court may extend on application if interests of justice require"
+    proposed: |2-
+          effect: "Proceedings for judicial review must be instituted without unreasonable delay and not later than 180 days after the date on which internal remedies under s7(2)(a) were concluded (s7(1)(a)) or, where no such remedies exist, on which the person concerned was informed of the administrative action, became aware of the action and the reasons for it, or might reasonably have been expected to have become aware of the action and the reasons (s7(1)(b))."
+          note: "The 180 days may be extended for a fixed period by agreement between the parties or, failing agreement, by a court on application where the interests of justice so require (s9)."
+  - path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+    line: 156
+    current: |-
+      1. **180-day rule (PAJA s7(1)):** A review application must be brought within 180 days of the date on which the applicant became aware of the action, or ought reasonably to have become aware of it. Failure to comply with this deadline requires an application for condonation.
+    proposed: |-
+      1. **180-day rule (PAJA s7(1)):** A review application must be brought without unreasonable delay and within 180 days of the date on which internal remedies were concluded or, where there are none, on which the applicant was informed of the action, became aware of the action **and the reasons for it**, or might reasonably have been expected to have become aware of both. 180 days is the outer limit. Failing agreement between the parties, a late application needs an extension under s9(1)(b).
+  - path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+    line: 304
+    current: |-
+      | Administrative decision | PAJA 180-day review period; exhaustion of internal remedies | Check decision date; calculate 180 days; confirm internal remedies exhausted |
+    proposed: |-
+      | Administrative decision | PAJA 180-day review period; exhaustion of internal remedies | Check whether internal remedies exist and when they were concluded, otherwise when the client knew of the decision and the reasons; calculate 180 days from that date |
+  - path: jurisdictions/za/regulatory-legal/topics/rule-status-verification.md
+    line: 49
+    current: |-
+      | Time limit | s7(1) | Proceedings for judicial review must be instituted within 180 days of the date the person became aware of the action and the reasons for it, or might reasonably have been expected to become aware |
+    proposed: |-
+      | Time limit | s7(1) | Proceedings for judicial review must be instituted without unreasonable delay and within 180 days of the date internal remedies were concluded or, where none exist, of the date the person was informed of the action, became aware of the action and the reasons for it, or might reasonably have been expected to become aware of both (extension: s9) |
+  sources:
+  - title: Promotion of Administrative Justice Act 3 of 2000
+    locator: s7(1)(a)-(b)
+    url: https://www.justice.gov.za/legislation/acts/2000-003.pdf
+    file: lit/paja-ss7-9-5.txt
+    quote: |-
+      (a) subject to subsection (2) (c), on which any proceedings instituted in terms of internal remedies as contemplated in subsection (2) (a) have been concluded; or
+      (b) where no such remedies exist, on which the person concerned was informed of the administrative action, became aware of the action and the reasons for it or might reasonably have been expected to have become aware of the action and the reasons.
+    currency: Consolidation of about May 2025; justice.gov.za text agrees; last amended by Act 8 of 2017 in s9A only
+  - title: Promotion of Administrative Justice Act 3 of 2000
+    locator: s9
+    url: https://www.justice.gov.za/legislation/acts/2000-003.pdf
+    file: lit/paja-justice.txt
+    quote: |-
+      by agreement between the parties or, failing such agreement, by a court or tribunal on application by the person or
+      administrator concerned.
+    currency: As above
+  knock_on:
+  - paja.yaml:40 omits "exceptional circumstances" for exemption from internal remedies (s7(2)(c)); not changed
+  - paja.yaml:23 summarises s5 correctly on periods
+  confidence: high
+- id: L12
+  title: 'Maintenance default: up to three years since 9 September 2015'
+  verdict: confirmed
+  law: Failure to make a payment under a maintenance order carries a fine, or imprisonment up to three years, or such imprisonment without the option of a fine (Maintenance Act s31(1), as amended by Act 9 of 2015 from 9 September 2015). The Act does not say 'or both'.
+  edits:
+  - path: jurisdictions/za/statutes/maintenance.yaml
+    line: 35
+    current: |2-
+        enforcement:
+          ref: "Maintenance Act s31"
+          value: "Failure to comply with maintenance order is a criminal offence — fine or imprisonment up to 1 year"
+          effective_from: null
+          effective_until: null
+          effect: "Non-compliance with a maintenance order is a criminal offence. The defaulter may be fined or imprisoned for up to one year, or both."
+    proposed: |2-
+        enforcement:
+          ref: "Maintenance Act s31(1)"
+          value: "Failure to make a payment under a maintenance order is a criminal offence — fine or imprisonment up to 1 year"
+          effective_from: "1999-11-26"
+          effective_until: "2015-09-08"
+          effect: "Closed historical entry. Failure to make a particular payment in accordance with a maintenance order was an offence punishable by a fine or imprisonment up to one year, or such imprisonment without the option of a fine."
+
+        enforcement_2015:
+          ref: "Maintenance Act s31(1), as amended by Maintenance Amendment Act 9 of 2015 s13(a)"
+          value: "Failure to make a payment under a maintenance order is a criminal offence — fine or imprisonment up to 3 years"
+          effective_from: "2015-09-09"
+          effective_until: null
+          effect: "Failure to make a particular payment in accordance with a maintenance order is a criminal offence. The defaulter may be fined or imprisoned for up to three years, or imprisoned without the option of a fine. Lack of means is not a defence if it was due to unwillingness to work or misconduct (s31(2))."
+  - path: jurisdictions/za/legal-clinic/topics/clinic-practice-areas.md
+    line: 52
+    current: |-
+      - s31: failure to comply with a maintenance order is a criminal offence; penalty includes a fine or imprisonment up to one year
+    proposed: |-
+      - s31(1): failure to make a payment under a maintenance order is a criminal offence; penalty is a fine or imprisonment up to three years, or imprisonment without the option of a fine (since 9 September 2015)
+  sources:
+  - title: Maintenance Act 99 of 1998
+    locator: s31(1)
+    url: https://www.justice.gov.za/legislation/acts/1998-099.pdf
+    file: lit/maint.txt
+    quote: |-
+      maintenance order shall be guilty of an offence and liable on conviction to a fine or to imprisonment for a period not exceeding
+      three years or to such imprisonment without the option of a fine.
+    currency: justice.gov.za consolidation downloaded 29 May 2025; annotated "[Sub-s. (1) substituted by s. 13 (a) of Act 9 of 2015 (wef 9 September 2015).]"; no later amendment found
+  - title: Maintenance Act 99 of 1998
+    locator: s31(2)
+    url: https://www.justice.gov.za/legislation/acts/1998-099.pdf
+    file: lit/maint.txt
+    quote: |-
+      on the grounds of such defence be entitled to an acquittal if it is proved that the failure was due to his or her unwillingness to
+      work or misconduct.
+    currency: As above
+  knock_on:
+  - evals/legal-clinic/memo/case-01 refers only to s31, no change
+  confidence: high
+- id: L15
+  title: 'MC summary judgment: within 15 days after service of the plea'
+  verdict: confirmed
+  law: Since 9 March 2020 the plaintiff may apply for summary judgment only after the defendant has served a plea, within 15 days after service of the plea; the application is set down at least 15 days after its delivery, and the defendant's affidavit is due five days before the hearing (MCR 14(1)-(3)).
+  edits:
+  - path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+    line: 93
+    current: |-
+      | Summary judgment notice | Within 15 days after notice to defend | MCR Rule 14(2) |
+    proposed: |-
+      | Summary judgment application | Within 15 days after service of the plea; set down not less than 15 days after delivery of the application | MCR Rule 14(1)–(2) |
+  - path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+    line: 112
+    current: |-
+      The plaintiff applies within 15 days of receiving the notice of intention to defend. The defendant may oppose by filing an affidavit disclosing a bona fide defence.
+    proposed: |-
+      The plaintiff may apply only after the defendant has served a plea, and must do so within 15 days after service of the plea, on an affidavit that verifies the cause of action and explains why the pleaded defence raises no issue for trial (rule 14(2)). The defendant may give security, or satisfy the court by affidavit delivered five days before the hearing (or, with leave, by oral evidence) that there is a bona fide defence (rule 14(3)).
+  sources:
+  - title: GN R107, GG 43000, 7 February 2020 (MCR amendment)
+    locator: rule 14(1), (2)(a)
+    url: https://www.justice.gov.za/legislation/notices/2020/20200207-gg43000rg11038gon107-RulesBoard_MC.pdf
+    file: lit/mcr-gn107-2020-ocr.txt
+    quote: |-
+      (2)(a) Within 15 days after the date of service of the plea, the plaintiff shall
+      deliver a notice of application for summary judgment
+    currency: OCR of gazette page image. Rules Board notices list shows no amendment of rule 14 after GN R107; GN R1156 of 2020 (listed without rule numbers) was opened and does not amend it
+  - title: GN R107 of 2020
+    locator: rule 14(3)(b)
+    url: https://www.justice.gov.za/legislation/notices/2020/20200207-gg43000rg11038gon107-RulesBoard_MC.pdf
+    file: lit/mcr-gn107-2020-ocr.txt
+    quote: |-
+      (which shall be delivered five days before the day on which the application is to be
+      heard)
+    currency: As above
+  - title: GN R107 of 2020
+    locator: commencement
+    url: https://www.justice.gov.za/legislation/notices/2020/20200207-gg43000rg11038gon107-RulesBoard_MC.pdf
+    file: lit/mcr-gn107-2020-ocr.txt
+    quote: |-
+      This rule comes into operation on 9 March 2020.
+    currency: As above; the date appears in the same notice
+  knock_on:
+  - sa-procedural-rules.md:91-92 rule pinpoints (LOW finding)
+  - Uniform Rule 32 is the same since 1 July 2019; court-structure-and-procedure.md:100 is silent on timing, no change
+  confidence: high
+- id: L16
+  title: 'Prescribed rate path 2025: overlay followed the SARS table, not the Act'
+  verdict: confirmed
+  law: 'Under s1(2)(a) and (c) the rate is repo plus 3.5%, effective from the first day of the second month after the month of the SARB decision: 11.25% from 1 January 2025, 11.00% from 1 March 2025, 10.75% from 1 July 2025, 10.50% from 1 September 2025. The overlay''s dates are SARS''s, which add a further lag under tax law. The formula took effect on publication of Act 24 of 2015 (8 January 2016), not 1 September 2015.'
+  edits:
+  - path: jurisdictions/za/statutes/prescribed-rate-of-interest.yaml
+    line: 8
+    current: |2-
+        formula:
+          ref: "Prescribed Rate of Interest Act s1(2)"
+          value: "SARB repurchase (repo) rate + 3.5% per annum"
+          effective_from: "2015-09-01"
+          effective_until: null
+          effect: "Since the 2015 amendment, the prescribed rate of interest is the SARB repo rate plus 3.5% per annum. The Minister publishes the amended rate by notice in the Gazette when the repo rate is adjusted, but the rate changes automatically under s1(2)(c) and takes effect from the first day of the second month following the month in which the repo rate is determined. Practitioners rely on the statutory formula, as Gazette notices are sometimes late, missing, or inconsistent with the granular repo-linked path."
+
+        prescribed_rate_2025_03:
+          ref: "Prescribed Rate of Interest Act s1(2); repo 7.75% + 3.5% [Perplexity — verify GN]"
+          value: 11.25
+          unit: "percent per annum"
+          effective_from: "2025-03-01"
+          effective_until: "2025-04-30"
+          effect: "Prescribed rate of interest (mora/judgment interest) of 11.25% per annum. Closed historical entry for temporal queries about interest running in this window."
+          note: "Intermediate-step determination; exact GN/Gazette not confirmed (the rate changes automatically under s1(2)(c)). [Perplexity — verify]"
+
+        prescribed_rate_2025_05:
+          ref: "Prescribed Rate of Interest Act s1(2); repo 7.50% + 3.5% [Perplexity — verify GN]"
+          value: 11.00
+          unit: "percent per annum"
+          effective_from: "2025-05-01"
+          effective_until: "2025-08-31"
+          effect: "Prescribed rate of interest of 11.00% per annum. Closed historical entry for temporal queries about interest running in this window."
+          note: "Intermediate-step determination; exact GN/Gazette not confirmed. [Perplexity — verify]"
+
+        prescribed_rate_2025_09:
+          ref: "Prescribed Rate of Interest Act s1(2); repo 7.25% + 3.5%; cf GN R6668 GG 53424 (26 Sep 2025) [Perplexity — verify]"
+          value: 10.75
+          unit: "percent per annum"
+          effective_from: "2025-09-01"
+          effective_until: "2025-10-31"
+          effect: "Prescribed rate of interest of 10.75% per annum. Closed historical entry for temporal queries about interest running in this window."
+          note: "The most recent located formal notice, GN R6668 GG 53424 (published 26 Sep 2025), states 10.5% 'as from 1 September 2025', which does not align with the granular repo-linked tracking (10.75% Sep–Oct, 10.50% from Nov). Values here follow the granular path; confirm against the gazetted notice for the exact date interest starts to run. [Perplexity — verify]"
+
+        prescribed_rate_2025_11:
+          ref: "Prescribed Rate of Interest Act s1(2); repo 7.00% + 3.5%; corroborated by SARS Interest Rates Table 1 (10.50% for 01.11.2025–28.02.2026) [Perplexity — verify]"
+          value: 10.50
+          unit: "percent per annum"
+          effective_from: "2025-11-01"
+          effective_until: "2026-02-28"
+          effect: "Prescribed rate of interest of 10.50% per annum. Closed historical entry for temporal queries about interest running in this window."
+          note: "Intermediate-step determination; see prescribed_rate_2025_09 note on the GN R6668 discrepancy. Note that GenN 3887 GG 54520 (17 Apr 2026) formally withdrew GN R6668. Window corroborated by SARS Interest Rates Table 1. [Perplexity — verify]"
+    proposed: |2-
+        formula:
+          ref: "Prescribed Rate of Interest Act s1(1)-(2), as substituted by Judicial Matters Amendment Act 24 of 2015 s3"
+          value: "SARB repurchase (repo) rate + 3.5% per annum"
+          effective_from: "2016-01-08"
+          effective_until: null
+          effect: "Since the 2015 amendment, the prescribed rate of interest is the SARB repo rate plus 3.5% per annum (s1(2)(a)). The Minister must publish the amended rate by notice in the Gazette when the repo rate is adjusted (s1(2)(b)); the rate takes effect from the first day of the second month following the month in which the repo rate is determined (s1(2)(c)). Notices are sometimes late, missing, or dated differently from s1(2)(c). The rate is the one in force when interest begins to run, unless a court orders otherwise on the ground of special circumstances (s1(1)). Do not use the SARS interest tables for this purpose: they follow a different, later cycle."
+
+        prescribed_rate_2025_01:
+          ref: "Prescribed Rate of Interest Act s1(2); SARB repo 7.75% determined 21 November 2024"
+          value: 11.25
+          unit: "percent per annum"
+          effective_from: "2025-01-01"
+          effective_until: "2025-02-28"
+          effect: "Prescribed rate of interest of 11.25% per annum. Closed historical entry: applies to interest that began to run in this window."
+
+        prescribed_rate_2025_03:
+          ref: "Prescribed Rate of Interest Act s1(2); SARB repo 7.50% determined 30 January 2025"
+          value: 11.00
+          unit: "percent per annum"
+          effective_from: "2025-03-01"
+          effective_until: "2025-06-30"
+          effect: "Prescribed rate of interest of 11.00% per annum. Closed historical entry: applies to interest that began to run in this window."
+
+        prescribed_rate_2025_07:
+          ref: "Prescribed Rate of Interest Act s1(2); SARB repo 7.25% determined 29 May 2025"
+          value: 10.75
+          unit: "percent per annum"
+          effective_from: "2025-07-01"
+          effective_until: "2025-08-31"
+          effect: "Prescribed rate of interest of 10.75% per annum. Closed historical entry: applies to interest that began to run in this window."
+
+        prescribed_rate_2025_09:
+          ref: "Prescribed Rate of Interest Act s1(2); SARB repo 7.00% determined 31 July 2025"
+          value: 10.50
+          unit: "percent per annum"
+          effective_from: "2025-09-01"
+          effective_until: "2025-12-31"
+          effect: "Prescribed rate of interest of 10.50% per annum. Closed historical entry: applies to interest that began to run in this window."
+          note: "GN R6668, GG 53424 (26 Sep 2025) published 10.5% as from 1 September 2025, the s1(2)(c) date; it was withdrawn by GenN 3887, GG 54520 (17 Apr 2026), which dates the next rate (10.25%) from 1 March 2026. The end date here follows s1(2)(c)."
+  sources:
+  - title: Prescribed Rate of Interest Act 55 of 1975
+    locator: s1(2)(a)
+    url: https://www.justice.gov.za/legislation/acts/1975-055.pdf
+    file: lit/s1act55.txt
+    quote: |-
+      (2)(a) For the purposes of subsection (1), the rate of interest is the repurchase rate as determined from time to time by
+      the South African Reserve Bank, plus 3,5 percent per annum.
+    currency: justice.gov.za consolidation as amended by Act 24 of 2015; no later amendment found
+  - title: Prescribed Rate of Interest Act 55 of 1975
+    locator: s1(2)(c)
+    url: https://www.justice.gov.za/legislation/acts/1975-055.pdf
+    file: lit/s1act55.txt
+    quote: |-
+      (c) The interest rate contemplated in paragraph (b) is effective from the first day of the second month following the
+      month in which the repurchase rate is determined by the South African Reserve Bank.
+    currency: As above
+  - title: Prescribed Rate of Interest Act 55 of 1975
+    locator: s1(1)
+    url: https://www.justice.gov.za/legislation/acts/1975-055.pdf
+    file: lit/s1act55.txt
+    quote: |-
+      (2) (a) as at the time when such interest begins to run, unless a court of law, on the ground of special circumstances relating
+      to that debt, orders otherwise.
+    currency: As above
+  - title: Judicial Matters Amendment Act 24 of 2015, GG 39587, 8 January 2016
+    locator: s23 (commencement)
+    url: https://www.gov.za/documents/judicial-matters-amendment-act-24-2015-8-jan-2016-0000
+    file: lit/lc/2015-24-judicial-matters-amendment.txt
+    quote: |-
+      sections 5, 12, 13, 14, 16, 17, 18 and 19 come into operation on a date fixed by the President by proclamation
+    currency: s3 (the rate formula) is not among the deferred sections, so it commenced on publication
+  - title: SARB MPC statement, 21 November 2024
+    locator: repo to 7.75%
+    url: https://www.resbank.co.za/content/dam/sarb/publications/statements/monetary-policy-statements/2024/november/Statement%20of%20the%20Monetary%20Policy%20Committee%20November%202024.pdf
+    file: lit/sarb-2024-november.txt
+    quote: |-
+      to 7.75%, with effect from 22 November 2024.
+    currency: Primary record of the decision
+  - title: SARB MPC statement, 30 January 2025
+    locator: 25bp cut (to 7.50%)
+    url: https://www.resbank.co.za/content/dam/sarb/publications/statements/monetary-policy-statements/2025/january/Statement%20of%20the%20monetary%20policy%20committee%20January%202025%20.pdf
+    file: lit/sarb-2025-january.txt
+    quote: |-
+      with effect from 31 January 2025.
+    currency: Primary record; level follows arithmetically
+  - title: SARB MPC statement, 29 May 2025
+    locator: 25bp cut (to 7.25%)
+    url: https://www.resbank.co.za/content/dam/sarb/publications/statements/monetary-policy-statements/2025/may/Statement%20of%20the%20Monetary%20Policy%20Committee%20May%202025.pdf
+    file: lit/sarb-2025-may.txt
+    quote: |-
+      with effect from 30 May.
+    currency: Primary record
+  - title: SARB MPC statement, 31 July 2025
+    locator: repo to 7%
+    url: https://www.resbank.co.za/content/dam/sarb/publications/statements/monetary-policy-statements/2025/july/july-mpc-statement.pdf
+    file: lit/sarb-2025-july.txt
+    quote: |-
+      to 7%, with effect from the 1st of August.
+    currency: Primary record
+  - title: SARS Interest Rates Table 1
+    locator: note
+    url: https://www.sars.gov.za/wp-content/uploads/Legal/Rates/Legal-Pub-IRT-01-Interest-Rates-Table-1.pdf
+    file: lit/sars-table1.txt
+    quote: |-
+      the amended rate only becomes effective from the first day of the second month following
+    currency: 'Shows why the SARS dates differ: a further lag on the PFMA rate'
+  - title: GN R6668, GG 53424, 26 September 2025
+    locator: 10.5% from 1 September 2025
+    url: https://www.gov.za/sites/default/files/gcis_document/202509/53424rg11887gon6668.pdf
+    file: lit/gon6668.txt
+    quote: |-
+      publish a rate of interest of 10.5 percent per annum as from 1 September 2025 for the purposes
+    currency: Withdrawn by GenN 3887, but shows the Minister applied the s1(2)(c) date
+  - title: National Treasury, rates on debts owing to the State
+    locator: 2025 windows
+    url: https://archive.treasury.gov.za/legislation/pfma/interest%20rates/Standard%20interest%20rates%20on%20debts%20owing%20to%20the%20State%20-%20effective%201%20January%202026%20.pdf
+    file: lit/treasury-state-debt.txt
+    quote: |-
+      1 March 2025 30 June 2025 11,00%
+    currency: Different statute (PFMA), same formula and dates; support only
+  knock_on:
+  - entry keys renamed to match start dates; no other file refers to the old keys
+  - L17 must be decided together with this item (the 31 December 2025 end date depends on the 10.25% start date)
+  - audit claim that the 2025-01-01 window applies is right; earlier windows are not in the overlay
+  confidence: high
+  question: GenN 3887 dates 10.25% from 1 March 2026, s1(2)(c) gives 1 January 2026. If you prefer the notice's date, change the last effective_until here to 2026-02-28 and the L17 start to 2026-03-01.
+- id: L17
+  title: 'Prescribed rate now: 10.50% from 1 July 2026, 10.75% from 1 November 2026 by formula, no notice'
+  verdict: confirmed
+  law: SARB raised the repo rate to 7.00% on 28 May 2026 and 7.25% on 23 September 2026 and held it on 19 November 2026, so s1(2)(a) and (c) give 10.50% from 1 July 2026 and 10.75% from 1 November 2026. GenN 3887 (10.25%) is the latest notice found; the gov.za notice list and searches to 30 November 2026 show no Justice notice of either later rate.
+  edits:
+  - path: jurisdictions/za/statutes/prescribed-rate-of-interest.yaml
+    line: 51
+    current: |2-
+        prescribed_rate_2026_03:
+          ref: "Prescribed Rate of Interest Act s1(1); GenN 3887 GG 54520 (17 Apr 2026) [Gazette — confirmed]"
+          value: 10.25
+          unit: "percent per annum"
+          effective_from: "2026-03-01"
+          effective_until: null
+          effect: "Current prescribed rate of interest (mora interest under s1 and judgment interest) of 10.25% per annum, based on the SARB repo rate of 6.75% plus 3.5%. This is the rate in force. Applied to unliquidated debts and to judgment debts unless a contract or statute fixes a different rate."
+          gazette_date: "2026-04-17"
+          note: "Gazetted: General Notice 3887 of 2026, GG 54520 (17 Apr 2026) — Minister of Justice publishes 10.25% per annum as from 1 March 2026 under s1(2)(b), and formally withdraws GN R.6668 of 26 Sep 2025 (the notice whose 10.5%-from-1-September wording conflicted with the repo-linked path). Corroborated by SARS Interest Rates Table 1 (10.25% from 01.03.2026). [Gazette — confirmed]"
+    proposed: |2-
+        prescribed_rate_2026_01:
+          ref: "Prescribed Rate of Interest Act s1(2); SARB repo 6.75% determined 20 November 2025; GenN 3887, GG 54520 (17 Apr 2026)"
+          value: 10.25
+          unit: "percent per annum"
+          effective_from: "2026-01-01"
+          effective_until: "2026-06-30"
+          effect: "Prescribed rate of interest (mora interest under s1 and judgment interest) of 10.25% per annum, based on the SARB repo rate of 6.75% plus 3.5%. Closed historical entry: applies to interest that began to run in this window."
+          gazette_date: "2026-04-17"
+          note: "General Notice 3887 of 2026 publishes 10.25% as from 1 March 2026 under s1(2)(b) and withdraws GN R.6668 of 26 Sep 2025. The start date here follows s1(2)(c) (first day of the second month after November 2025); for interest that began to run between 1 January and 28 February 2026 the notice date and the Act differ."
+
+        prescribed_rate_2026_07:
+          ref: "Prescribed Rate of Interest Act s1(2); SARB repo 7.00% determined 28 May 2026"
+          value: 10.50
+          unit: "percent per annum"
+          effective_from: "2026-07-01"
+          effective_until: "2026-10-31"
+          effect: "Prescribed rate of interest of 10.50% per annum. Closed historical entry: applies to interest that began to run in this window."
+          note: "By formula under s1(2)(a) and (c). No Gazette notice located as at 30 November 2026."
+
+        prescribed_rate_2026_11:
+          ref: "Prescribed Rate of Interest Act s1(2); SARB repo 7.25% determined 23 September 2026 (held 19 November 2026)"
+          value: 10.75
+          unit: "percent per annum"
+          effective_from: "2026-11-01"
+          effective_until: null
+          effect: "Current prescribed rate of interest (mora interest under s1 and judgment interest) of 10.75% per annum, based on the SARB repo rate of 7.25% plus 3.5%. Applied to unliquidated debts and to judgment debts unless a contract or statute fixes a different rate."
+          note: "By formula under s1(2)(a) and (c). No Gazette notice located as at 30 November 2026; check for one before relying on a gazetted rate in pleadings."
+  - path: jurisdictions/za/litigation-legal/topics/demands-and-settlement.md
+    line: 19
+    current: |-
+      (repo + 3.5%; currently 10.25% p.a. from 1 March 2026)
+    proposed: |-
+      (repo + 3.5%; currently 10.75% p.a. from 1 November 2026, by formula), at the rate in force when interest began to run (s1(1))
+  sources:
+  - title: GenN 3887, GG 54520, 17 April 2026
+    locator: paras (1)-(2)
+    url: https://www.gov.za/sites/default/files/gcis_document/202604/54520gen3887.pdf
+    file: lit/gen3887.txt
+    quote: |-
+      hereby publish a rate of interest of 10.25 percent per annum as from 1 March 2026 for
+      the purposes of section 1(1) of the said Act.
+      (2) Government Notice No. R.6668 of 26 September 2025 is hereby withdrawn.
+    currency: Latest Prescribed Rate of Interest Act notice listed on gov.za
+  - title: SARB MPC statement, 20 November 2025
+    locator: repo to 6.75%
+    url: https://www.resbank.co.za/content/dam/sarb/publications/statements/monetary-policy-statements/2025/november/nov-statement.pdf
+    file: lit/sarb-2025-november.txt
+    quote: |-
+      to 6.75%, with effect from 21 November.
+    currency: Primary record
+  - title: SARB MPC statement, 28 May 2026
+    locator: repo to 7%
+    url: https://www.resbank.co.za/content/dam/sarb/publications/statements/monetary-policy-statements/2026/may/may-statement.pdf
+    file: lit/sarb-2026-may.txt
+    quote: |-
+      points, to 7%, effective from 29 May.
+    currency: Primary record
+  - title: SARB MPC statement, 23 September 2026
+    locator: repo to 7.25%
+    url: https://www.resbank.co.za/content/dam/sarb/publications/statements/monetary-policy-statements/2026/september/september-statement.pdf
+    file: lit/sarb-2026-september.txt
+    quote: |-
+      points, to 7.25%, effective from 25 September.
+    currency: Primary record
+  - title: SARB MPC statement, 19 November 2026
+    locator: held at 7.25%
+    url: https://www.resbank.co.za/content/dam/sarb/publications/statements/monetary-policy-statements/2026/november/november-statement.pdf
+    file: lit/sarb-2026-november.txt
+    quote: |-
+      Against this backdrop, the committee decided to keep the policy rate unchanged, at
+    currency: Next decision 28 January 2027
+  - title: Prescribed Rate of Interest Act 55 of 1975
+    locator: s1(2)(b)
+    url: https://www.justice.gov.za/legislation/acts/1975-055.pdf
+    file: lit/s1act55.txt
+    quote: |-
+      the South African Reserve Bank, publish the amended rate of interest
+    currency: Publication is a duty; s1(2) does not say the rate depends on it
+  - title: Deneys, Prescribed rate of interest is 10.75% from 1 November 2026
+    locator: support only
+    url: https://www.deneys.co.za/thinking/prescribed-rate-interest-1075-1-november-2026
+    file: lit/deneys-1075.txt
+    quote: |-
+      Gazetting is not a requirement for the change, and such notices are not always published on time, or at all, by the Minister.
+    currency: Law-firm note, 28 October 2026; support only
+  knock_on:
+  - 'scripts/test-za-overlays.sh RETIRED_LITERALS: add the 10.25% prose literal'
+  - decide with L16
+  - refresh after the 28 January 2027 MPC decision
+  confidence: high
+  question: '(1) The rate follows by formula without a notice: s1(2)(c) speaks of ''the interest rate contemplated in paragraph (b)'', i.e. the one to be published, so a debtor could argue publication is needed. No court authority on the point was found. Do you accept closing 10.25% on 30 June 2026 on the formula (as drafted), or keep 10.25% open as the last gazetted rate with the formula rates in a note? (2) Start 10.25% on 1 January 2026 (Act) or 1 March 2026 (GenN 3887)?'
+- id: L18
+  title: Small Claims Court limit R30,000 from 1 August 2026
+  verdict: confirmed
+  law: GoN 7717 (GG 55038, 20 July 2026) determines R30 000 for sections 15 and 16 of the Small Claims Courts Act from 1 August 2026 and withdraws GN R296 (R20 000) from the same date.
+  edits:
+  - path: jurisdictions/za/statutes/small-claims.yaml
+    line: 8
+    current: |2-
+          ref: "Small Claims Courts Act s15, GG 42282 GoN 296"
+          value: 20000
+          currency: "ZAR"
+          unit: "maximum claim amount"
+          effective_from: "2019-04-01"
+          effective_until: null
+          effect: "Small Claims Courts may hear claims not exceeding R20,000. Previous limit was R15,000."
+          gazette_date: "2019-03-05"
+    proposed: |2-
+          ref: "Small Claims Courts Act ss15-16, GG 42282 GoN 296"
+          value: 20000
+          currency: "ZAR"
+          unit: "maximum claim amount"
+          effective_from: "2019-04-01"
+          effective_until: "2026-07-31"
+          effect: "Small Claims Courts could hear claims not exceeding R20,000. Previous limit was R15,000."
+          gazette_date: "2019-03-05"
+          note: "Withdrawn with effect from 1 August 2026 by GoN 7717; see monetary_jurisdiction_2026. Retained for historical/temporal queries."
+
+        monetary_jurisdiction_2026:
+          ref: "Small Claims Courts Act ss15-16, GG 55038 GoN 7717"
+          value: 30000
+          currency: "ZAR"
+          unit: "maximum claim amount"
+          effective_from: "2026-08-01"
+          effective_until: null
+          effect: "Small Claims Courts may hear claims not exceeding R30,000. This is the current limit; the previous limit was R20,000."
+          gazette_date: "2026-07-20"
+  - path: jurisdictions/za/litigation-legal/topics/court-structure-and-procedure.md
+    line: 24
+    current: |-
+      - **Small Claims Court** — claims up to R20,000 (Small Claims Courts Act 61 of 1984)
+    proposed: |-
+      - **Small Claims Court** — claims up to R30,000 (Small Claims Courts Act 61 of 1984)
+  - path: jurisdictions/za/legal-clinic/topics/clinic-client-access.md
+    line: 110
+    current: |-
+      Small claim under R20,000
+    proposed: |-
+      Small claim up to R30,000
+  - path: jurisdictions/za/legal-clinic/practice-profile-template.md
+    line: 121
+    current: |-
+      | Small Claims Court | R20 000 |
+    proposed: |-
+      | Small Claims Court | R30 000 |
+  - path: jurisdictions/za/legal-clinic/topics/clinic-practice-areas.md
+    line: 246
+    current: |-
+      (R20,000 limit)
+    proposed: |-
+      (R30,000 limit)
+  - path: jurisdictions/za/legal-clinic/topics/sa-court-system.md
+    line: 87
+    current: |-
+      Up to R20,000 (increased periodically by notice in the Gazette)
+    proposed: |-
+      Up to R30,000 (since 1 August 2026; increased periodically by notice in the Gazette)
+  - path: jurisdictions/za/legal-clinic/topics/sa-court-system.md
+    line: 122
+    current: |-
+      | Small Claims Court | Up to R20,000 |
+    proposed: |-
+      | Small Claims Court | Up to R30,000 |
+  - path: jurisdictions/za/legal-clinic/topics/sa-court-system.md
+    line: 289
+    current: |-
+      Claim just above R20,000
+    proposed: |-
+      Claim just above R30,000
+  - path: jurisdictions/za/watchlist.yaml
+    line: 36
+    current: |2-
+          status: "Jurisdictional limit increase from R20 000 to approximately R50 000 under consultation; no commencement date yet proclaimed"
+    proposed: |2-
+          status: "Enacted — promoted to small-claims.yaml (effective 2026-08-01); limit set at R30 000, not R50 000"
+  sources:
+  - title: GoN 7717, GG 55038, 20 July 2026
+    locator: paras 1-2
+    url: https://www.gov.za/sites/default/files/gcis_document/202607/55038gon7717.pdf
+    file: lit/gon7717.txt
+    quote: |-
+      hereby determine R30 000-00, to be the amount for purposes of the said sections with effect from 1 August 2026.
+    currency: Notice is a scanned image; the saved text is a transcription of the page image, checked against the Justice page below
+  - title: Department of Justice, Small Claims Courts page
+    locator: amount
+    url: https://www.justice.gov.za/scc/scc.htm
+    file: lit/scc-page.txt
+    quote: |-
+      (This amount is determined by the Minister in the Government Gazette, GG 55038, GoN 7717 , 20 July 2026), which comes into effect on 01 Aug 2026
+    currency: Live page fetched 30 November 2026
+  - title: Department of Justice media statement, 22 July 2026
+    locator: limit
+    url: https://www.justice.gov.za/m_statements/2026/20260722-SCC-Monetary-Jurisdiction-R30000.html
+    file: lit/scc-statement.txt
+    quote: |-
+      Government expands Access to Justice by raising Small Claims Court Jurisdiction to R30 000, 22 Jul 2026
+    currency: Official statement
+  knock_on:
+  - 'scripts/test-za-overlays.sh RETIRED_LITERALS: add R20,000 small-claims literals (R20 ?000 / R20,000 in small-claims context)'
+  - clinic installs that already copied practice-profile-template.md keep R20 000 until re-run
+  - small-claims.yaml:24-43 other errors and sa-court-system.md:88-91 are separate MED findings
+  - 'README/plugin data: kazi bundle does not include small-claims.yaml'
+  confidence: high
+- id: L19
+  title: 'COIDA: right lapses after 3 years (s44), but the s43 12-month lodging text remains'
+  verdict: partly
+  law: 'Since 23 January 2026 a right to benefits lapses if the accident is not brought to the Commissioner''s attention within three years (COIDA s44, as substituted by Act 10 of 2022), and GN R7205 (6 March 2026) applies three years to claims reported under ss38, 39, 43, 44 and 65, including earlier accidents. But Act 10 of 2022 changed only the heading of s43, so s43(1)(a) still requires lodging within 12 months unless the accident was reported under s39: 12 months stays the safe date.'
+  edits:
+  - path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+    line: 255
+    current: |-
+      | COIDA workplace injury compensation | 12 months from date of accident | Accident must be reported to employer within 12 months | COIDA 130 of 1993 s39 |
+    proposed: |-
+      | COIDA workplace injury compensation | Right to benefits lapses if the accident is not brought to the Commissioner's attention within 3 years (s44, from 23 January 2026; previously 12 months) | Diarise 12 months as the safe date: s43(1)(a) still requires the claim to be lodged within 12 months of the accident (or death) unless the accident was reported under s39 (s43(1)(b)). Employee notifies employer as soon as possible (s38) | COIDA 130 of 1993 ss38–39, 43–44; GN R7205 of 6 March 2026 reg 2 |
+  - path: jurisdictions/za/legal-clinic/topics/clinic-practice-areas.md
+    line: 172
+    current: |-
+      COIDA claims — 12 months from date of accident to lodge with Compensation Fund
+    proposed: |-
+      COIDA claims — right lapses 3 years from date of accident if not brought to the Commissioner's attention (s44, from 23 January 2026); lodge within 12 months as the safe date (s43(1)(a))
+  - path: jurisdictions/za/legal-clinic/topics/clinic-practice-areas.md
+    line: 237
+    current: |-
+      COIDA (12 months)
+    proposed: |-
+      COIDA (3yr lapse, 12-month safe date)
+  sources:
+  - title: COID Amendment Act 10 of 2022
+    locator: s24, substituting s44
+    url: https://www.parliament.gov.za/storage/app/media/Acts/2022/Act_No_10_of_2022_Compensation_for_Occupational_Injuries_and_Diseases_Amendment_Act.pdf
+    file: lit/lc/2022-10-compensation-for-occupational-injuries-and-diseases-amendment.txt
+    quote: |-
+      Notwithstanding any provision in this Act, a right to benefits in terms of this Act shall lapse if the accident in question is not brought to the attention of the
+    currency: Commenced 23 January 2026, Proc 306, GG 53990 (s24 is not among the excepted or later sections)
+  - title: Proclamation 306 of 2026, GG 53990, 23 January 2026
+    locator: paras (a)-(c)
+    url: https://www.gov.za/sites/default/files/gcis_document/202601/53990proc306.pdf
+    file: lit/proc306-ocr.txt
+    quote: |-
+      subject to paragraphs (b) and (c), date of publication of this Proclamation in
+      the Gazette, as the date on which all sections, except—
+    currency: OCR of gazette page image
+  - title: GN R7205, GG 54273, 6 March 2026
+    locator: reg 2(3)
+    url: https://www.gov.za/sites/default/files/gcis_document/202603/54273rg11951gon7205.pdf
+    file: lit/coida-regs7205.txt
+    quote: |-
+      (3) Claims reported in terms of sections 38, 39, 43, 44, and 65 shall prescribe 3-years
+      after the date of accident or date of the diagnosis of occupational disease or date of
+      treatment in terms of section 73(3).
+    currency: In force on publication, 6 March 2026
+  - title: COID Act 130 of 1993
+    locator: s43(1)
+    url: https://www.gov.za/documents/compensation-occupational-injuries-and-diseases-act
+    file: lit/lc/1993-130-compensation-for-occupational-injuries-and-diseases.txt
+    quote: |-
+      If a claim for compensation is not lodged as prescribed in paragraph (a), such claim for compensation shall not be considered in terms of this Act, except where the accident concerned has been reported in terms of section 39.
+    currency: As-enacted text. Word searches of Act 61 of 1997 found no amendment of s43 other than terminology; Act 10 of 2022 s23 substituted the heading only. Amending Acts between were not individually read
+  knock_on:
+  - 'occupational diseases (s65), domestic employees (claims back to 27 April 1994, three years from commencement: GN R7205 reg 2(4)) are not in the overlay'
+  confidence: medium
+  question: Regulation 2(3) and s44 ('notwithstanding any provision in this Act') say three years; s43(1) still bars a claim not lodged within 12 months unless reported under s39. Do you accept 3 years as the lapse date with 12 months as the safe diary date, and is a pre-23 January 2026 accident already past 12 months revived by reg 2(2)?
