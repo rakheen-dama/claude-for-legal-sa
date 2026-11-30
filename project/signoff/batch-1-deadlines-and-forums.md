@@ -2183,7 +2183,7 @@ Notes:
 
 **Also affects:** scripts/test-za-overlays.sh RETIRED_LITERALS: add the 10.25% prose literal; decide with L16; refresh after the 28 January 2027 MPC decision
 
-**Second opinions:** Perplexity found RAF v Sheriff [2026] ZASCA 37, which decides that the rate does not depend on publication; Fable did not find it and called the point undecided, but reached the same result from the text. Fable also dates 10.25% from 1 January 2026; Perplexity's date was not in the working files. We read paras 40-44 and the order, and confirmed that GenN 3887 (17 April 2026) is later than the judgment (24 March 2026).
+**Second opinions:** Perplexity found RAF v Sheriff [2026] ZASCA 37, which decides that the rate does not depend on publication; Fable did not find it and called the point undecided, but reached the same result from the text. Both date 10.25% from 1 January 2026. We read paras 40-44 and the order, and confirmed that GenN 3887 (17 April 2026) is later than the judgment (24 March 2026).
 
 - [ ] Approve  - [ ] Approve with changes  - [ ] Reject
 
