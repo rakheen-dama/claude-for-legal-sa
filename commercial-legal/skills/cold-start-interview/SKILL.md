@@ -241,7 +241,7 @@ Write `## Who's using this` and `## Available integrations` sections immediately
 
 ### Part 0.5 — South African commercial contracts (ZA fork)
 
-**Trigger:** If the company profile's `jurisdiction` field is `ZA`, or the user indicates South African jurisdiction during Part 0, run Part 0.5 before proceeding to Part 1.
+**Trigger:** If the company profile's `Primary jurisdiction` is South Africa (or ZA), or the user indicates South African jurisdiction during Part 0, run Part 0.5 before proceeding to Part 1.
 
 **Purpose:** Capture SA-specific configuration that the commercial-legal overlay needs. The overlay lives in `${CLAUDE_PLUGIN_ROOT}/jurisdictions/za/commercial-legal/` and the practice profile template at `${CLAUDE_PLUGIN_ROOT}/jurisdictions/za/commercial-legal/practice-profile-template.md` requires these fields populated.
 
