@@ -136,7 +136,7 @@ If loot box contents can be traded, sold, or converted to real-world value, the 
 Any mechanic where users pay to participate and may win prizes of value must be assessed against:
 
 1. **National Gambling Act** — is this gambling? (Closed list; if yes, requires provincial licence.)
-2. **Lotteries Act** — is this an unlawful lottery? (Consideration + chance + prize = lottery.)
+2. **Lotteries Act** — is this an unlawful lottery? (Distribution of prizes by lot or chance, s1; consideration is not an element.)
 3. **CPA s36** — can this be structured as a lawful promotional competition? (No consideration beyond an ordinary-price purchase or entry transmission cost + rules + disclosure = lawful.)
 
 The safest approach: comply with CPA s36 and regulation 11, and avoid any mechanic that requires payment for a chance to win beyond an ordinary-price purchase of goods or services.

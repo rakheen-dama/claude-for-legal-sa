@@ -53,7 +53,8 @@ thresholds (Magistrates' district vs regional vs High Court) from `magistrates-c
 
 **Step 4 — Early-deadline flags.** Flag the deadlines that bite at intake — prescription period and when
 it begins (`prescription.yaml`), and any matter-type-specific clocks (e.g. CCMA 30-day referral for
-unfair dismissal, POPIA 72-hour breach notification) — so nothing is missed before the matter is opened.
+unfair dismissal, POPIA breach notification as soon as reasonably possible, s22(2); operator to
+responsible party immediately, s21(2)) — so nothing is missed before the matter is opened.
 
 **Step 5 — Fee arrangement.** Note viable fee options; if a contingency fee is contemplated, state the
 Contingency Fees Act cap and formal-agreement requirement (`contingency-fees.yaml`).

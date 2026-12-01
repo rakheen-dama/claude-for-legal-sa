@@ -45,18 +45,17 @@ items:
     source_url: "https://www.labour.gov.za/DocumentCenter/Pages/LRA-Amendment.aspx"
     last_checked: "2026-07-03"
 
-  - item: "Small Claims Court monetary jurisdiction limit increase (~R50 000)"
+  - item: "Small Claims Court monetary jurisdiction limit increase to R30 000 (GoN 7717, effective 1 August 2026)"
     type: consultation
     status: "Enacted — promoted to small-claims.yaml (effective 2026-08-01); limit set at R30 000, not R50 000"
     expected_effect: >
-      Increase in the monetary jurisdiction of the Small Claims Court from R20 000 to
-      approximately R50 000; once proclaimed, will significantly widen access to the court for
-      lower-value disputes currently requiring Magistrates' Court proceedings.
+      Monetary jurisdiction of the Small Claims Court increased from R20 000 to R30 000 with
+      effect from 1 August 2026 (GoN 7717, GG 55038, 20 July 2026).
     affected_statutes:
       - small-claims
     affected_topics: []
     source_url: "https://www.justice.gov.za/legislation/rules/rules-small-claims.html"
-    last_checked: "2026-07-03"
+    last_checked: "2026-11-30"
 
   - item: "POPIA/PAIA amendment plans (Information Regulator 2025/26)"
     type: consultation

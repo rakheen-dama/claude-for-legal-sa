@@ -430,7 +430,7 @@ When a skill doesn't know which matter is active and workspaces are enabled, it 
 
 ## Retrenchment
 
-**s189A applicability:** [PLACEHOLDER — employer has 50+ employees and thresholds may apply / employer has fewer than 50 employees / unknown]
+**s189A applicability:** [PLACEHOLDER — employer has more than 50 employees and thresholds may apply / employer has 50 or fewer employees / unknown]
 **Consultation preference:** [PLACEHOLDER — internal consultation led by management / facilitated consultation via CCMA / external labour consultant leads process]
 **Selection criteria default:** [PLACEHOLDER — LIFO / skills-based / hybrid / not yet established]
 **Severance package approach:** [PLACEHOLDER — statutory minimum only / enhanced package (specify multiplier or formula)]

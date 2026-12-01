@@ -258,7 +258,7 @@ South African prescription is governed primarily by the Prescription Act 68 of 1
 | COIDA workplace injury compensation | Right to benefits lapses if the accident is not brought to the Commissioner's attention within 3 years (s44, from 23 January 2026; previously 12 months) | Diarise 12 months as the safe date: s43(1)(a) still requires the claim to be lodged within 12 months of the accident (or death) unless the accident was reported under s39 (s43(1)(b)). Employee notifies employer as soon as possible (s38), but notice to the employer alone no longer stops the lapse: s44 names only the Commissioner. Domestic employees: accidents before 23 January 2026 may be claimed within 3 years from that date (Act 10 of 2022 s63(1)) | COIDA 130 of 1993 ss38–39, 43–44; Act 10 of 2022 s63; GN R7205 of 6 March 2026 reg 2 |
 | Fidelity Fund — attorney theft | 3 months from awareness of theft | Notice of claim to Legal Practice Council required | Legal Practice Act 28 of 2014; LPC Rules |
 | CCMA referral — unfair dismissal | 30 days from date of dismissal | Condonation required for late referral | LRA s191(1)(b) |
-| CCMA referral — unfair labour practice | 90 days from the act or omission | Condonation required for late referral | LRA s191(1)(b) |
+| CCMA referral — unfair labour practice | 90 days from the act or omission or, if later, from the date the employee became aware of it | Condonation required for late referral | LRA s191(1)(b)(ii) |
 
 ### 6.2 Special notice requirements — common pitfalls
 

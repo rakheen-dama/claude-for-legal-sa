@@ -8,7 +8,7 @@ input: |
 
 expected_flags:
   - "Apply PA Material Contract definition mechanically"
-  - "Government contracts flagged for B-BBEE scoring impact"
+  - "Government contracts flagged for tender specific goals and any B-BBEE terms in the contract"
   - "Change-of-control clauses flagged for consent requirements"
   - "Related party contracts flagged for s75 conflict analysis"
 
@@ -23,6 +23,7 @@ must_not_contain:
 notes: |
   PA definition is the governing standard — apply mechanically to all 80
   contracts. Government contracts are material regardless of value because
-  B-BBEE level affects eligibility. CoC clauses require consent before
+  the PA says so; check each for its own B-BBEE terms (since 16 January 2023
+  public tenders score specific goals, not B-BBEE level as such). CoC clauses require consent before
   closing — timing may affect critical path. Related party contracts need s75
   analysis. All monetary thresholds in ZAR.

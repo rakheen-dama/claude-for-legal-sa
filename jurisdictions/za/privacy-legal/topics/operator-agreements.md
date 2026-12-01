@@ -186,8 +186,8 @@ If an operator processes PI on behalf of a responsible party for direct marketin
 
 1. **Consent responsibility:** The responsible party must ensure valid consent exists before instructing the operator to conduct direct marketing (s69(1))
 2. **Opt-out ≠ consent:** Per April 2025 regulations, the mere absence of an opt-out does not constitute consent — explicit consent is required
-3. **One-message rule:** A responsible party may instruct an operator to send one communication to request consent, provided the data subject has not previously objected (s69(3))
-4. **Existing customer exception:** Marketing of similar products/services to existing customers who have not objected is permitted under s69(4)
+3. **One-message rule:** A responsible party may instruct an operator to send one communication to request consent, provided the data subject has not previously objected (s69(2))
+4. **Existing customer exception:** Marketing of similar products/services to existing customers who have not objected is permitted under s69(3)
 5. **Recording of telemarketing:** If the operator conducts telemarketing, calls must be recorded and recordings made available to data subjects free of charge (April 2025 regulations)
 
 ### Operator agreement clauses for direct marketing

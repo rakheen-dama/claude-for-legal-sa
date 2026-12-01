@@ -291,10 +291,10 @@ The amended POPIA regulations (effective 17 April 2025) significantly strengthen
 | Amendment | Regulation | Effect |
 |---|---|---|
 | Opt-out does NOT constitute consent | Regs 2025 Reg 6 | The mere absence of an opt-out does not mean the data subject has consented to direct marketing |
-| One-message consent rule | s69(3) | A responsible party may send **one** communication to request consent, provided the data subject has not previously objected |
+| One-message consent rule | s69(2) | A responsible party may send **one** communication to request consent, provided the data subject has not previously objected |
 | Recorded telemarketing | Regs 2025 Reg 6 | Telephonic or automated consent requests must be electronically recorded and made available to the data subject free of charge on request |
 | Multi-channel consent | Regs 2025 Reg 6 | Consent forms must be available free of charge through multiple channels: email, telephone, SMS, WhatsApp, fax, or automated calling machine |
-| Existing customer exception | s69(4) | A responsible party may market **similar** products or services to an existing customer who has not objected, provided the customer was given the opportunity to object at time of collection and at each subsequent communication |
+| Existing customer exception | s69(3) | A responsible party may market **similar** products or services to an existing customer who has not objected, provided the customer was given the opportunity to object at time of collection and at each subsequent communication |
 
 ### Direct marketing compliance checklist
 
@@ -302,8 +302,8 @@ The amended POPIA regulations (effective 17 April 2025) significantly strengthen
 |---|---|---|---|
 | 1 | Determine if the communication is "direct marketing" | s1 definition | Any approach to a data subject for the purpose of promoting or offering goods/services or requesting donations |
 | 2 | Check if consent exists | s69(1)(a) | Explicit consent required — opt-out ≠ consent per April 2025 regulations |
-| 3 | Check existing customer exception | s69(4) | Applies only to similar products/services, customer was informed of right to object, and has not objected |
-| 4 | If no consent and no exception: one-message rule | s69(3) | May send one communication to request consent, if data subject has not previously objected |
+| 3 | Check existing customer exception | s69(3) | Applies only to similar products/services, customer was informed of right to object, and has not objected |
+| 4 | If no consent and no exception: one-message rule | s69(2) | May send one communication to request consent, if data subject has not previously objected |
 | 5 | Provide opt-out mechanism | s69(1)(b) | Every direct marketing communication must include an opt-out mechanism |
 | 6 | Process objections immediately | s11(3), Regs 2025 | Multi-channel objection must be honoured (email, WhatsApp, SMS, telephonic) |
 | 7 | Record telephonic consent/marketing | Regs 2025 Reg 6 | Telephonic consent requests must be recorded, recording available free of charge |

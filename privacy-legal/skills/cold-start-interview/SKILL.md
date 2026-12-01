@@ -258,7 +258,7 @@ If the primary jurisdiction is NOT South Africa, continue with the US interview 
 
 > 6. **Does your organisation do direct marketing by electronic communication (email, SMS, automated calls, WhatsApp)?**
 >    - Yes — we have explicit consent mechanisms in place
->    - Yes — we rely on the existing customer exception (s69(4))
+>    - Yes — we rely on the existing customer exception (s69(3))
 >    - Yes — but our consent process may need updating
 >    - No — we don't do electronic direct marketing
 >

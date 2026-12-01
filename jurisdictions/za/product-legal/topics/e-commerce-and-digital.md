@@ -130,4 +130,4 @@ Compliance with one does not excuse non-compliance with the others. A common mis
 
 | Flag | Why high-risk | What to check |
 |---|---|---|
-| **ECTA e-commerce disclosure failures (s43-49)** | Consumer may cancel within 14 days and recover payments (s43(3)-(4)); civil liability for insecure payment system (s43(5)-(6)). Not a criminal offence. Non-compliance undermines T&C enforceability. ECTA + CPA apply in parallel. | Physical address disclosed? Full pricing? Complaint procedure? Security/privacy disclosures? Review-and-correct step? Cooling-off honoured? 30-day performance? |
+| **ECTA e-commerce disclosure failures (s43-49)** | Consumer may cancel within 14 days and recover payments (s43(3)-(4)); civil liability for insecure payment system (s43(5)-(6)). Not a criminal offence. Non-compliance undermines T&C enforceability. ECTA and CPA otherwise apply in parallel, but CPA s16 does not apply where ECTA s44 applies (CPA s16(1)). | Physical address disclosed? Full pricing? Complaint procedure? Security/privacy disclosures? Review-and-correct step? Cooling-off honoured? 30-day performance? |

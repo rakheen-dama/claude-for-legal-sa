@@ -1,6 +1,6 @@
 # Sign-off sheet
 
-Tick one box per item. Nothing is applied until you decide.
+**All 18 items approved by the practitioner on 2026-12-02 and applied**: X08 as drafted, X10 with the s189A(1)(b) sentence added. Kept as the record of what was approved and why.
 
 | ID | Item | Finding | Confidence | Question for you |
 |---|---|---|---|---|
@@ -55,7 +55,7 @@ Tick one box per item. Nothing is applied until you decide.
 
 **Also affects:** jurisdictions/za/REVIEWER-GUIDE.md:125 asks the reviewer "breach notification (72 hours?)": a prompt to check, not a statement; not changed; evals regulatory-legal/policy-diff/case-01 and policy-redraft/case-01 assume a "new POPIA regulation" with a 72-hour deadline; policy-diff notes line 21-22 say "The 72-hour requirement is a POPIA requirement". Invented facts for the test, but the note reads as law; not in the assigned findings, not changed; kazi-legal-za/data has no popia.yaml mirror
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -102,7 +102,7 @@ Notes:
 
 **Also affects:** feed-sources.md:97-98 already correct (batch 2); regulatory-process.md:28, 31, 77, 97 speak of regulations, or already carve out financial sector standards: not changed
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -146,7 +146,7 @@ Notes:
 
 **Also affects:** expected_flags line 9 already correct (batch 3)
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -187,7 +187,7 @@ Notes:
 +   authorization.  "Data Protection Officer" is incorrect; POPIA uses
 ````
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -240,7 +240,7 @@ Notes:
 
 **Also affects:** evals vendor-agreement-review/case-04 ("The tender requires a minimum B-BBEE Level 4") is a tender fact, as approved for similar evals in C07: not changed
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -326,7 +326,7 @@ Notes:
 
 **Also affects:** "minimum B-BBEE Level 3" in material-contract-schedule/case-03 and diligence-issue-extraction/case-03 is a contract fact and stays (approved in C07); corporate-legal/practice-profile-template.md:298 (contract minimums at risk) is a contract point and stays
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -430,7 +430,7 @@ Notes:
 
 **Also affects:** product-legal/topics/e-commerce-and-digital.md:81 already cites s69(4) correctly; the prose says "has not previously objected"; s69(2)(a)(ii) says "has not previously withheld such consent": wording not changed
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -523,7 +523,7 @@ Notes:
 
 **Question for you:** The finding covered the pinpoint only. The same two template lines called privilege a matter that "may be asserted"; I added the express ss86, 87(a) and 90(6) protections because the corrected sections contain them. Keep, or pinpoint only?
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -576,7 +576,7 @@ Notes:
 
 **Also affects:** corporate-legal/topics/diligence-sa.md:277 "60-day minimum for large-scale retrenchments" is loose for the no-facilitator track: not changed
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -632,7 +632,7 @@ Notes:
 
 **Question for you:** s189A(1)(b) (dismissals in the 12 months before the s189(3) notice count towards the threshold) is missing from dismissal.md:133 and was not in the finding or in E04. Add "(including operational-requirements dismissals in the 12 months before the s189(3) notice: s189A(1)(b))" after "to be dismissed"?
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -657,7 +657,7 @@ Notes:
 + | CCMA referral — unfair labour practice | 90 days from the act or omission or, if later, from the date the employee became aware of it | Condonation required for late referral | LRA s191(1)(b)(ii) |
 ````
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -704,7 +704,7 @@ Notes:
 
 **Also affects:** content-and-minors.md:128 (consideration) is the National Gambling Act table and stays; lotteries.yaml has no kazi mirror
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -732,7 +732,7 @@ Notes:
 
 **Also affects:** e-commerce-and-digital.md:106 (three statutes in parallel) is general and is qualified by the table at line 121: not changed
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -778,7 +778,7 @@ Notes:
 
 **Also affects:** P25 knock_on recorded this eval as "no change"; this item sharpens the pinpoint only
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -832,7 +832,7 @@ Notes:
 +   - "Health-information Regulations 2026 (GN 7198)"
 ````
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -859,7 +859,7 @@ Notes:
 +   - "24-hour term cannot loosen s21(2) — the operator must notify the responsible party immediately"
 ````
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -913,7 +913,7 @@ Notes:
 
 **Also affects:** source_url (rules page) not changed; GoN 7717 is at https://www.gov.za/sites/default/files/gcis_document/202607/55038gon7717.pdf
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -939,7 +939,7 @@ Notes:
 + # Examples: prescribed_rate_2026_07 → prescribed_rate; earnings_threshold_2026 → earnings_threshold
 ````
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 

@@ -205,8 +205,8 @@ The right to object has particular force in the direct marketing context:
 1. A data subject may object to the processing of their PI for direct marketing at any time
 2. Opt-out does **not** constitute consent (April 2025 regulations) — the mere fact that a data subject has not opted out does not mean consent exists
 3. Once the data subject objects, all direct marketing to that data subject must cease
-4. The one-message rule: a responsible party that does not have consent may send **one** communication to request consent, provided the data subject has not previously objected (s69(3))
-5. Existing customer exception (s69(4)): a responsible party may market similar products/services to an existing customer who has not objected, provided they were given the opportunity to object at the time of collection
+4. The one-message rule: a responsible party that does not have consent may send **one** communication to request consent, provided the data subject has not previously objected (s69(2))
+5. Existing customer exception (s69(3)): a responsible party may market similar products/services to an existing customer who has not objected, provided they were given the opportunity to object at the time of collection
 
 ---
 

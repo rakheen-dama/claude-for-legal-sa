@@ -130,11 +130,11 @@ The employer must engage in a meaningful joint consensus-seeking process:
 
 #### s189A large-scale retrenchments
 
-Section 189A applies when the employer employs 50 or more employees **and** the number of employees to be dismissed meets the applicable threshold:
+Section 189A applies when the employer employs more than 50 employees **and** the number of employees to be dismissed (including operational-requirements dismissals in the 12 months before the s189(3) notice: s189A(1)(b)) meets the applicable threshold:
 
 | Employer size (total employees) | Dismissal threshold |
 |---|---|
-| 50–200 | 10 or more employees |
+| 51–200 | 10 or more employees |
 | 201–300 | 20 or more employees |
 | 301–400 | 30 or more employees |
 | 401–500 | 40 or more employees |
@@ -191,7 +191,7 @@ The following table identifies 11 high-risk indicators that should be assessed i
 | 3 | Discrimination / EEA-protected ground | LRA s187(1)(f) read with EEA — dismissal that constitutes unfair discrimination is automatically unfair | Is the dismissal connected to race, gender, sex, pregnancy, marital status, family responsibility, ethnic or social origin, colour, sexual orientation, age, disability, religion, HIV status, conscience, belief, political opinion, culture, language, birth, or any other EEA-listed ground? |
 | 4 | Protected disclosure | Protected Disclosures Act 26 of 2000 — dismissal of an employee who made a protected disclosure is automatically unfair (LRA s187(1)(h)) | Has the employee made a protected disclosure to the employer, a legal adviser, a regulatory body, or the media in accordance with the Act? |
 | 5 | Recent CCMA/union activity | LRA s187(1)(d) — dismissal for participating in lawful union activities or exercising rights under the LRA is automatically unfair | Has the employee recently referred a dispute to the CCMA, participated in union activity, acted as a shop steward, or participated in a lawful strike? |
-| 6 | Operational requirements without s189 process | LRA s189 imposes mandatory consultation procedures; failure to follow them renders the dismissal procedurally unfair | Has the full s189 consultation process been followed? **Sub-check:** does the employer fall into s189A territory (50+ employees and above the applicable threshold)? |
+| 6 | Operational requirements without s189 process | LRA s189 imposes mandatory consultation procedures; failure to follow them renders the dismissal procedurally unfair | Has the full s189 consultation process been followed? **Sub-check:** does the employer fall into s189A territory (more than 50 employees and at or above the applicable threshold)? |
 | 7 | Probation without Code compliance | 2025 Code of Good Practice: Dismissal (probation item; formerly Schedule 8 Item 8) — probation does not remove the requirement for fair process | Is the employee on probation? Was evaluation, guidance, and counselling provided? Was extension of probation considered before dismissal? |
 | 8 | Fixed-term — reasonable expectation | LRA s186(1)(b) — failure to renew a fixed-term contract where the employee had a reasonable expectation of renewal is treated as a dismissal | Is the employee on a fixed-term contract? Do prior renewals, employer conduct, or representations create a reasonable expectation of renewal? |
 | 9 | Earnings below BCEA threshold | Employees below the BCEA earnings threshold (read `jurisdictions/za/statutes/bcea.yaml` → the `earnings_threshold*` entry whose `effective_from`–`effective_until` dates span the relevant date (`null` = open-ended)) receive full BCEA protections; adverse employment actions attract higher scrutiny | Does the employee earn below the threshold? Are full working-time protections (ordinary hours, overtime, meal intervals) being observed? |

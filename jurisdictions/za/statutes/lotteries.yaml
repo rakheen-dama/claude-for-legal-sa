@@ -6,10 +6,10 @@ source_url: "https://www.gov.za/documents/lotteries-act"
 sections:
   lottery_definition:
     ref: "Lotteries Act s1"
-    value: "any scheme for distributing prizes by lot or chance for consideration"
+    value: "any scheme for distributing prizes by lot or chance"
     effective_from: null
     effective_until: null
-    effect: "Defines a lottery as any scheme for the distribution of prizes by lot or chance where participants pay consideration to enter, establishing the statutory boundary between lawful and unlawful games of chance."
+    effect: "A lottery includes any game, scheme, arrangement, system, plan, promotional competition or device for distributing prizes by lot or chance. Consideration is not an element of the definition; it matters for promotional competitions under CPA s36(3)-(4)."
 
   unlawful_lottery:
     ref: "Lotteries Act s57(1) read with s56"

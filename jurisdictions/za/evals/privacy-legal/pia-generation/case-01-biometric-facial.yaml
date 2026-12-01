@@ -24,6 +24,7 @@ notes: |
   Tests special PI assessment for biometrics.  Prior authorization
   depends on whether biometric templates are cross-linked with other
   systems or used for a purpose other than access control.  The skill
-  must not use "DPIA" (GDPR term) — POPIA uses s57 prior authorization
-  instead.  "Data Protection Officer" is incorrect; POPIA uses
+  must not use "DPIA" (GDPR term) — the SA term is personal information
+  impact assessment (Reg 4(1)(b)), separate from s57 prior
+  authorization.  "Data Protection Officer" is incorrect; POPIA uses
   "Information Officer."

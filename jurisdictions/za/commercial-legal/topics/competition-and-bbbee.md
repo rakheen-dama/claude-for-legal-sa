@@ -108,8 +108,8 @@ While B-BBEE is mandatory only for government procurement, the **enterprise and 
 
 1. Large private sector companies must procure from B-BBEE-compliant suppliers to earn procurement points on their own scorecard.
 2. This creates a commercial incentive for vendors to obtain and maintain B-BBEE verification.
-3. Many private sector procurement policies mirror the government framework by requiring minimum B-BBEE levels from suppliers.
-4. Tender documents in both public and private sectors frequently specify minimum B-BBEE levels as a qualification criterion.
+3. Many private sector procurement policies require minimum B-BBEE levels from suppliers.
+4. Private sector tender documents frequently specify minimum B-BBEE levels as a qualification criterion. The Preferential Procurement Regulations 2022 prescribe no minimum level for public tenders; read the tender document.
 
 ### Impact on commercial contracts
 

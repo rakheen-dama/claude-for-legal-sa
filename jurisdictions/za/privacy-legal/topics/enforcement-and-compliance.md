@@ -44,8 +44,8 @@ The Information Regulator is an independent constitutional body established unde
 | Power | POPIA reference | Description |
 |---|---|---|
 | Conduct assessments | s89 | Own-initiative or complaint-based assessments of compliance |
-| Request information | s99 | Require any person to produce documents or information relevant to an investigation |
-| Enter and search premises | s82 read with s99 | Enter premises to inspect compliance (with authorisation) |
+| Request information | s90; s81(a) | Serve an information notice on a responsible party (s90); for a complaint investigation, summon persons to give evidence and produce records (s81(a)) |
+| Enter and search premises | s82 | Enter and search premises under a warrant from a High Court judge, regional magistrate or magistrate |
 | Issue enforcement notices | s95 | Direct a responsible party to take specified steps within a specified period |
 | Issue infringement notices | s109 | Administrative fine up to R10M where a responsible party is alleged to have committed a POPIA offence, e.g. failing to comply with an enforcement notice (s103(1)) |
 | Refer for prosecution | s107 | Criminal prosecution for offences under POPIA |
@@ -63,7 +63,7 @@ The IR's enforcement process follows a structured pipeline from complaint or own
 | Stage | POPIA reference | Description | Timeline |
 |---|---|---|---|
 | 1. Initiation | s74 (complaint), s89 (assessment) | Complaint received or IR initiates own-initiative investigation | Complaint: 14-day acknowledgment (April 2025 regulations) |
-| 2. Investigation | s89–s91 | Gather evidence, request information (s99), interview relevant persons | Variable — weeks to months |
+| 2. Investigation | s76–s90 | Gather evidence, request information (s90 notice; s81(a) summons), interview relevant persons | Variable — weeks to months |
 | 3. Assessment | s89 | Evaluate compliance against POPIA conditions | At conclusion of investigation |
 | 4. Enforcement notice | s95 | Direct the responsible party to take specified corrective steps within a specified period | If non-compliance found |
 | 5. Non-compliance with enforcement notice | s103(1) | Failure to comply with enforcement notice is an offence | After enforcement notice deadline |

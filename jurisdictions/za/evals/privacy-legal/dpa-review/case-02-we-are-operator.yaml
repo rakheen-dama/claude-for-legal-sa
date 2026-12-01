@@ -9,6 +9,7 @@ expected_flags:
   - "Assess each term against operator playbook positions"
   - "Flag any 'Never' terms"
   - "Check cross-border implications if BPO has offshore operations"
+  - "24-hour term cannot loosen s21(2) — the operator must notify the responsible party immediately"
 expected_statutes:
   - "POPIA s21"
   - "POPIA s22"

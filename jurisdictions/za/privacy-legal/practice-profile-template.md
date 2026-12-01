@@ -159,7 +159,7 @@ The deliverable should read like a partner wrote it. The meta-commentary goes in
 
 ## PIA house style
 
-**Trigger:** [PLACEHOLDER — s57 prior authorisation processing + internal policy threshold (e.g., new processing of special PI, large-scale profiling, children's PI)]
+**Trigger:** [PLACEHOLDER — internal policy threshold (e.g., s57 prior authorisation processing, new processing of special PI, large-scale profiling, children's PI)]. Reg 4(1)(b) requires that an assessment is done but sets no trigger; s57 is a separate requirement
 **Format:** [PLACEHOLDER — structure from seed PIA, mapped to POPIA's 8 conditions for lawful processing]
 **Depth:** [PLACEHOLDER]
 **Sign-off:** [PLACEHOLDER — includes IR submission for prior authorisation cases under s57–s59]
@@ -231,7 +231,7 @@ POPIA does not include an explicit data portability right. If a data subject req
 - **Recorded telemarketing.** Telemarketing calls must be recorded and the recording made available to the data subject.
 - **Multi-channel objection.** Data subjects must be able to object via any reasonable channel — WhatsApp, SMS, email, telephonic (with recording), in person.
 - **One-message consent rule.** A single initial message may be sent to obtain consent, but ongoing marketing without affirmative consent is unlawful.
-**Existing customer exception (s69(4)):** A responsible party may market to an existing customer for similar products/services where the customer's contact details were obtained in the context of a sale and the customer was given the opportunity to object.
+**Existing customer exception (s69(3)):** A responsible party may market to an existing customer for similar products/services where the customer's contact details were obtained in the context of a sale and the customer was given the opportunity to object.
 **IR December 2024 Guidance Note:** The Information Regulator issued a Guidance Note in December 2024 on direct marketing compliance. Key points: consent must be explicit and informed; pre-existing databases without consent must be re-consented; industry codes do not override POPIA.
 **CPA opt-out registry (effective 15 April 2026):** Direct marketers must register with the National Consumer Commission, renew annually, cleanse marketing lists monthly and not market to consumers with a pre-emptive block (CPA Regulations Reg 4(7); NCC phasing: registration to December 2026, consumer blocks from May 2027). This is additional to POPIA s69 consent. [PLACEHOLDER — registered: Y/N; cleansing process]
 **Current status:** [PLACEHOLDER — consent mechanisms in place / re-consent exercise needed / not applicable]
@@ -281,13 +281,13 @@ POPIA does not include an explicit data portability right. If a data subject req
 - **In-house counsel** — privilege for in-house legal advisers depends on the capacity in which they act. Communications made in a **legal capacity** (providing legal advice) attract privilege; communications made in a **commercial or managerial capacity** (business strategy, operational decisions, compliance management) generally do not. The distinction is fact-specific. A memorandum from an in-house counsel that blends legal advice with compliance recommendations risks losing privilege over the entire document. Where possible, separate legal advice into a standalone memorandum marked as privileged.
 - **Litigation privilege** protects documents prepared for the dominant purpose of pending or contemplated litigation. Advisory memoranda prepared in the ordinary course of business are not protected by litigation privilege.
 - **No general protection for internal analyses.** Compliance assessments, PIAs, POPIA gap analyses, breach investigation reports, and data mapping exercises are generally not privileged unless prepared at the specific direction of a legal practitioner for the purpose of giving legal advice or in contemplation of litigation.
-- **Information Regulator proceedings** — the IR is a statutory body with broad investigative powers under POPIA s99. Whether privilege applies to IR investigations depends on the circumstances; however, legal professional privilege may be asserted. The IR may challenge the privilege claim — see the privacy-specific note below.
+- **Information Regulator proceedings** — the IR is a statutory body with broad investigative powers under POPIA ss81–90. Legal adviser–client communications are exempt from search and seizure (s86) and from information notices (s90(6)); whether a document qualifies depends on the circumstances. The IR may challenge the privilege claim — see the privacy-specific note below.
 
 When the header says `PRIVILEGED & CONFIDENTIAL`, it is an assertion that the document was prepared in a legal capacity for the purpose of providing legal advice. If that is not accurate — if the document is a compliance assessment, a PIA, or a gap analysis that happens to be written by a lawyer — the header does not create a privilege that doesn't exist. A false privilege claim is worse than no marking: it creates a false sense of security and may be challenged successfully in IR or court proceedings.
 
 **Privacy-specific note:**
 
-> POPIA s99 empowers the Information Regulator to require any person to produce documents or information relevant to an investigation. Legal professional privilege may be asserted but is not an absolute bar to regulatory investigation — the IR may challenge the privilege claim. Mark documents accurately; do not assert privilege over documents that are compliance records rather than legal advice.
+> POPIA s90 empowers the Information Regulator to require information from a responsible party by information notice, and s81(a) to summon persons to give evidence and produce records in a complaint investigation. Legal adviser–client communications are exempt from search and seizure (s86) and information notices (s90(6)), but this does not bar the investigation and the IR may challenge a privilege claim (on a search, a court rules: s87(a)). Mark documents accurately; do not assert privilege over documents that are compliance records rather than legal advice.
 
 *Remove the header from externally-facing deliverables (data subject access responses, IR correspondence, operator agreements circulated to counterparties, privacy notices) — see the specific skill's instructions. Privilege depends on facts beyond labeling; confirm the correct marking for your matter before sending.*
 

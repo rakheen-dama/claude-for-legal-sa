@@ -8,7 +8,7 @@ This overlay covers the South African rulemaking and public participation framew
 
 ### Government Gazette as central publication channel
 
-All binding legal instruments in South Africa are published in the Government Gazette, which is the sole official publication channel for:
+Most binding legal instruments in South Africa are published in the Government Gazette. Prudential, conduct and joint standards under the FSR Act are an exception: they are published in the Register, which is met by publication on the maker's website (FSR Act s102(2); GN R405 of 2018 reg 5), so do not rely on the Gazette alone. The Gazette publishes:
 
 - Acts of Parliament (after presidential assent)
 - Regulations (subordinate legislation made under enabling Acts)
@@ -85,9 +85,9 @@ Major regulatory reforms frequently follow a multi-step consultation process:
 1. **Discussion paper / policy paper** — sets out the policy problem and proposed approach; invites broad input.
 2. **Draft regulation / exposure draft** — specific legal text published for targeted comment.
 3. **Revised draft** (optional) — where material changes are made after the first round.
-4. **Final regulation** — published in the Gazette as binding law.
+4. **Final regulation** — published in the Gazette as binding law (FSR Act standards: in the Register, met by publication on the maker's website).
 
-This pattern is common for FSCA conduct standards, NERSA licence conditions, major National Treasury reforms, and B-BBEE codes of good practice. Each step has its own Gazette notice and comment period.
+This pattern is common for FSCA conduct standards, NERSA licence conditions, major National Treasury reforms, and B-BBEE codes of good practice. Each step usually has its own notice and comment period, in the Gazette or, for FSR Act standards, on the maker's website.
 
 ---
 
