@@ -116,7 +116,7 @@ These are structured reference files — one per Act — that store **thresholds
 
 | File | Act | What to check |
 |---|---|---|
-| `bcea.yaml` | Basic Conditions of Employment Act 75 of 1997 | Earnings threshold (see `earnings_threshold` — annual, verify against latest Gazette), hours, leave entitlements (note the Van Wyk interim parental-leave regime in `parental_leave_2025`), notice periods |
+| `bcea.yaml` | Basic Conditions of Employment Act 75 of 1997 | Earnings threshold (see the `earnings_threshold*` entry whose dates span today — re-gazetted irregularly, usually yearly, verify against latest Gazette), hours, leave entitlements (note the Van Wyk interim parental-leave regime in `parental_leave_2025`), notice periods |
 | `lra.yaml` | Labour Relations Act 66 of 1995 | Fair dismissal requirements, CCMA timelines (30-day referral, 30-day conciliation), compensation caps, retrenchment thresholds, severance |
 | `eea.yaml` | Employment Equity Act 55 of 1998 | Designated employer threshold (50 employees — still correct after amendments?), protected grounds, EE reporting requirements |
 | `sectoral-determinations.yaml` | Sectoral Determinations under BCEA s55 | National minimum wage (see `national_minimum_wage` — annual, verify against latest Gazette), sector-specific and EPWP rates |
@@ -197,7 +197,7 @@ These are embedded within the practice guides (Layer 2) and are **the most criti
 | 6 | Operational requirements without s189 | Has the consultation process been followed? Sub-check: does s189A (large-scale) apply? |
 | 7 | Probation without Code compliance | Was evaluation, guidance, and counselling provided during probation? |
 | 8 | Fixed-term — reasonable expectation | Has a reasonable expectation of renewal been created? |
-| 9 | Earnings below BCEA threshold | Does the employee earn below the BCEA earnings threshold? (See `bcea.yaml` → `earnings_threshold` for the current figure; full BCEA protections apply below it) |
+| 9 | Earnings below BCEA threshold | Does the employee earn below the BCEA earnings threshold? (See `bcea.yaml` → the `earnings_threshold*` entry whose `effective_from`–`effective_until` dates span the relevant date (`null` = open-ended); full BCEA protections apply below it) |
 | 10 | Thin documentation | Is there a progressive discipline record? |
 | 11 | Comparator / inconsistent discipline | Has the disciplinary code been applied consistently? |
 

@@ -1,6 +1,6 @@
 # Sign-off sheet
 
-Tick one box per item. Nothing is applied until you decide.
+**All 21 items approved by the practitioner on 2026-12-01 and applied** (E05 without the optional motive sentence). Kept as the record of what was approved and why.
 
 | ID | Item | Finding | Confidence | Question for you |
 |---|---|---|---|---|
@@ -183,7 +183,7 @@ Tick one box per item. Nothing is applied until you decide.
 
 **Fable:** Fable (text first) agreed the reading is safe: Beukes para 3 is obiter, the judgment is marked not reportable and its footnote misquotes s2(1); National Sorghum para 6 is to the contrary.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -288,7 +288,7 @@ Notes:
 
 **Second opinions:** Not needed: settled by the Gazette text. A web search for 2026 changes surfaced GN R7577, which I read: it leaves regs 22B and 24(4) alone.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -403,7 +403,7 @@ Notes:
 
 **Fable:** Fable: unsettled; layout and the 2025 ministerial reply mildly favour the floor reaching (a), B19-2026 points the other way, no case decides it. Keep this wording and report suspected corruption whatever the amount. Its doubt about the Bill's July 2026 introduction was checked and is wrong (16 July 2026, Parliament's tracker).
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -623,7 +623,7 @@ Notes:
 
 **Second opinions:** Not needed: settled by the Act and the commencement notice.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -779,7 +779,7 @@ Notes:
 
 **Second opinions:** Perplexity agreed: no points for status level as such, no prescribed minimum-level prequalification, PPA never commenced and invalid. I verified the Regulations, ZACC 37 para 116, the Treasury guide and the B-BBEE Commission statement. Two points I did not verify and have not used: H & I Civil v City of Cape Town [2024] ZAWCHC 329, and its account of Afribusiness [2022] ZACC 4 (link was dead).
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -868,7 +868,7 @@ Notes:
 
 **Second opinions:** Perplexity agreed that Act 7 of 2019 is uncommenced and that being unregistered is not itself an offence, citing a Constitutional Court paper I did not open. I rely on the Act text (ss54(5), 156-160), s157C and Loan Company para 40 instead.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -941,7 +941,7 @@ Notes:
 
 **Second opinions:** Perplexity said s18A is not in operation, listed only Procs 46 and 10 and found no 2024-2026 official statement either way. I verified both schedules by OCR, the gov.za commencement list and the Commission's copy of the Act. No proclamation was found in gov.za, dtic, Commission or PMG results to November 2026; the Gazette index itself was not searched exhaustively.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1022,7 +1022,7 @@ Notes:
 
 **Second opinions:** Perplexity agreed there is no creep trigger and that a company buy-back can trigger s123; both checked against s123(2) and reg 86. It said one further share triggers an offer for new concert parties already above 35% in aggregate, citing the CRISA guidance (opened; correct quotation) and reg 84(7) (opened). It rightly noted this sits awkwardly with the words of s123(2)(b). Its Canal+, Murray & Roberts and Zarclear references were not opened and are not relied on.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1113,7 +1113,7 @@ Notes:
 
 **Second opinions:** Perplexity listed the same three proclamations and the same uncommenced provisions, and found nothing after Proc 313. All three gazettes were opened, and the list was derived again from Act 16 itself. A web search summary said a Cliffe Dekker Hofmeyr alert of 6 January 2025 lists s26 as in force from 27 December 2024; Proc 238 does not include it.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1164,7 +1164,7 @@ Notes:
 
 **Second opinions:** Perplexity gave the same answer and said s164(6) excuses the objection but not the vote; checked against s164(5)-(6). It cited the SCA judgment (opened; para 24 supports it). Two High Court cases it cited were not opened.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1278,7 +1278,7 @@ Notes:
 
 **Fable:** Fable: unsettled; s60(2)(a) and the s1 definitions pull in different directions and Oasas (law-firm note only) left it open. Default to all voting rights entitled to be exercised and flag the other reading as arguable, as drafted.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1402,7 +1402,7 @@ Notes:
 
 **Second opinions:** Perplexity also found no statutory bar on sitting on both committees; checked by reading ss72 and 94 and regs 42-43. The other points are plain text and were not put to it.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1541,7 +1541,7 @@ Notes:
 
 **Second opinions:** Perplexity agreed that s45(2A) covers non-wholly-owned subsidiaries, does not displace s44, and leaves MOI requirements standing; checked against ss3, 15(2) and 45. On foreign subsidiaries it relied on commentary, opened in PER 2026; that point is unsettled in court, so the eval uses a South African subsidiary.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1712,7 +1712,7 @@ Notes:
 
 **Second opinions:** Perplexity said shareholders elect the committee at the AGM and that the board had to appoint first members within 12 months, ordinarily by 27 December 2025; checked against ss61(8), 72(8A) and 72(9A) and Proc 238. The 27 December 2025 date is its inference ("effective date" is defined by reference to s225), so it is not in the draft.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1780,7 +1780,7 @@ Notes:
 
 **Question for you:** Add this sentence, if you can check both paragraphs in the ILJ reports? "A partly ulterior motive does not by itself defeat good faith (Baxter (2020) 41 ILJ 2553 (LAC) para 83); malice, revenge or self-advancement as the driver points against it (Radebe (2012) 33 ILJ 2353 (LAC) para 35)." Otherwise the row stays silent on motive, as drafted.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1890,7 +1890,7 @@ Notes:
 
 **Also affects:** employment-legal/skills/cold-start-interview/SKILL.md:245 still gives "4 months unpaid maternity leave" as the BCEA minimum (superseded by Van Wyk from 3 October 2025); not part of this item; docs/superpowers plan records repeat "birth of child" (historical, leave); No eval or kazi mirror is affected
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1982,7 +1982,7 @@ Notes:
 
 **Also affects:** Why dates, not "the open entry": a notice gazetted before it takes effect (as in April 2026) makes the open entry a future one until its start date; bcea.yaml earnings_threshold_2026 ref could add "GN 7384"; the value is right; leave-and-conditions.md:159 says ss9-16 are excluded; the determination excludes ss9-12, 14-16, 17(2), 18(3), not s13, and applies to those earning "in excess of" the figure; scripts/test-za-overlays.sh: a check for "`earnings_threshold` for the current figure" would stop this returning; ARCHITECTURE.md:163-186 shows the bare key only as an illustration of the pattern, no change
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2065,7 +2065,7 @@ Notes:
 
 **Fable:** Fable: cumulative on the wording, left open in KLVC para 14. Advise a father to prove all three (contributions need not be significant; good-faith attempts count, KLVC paras 21, 24, 33); a mother may argue the conjunctive reading but the factual bar is low.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2156,7 +2156,7 @@ Notes:
 
 **Second opinions:** Perplexity gave the same rule, victims, penalty and commencement; all verified in primary text. It found no ruling on whether legal professional privilege limits s54 and no reading-down of the current s54; s54 itself says nothing about privilege.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2285,7 +2285,7 @@ Notes:
 
 **Second opinions:** Perplexity gave the same s5(2) and s4(5) tests and said a justice of the peace has no role, verified in the Act ("court" means a district magistrate's court, s1). It notes that Tsobo v Tsobo [2022] ZASCA 109 and some later High Court judgments quote the old test: not read, not relied on. It missed the March 2025 amendment of the Regulations (GN R5966, GG 52228), which was read: new Forms 6 and 6A, no effect on these tests.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2398,7 +2398,7 @@ Notes:
 
 **Second opinions:** Perplexity agreed that the court decides and that s8(4) is enforcement, with no police or emergency order in the Act; verified in ss4, 5 and 8. It pointed to the s4A safety monitoring notice (issued by the court, for a shared residence), verified but not added. It says Omar v Government [2005] ZACC 17 upheld the former s8(4); not read.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 

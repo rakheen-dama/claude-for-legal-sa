@@ -69,11 +69,12 @@ PAJA does not prescribe a fixed comment period. The standard is "reasonable" —
 | Type | Typical period | Examples |
 |---|---|---|
 | Standard regulations | 30 days | Most department regulations |
-| Complex/technical instruments | 45–60 days | FSCA conduct standards, ICASA spectrum allocation |
+| Complex/technical instruments | 45–60 days | ICASA spectrum allocation |
+| Prudential, conduct and joint standards | At least six weeks (statutory minimum, FSR Act s98(2)); at least seven days if urgent (s100(2)) | FSCA conduct standards, PA prudential standards |
 | Urgent/minor amendments | 14–21 days | Emergency measures, technical corrections |
 | Major reforms | Up to 90 days | Financial sector overhauls, COFI Bill consultations |
 
-These are norms, not statutory requirements. The publishing authority sets the comment period in the Gazette notice and may extend it on request or shorten it with justification.
+Except for financial sector standards, these are norms, not statutory requirements. The publishing authority sets the comment period in the Gazette notice and may extend it on request or shorten it with justification.
 
 ---
 

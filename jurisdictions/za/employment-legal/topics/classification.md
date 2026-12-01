@@ -22,7 +22,7 @@ The definition explicitly **excludes independent contractors**. The question in 
 
 ### Applicability
 
-The presumption applies to persons earning **below the BCEA earnings threshold** (read `jurisdictions/za/statutes/bcea.yaml` → `earnings_threshold` for the current figure). Persons earning above the threshold are not excluded from being employees; the presumption simply does not assist them, and the common law test applies directly.
+The presumption applies to persons earning **below the BCEA earnings threshold** (read `jurisdictions/za/statutes/bcea.yaml` → the `earnings_threshold*` entry whose `effective_from`–`effective_until` dates span the relevant date (`null` = open-ended)). Persons earning above the threshold are not excluded from being employees; the presumption simply does not assist them, and the common law test applies directly.
 
 ### The seven factors
 
@@ -124,7 +124,7 @@ Apply the following steps in order to classify a worker in South Africa:
 ### Step 1: Earnings check
 
 - What is the worker's annualised earnings?
-- Is the worker above or below the current BCEA earnings threshold (read `jurisdictions/za/statutes/bcea.yaml` → `earnings_threshold` for the current figure)?
+- Is the worker above or below the current BCEA earnings threshold (read `jurisdictions/za/statutes/bcea.yaml` → the `earnings_threshold*` entry whose `effective_from`–`effective_until` dates span the relevant date (`null` = open-ended))?
 
 ### Step 2: Statutory presumption (s200A)
 

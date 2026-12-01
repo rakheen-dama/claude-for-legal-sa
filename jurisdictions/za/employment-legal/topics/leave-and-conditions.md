@@ -80,17 +80,18 @@ The employee must:
 
 Family responsibility leave may be taken when:
 
-- The employee's **child is born** (BCEA s27(2)(a)).
-- The employee's **child is sick** (BCEA s27(2)(a)).
-- In the event of the **death** of the employee's spouse or life partner, parent, adoptive parent, grandparent, child, adopted child, grandchild, or sibling (BCEA s27(2)(b)).
+- The employee's **child is sick** (BCEA s27(2)(b)).
+- In the event of the **death** of the employee's spouse or life partner, parent, adoptive parent, grandparent, child, adopted child, grandchild, or sibling (BCEA s27(2)(c)).
+
+The **birth of a child** is not a ground: s27(2)(a) was repealed from 1 January 2020 (Labour Laws Amendment Act 10 of 2018 s4). Leave for a birth is parental leave (see below).
 
 ### Documentation
 
-The employer may require reasonable proof of the event (BCEA s27(3)).
+The employer may require reasonable proof of the event (BCEA s27(5)).
 
 ### Unused leave
 
-Family responsibility leave that is not taken during the annual leave cycle **lapses** at the end of the cycle — it does not accumulate (BCEA s27(4)).
+Family responsibility leave that is not taken during the annual leave cycle **lapses** at the end of the cycle — it does not accumulate (BCEA s27(6)).
 
 ---
 
@@ -156,7 +157,7 @@ Parental leave (10 days) is **unpaid**, but the employee may claim benefits from
 
 ### Threshold applicability
 
-Working time provisions in BCEA ss9-16 apply **only to employees earning below the BCEA earnings threshold** (read `jurisdictions/za/statutes/bcea.yaml` → `earnings_threshold` for the current figure). Employees earning above the threshold are excluded from these provisions, though employers may contractually agree to apply them.
+Working time provisions in BCEA ss9-16 apply **only to employees earning below the BCEA earnings threshold** (read `jurisdictions/za/statutes/bcea.yaml` → the `earnings_threshold*` entry whose `effective_from`–`effective_until` dates span the relevant date (`null` = open-ended)). Employees earning above the threshold are excluded from these provisions, though employers may contractually agree to apply them.
 
 ### Ordinary hours
 

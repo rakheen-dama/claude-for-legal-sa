@@ -1,4 +1,5 @@
 - id: C01
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'Conventional Penalties Act s2(1): penalty and damages are never both recoverable'
   verdict: confirmed
   law: |-
@@ -156,6 +157,7 @@
   fable: |-
     Fable (text first) agreed the reading is safe: Beukes para 3 is obiter, the judgment is marked not reportable and its footnote misquotes s2(1); National Sorghum para 6 is to the contrary.
 - id: C04
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: |-
     FICA s28 cash threshold: above R49 999.99 from 14 November 2022, report within three (business) days
   verdict: confirmed
@@ -272,6 +274,7 @@
     fica.yaml accountable_institutions still lists "accountants, motor vehicle dealers" by category: not checked against GN 2800
   confidence: high
 - id: C05
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: |-
     PRECCA s34: theft, fraud, extortion, forgery and uttering omitted; report goes to the DPCI; reach of the R100 000 floor unsettled
   verdict: partly
@@ -395,6 +398,7 @@
   fable: |-
     Fable: unsettled; layout and the 2025 ministerial reply mildly favour the floor reaching (a), B19-2026 points the other way, no case decides it. Keep this wording and report suspected corruption whatever the amount. Its doubt about the Bill's July 2026 introduction was checked and is wrong (16 July 2026, Parliament's tracker).
 - id: C06
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'FSR Act standards: sections 105-107, process s98, at least six weeks for comment'
   verdict: confirmed
   law: |-
@@ -612,6 +616,7 @@
     the s144 and Register points go beyond the audit row but are the same invented-pinpoint problem in the same file
   confidence: high
 - id: C07
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: |-
     Preferential procurement: 2022 Regulations, points for specific goals; Public Procurement Act invalid
   verdict: confirmed
@@ -781,6 +786,7 @@
     watchlist: add any reintroduced Public Procurement Bill and the draft amended B-BBEE Regulations (GenN 4259, GG 55718, 13 November 2026, comment 30 days)
   confidence: high
 - id: C08
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'NCA credit provider registration: nil threshold since 11 November 2016'
   verdict: confirmed
   law: |-
@@ -882,6 +888,7 @@
     nca.yaml start date 2007-06-01 for s40: gov.za gives Chapter 3 from 1 June 2006, with registration required 40 business days later (Schedule 3 item 2); left as is
   confidence: high
 - id: C09
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: Competition Act s18A (foreign mergers, national security) is not in operation
   verdict: confirmed
   law: |-

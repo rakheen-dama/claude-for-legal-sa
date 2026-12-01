@@ -12,11 +12,18 @@ sections:
     effect: "Legal practitioners are mandatory reporters. Must report via Form 22 to a designated child protection organisation, provincial DSD, or SAPS. Good faith reporting = no civil liability. Failure to report = criminal offence, up to 10 years imprisonment."
 
   mandatory_reporting_sexual_offences:
-    ref: "Sexual Offences Act s54"
+    ref: "Sexual Offences Act s54(1) (before 2022 substitution)"
     value: "Any person who knows a sexual offence was committed against a child must report to police immediately"
-    effective_from: null
+    effective_from: "2007-12-16"
+    effective_until: "2022-07-30"
+    effect: "Closed historical entry. Any person with knowledge that a sexual offence had been committed against a child had to report it immediately to a police official. Failure was an offence. (For a mentally disabled person, reasonable belief or suspicion already sufficed: former s54(2).)"
+
+  mandatory_reporting_sexual_offences_2022:
+    ref: "Sexual Offences Act s54, as substituted by Act 13 of 2021 s26; s40 (person who is vulnerable)"
+    value: "Any person who has knowledge, reasonable belief or suspicion that a sexual offence has been committed against a person who is vulnerable must report it immediately to a police official"
+    effective_from: "2022-07-31"
     effective_until: null
-    effect: "All persons (not just listed professionals) must immediately report known sexual offences against children to SAPS. Failure = criminal offence."
+    effect: "All persons (not just listed professionals) must report immediately to a police official. A person who is vulnerable (s40) is a child; a person with a mental disability; a female under 25 in higher education or vocational training, or living in a residence used primarily for such students; a person cared for or sheltered in a facility for victims of crime; or a person with a physical, intellectual or sensory disability, or aged 60 or older, who receives community-based care (other than from a family member) or lives or is cared for in the specified residences or 24-hour care facilities. Failure is an offence: fine, imprisonment up to five years, or both. Good-faith reporting of a reasonable belief or suspicion carries no civil or criminal liability."
 
   parental_responsibilities:
     ref: "Children's Act s18"
@@ -27,10 +34,10 @@ sections:
 
   unmarried_father_rights:
     ref: "Children's Act s21"
-    value: "Biological father not married to mother acquires parental rights if he consents to being identified, contributes to upbringing, or contributes to expenses"
+    value: "Biological father not married to mother acquires parental rights if living with the mother in a permanent life-partnership at the birth (s21(1)(a)), or if he consents to be identified (or applies under s26 or pays customary-law damages), contributes to upbringing and contributes to maintenance expenses (s21(1)(b))"
     effective_from: null
     effective_until: null
-    effect: "An unmarried biological father acquires full parental responsibilities and rights if he was living with the mother at birth, consented to identification as father, contributed to upbringing for a reasonable period, or contributed to child-related expenses."
+    effect: "An unmarried biological father acquires full parental responsibilities and rights if at the birth he was living with the mother in a permanent life-partnership (s21(1)(a)); or if, whether or not he has lived with her, he (i) consents to be identified, successfully applies under s26 to be identified, or pays customary-law damages; (ii) contributes or has attempted in good faith to contribute to the child's upbringing for a reasonable period; and (iii) contributes or has attempted in good faith to contribute to maintenance expenses for a reasonable period (s21(1)(b)). The text joins (i)-(iii) with 'and'; KLVC v SDI [2014] ZASCA 222 para 14 left open whether they must be determined conjunctively. Section 21 does not affect the duty to maintain (s21(2)). A dispute over fulfilment must be referred for mediation (s21(3)(a))."
 
   childrens_court:
     ref: "Children's Act s45"

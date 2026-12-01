@@ -25,7 +25,7 @@ The NCA has a broad definition of "credit agreement" that captures many product 
 
 ### Registration requirement (NCA s40)
 
-No person may carry on the business of a credit provider unless registered with the National Credit Regulator (NCR). Operating as an unregistered credit provider is a criminal offence and renders agreements void.
+Every credit provider under a credit agreement to which the NCA applies, other than an incidental credit agreement, must be registered with the National Credit Regulator (NCR). The threshold has been nil (R0) since 11 November 2016 (`nca.yaml#credit_provider_registration_2016`), so a small book or a once-off loan is not exempt on that ground. An agreement made while unregistered is unlawful and void to the extent in s89 (s40(4)). Being unregistered is not yet itself an offence (s157C, inserted by Act 7 of 2019, has not commenced), but failing to comply with an NCR notice to stop is (s54(5)).
 
 ---
 
@@ -104,7 +104,7 @@ Accountable institutions must:
 
 Accountable institutions must file suspicious transaction reports (STRs) with the Financial Intelligence Centre:
 
-- **Section 29** — cash transactions above the prescribed threshold (currently R24 999.99).
+- **Section 28** (a cash threshold report, not an STR) — cash paid or received above R49 999.99 (`fica.yaml#cash_threshold_reporting_2022`), as soon as possible and not later than three days, excluding Saturdays, Sundays and public holidays, after becoming aware (MLTFC Regulations regs 1, 22B, 24(4)).
 - **Section 29** — suspicious or unusual transactions regardless of amount.
 - Failure to report is a criminal offence.
 

@@ -110,8 +110,9 @@ find . -maxdepth 4 -path "*/skills/cold-start-interview/SKILL.md"
 For each retired numeric value, percentage, or threshold:
 
 1. Grep the prose files for the old figure.
-2. Replace prose references with a pointer to the YAML key (e.g.,
-   "see `bcea.yaml → earnings_threshold_YYYY` for the current value") or remove.
+2. Replace prose references with a pointer to the YAML entry by date, never by a
+   literal key that the next close-and-append will supersede (e.g., "see `bcea.yaml` →
+   the `earnings_threshold*` entry whose dates span the relevant date") or remove.
 3. Append the old literal as an extended-regex pattern to `RETIRED_LITERALS` in
    `scripts/test-za-overlays.sh`, following the precision convention already
    documented there (escape `.` and `,`; use ` ?` for optional spacing around units).

@@ -107,8 +107,16 @@ sections:
     value: 3
     unit: "days per annual cycle"
     effective_from: null
+    effective_until: "2019-12-31"
+    effect: "Closed historical entry. Three days of paid family responsibility leave per annual leave cycle for birth of a child (s27(2)(a), repealed from 2020-01-01), illness of a child, or death of specified family members."
+
+  family_responsibility_leave_2020:
+    ref: "BCEA s27(1)-(2), as amended by Labour Laws Amendment Act 10 of 2018 s4"
+    value: 3
+    unit: "days per annual cycle"
+    effective_from: "2020-01-01"
     effective_until: null
-    effect: "An employee is entitled to three days of paid family responsibility leave per annual leave cycle for birth of a child, illness of a child, or death of specified family members."
+    effect: "An employee employed for longer than four months who works at least four days a week for the employer is entitled to three days of paid family responsibility leave per annual leave cycle when a child is sick (s27(2)(b)) or on the death of a spouse or life partner, parent, adoptive parent, grandparent, child, adopted child, grandchild or sibling (s27(2)(c)). Birth of a child is no longer a ground: see parental_leave_2025."
 
   maternity_leave:
     ref: "BCEA s25(1)"

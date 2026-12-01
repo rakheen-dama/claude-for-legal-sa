@@ -340,7 +340,7 @@ When a skill doesn't know which matter is active and workspaces are enabled, it 
 ## Statutory baseline
 
 **BCEA earnings threshold:** [PLACEHOLDER — above threshold / below threshold / both]
-*(Employees earning above the BCEA earnings threshold (read `jurisdictions/za/statutes/bcea.yaml` → `earnings_threshold` for the current figure) are excluded from certain BCEA protections including ordinary hours, overtime, and meal intervals. This affects which BCEA provisions apply to the workforce.)*
+*(Employees earning above the BCEA earnings threshold (read `jurisdictions/za/statutes/bcea.yaml` → the `earnings_threshold*` entry whose `effective_from`–`effective_until` dates span the relevant date (`null` = open-ended)) are excluded from certain BCEA protections including ordinary hours, overtime, and meal intervals. This affects which BCEA provisions apply to the workforce.)*
 
 **National minimum wage compliance:** [PLACEHOLDER — all employees at or above NMW / some employees subject to sectoral rate / expanded public works programme rate applies]
 **Sectoral minimum wage rate:** [PLACEHOLDER — if applicable, which sectoral determination and current rate]

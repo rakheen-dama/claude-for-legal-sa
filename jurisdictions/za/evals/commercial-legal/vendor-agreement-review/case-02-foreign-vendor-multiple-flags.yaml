@@ -5,7 +5,7 @@ input: |
   vendor.  The agreement is governed by Delaware law, fees are payable in USD,
   and no POPIA operator agreement is included.  Liability is uncapped, and the
   contract contains both a penalty clause for late delivery and a general
-  damages clause for the same breach without express cumulation language.  All
+  damages clause for the same breach without express damages-in-lieu wording.  All
   data is hosted in AWS us-east-1.
 
 expected_flags:

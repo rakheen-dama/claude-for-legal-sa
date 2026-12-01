@@ -92,6 +92,8 @@ RETIRED_LITERALS=(
     # Batch 1 sign-off (2026-12-01): superseded Small Claims limit and prescribed rate.
     "R20[ ,]?000([^0-9,]|$)"  # Small Claims limit before 2026-08-01
     "10\.25 ?%"        # prescribed rate before 2026-07-01
+    # Batch 2 sign-off (2026-12-01).
+    "R?24[ ,]?999[.,]99"  # FICA cash threshold before 2022-11-14
     "R6\.6 ?b"         # pre-2026 large-merger combined threshold (R6.6bn/R6.6b)
     "R190 ?m"          # pre-2026 large-merger target threshold (R190m/R190 million)
     "R600 ?m"          # pre-2026 intermediate-merger combined threshold

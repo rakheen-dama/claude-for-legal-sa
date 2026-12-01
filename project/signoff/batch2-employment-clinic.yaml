@@ -1,4 +1,5 @@
 - id: E05
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'Protected Disclosures Act: good faith was not removed in 2017'
   verdict: confirmed
   law: A disclosure to the employer (s6), to a member of Cabinet or an Executive Council (s7), to a listed or prescribed body (s8) and a general disclosure (s9) must be made in good faith; Act 5 of 2017 kept those words in all four sections. Only disclosure to a legal adviser (s5) has no good-faith requirement. Sections 8 and 9 also require a reasonable belief that the information is substantially true.
@@ -69,6 +70,7 @@
   fable: |-
     Fable: a partly ulterior motive does not by itself defeat good faith (Baxter LAC 2020 para 83; Radebe LAC 2012 para 35), but it read both only in excerpts on an unofficial site, so they are not used in the draft.
 - id: E07
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: Family responsibility leave no longer covers the birth of a child
   verdict: confirmed
   law: BCEA s27(2)(a) (child born) was repealed with effect from 1 January 2020 by s4 of the Labour Laws Amendment Act 10 of 2018. The remaining grounds are a sick child (s27(2)(b)) and the death of listed family members (s27(2)(c)); proof is s27(5) and lapse of unused leave s27(6).
@@ -179,6 +181,7 @@
   - No eval or kazi mirror is affected
   confidence: high
 - id: E08
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: earnings_threshold pointers resolve to the superseded 2024 figure
   verdict: confirmed
   law: The threshold is R269 600.90 a year from 1 May 2026 (GN 7384, GG 54544, under BCEA s6(3)). It is held in bcea.yaml under earnings_threshold_2026; the bare key earnings_threshold, which the pointers name as "the current figure", holds R254 371.67, which ended on 31 March 2025.
@@ -263,6 +266,7 @@
   - ARCHITECTURE.md:163-186 shows the bare key only as an illustration of the pattern, no change
   confidence: high
 - id: L10
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'Unmarried father: s21(1)(b) elements are joined by "and"'
   verdict: partly
   law: 'An unmarried biological father acquires full parental responsibilities and rights if (a) he was living with the mother in a permanent life-partnership at the birth, or (b) he (i) consents to be identified, successfully applies under s26, or pays customary-law damages, (ii) contributes or tries in good faith to contribute to upbringing for a reasonable period, AND (iii) does so for maintenance expenses for a reasonable period (s21(1)). The overlay''s "or" is wrong, but the finding overstates: the SCA in KLVC v SDI expressly left open whether (i)-(iii) are conjunctive. His maintenance duty does not depend on s21 (s21(2)).'
@@ -339,6 +343,7 @@
   fable: |-
     Fable: cumulative on the wording, left open in KLVC para 14. Advise a father to prove all three (contributions need not be significant; good-faith attempts count, KLVC paras 21, 24, 33); a mother may argue the conjunctive reading but the factual bar is low.
 - id: L11
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'Sexual Offences Act s54: suspicion suffices and all vulnerable persons are covered'
   verdict: confirmed
   law: Since 31 July 2022 any person who has knowledge, reasonable belief or suspicion that a sexual offence has been committed against a person who is vulnerable as defined in s40 must report it immediately to a police official (s54(1)). Failure carries a fine and/or up to five years (s54(2)(a)). Before that date the duty for children required knowledge.
@@ -428,6 +433,7 @@
   - Childrens-act.yaml source_url points at saflii (unchanged)
   confidence: high
 - id: L13
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'DVA s5(2) and s4(5): harm and immediate necessity replaced "undue hardship"'
   verdict: confirmed
   law: Since 14 April 2023 the court must issue an interim order without notice if there is prima facie evidence of domestic violence and that the complainant is suffering or may suffer harm as a result, and the order is immediately necessary to protect against that harm (s5(2)). After-hours applications turn on a reasonable belief of harm if not dealt with immediately, and go to the court (s4(5), s4(1)(b)(ii)).
@@ -555,6 +561,7 @@
   - dva.yaml source_url points at saflii (unchanged)
   confidence: high
 - id: L14
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'DVA: the court, not the clerk, issues the interim order; s8(4) is enforcement, not a police protection order'
   verdict: confirmed
   law: 'The court issues the interim order (s5(2)); the clerk submits the application and handles notice and records (ss4(7), 5(3)(c)). Section 8(4) is enforcement of an existing order: on the complainant handing over the warrant and an affidavit, SAPS must arrest if there are reasonable grounds to suspect that the complainant is suffering or may suffer harm as a result of the breach, otherwise hand the respondent a notice to appear. The Act creates no police-issued protection order.'

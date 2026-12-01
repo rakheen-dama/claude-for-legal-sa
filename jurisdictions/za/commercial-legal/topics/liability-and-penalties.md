@@ -16,17 +16,18 @@ A penalty stipulation is any contractual provision that fixes in advance the con
 
 **This is the most commonly triggered trap in cross-border contracts.**
 
-Section 2 provides that a creditor who claims a penalty stipulation **cannot also claim damages** for the same breach, unless the contract **expressly** permits cumulation.
+Section 2(1) provides that a creditor may **never recover both** the penalty and damages for the act or omission that the penalty stipulation covers. No contract wording overrides this. The creditor may recover damages **instead of** the penalty only where the contract **expressly** so provides.
 
 The rule operates as follows:
 
 | Contract provides | Creditor may claim |
 |---|---|
-| Penalty clause only | Penalty OR damages (not both) — creditor must elect |
-| Penalty clause + express cumulation permission | Penalty AND damages for the same breach |
+| Penalty clause only | Penalty only — no damages instead, no election |
+| Penalty clause + express right to claim damages in lieu | Penalty OR damages — creditor elects, never both |
+| Penalty clause + wording that allows both | Not both — the wording cannot override s2(1); whether it gives an express right to damages in lieu is a question of interpretation |
 | No penalty clause | Damages only (common law) |
 
-**US-drafted contracts typically do not include express cumulation permissions** because the concept does not exist in US law. When reviewing a US-origin contract for SA use, the absence of a cumulation clause means the SA party must elect between the penalty and a damages claim — it cannot pursue both.
+**US-drafted contracts typically do not include an express right to damages in lieu of the penalty** because the concept does not exist in US law. When reviewing a US-origin contract for SA use, the absence of that wording means the SA party is limited to the penalty for that breach, even if its actual loss is greater.
 
 ### s3 — judicial reduction
 
@@ -49,11 +50,11 @@ Any provision for forfeiture (e.g., forfeiture of a deposit on breach) is treate
 |---|---|
 | Penalty clause present | Contract contains a clause fixing a monetary amount or other consequence for breach |
 | Damages clause for same breach | Separate clause entitling the innocent party to claim damages for the same breach event |
-| Express cumulation permission | Specific language permitting the creditor to claim BOTH the penalty and damages for the same breach |
+| Express damages-in-lieu wording | Specific language permitting the creditor to claim damages INSTEAD OF the penalty. Language permitting both is ineffective (s2(1)) |
 | Forfeiture provisions | Any forfeiture clause (deposit, prepayment) — treated as a penalty under s4 |
 | SLA service credits | SLA service credits that function as penalties — separate damages claim for same outage? |
 
-**Why this matters:** Without express cumulation permission, a party that claims the penalty is barred from claiming damages for the same breach (and vice versa). Most US-drafted agreements do not account for the Conventional Penalties Act, leaving the SA party with a forced election it did not intend.
+**Why this matters:** Penalty and damages for the same breach can never both be recovered, and without express damages-in-lieu wording the creditor is limited to the penalty. Most US-drafted agreements do not account for the Conventional Penalties Act, leaving the SA party with a cap on recovery it did not intend.
 
 ---
 

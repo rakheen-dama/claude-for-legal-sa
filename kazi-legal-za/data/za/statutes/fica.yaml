@@ -30,9 +30,20 @@ sections:
     ref: "FICA s28"
     value: 24999.99
     currency: ZAR
-    effective_from: "2010-12-01"
+    effective_from: "2010-10-04"
+    effective_until: "2022-11-13"
+    effect: "Accountable institutions and reporting institutions had to report to the FIC any cash transaction (or linked smaller amounts) above R24 999.99, as soon as possible and not later than two days after becoming aware. The threshold triggered reporting regardless of whether the transaction was suspicious."
+    note: "Superseded by cash_threshold_reporting_2022. Retained for temporal queries. 'Days' exclude Saturdays, Sundays and public holidays."
+
+  cash_threshold_reporting_2022:
+    ref: "FICA s28; MLTFC Regulations 2002 regs 22B, 24(4) (GN 2638 GG 47302)"
+    value: 49999.99
+    currency: ZAR
+    effective_from: "2022-11-14"
     effective_until: null
-    effect: "Accountable institutions and reporting institutions must report to the FIC any cash transaction where the amount involved equals or exceeds R25 000. The threshold triggers reporting regardless of whether the transaction is suspicious."
+    effect: "Accountable institutions must report to the FIC cash above R49 999.99 paid to or received from a client in a transaction, as soon as possible and not later than three days after becoming aware. The threshold triggers reporting regardless of whether the transaction is suspicious."
+    gazette_date: "2022-10-14"
+    note: "'Days' in reg 24 exclude Saturdays, Sundays and public holidays (reg 1). Smaller linked amounts are no longer aggregated, but splitting to avoid the threshold may be reportable under s29(1)(b)(iii). Schedule 3 (reporting institutions) has had no entries since 19 December 2022 (GN 2800 GG 47596)."
 
   accountable_institutions:
     ref: "FICA Schedule 1"

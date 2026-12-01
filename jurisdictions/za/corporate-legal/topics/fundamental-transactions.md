@@ -238,7 +238,7 @@ Section 12A(3) of the Competition Act requires that public interest factors be c
 
 ### National security review
 
-Section 18A of the Competition Act provides for national security review. The Minister of Trade, Industry and Competition may, by notice in the Government Gazette, prohibit or impose conditions on a merger that involves a foreign acquiring firm and that raises national security concerns. This power is discretionary and not subject to the same timelines as the competition assessment.
+Section 18A of the Competition Act, which provides for national security review of mergers involving a foreign acquiring firm, is **not in operation**: s14 of the Competition Amendment Act 18 of 2018 was left out of both commencement proclamations (Proc 46, GG 42578, 12 July 2019; Proc 10, GG 43018, 13 February 2020) and no later one was found at 1 December 2026. No filing is required under it. If it commences, a foreign acquiring firm will have to notify a Committee appointed by the President if the merger relates to the listed national security interests (s18A(6)); the Committee must decide within 60 days or an extended period (s18A(7)) and the Minister publishes the decision (s18A(10)). Check its status before signing.
 
 ---
 

@@ -211,12 +211,12 @@ All applications are supported by a founding affidavit. The structure is:
 An application for a protection order under the Domestic Violence Act 116 of 1998 is brought on Form 6 (J480). The process is:
 
 1. **Complainant completes Form 6** at the Clerk of Court's office (no attorney required).
-2. **Clerk issues interim protection order** without hearing from the respondent (ex parte) if there is prima facie evidence of domestic violence and the respondent must be given the opportunity to be heard.
+2. **Court considers the application and issues the interim protection order** without hearing from the respondent (ex parte) if satisfied that there is prima facie evidence of domestic violence and that the complainant is suffering or may suffer harm as a result, and that the order is immediately necessary to protect the complainant (s5(2)). The clerk submits the application to the court (s4(7)(b)) but does not decide it. If no interim order is issued, the respondent is called on to show cause on a return date (s5(4)).
 3. **Interim order plus return date** — the interim order is served on the respondent along with the Form 6 and a notice to appear on the return date.
 4. **Return date** — the respondent may oppose the grant of the final order. If not opposed, the final order is granted. If opposed, a hearing is held.
 5. **Final protection order** — served on the respondent; a copy is given to the South African Police Service to enforce the order.
 
-**Note for clinic practitioners:** Do not discourage clients from making DVA applications. The threshold for an interim order is low (prima facie evidence of domestic violence). If the client faces immediate danger, an urgent police protection order under DVA s8(4) is also available.
+**Note for clinic practitioners:** Do not discourage clients from making DVA applications. The threshold for an interim order is low (prima facie evidence of domestic violence and of actual or possible harm, where the order is immediately necessary). If the client faces immediate danger, the court may consider the application after hours (DVA s4(5)) and a peace officer at the scene may, and for an offence containing an element of violence must, arrest without a warrant (DVA s3(1)–(2)). Police do not issue protection orders: DVA s8(4) applies once an order exists, and lets the client hand the warrant and an affidavit of breach to SAPS.
 
 ### 5.5 Letter of demand — standard structure
 

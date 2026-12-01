@@ -1,4 +1,5 @@
 - id: C10
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: No creeping (35-50%) mandatory offer trigger under s123
   verdict: confirmed
   law: |-
@@ -84,6 +85,7 @@
     Perplexity agreed there is no creep trigger and that a company buy-back can trigger s123; both checked against s123(2) and reg 86. It said one further share triggers an offer for new concert parties already above 35% in aggregate, citing the CRISA guidance (opened; correct quotation) and reg 84(7) (opened). It rightly noted this sits awkwardly with the words of s123(2)(b). Its Canal+, Murray & Roberts and Zarclear references were not opened and are not relied on.
   confidence: high
 - id: C11
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'Section 26 access to AFS: 2024 amendment not in force'
   verdict: confirmed
   law: |-
@@ -181,6 +183,7 @@
     Perplexity listed the same three proclamations and the same uncommenced provisions, and found nothing after Proc 313. All three gazettes were opened, and the list was derived again from Act 16 itself. A web search summary said a Cliffe Dekker Hofmeyr alert of 6 January 2025 lists s26 as in force from 27 December 2024; Proc 238 does not include it.
   confidence: high
 - id: C13
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'Appraisal rights: absent holder does not qualify'
   verdict: confirmed
   law: |-
@@ -231,6 +234,7 @@
     Perplexity gave the same answer and said s164(6) excuses the objection but not the vote; checked against s164(5)-(6). It cited the SCA judgment (opened; para 24 supports it). Two High Court cases it cited were not opened.
   confidence: high
 - id: C14
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 's60 shareholder written resolutions: time limits, AGM business, MOI'
   verdict: partly
   law: |-
@@ -347,6 +351,7 @@
   fable: |-
     Fable: unsettled; s60(2)(a) and the s1 definitions pull in different directions and Oasas (law-firm note only) left it open. Default to all voting rights entitled to be exercised and flag the other reading as arguable, as drafted.
 - id: C15
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'Audit committee: who needs one, member independence, no SEC overlap bar'
   verdict: confirmed
   law: |-
@@ -467,6 +472,7 @@
     Perplexity also found no statutory bar on sitting on both committees; checked by reading ss72 and 94 and regs 42-43. The other points are plain text and were not put to it.
   confidence: high
 - id: C16
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'Eval written-consent/case-02: s45(2A) exempts the subsidiary loan'
   verdict: confirmed
   law: |-
@@ -602,6 +608,7 @@
     Perplexity agreed that s45(2A) covers non-wholly-owned subsidiaries, does not displace s44, and leaves MOI requirements standing; checked against ss3, 15(2) and 45. On foreign subsidiaries it relied on commentary, opened in PER 2026; that point is unsettled in court, so the eval uses a South African subsidiary.
   confidence: high
 - id: C17
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'Social and ethics committee: AGM election and composition'
   verdict: confirmed
   law: |-

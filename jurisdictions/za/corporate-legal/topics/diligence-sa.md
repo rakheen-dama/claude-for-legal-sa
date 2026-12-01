@@ -120,7 +120,7 @@ Fronting is a **criminal offence** carrying fines up to **10% of annual turnover
 
 ### Government contract implications
 
-- Government procurement requires minimum B-BBEE levels under the Preferential Procurement Policy Framework Act (PPPFA) and B-BBEE regulations.
+- Government tenders are scored on price and on the specific goals in the tender (PPPFA; Preferential Procurement Regulations 2022, since 16 January 2023). The 2022 Regulations prescribe no minimum B-BBEE level; check each contract and tender for its own B-BBEE terms.
 - A drop in B-BBEE level may result in **loss of preferred supplier status**, inability to bid on new government contracts, or even **cancellation of existing contracts** if the contract terms require maintenance of a minimum B-BBEE level.
 - The Competition Commission considers "greater spread of ownership" as a public interest factor in every merger assessment. A transaction that has a negative effect on HDP ownership may face conditions or prohibition.
 
@@ -196,7 +196,7 @@ For due diligence purposes, "material contract" definitions in SA practice typic
 | B-BBEE-dependent contracts | Contracts requiring minimum B-BBEE level | Risk of loss if B-BBEE level drops |
 | IP licences | All IP licences | Critical to business operations |
 | Real property leases | All leases >3 years or >R500k annual rent | Operational continuity |
-| Related-party transactions | All transactions with related parties (s1 definition) | Conflict of interest; s45 financial assistance |
+| Related-party transactions | All transactions with related parties (s1 definition) | Conflict of interest; s45 financial assistance (not assistance to the company's own subsidiaries since 27 December 2024, s45(2A)) |
 | Loan agreements | All loan agreements >R1 million | Financing structure; change-of-control clauses |
 
 ### SA-specific materiality categories

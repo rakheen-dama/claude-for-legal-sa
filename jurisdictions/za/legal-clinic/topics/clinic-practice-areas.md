@@ -14,11 +14,11 @@ Applications for protection orders are governed by the Domestic Violence Act 116
 
 - DVA s4: any complainant may apply for a protection order at the Magistrate's Court in the jurisdiction where the complainant or respondent ordinarily resides, or where the domestic violence occurred
 - DVA s4(3): application may also be brought on behalf of the complainant by any person who has a material interest in the wellbeing of the complainant (social worker, friend, family member)
-- DVA s4(5): **URGENT** — where undue hardship would be caused if the application were made only during court hours, the application may be brought before any magistrate or justice of the peace outside court hours
+- DVA s4(5): **URGENT** — the court may consider the application outside court hours or on a non-court day if a reasonable belief exists that the complainant is suffering or may suffer harm if it is not dealt with immediately; the application may then be submitted directly to the court (s4(1)(b)(ii))
 
 **Interim protection order:**
 
-- DVA s5(2): the court **must** issue an interim protection order if there is *prima facie* evidence of domestic violence and the complainant would suffer undue hardship if the order is not issued immediately
+- DVA s5(2): the court **must** issue an interim protection order if there is *prima facie* evidence of domestic violence and that the complainant is suffering or may suffer harm as a result, and the order is immediately necessary to protect the complainant against that harm (from 14 April 2023; the former "undue hardship" test no longer applies)
 - Form 6 (J480) is the prescribed application form. Required sections:
   1. Complainant details (full name, address, contact)
   2. Respondent details (full name, last known address, relationship to complainant)
@@ -35,8 +35,8 @@ Applications for protection orders are governed by the Domestic Violence Act 116
 
 **Enforcement:**
 
-- DVA s8: a suspended warrant of arrest is issued together with the protection order; breach of the order allows immediate arrest without further warrant
-- Clinic must explain the suspended warrant process to the client and ensure SAPS serves both documents together
+- DVA s8: a suspended warrant of arrest is authorised together with the protection order (interim or final); on breach the client hands the warrant and an affidavit to SAPS, which must arrest if there are reasonable grounds to suspect that the client is suffering or may suffer harm as a result, and otherwise must hand the respondent a notice to appear in court (s8(4))
+- Clinic must explain the suspended warrant process to the client and check that the certified copy of the order and the original warrant have been served on the client (ss5(7)(c), 6(5)(b))
 
 **Mandatory reporting:**
 
@@ -63,7 +63,7 @@ Applications for protection orders are governed by the Domestic Violence Act 116
 ### Children Act — Parental Rights and Care Proceedings
 
 - Children's Act 38 of 2005 s18: **parental responsibilities and rights** encompass four distinct elements — care, contact, guardianship, and maintenance; a parent may hold all four or only some
-- s21: an unmarried father acquires full parental responsibilities and rights if at the time of the child's birth he was living with the mother in a permanent life-partnership, or if he consented to being identified as the father or paid damages in terms of customary law, subsequently lived with the mother, or contributed to upbringing or expenses for a reasonable period
+- s21: an unmarried father acquires full parental responsibilities and rights if at the time of the child's birth he was living with the mother in a permanent life-partnership, or if, whether or not he lived with her, he (i) consents to be identified as the father, successfully applies under s26 or pays damages in terms of customary law, (ii) contributes or has attempted in good faith to contribute to the child's upbringing for a reasonable period, **and** (iii) contributes or has attempted in good faith to contribute to maintenance expenses for a reasonable period (s21(1)(b); *KLVC v SDI* [2014] ZASCA 222 para 14 left open whether (i)–(iii) are conjunctive — treat all three as required when advising). The duty to maintain does not depend on s21 (s21(2)); disputes over fulfilment must go to mediation (s21(3))
 - s45: every Magistrate's Court is a children's court for purposes of the Act; no special designation is required
 - s7: the best interests of the child is the paramount consideration in all matters concerning the care, protection, and wellbeing of a child
 - s150: a child in need of care and protection is one who has been abandoned, abused, exploited, or is living in circumstances that seriously harm their wellbeing; court may issue an order placing the child in alternative care
@@ -71,7 +71,7 @@ Applications for protection orders are governed by the Domestic Violence Act 116
 **Mandatory reporting — CRITICAL:**
 
 - s110(1): every legal practitioner, social worker, teacher, medical practitioner, and other listed professional who has reasonable grounds to conclude that a child has been abused (including physically, sexually, or through deliberate neglect) **must** report this to a designated child protection organisation (DCPO), a provincial department of social development (DSD) official, or SAPS via Form 22; failure to report is a criminal offence with a maximum penalty of 10 years' imprisonment
-- Sexual Offences Act 32 of 2007 s54: **any person** who has knowledge that a sexual offence has been committed against a child **must** report this to a police official immediately; failure is an offence
+- Sexual Offences Act 32 of 2007 s54 (as substituted from 31 July 2022): **any person** who has **knowledge, reasonable belief or suspicion** that a sexual offence has been committed against a **person who is vulnerable** (s40: a child, a person with a mental disability, and specified young women in education or training, persons in facilities for victims of crime, persons with disabilities in care, and persons aged 60 or older in care) **must** report this immediately to a police official; failure is an offence (fine and/or up to five years)
 
 ---
 

@@ -93,12 +93,14 @@ The total score determines the B-BBEE **recognition level**:
 
 ### s10 — organs of state procurement
 
-Section 10 requires that organs of state and public entities apply a preferential procurement framework that incorporates B-BBEE. Government buyers must assess tenders using the **Preferential Procurement Policy Framework Act** (PPPFA) scoring system:
+Section 10 requires that organs of state and public entities apply a preferential procurement framework that incorporates B-BBEE. Government buyers must assess tenders using the **Preferential Procurement Policy Framework Act** (PPPFA) scoring system, under the Preferential Procurement Regulations 2022 (since 16 January 2023):
 
 | Threshold | Scoring |
 |---|---|
-| Bids up to R50 million | 80/20 (80 points price, 20 points B-BBEE) |
-| Bids above R50 million | 90/10 (90 points price, 10 points B-BBEE) |
+| Bids up to R50 million | 80/20 (80 points price, up to 20 points for the tender's specific goals) |
+| Bids above R50 million | 90/10 (90 points price, up to 10 points for the tender's specific goals) |
+
+Points are for the specific goals the organ of state states in the tender (PPPFA s2(1)(d)–(e); regs 3–5), not for B-BBEE status level as such. National Treasury says status level may not be used as the goal; the B-BBEE Commission says the Codes must still be applied (B-BBEE Act s9(6), s10). Read the tender document. The Public Procurement Act 28 of 2024 never came into operation and was declared invalid on 17 September 2026 ([2026] ZACC 37).
 
 ### Trickle-down to private sector
 
@@ -170,7 +172,7 @@ Late payment by government entities attracts interest at the **prime rate** as p
 
 ### B-BBEE scoring
 
-B-BBEE status is a formal scoring criterion in government procurement (80/20 or 90/10 as set out above). The supplier's B-BBEE certificate is submitted with the tender and scored accordingly. Misrepresentation of B-BBEE status in a tender is an offence under the PPPFA and may constitute fronting under s13F.
+Since 16 January 2023 preference points are for the specific goals in the tender (80/20 or 90/10 as set out above); a B-BBEE certificate may be the proof asked for. False information about a specific goal can lead to disqualification or termination and damages (PPR 2022 reg 9). Misrepresenting B-BBEE status is an offence under the B-BBEE Act (s13O(1)(a)), as is engaging in a fronting practice (s13O(1)(d)).
 
 ### PFMA and MFMA compliance
 

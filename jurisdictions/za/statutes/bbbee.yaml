@@ -44,16 +44,38 @@ sections:
     value: 80
     unit: "points for price, 20 for B-BBEE"
     effective_from: "2017-04-01"
+    effective_until: "2023-01-15"
+    effect: "For procurement of goods and services with a rand value up to R50 million, 80 points were allocated for price and 20 points for the bidder's B-BBEE status level."
+    note: "Superseded by preferential_procurement_80_20_2023. Still governs tenders advertised before 16 January 2023 (PPR 2022 reg 10(2))."
+
+  preferential_procurement_80_20_2023:
+    ref: "PPPFA s2(1); Preferential Procurement Regulations 2022 regs 3-4 (GN 2721 GG 47452)"
+    value: 80
+    unit: "points for price, up to 20 for specific goals"
+    effective_from: "2023-01-16"
     effective_until: null
-    effect: "For procurement of goods and services with a rand value up to R50 million, 80 points are allocated for price and 20 points for the bidder's B-BBEE status level."
+    effect: "For tenders to acquire goods or services with a rand value up to and including R50 million (all taxes included), 80 points are for price and up to 20 for the specific goals stated in the tender documents with their points and proof. B-BBEE status level is not prescribed as the basis for points."
+    gazette_date: "2022-11-04"
+    note: "Each organ of state sets its own specific goals within PPPFA s2(1)(d). National Treasury says B-BBEE status level may not be used as the specific goal; the B-BBEE Commission says the Codes must still be applied under B-BBEE Act s10 and s9(6). Read the tender document. Public Procurement Act 28 of 2024: never in operation, declared invalid on 17 September 2026 (Premier of the Western Cape v Speaker [2026] ZACC 37)."
 
   preferential_procurement_90_10:
     ref: "Preferential Procurement Regulations 2017, reg 7(1)"
     value: 90
     unit: "points for price, 10 for B-BBEE"
     effective_from: "2017-04-01"
+    effective_until: "2023-01-15"
+    effect: "For procurement of goods and services with a rand value above R50 million, 90 points were allocated for price and 10 points for the bidder's B-BBEE status level."
+    note: "Superseded by preferential_procurement_90_10_2023. Still governs tenders advertised before 16 January 2023 (PPR 2022 reg 10(2))."
+
+  preferential_procurement_90_10_2023:
+    ref: "PPPFA s2(1); Preferential Procurement Regulations 2022 regs 3, 5 (GN 2721 GG 47452)"
+    value: 90
+    unit: "points for price, up to 10 for specific goals"
+    effective_from: "2023-01-16"
     effective_until: null
-    effect: "For procurement of goods and services with a rand value above R50 million, 90 points are allocated for price and 10 points for the bidder's B-BBEE status level."
+    effect: "For tenders to acquire goods or services with a rand value above R50 million (all taxes included), 90 points are for price and up to 10 for the specific goals stated in the tender documents. B-BBEE status level is not prescribed as the basis for points."
+    gazette_date: "2022-11-04"
+    note: "See the note to preferential_procurement_80_20_2023."
 
   commission_investigation:
     ref: "B-BBEE Act s13F"
