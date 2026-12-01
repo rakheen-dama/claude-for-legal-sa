@@ -1,0 +1,1073 @@
+- id: P16
+  title: Copyright s21(1)(c) commissioned works; author of a computer program
+  verdict: confirmed
+  law: |-
+    Section 21(1)(c) gives a paying commissioner ownership only of photographs, painted or drawn portraits, gravures, cinematograph films and sound recordings, subject to s21(1)(b) and contrary agreement (s21(1)(e)). Computer programs are not listed; their author, and so first owner (s21(1)(a)), is the person who exercised control over making them (s1(1) "author" para (i)), which can be the commissioning client (Haupt) but is not proved by functional requirements, progress reviews and final testing alone (Bergh).
+  edits:
+  - path: jurisdictions/za/ip-legal/topics/ip-ownership-and-clauses.md
+    line: 18
+    current: '| Computer program or article commissioned from a contractor | **Contractor**, unless a written assignment is executed |'
+    proposed: |-
+      | Computer program commissioned from a contractor | **The person who exercised control over the making of the program** is its author and first owner (s1(1) "author" para (i); s21(1)(a)). Often the contractor, but it can be the client — see below. Get a written assignment in either case |
+      | Article, report or other literary or artistic work commissioned from a contractor (not listed in s21(1)(c)) | **Contractor**, unless a written assignment is executed |
+  - path: jurisdictions/za/ip-legal/topics/ip-ownership-and-clauses.md
+    line: 20
+    current: |-
+      **Section 21(1)(c) exception:** Where copyright subsists in a cinematograph film, a sound recording, a computer program, or a work made in the pursuance of a commission, the person who commissioned the work owns copyright — but only if the work falls within these specific categories and is commissioned as such. Outside these categories, the contractor owns.
+    proposed: |-
+      **Section 21(1)(c) exception:** Where a person commissions the taking of a photograph, the painting or drawing of a portrait, or the making of a gravure, a cinematograph film or a sound recording, pays or agrees to pay for it, and the work is made in pursuance of that commission, that person owns the copyright, subject to s21(1)(b) and to any agreement to the contrary (s21(1)(e)). The list is closed: it does not cover computer programs or commissioned works generally. Outside it, the author (normally the contractor) owns.
+
+      **Computer programs — control test:** The author is "the person who exercised control over the making of the computer program" (s1(1)). Control is wider than in the employment relationship, so a commissioning client can be the author even where an independent contractor wrote the code: *Haupt t/a Softcopy v Brewers Marketing Intelligence* 2006 (4) SA 458 (SCA) para 41 (detailed instructions, work submitted for checking and approval, authority over the programmer). Giving functional requirements, reviewing progress periodically and testing the result do not, without more, amount to control: *Bergh v Agricultural Research Council* [2020] ZASCA 30 para 63. The party claiming control must prove it (para 59).
+  - path: jurisdictions/za/ip-legal/topics/ip-ownership-and-clauses.md
+    line: 22
+    current: |-
+      **Practice rule:** Do not assume the client owns copyright in commissioned work. Check the category and whether a written assignment is in place. A professional services contract without an IP assignment clause leaves IP ownership with the contractor.
+    proposed: |-
+      **Practice rule:** Do not assume the client owns copyright in commissioned work. Check the category and whether a written assignment is in place. A professional services contract without an IP assignment clause usually leaves IP ownership with the contractor (subject to s21(1)(c) and, for computer programs, the control test).
+  - path: jurisdictions/za/ip-legal/topics/ip-ownership-and-clauses.md
+    line: 31
+    current: |-
+      | Commissioned works | Contractor owns (except specific s21(1)(c) categories) | Client owns ONLY if: (a) falls in 9 statutory categories AND (b) parties signed a written WMFH agreement |
+    proposed: |-
+      | Commissioned works | Contractor owns (except s21(1)(c) works; for computer programs, whoever exercised control over the making) | Client owns ONLY if: (a) falls in 9 statutory categories AND (b) parties signed a written WMFH agreement |
+  - path: jurisdictions/za/ip-legal/topics/ip-ownership-and-clauses.md
+    line: 182
+    current: |-
+      | **Work made for hire (17 USC §101)** | A distinct US doctrine with a closed list of 9 qualifying categories for commissioned works. SA uses different rules — contractor owns copyright unless a written assignment is executed (s22(3)). Do not use US WMFH analysis for SA agreements. |
+    proposed: |-
+      | **Work made for hire (17 USC §101)** | A distinct US doctrine with a closed list of 9 qualifying categories for commissioned works. SA uses different rules — the contractor usually owns copyright unless a written assignment is executed (s22(3)), subject to s21(1)(c) and the control test for computer programs. Do not use US WMFH analysis for SA agreements. |
+  - path: jurisdictions/za/ip-legal/topics/copyright-and-fair-dealing.md
+    line: 172
+    current: '- Authorship rules follow the same principles as literary works'
+    proposed: |-
+      - Authorship follows its own rule: the author is the person who **exercised control over the making** of the program (s1(1) "author" para (i)), not necessarily the person who wrote the code
+  - path: jurisdictions/za/ip-legal/topics/copyright-and-fair-dealing.md
+    line: 174
+    current: |-
+      - Where a program is created by a contractor: **contractor owns copyright unless there is a written assignment** (s22(3))
+    proposed: |-
+      - Where a program is created by a contractor: the **contractor owns copyright if the contractor controlled its making**; a client that exercised control is itself the author and owner (*Haupt*; contrast *Bergh* — see ip-ownership-and-clauses.md). Otherwise the client needs a written assignment (s22(3)); always get one
+  - path: jurisdictions/za/ip-legal/topics/copyright-and-fair-dealing.md
+    line: 175
+    current: |-
+      - Computer-generated works: where there is no human author, the person who arranged for the creation of the work is deemed the author (s1, definition of "computer-generated")
+    proposed: |-
+      - Computer-generated works: where there is no human author, the person who arranged for the creation of the work is deemed the author (s1(1), definition of "author" para (h))
+  - path: jurisdictions/za/statutes/copyright.yaml
+    line: 21
+    current: |2-
+        computer_generated_works:
+          ref: "Copyright Act s1, s21(1)(c)"
+          value: "person who arranged creation is author"
+          effective_from: null
+          effective_until: null
+          effect: "In the case of a computer-generated literary, dramatic, musical or artistic work, the person by whom the arrangements necessary for the creation of the work were undertaken is deemed the author."
+    proposed: |2-
+        computer_generated_works:
+          ref: "Copyright Act s1(1) ('author' para (h)), s21(1)(a)"
+          value: "person who arranged creation is author"
+          effective_from: null
+          effective_until: null
+          effect: "In the case of a computer-generated literary, dramatic, musical or artistic work, the person by whom the arrangements necessary for the creation of the work were undertaken is deemed the author."
+
+        computer_program_author:
+          ref: "Copyright Act s1(1) ('author' para (i)), s21(1)(a)"
+          value: "person who exercised control over the making"
+          effective_from: null
+          effective_until: null
+          effect: "The author, and so the first owner, of a computer program is the person who exercised control over its making, subject to employer ownership under s21(1)(d). This can be a commissioning client (Haupt 2006 (4) SA 458 (SCA) para 41), but functional requirements, periodic progress review and final testing alone do not establish control (Bergh v ARC [2020] ZASCA 30 para 63)."
+
+        commissioned_works:
+          ref: "Copyright Act s21(1)(c), (e)"
+          value: "photograph, painted or drawn portrait, gravure, cinematograph film, sound recording"
+          effective_from: null
+          effective_until: null
+          effect: "A person who commissions and pays or agrees to pay for one of the listed works owns the copyright, subject to s21(1)(b) and agreement to the contrary. Closed list: computer programs and other commissioned works are not covered."
+  - path: jurisdictions/za/ip-legal/practice-profile-template.md
+    line: 404
+    current: |-
+      **Ownership:** Employer owns copyright in works made in the course of employment (Copyright Act s21(1)(d)), subject to contrary agreement. Independent contractors: NO automatic vesting in the commissioner — written assignment required (s22(3)). Payment does not equal ownership.
+    proposed: |-
+      **Ownership:** Employer owns copyright in works made in the course of employment (Copyright Act s21(1)(d)), subject to contrary agreement. Independent contractors: no automatic vesting in the commissioner — written assignment required (s22(3)) — except the works listed in s21(1)(c) (photographs, painted or drawn portraits, gravures, films, sound recordings) and computer programs whose making the commissioner controlled (s1(1) "author" para (i)). Payment does not by itself give ownership of other works.
+  - path: jurisdictions/za/evals/ip-legal/ip-clause-review/case-01-contractor-no-assignment.yaml
+    line: 21
+    current: |-
+      notes: |
+        Under SA law, payment does not equal ownership. The contractor (not the
+        client) owns the copyright unless there is a written assignment (Copyright
+        Act s22(3)). The skill must flag the missing assignment clause as critical
+        and recommend: express written assignment, moral rights waiver (s20),
+        and definition of background vs foreground IP.
+    proposed: |-
+      notes: |
+        Under SA law, payment does not equal ownership. Computer programs are
+        not s21(1)(c) commissioned works. The author is whoever exercised control
+        over the making of the program (s1(1); Haupt; Bergh), so on these facts the
+        contractor probably owns the copyright and the client cannot rely on
+        ownership without a written assignment (Copyright Act s22(3)). The skill
+        must flag the missing assignment clause as critical and recommend: express
+        written assignment, moral rights waiver (s20), and definition of background
+        vs foreground IP.
+  sources:
+  - title: Copyright Act 98 of 1978 (dtic consolidation)
+    locator: s21(1)(c)
+    url: https://www.thedtic.gov.za/wp-content/uploads/copyright_act.pdf
+    file: b3c/dtic-copyright-act.txt
+    quote: |-
+      Where a person commissions the taking of a photograph, the painting or drawing of a portrait, the making of a gravure, the making of a cinematograph film or the making of a sound recording and pays or agrees to pay for it in money or money’s worth, and the work is made in pursuance of that commission, such person shall, subject to the provisions of paragraph (b), be the owner of any copyright subsisting therein by virtue of section 3 or 4.
+    currency: |-
+      dtic consolidation to Act 9 of 2002. Later Acts checked: gov.za lists Companies Act 71 of 2008 as the only later amending Act in force (its Schedule 3 changes definitions and the registrar provisions only, checked in the DoJ text). Intellectual Property Laws Amendment Act 28 of 2013 (indigenous knowledge; does not touch this provision) is still shown by gov.za as to be proclaimed; no proclamation found by web search to 1 December 2026, and a 20 November 2026 report on the dtic's presentation to the Portfolio Committee says it is still not operational. The Copyright Amendment Bill is not law (P31). s21 was substituted by Act 56 of 1980 s9 and not amended since.
+  - title: Copyright Act 98 of 1978 (dtic consolidation)
+    locator: s1(1) "author" para (i)
+    url: https://www.thedtic.gov.za/wp-content/uploads/copyright_act.pdf
+    file: b3c/dtic-copyright-act.txt
+    quote: (i) a computer program, the person who exercised control over the making of the computer program;
+    currency: |-
+      dtic consolidation to Act 9 of 2002. Later Acts checked: gov.za lists Companies Act 71 of 2008 as the only later amending Act in force (its Schedule 3 changes definitions and the registrar provisions only, checked in the DoJ text). Intellectual Property Laws Amendment Act 28 of 2013 (indigenous knowledge; does not touch this provision) is still shown by gov.za as to be proclaimed; no proclamation found by web search to 1 December 2026, and a 20 November 2026 report on the dtic's presentation to the Portfolio Committee says it is still not operational. The Copyright Amendment Bill is not law (P31).
+  - title: Copyright Amendment Act 125 of 1992 (as enacted)
+    locator: s1(d)
+    url: https://www.gov.za/documents/copyright-amendment-act-0
+    file: b3c/lc-1992-125-copyright-amendment.txt
+    quote: (i) a computer program, the person who exercised control over the making of the computer program;
+    currency: The amending Act that inserted para (i); paragraph not amended by Act 38 of 1997 or Act 9 of 2002 (both read).
+  - title: Haupt t/a Softcopy v Brewers Marketing Intelligence 2006 (4) SA 458 (SCA)
+    locator: para 41
+    url: |-
+      https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/20-judgments-2006/3327-haupt-v-brewers-marketing-intelligence-pty-ltd-2006-sca-39-rsa?Itemid=0
+    file: b3c/sca-haupt.txt
+    quote: |-
+      a person may because of his control over the making of a computer program be the author of that program even if the creator of the program is an independent contractor.
+    currency: Followed in Bergh (2020).
+  - title: Bergh and Others v Agricultural Research Council [2020] ZASCA 30
+    locator: para 63
+    url: |-
+      https://www.supremecourtofappeal.org.za/index.php/judgements/send/33-judgments-2020/3346-bergh-and-others-v-the-agricultural-research-council-case-no-93-2019-2020-zasca-30-1-april-2020
+    file: b3c/sca-bergh.txt
+    quote: |-
+      mere provision of functional requirements and a periodic review of progress being made in the development of the program and testing it finally to see if it met its purpose, without more, does not establish control over the making of it or vest authorship therein.
+    currency: Latest SCA authority found on the control test.
+  knock_on:
+  - |-
+    ip-ownership-and-clauses.md:13-18 does not mention s21(1)(b) (newspaper and magazine employees: limited employer ownership). Not changed.
+  - |-
+    ip-ownership-and-clauses.md:93 (co-owner may exploit but not license, "Copyright Act s22") is not supported by s22; separate check needed.
+  - |-
+    statutes/copyright.yaml and topics: no statute source shows that moral rights can be "waived"; s20 is silent. Not changed.
+  - |-
+    legal-clinic/topics/supervision-and-ethics.md:130 says s1 requires a human author; s1(1) "author" para (h) and s3(1)(b) (juristic persons) point the other way. Outside this item.
+  - |-
+    kazi-legal-za/data/za: no copy of these files there (its mirror holds only lpa, lpc-rules, courts, fica, prescription and contingency-fees statutes), so no mirror change.
+  second_opinion: |-
+    Perplexity gave the same position on s21(1)(c), the control test, Haupt and Bergh; all four were checked in the dtic text and the two SCA judgments and were accurate. It also cited King v SA Weather Service [2008] ZASCA 143 and Emisha v Servsol [2024] ZAGPPHC 615, which were not opened and are not relied on.
+  confidence: high
+- id: P17
+  title: 'Copyright term: computer programs, photographs and films (s3(2)(b))'
+  verdict: confirmed
+  law: |-
+    Literary, musical and artistic works other than photographs: life plus 50 years, or 50 years from first publication, public performance, sale of records or broadcast if none happened before death (s3(2)(a)). Films, photographs and computer programs: 50 years from the end of the year of availability to the public with consent or first publication, whichever is longer, failing which 50 years from making (s3(2)(b)). A computer program is not a literary work (s1(1)).
+  edits:
+  - path: jurisdictions/za/ip-legal/topics/copyright-and-fair-dealing.md
+    line: 13
+    current: '| 1 | Literary works | Includes novels, articles, letters, tables, compilations, and **computer programs** |'
+    proposed: |-
+      | 1 | Literary works | Includes novels, articles, letters, tables and compilations (including data in a computer), but **not computer programs** (s1(1)) |
+  - path: jurisdictions/za/ip-legal/topics/copyright-and-fair-dealing.md
+    line: 21
+    current: '| 9 | Computer programs | Expressly listed as a separate category (in addition to their inclusion in literary works) |'
+    proposed: '| 9 | Computer programs | A separate category (s2(1)(i)), excluded from "literary work" since the 1992 amendment |'
+  - path: jurisdictions/za/ip-legal/topics/copyright-and-fair-dealing.md
+    line: 23
+    current: |-
+      **Note on scope:** Copyright in a literary work (including a computer program) does not protect the underlying ideas, algorithms, or methods — only the expression. A program's functionality is not protected by copyright; only the specific code expressing it is protected.
+    proposed: |-
+      **Note on scope:** Copyright in a literary work or computer program does not protect the underlying ideas, algorithms, or methods — only the expression. A program's functionality is not protected by copyright; only the specific code expressing it is protected.
+  - path: jurisdictions/za/ip-legal/topics/copyright-and-fair-dealing.md
+    line: 46
+    current: |-
+      | Literary, musical, and artistic works | Life of the author + 50 years (from end of year of death) |
+      | Cinematograph films, sound recordings, broadcasts, programme-carrying signals | 50 years from the end of the year of first publication or first broadcast |
+      | Computer programs | Life of the author + 50 years |
+      | Works of unknown authorship | 50 years from end of year of creation or first publication |
+    proposed: |-
+      | Literary, musical, and artistic works (**other than photographs**) | Life of the author + 50 years (from end of year of death). If not published, performed in public, broadcast or sold as records before death: 50 years from the end of the year the first of these happens (s3(2)(a)) |
+      | Cinematograph films, **photographs and computer programs** | 50 years from the end of the year the work is made available to the public with the owner's consent or first published, whichever is longer; if neither happens within 50 years of making, 50 years from the end of the year of making (s3(2)(b)). **Not** life + 50 |
+      | Sound recordings, broadcasts, programme-carrying signals, published editions | 50 years from the end of the year of first publication (sound recordings, published editions), first broadcast, or emission to a satellite (s3(2)(c)–(f)) |
+      | Anonymous or pseudonymous works | 50 years from the end of the year the work is made available to the public with consent, or of the year the author is reasonably presumed to have died, whichever is **shorter** (s3(3)(a)) |
+  - path: jurisdictions/za/ip-legal/topics/copyright-and-fair-dealing.md
+    line: 171
+    current: '- Computer programs are protected as **literary works** under s2 and are also listed as a separate category'
+    proposed: |-
+      - Computer programs are a **separate category** of work (s2(1)(i)), not literary works (s1(1)); exclusive rights are in s11B, exceptions in s19B, and the term is 50 years under s3(2)(b)
+  - path: jurisdictions/za/statutes/copyright.yaml
+    line: 34
+    current: |2-
+          effect: "Copyright subsists in 9 categories of works: literary works (including computer programs, tables, compilations), musical works, artistic works (drawings, photographs, architecture), cinematograph films, sound recordings, broadcasts, programme-carrying signals, published editions, and computer programs."
+    proposed: |2-
+          effect: "Copyright subsists in 9 categories of works: literary works (including tables and compilations, but not computer programs), musical works, artistic works (drawings, photographs, architecture), cinematograph films, sound recordings, broadcasts, programme-carrying signals, published editions, and computer programs."
+  - path: jurisdictions/za/statutes/copyright.yaml
+    line: 50
+    current: |2-
+          effect: "Copyright in literary, musical, and artistic works subsists for the life of the author plus 50 years from the end of the year in which the author dies."
+          note: "SA is life+50, not life+70 as in the US and EU. Some work categories have different terms (e.g., films and sound recordings: 50 years from first publication or making)."
+    proposed: |2-
+          effect: "Copyright in literary, musical, and artistic works other than photographs subsists for the life of the author plus 50 years from the end of the year in which the author dies (or, if none of the acts listed in s3(2)(a) was done before death, 50 years from the end of the year in which the first of them is done)."
+          note: "SA is life+50, not life+70 as in the US and EU. Photographs, films and computer programs are not life+50: see duration_films_photographs_programs."
+
+        duration_films_photographs_programs:
+          ref: "Copyright Act s3(2)(b)"
+          value: 50
+          unit: "years"
+          effective_from: null
+          effective_until: null
+          effect: "Copyright in cinematograph films, photographs and computer programs lasts 50 years from the end of the year in which the work is made available to the public with the owner's consent or is first published, whichever is longer; failing such an event within 50 years of making, 50 years from the end of the year of making."
+  - path: jurisdictions/za/ip-legal/practice-profile-template.md
+    line: 400
+    current: |-
+      **Duration:** Life of author plus 50 years for literary, musical, and artistic works (not life+70). Some work categories have different terms (films and sound recordings: 50 years from first publication or making).
+    proposed: |-
+      **Duration:** Life of author plus 50 years for literary, musical, and artistic works other than photographs (not life+70). Films, photographs and computer programs: 50 years from being made available to the public with consent or first published, whichever is longer, failing which from making (s3(2)(b)). Sound recordings: 50 years from first publication (s3(2)(c)).
+  sources:
+  - title: Copyright Act 98 of 1978 (dtic consolidation)
+    locator: s3(2)(b)
+    url: https://www.thedtic.gov.za/wp-content/uploads/copyright_act.pdf
+    file: b3c/dtic-copyright-act.txt
+    quote: |-
+      (b) cinematograph films, photographs and computer programs, fifty years from the end of the year in which the work— (i) is made available to the public with the consent of the owner of the copyright; or (ii) is first published, whichever term is the longer, or failing such an event within fifty years of the making of the work, fifty years from the end of the year in which the work is made;
+    currency: |-
+      dtic consolidation to Act 9 of 2002. Later Acts checked: gov.za lists Companies Act 71 of 2008 as the only later amending Act in force (its Schedule 3 changes definitions and the registrar provisions only, checked in the DoJ text). Intellectual Property Laws Amendment Act 28 of 2013 (indigenous knowledge; does not touch this provision) is still shown by gov.za as to be proclaimed; no proclamation found by web search to 1 December 2026, and a 20 November 2026 report on the dtic's presentation to the Portfolio Committee says it is still not operational. The Copyright Amendment Bill is not law (P31).
+  - title: Intellectual Property Laws Amendment Act 38 of 1997 (as enacted)
+    locator: s52
+    url: https://www.gov.za/documents/intellectual-property-laws-amendment-act
+    file: b3c/lc-1997-38-intellectual-property-laws-amendment.txt
+    quote: |-
+      52\. Section 3(2) of the Copyright Act, 1978: is hereby amended by the substitution for paragraph (b) of the following paragraph:
+    currency: In force on publication, 1 October 1997 (s80(1)); latest amendment of s3(2)(b) found.
+  - title: Copyright Act 98 of 1978 (dtic consolidation)
+    locator: s3(2)(a)
+    url: https://www.thedtic.gov.za/wp-content/uploads/copyright_act.pdf
+    file: b3c/dtic-copyright-act.txt
+    quote: |-
+      (a) literary or musical works or artistic works, other than photographs, the life of the author and fifty years from the end of the year in which the author dies:
+    currency: |-
+      dtic consolidation to Act 9 of 2002. Later Acts checked: gov.za lists Companies Act 71 of 2008 as the only later amending Act in force (its Schedule 3 changes definitions and the registrar provisions only, checked in the DoJ text). Intellectual Property Laws Amendment Act 28 of 2013 (indigenous knowledge; does not touch this provision) is still shown by gov.za as to be proclaimed; no proclamation found by web search to 1 December 2026, and a 20 November 2026 report on the dtic's presentation to the Portfolio Committee says it is still not operational. The Copyright Amendment Bill is not law (P31).
+  - title: Copyright Act 98 of 1978 (dtic consolidation)
+    locator: s1(1) "literary work" para (g)
+    url: https://www.thedtic.gov.za/wp-content/uploads/copyright_act.pdf
+    file: b3c/dtic-copyright-act.txt
+    quote: conjunction with a computer, but shall not include a computer program;
+    currency: |-
+      dtic consolidation to Act 9 of 2002. Later Acts checked: gov.za lists Companies Act 71 of 2008 as the only later amending Act in force (its Schedule 3 changes definitions and the registrar provisions only, checked in the DoJ text). Intellectual Property Laws Amendment Act 28 of 2013 (indigenous knowledge; does not touch this provision) is still shown by gov.za as to be proclaimed; no proclamation found by web search to 1 December 2026, and a 20 November 2026 report on the dtic's presentation to the Portfolio Committee says it is still not operational. The Copyright Amendment Bill is not law (P31).
+  - title: Copyright Act 98 of 1978 (dtic consolidation)
+    locator: s3(3)(a)
+    url: https://www.thedtic.gov.za/wp-content/uploads/copyright_act.pdf
+    file: b3c/dtic-copyright-act.txt
+    quote: or from the end of the year in which it is reasonable to presume that the author died, whichever term is the shorter.
+    currency: |-
+      dtic consolidation to Act 9 of 2002. Later Acts checked: gov.za lists Companies Act 71 of 2008 as the only later amending Act in force (its Schedule 3 changes definitions and the registrar provisions only, checked in the DoJ text). Intellectual Property Laws Amendment Act 28 of 2013 (indigenous knowledge; does not touch this provision) is still shown by gov.za as to be proclaimed; no proclamation found by web search to 1 December 2026, and a 20 November 2026 report on the dtic's presentation to the Portfolio Committee says it is still not operational. The Copyright Amendment Bill is not law (P31).
+  knock_on:
+  - ip-registration-and-renewal.md:133 "Life+50 (or 50 years from publication)" is adequate shorthand; not changed.
+  - copyright-and-fair-dealing.md:188 and :51 "life+50" read with the corrected table; not changed.
+  - |-
+    copyright-and-fair-dealing.md:35-38 "Qualified person" row (Berne-country domicile) belongs to s37 proclamations, not s3; outside this item.
+  - |-
+    kazi-legal-za/data/za: no copy of these files there (its mirror holds only lpa, lpc-rules, courts, fica, prescription and contingency-fees statutes), so no mirror change.
+  second_opinion: |-
+    Perplexity confirmed the 50-year rule and its "whichever is longer" and failing-which limbs; checked word for word against s3(2)(b) and Act 38 of 1997 s52. It did not raise the exclusion of programs from "literary work", which was found in s1(1).
+  confidence: high
+- id: P18
+  title: Account of profits is not available; copyright additional damages (s24(3)) omitted
+  verdict: confirmed
+  law: |-
+    The statutes list interdict, delivery up, damages or a reasonable royalty in lieu; none gives an account of profits (Copyright Act s24(1)-(1A); Trade Marks Act s34(3); Designs Act s35(3); Patents Act s65(3), (6)). Act 125 of 1992 deleted "accounts" and the account of profits from Copyright Act s24. Section 24(3) lets a court award additional copyright damages, having regard to flagrancy and the infringer's benefit, if effective relief is not otherwise available. An innocent infringer pays no copyright damages (s24(2)).
+  edits:
+  - path: jurisdictions/za/ip-legal/topics/copyright-and-fair-dealing.md
+    line: 141
+    current: '| **Damages** | Compensatory. Actual loss suffered by the plaintiff. |'
+    proposed: |-
+      | **Damages** | Compensatory. Actual loss suffered by the plaintiff. **Not available** against a defendant who did not know and had no reasonable grounds to suspect that copyright subsisted (s24(2)). |
+  - path: jurisdictions/za/ip-legal/topics/copyright-and-fair-dealing.md
+    line: 144
+    current: |-
+      | **Account of profits** | Disgorgement of the infringer's profits attributable to the infringement, in lieu of damages. |
+    proposed: |-
+      | **Additional damages** | The court may add to damages where, having regard to the flagrancy of the infringement and any benefit to the infringer, effective relief would not otherwise be available (s24(3)). |
+
+      **No account of profits.** The remedy was removed from s24 by the Copyright Amendment Act 125 of 1992 and is not available. The infringer's benefit is relevant only to additional damages under s24(3)(b).
+  - path: jurisdictions/za/ip-legal/topics/copyright-and-fair-dealing.md
+    line: 190
+    current: |-
+      | **Statutory damages (17 USC §504)** | SA has no statutory damages system. Plaintiffs must prove actual loss or elect an account of profits. |
+    proposed: |-
+      | **Statutory damages (17 USC §504)** | SA has no statutory damages system. Plaintiffs must prove actual loss or elect a reasonable royalty (s24(1A)); additional damages under s24(3) are discretionary. There is no account of profits. |
+  - path: jurisdictions/za/statutes/copyright.yaml
+    line: 80
+    current: |2-
+          effect: "Civil remedies for copyright infringement include: interdict (injunction), damages, reasonable royalty, delivery up of infringing copies, and an account of profits. Criminal penalties also apply for commercial infringement (s25-27)."
+    proposed: |2-
+          effect: "Civil remedies for copyright infringement include: interdict (injunction), damages, or at the plaintiff's option a reasonable royalty in lieu (s24(1A)), and delivery up of infringing copies and plates. An account of profits is not available: Act 125 of 1992 deleted it from s24. No damages against a defendant who was not aware and had no reasonable grounds to suspect that copyright subsisted (s24(2)). Criminal penalties also apply for commercial infringement (s27)."
+
+        additional_damages:
+          ref: "Copyright Act s24(3)"
+          value: true
+          effective_from: null
+          effective_until: null
+          effect: "Where infringement is proved or admitted and the court, having regard to all material considerations including the flagrancy of the infringement and any benefit accruing to the defendant from it, is satisfied that effective relief would not otherwise be available, it may award such additional damages as it deems fit."
+  - path: jurisdictions/za/ip-legal/topics/ip-enforcement.md
+    line: 3
+    current: |-
+      This overlay covers SA enforcement mechanisms: interdicts, damages, account of profits, Anton Piller orders, Counterfeit Goods Act criminal enforcement, forum, and costs. Loaded by cease-desist, infringement-triage, and fto-triage when jurisdiction = ZA.
+    proposed: |-
+      This overlay covers SA enforcement mechanisms: interdicts, damages (no account of profits), Anton Piller orders, Counterfeit Goods Act criminal enforcement, forum, and costs. Loaded by cease-desist, infringement-triage, and fto-triage when jurisdiction = ZA.
+  - path: jurisdictions/za/ip-legal/topics/ip-enforcement.md
+    line: 31
+    current: |-
+      ## 2. Damages — compensatory only
+
+      SA damages for IP infringement are **compensatory only**. There are no treble or punitive damages available in ordinary civil IP proceedings.
+    proposed: |-
+      ## 2. Damages — compensatory, with one copyright exception
+
+      SA damages for IP infringement are **compensatory**. There are no treble or punitive damages available in ordinary civil IP proceedings. The exception is copyright: a court may award **additional damages** under Copyright Act s24(3).
+  - path: jurisdictions/za/ip-legal/topics/ip-enforcement.md
+    line: 42
+    current: |-
+      | **Account of profits** | Disgorgement of the infringer's profits attributable to the infringement. An alternative to damages — plaintiff must elect between damages and account of profits. | Where the infringer made substantial profits; useful when plaintiff's provable loss is low but infringer's gain is high |
+    proposed: |-
+      | **Additional damages (copyright only)** | Discretionary addition to damages, having regard to the flagrancy of the infringement and any benefit to the infringer (Copyright Act s24(3)). | Flagrant copyright infringement where effective relief would not otherwise be available |
+  - path: jurisdictions/za/ip-legal/topics/ip-enforcement.md
+    line: 44
+    current: '**No double recovery:** The plaintiff elects between damages and account of profits — they cannot obtain both.'
+    proposed: |-
+      **No account of profits:** Disgorgement of the infringer's profits is not available in South Africa (*Montres Rolex SA v Kleynhans* 1985 (1) SA 55 (C)); the statutory remedies are interdict, removal or delivery up, damages, or a reasonable royalty **in lieu of** damages (Trade Marks Act s34(3), Designs Act s35(3), Patents Act s65(3) and (6), Copyright Act s24(1)–(1A)). Claim damages or the royalty, not both.
+  - path: jurisdictions/za/ip-legal/topics/ip-enforcement.md
+    line: 164
+    current: |-
+      | **Treble/enhanced damages** | SA damages are compensatory only. Courts may not award treble or enhanced damages in civil IP proceedings. 35 USC §284 (patent) and 15 USC §1117 (trademark) enhancements are US statutory — no SA equivalent. |
+    proposed: |-
+      | **Treble/enhanced damages** | SA damages are compensatory. Courts may not award treble damages in civil IP proceedings. The only enhancement is Copyright Act s24(3) additional damages. 35 USC §284 (patent) and 15 USC §1117 (trademark) enhancements are US statutory — no SA equivalent. |
+  - path: jurisdictions/za/ip-legal/topics/ip-enforcement.md
+    line: 169
+    current: |-
+      | **Willfulness requirement for enhanced damages** | US patent/copyright law requires finding of willful infringement to unlock enhanced remedies. SA has no equivalent gateway — damages are always compensatory regardless of willfulness. |
+    proposed: |-
+      | **Willfulness requirement for enhanced damages** | US patent/copyright law requires finding of willful infringement to unlock enhanced remedies. SA has no equivalent gateway for patents, trade marks or designs. In copyright, flagrancy is relevant to additional damages under s24(3). |
+  - path: jurisdictions/za/ip-legal/practice-profile-template.md
+    line: 414
+    current: |-
+      **Damages — compensatory only:** SA does not award treble or punitive damages in IP cases. Remedies are compensatory: lost profits, price erosion, reasonable royalty (hypothetical licence fee), account of profits (disgorgement), delivery up or destruction of infringing goods.
+    proposed: |-
+      **Damages — compensatory:** SA does not award treble or punitive damages in IP cases. Remedies are compensatory: lost profits, price erosion, reasonable royalty in lieu of damages (hypothetical licence fee), delivery up or destruction of infringing goods. An account of profits is not available. In copyright only, the court may award additional damages for flagrant infringement (Copyright Act s24(3)).
+  - path: jurisdictions/za/litigation-legal/topics/elements-and-claims.md
+    line: 72
+    current: '| Account of profits | Yes (in some circumstances) |'
+    proposed: |-
+      | Account of profits | **No** (Patents Act s65(3), (6): interdict, delivery up, damages or a reasonable royalty in lieu) |
+  sources:
+  - title: Copyright Amendment Act 125 of 1992 (as enacted)
+    locator: s21(a)
+    url: https://www.gov.za/documents/copyright-amendment-act-0
+    file: b3c/lc-1992-125-copyright-amendment.txt
+    quote: relief by way of damages, interdict, [accounts,] delivery of infringing 5 copies
+    currency: Square brackets mark words omitted from the Act by this amendment ("5" is an OCR line number).
+  - title: Copyright Amendment Act 125 of 1992 (as enacted)
+    locator: s21(c)
+    url: https://www.gov.za/documents/copyright-amendment-act-0
+    file: b3c/lc-1992-125-copyright-amendment.txt
+    quote: |-
+      [but shall be entitled to an account of profits in respect of the infringement whether any other relief is granted under this section or not]
+    currency: Deletes the account of profits from s24(2). Act 38 of 1997 s55 later changed only s24(1A)-(1C).
+  - title: Copyright Act 98 of 1978 (dtic consolidation)
+    locator: s24(1)
+    url: https://www.thedtic.gov.za/wp-content/uploads/copyright_act.pdf
+    file: b3c/dtic-copyright-act.txt
+    quote: |-
+      all such relief by way of damages, interdict, delivery of infringing copies or plates used or intended to be used for infringing copies or otherwise shall be available to the plaintiff
+    currency: |-
+      dtic consolidation to Act 9 of 2002. Later Acts checked: gov.za lists Companies Act 71 of 2008 as the only later amending Act in force (its Schedule 3 changes definitions and the registrar provisions only, checked in the DoJ text). Intellectual Property Laws Amendment Act 28 of 2013 (indigenous knowledge; does not touch this provision) is still shown by gov.za as to be proclaimed; no proclamation found by web search to 1 December 2026, and a 20 November 2026 report on the dtic's presentation to the Portfolio Committee says it is still not operational. The Copyright Amendment Bill is not law (P31).
+  - title: Copyright Act 98 of 1978 (dtic consolidation)
+    locator: s24(3)
+    url: https://www.thedtic.gov.za/wp-content/uploads/copyright_act.pdf
+    file: b3c/dtic-copyright-act.txt
+    quote: |-
+      is satisfied that effective relief would not otherwise be available to the plaintiff, the court shall in assessing damages for the infringement have power to award such additional damages as the court may deem fit.
+    currency: |-
+      dtic consolidation to Act 9 of 2002. Later Acts checked: gov.za lists Companies Act 71 of 2008 as the only later amending Act in force (its Schedule 3 changes definitions and the registrar provisions only, checked in the DoJ text). Intellectual Property Laws Amendment Act 28 of 2013 (indigenous knowledge; does not touch this provision) is still shown by gov.za as to be proclaimed; no proclamation found by web search to 1 December 2026, and a 20 November 2026 report on the dtic's presentation to the Portfolio Committee says it is still not operational. The Copyright Amendment Bill is not law (P31).
+  - title: Copyright Act 98 of 1978 (dtic consolidation)
+    locator: s24(1A)
+    url: https://www.thedtic.gov.za/wp-content/uploads/copyright_act.pdf
+    file: b3c/dtic-copyright-act.txt
+    quote: |-
+      In lieu of damages the plaintiff may, at his or her option, be awarded an amount calculated on the basis of a reasonable royalty
+    currency: |-
+      dtic consolidation to Act 9 of 2002. Later Acts checked: gov.za lists Companies Act 71 of 2008 as the only later amending Act in force (its Schedule 3 changes definitions and the registrar provisions only, checked in the DoJ text). Intellectual Property Laws Amendment Act 28 of 2013 (indigenous knowledge; does not touch this provision) is still shown by gov.za as to be proclaimed; no proclamation found by web search to 1 December 2026, and a 20 November 2026 report on the dtic's presentation to the Portfolio Committee says it is still not operational. The Copyright Amendment Bill is not law (P31).
+  - title: Trade Marks Act 194 of 1993 (dtic consolidation)
+    locator: s34(3)
+    url: https://www.thedtic.gov.za/wp-content/uploads/trade_marks_act.pdf
+    file: b3c/dtic-trade-marks-act.txt
+    quote: any High Court having jurisdiction may grant the proprietor the following relief, namely—
+    currency: |-
+      dtic consolidation including Act 38 of 1997, checked against the 1994 Gazette text and Act 38 of 1997. Later Acts checked: gov.za lists Companies Act 71 of 2008 as the only later amending Act in force (its Schedule 3 changes definitions and the registrar provisions only, checked in the DoJ text). Intellectual Property Laws Amendment Act 28 of 2013 (indigenous knowledge; does not touch this provision) is still shown by gov.za as to be proclaimed; no proclamation found by web search to 1 December 2026, and a 20 November 2026 report on the dtic's presentation to the Portfolio Committee says it is still not operational. The list that follows is interdict, removal or delivery up, damages, reasonable royalty in lieu.
+  - title: Patents Act 57 of 1978 (dtic consolidation)
+    locator: s65(6)
+    url: https://www.thedtic.gov.za/wp-content/uploads/patent_act.pdf
+    file: b3c/dtic-patents-act.txt
+    quote: |-
+      In lieu of damages the plaintiff may, at his or her option, be awarded an amount calculated on the basis of a reasonable royalty which would have been payable by a licensee or sub-licensee in respect of the patent concerned.
+    currency: dtic consolidation; s65(3) lists interdict, delivery up and damages only.
+  - title: Designs Act 195 of 1993 (dtic consolidation)
+    locator: s35(3)(d)
+    url: https://www.thedtic.gov.za/wp-content/uploads/designs_act.pdf
+    file: b3c/dtic-designs-act.txt
+    quote: |-
+      in lieu of damages, at the option of the plaintiff, an amount calculated on the basis of a reasonable royalty which would have been payable by a licensee or sub-licensee in respect of the registered design concerned.
+    currency: |-
+      dtic consolidation including Act 38 of 1997, checked against the 1994 Gazette text and Act 38 of 1997. Later Acts checked: gov.za lists Companies Act 71 of 2008 as the only later amending Act in force (its Schedule 3 changes definitions and the registrar provisions only, checked in the DoJ text). Intellectual Property Laws Amendment Act 28 of 2013 (indigenous knowledge; does not touch this provision) is still shown by gov.za as to be proclaimed; no proclamation found by web search to 1 December 2026, and a 20 November 2026 report on the dtic's presentation to the Portfolio Committee says it is still not operational.
+  - title: Harms JA, WIPO/ACE/2/4 Rev (2004), citing Montres Rolex SA v Kleynhans 1985 (1) SA 55 (C)
+    locator: p 22
+    url: https://www.wipo.int/edocs/mdocs/enforcement/en/wipo_ace_2/wipo_ace_2_4_rev.pdf
+    file: b3c/wipo-ace-2-4.txt
+    quote: This remedy is not available in South Africa.
+    currency: |-
+      Judicial paper, support only. Montres Rolex itself could not be opened on a permitted source; cited through this paper. No later contrary authority found.
+  knock_on:
+  - |-
+    copyright-and-fair-dealing.md:146-148 heads criminal penalties "s25-27"; the offences are in s27 (ss25-26 are civil). Heading not changed.
+  - |-
+    Before suing, the owner must give written notice to an exclusive licensee (Copyright Act s24(1C); Trade Marks Act s34(5); Designs Act s35(2); Patents Act s65(5)). Missing from the overlay.
+  - 'evals: no eval expects an account of profits.'
+  - |-
+    kazi-legal-za/data/za: no copy of these files there (its mirror holds only lpa, lpc-rules, courts, fica, prescription and contingency-fees statutes), so no mirror change.
+  second_opinion: |-
+    Perplexity said an account of profits is unavailable for all four rights and for passing off, relying on Act 125 of 1992, the remedy lists and Montres Rolex. The deletion and the lists were checked in the Acts and are right. Its description of Montres Rolex came from secondary writing and could not be checked in the judgment.
+  confidence: high
+- id: P19
+  title: Misuse of the registration symbol is an offence (Trade Marks Act s62)
+  verdict: confirmed
+  law: |-
+    Representing an unregistered mark as registered, or a mark as registered for goods or services it is not registered for, is an offence: a fine or up to 12 months' imprisonment (s62(1)). Using "registered", an abbreviation, or a word, letter or symbol that might reasonably be taken to refer to registration (including "the symbol R") is deemed to refer to the SA register, with exceptions for clearly marked foreign registrations and exports to the country of registration (s62(2)).
+  edits:
+  - path: jurisdictions/za/ip-legal/topics/trademarks.md
+    line: 141
+    current: |-
+      | **Federal registration symbol (®)** | In SA, ™ indicates an unregistered mark is claimed; ® may be used once a mark is registered at CIPC. Using ® without SA registration is misleading but not a distinct criminal offence under TMA. |
+    proposed: |-
+      | **Federal registration symbol (®)** | In SA, ™ indicates an unregistered mark is claimed; ® may be used only for a mark registered in SA, and only for the goods or services registered. Representing an unregistered mark as registered is an **offence**: a fine or imprisonment up to 12 months (TMA s62(1)). "Registered", an abbreviation of it, or a symbol that might reasonably be read as referring to registration is deemed to refer to the SA register, unless (a) words at least as large next to it state a registration in force in a foreign country, (b) the sign itself indicates such a foreign registration, or (c) the mark is registered in a foreign country and the goods are for export to that country (s62(2)). Check packaging that carries ® on a foreign registration only. |
+  - path: jurisdictions/za/statutes/trade-marks.yaml
+    line: 71
+    current: '  confusion_test:'
+    proposed: |2-
+        misrepresentation_as_registered:
+          ref: "Trade Marks Act s62"
+          value: "offence"
+          effective_from: null
+          effective_until: null
+          effect: "Representing that an unregistered mark is registered, that a part of a mark is separately registered, that a mark is registered for goods or services for which it is not, or that registration gives an exclusive right it does not, is an offence: a fine or imprisonment not exceeding 12 months. Use of 'registered' or a letter or symbol referring to registration is deemed to refer to the SA register, except for marked foreign registrations and goods for export to the country of registration (s62(2))."
+
+        confusion_test:
+  sources:
+  - title: Trade Marks Act 194 of 1993 (dtic consolidation)
+    locator: s62(1)(a)
+    url: https://www.thedtic.gov.za/wp-content/uploads/trade_marks_act.pdf
+    file: b3c/dtic-trade-marks-act.txt
+    quote: with respect to a mark not being a registered trade mark, to the effect that it is a registered trade mark;
+    currency: |-
+      dtic consolidation including Act 38 of 1997, checked against the 1994 Gazette text and Act 38 of 1997. Later Acts checked: gov.za lists Companies Act 71 of 2008 as the only later amending Act in force (its Schedule 3 changes definitions and the registrar provisions only, checked in the DoJ text). Intellectual Property Laws Amendment Act 28 of 2013 (indigenous knowledge; does not touch this provision) is still shown by gov.za as to be proclaimed; no proclamation found by web search to 1 December 2026, and a 20 November 2026 report on the dtic's presentation to the Portfolio Committee says it is still not operational. s62 not amended by Act 38 of 1997.
+  - title: Trade Marks Act 194 of 1993 (dtic consolidation)
+    locator: s62(1)
+    url: https://www.thedtic.gov.za/wp-content/uploads/trade_marks_act.pdf
+    file: b3c/dtic-trade-marks-act.txt
+    quote: |-
+      shall be guilty of an offence and liable on conviction to a fine, or to imprisonment for a period not exceeding 12 months.
+    currency: |-
+      dtic consolidation including Act 38 of 1997, checked against the 1994 Gazette text and Act 38 of 1997. Later Acts checked: gov.za lists Companies Act 71 of 2008 as the only later amending Act in force (its Schedule 3 changes definitions and the registrar provisions only, checked in the DoJ text). Intellectual Property Laws Amendment Act 28 of 2013 (indigenous knowledge; does not touch this provision) is still shown by gov.za as to be proclaimed; no proclamation found by web search to 1 December 2026, and a 20 November 2026 report on the dtic's presentation to the Portfolio Committee says it is still not operational.
+  - title: Trade Marks Act 194 of 1993 (dtic consolidation)
+    locator: s62(2)
+    url: https://www.thedtic.gov.za/wp-content/uploads/trade_marks_act.pdf
+    file: b3c/dtic-trade-marks-act.txt
+    quote: |-
+      the use in the Republic in relation to a trade mark of the word “registered” or of any abbreviation thereof or of any other word or letter which might reasonably be construed as referring to registration, including the symbol R, shall be deemed to import a reference to registration in the register except—
+    currency: |-
+      dtic consolidation including Act 38 of 1997, checked against the 1994 Gazette text and Act 38 of 1997. Later Acts checked: gov.za lists Companies Act 71 of 2008 as the only later amending Act in force (its Schedule 3 changes definitions and the registrar provisions only, checked in the DoJ text). Intellectual Property Laws Amendment Act 28 of 2013 (indigenous knowledge; does not touch this provision) is still shown by gov.za as to be proclaimed; no proclamation found by web search to 1 December 2026, and a 20 November 2026 report on the dtic's presentation to the Portfolio Committee says it is still not operational. The Gazette page was viewed as an image: it prints "the symbol R" without a circle.
+  knock_on:
+  - No eval covers the symbol.
+  - |-
+    kazi-legal-za/data/za: no copy of these files there (its mirror holds only lpa, lpc-rules, courts, fica, prescription and contingency-fees statutes), so no mirror change.
+  second_opinion: |-
+    Perplexity gave the same offence, penalty and three exceptions, all checked in s62. It noted the Act says "R", not the encircled symbol, so applying it to ® is a reading of the text and no reported decision was found; the Gazette image confirms the plain "R". The circled symbol is also a sign that "might reasonably be construed as referring to registration", so the proposed wording holds.
+  confidence: high
+- id: P20
+  title: 'Trade marks: filing priority, prior use and s36 vested rights'
+  verdict: partly
+  law: |-
+    Neither label is right alone. An earlier application blocks a later one (s10(15)), subject to s14 and s10(16): the earlier filing is itself unregistrable if contrary to the later applicant's existing rights. In Turbek (paras 16-17) the right claimed was a common-law mark and needed proof of reputation at the date of the earlier application; the Act does not define existing rights. Other grounds are s10(3) (bona fide claim to proprietorship: New Balance paras 27-30) and s10(12) (use likely to deceive or confuse). A registered proprietor also cannot restrain continuous bona fide use begun before the earlier of its own use and its registration (s36(1)). Use abroad alone gives no priority.
+  edits:
+  - path: jurisdictions/za/ip-legal/topics/trademarks.md
+    line: 3
+    current: |-
+      This overlay covers SA trademark registration, the confusion test, clearance beyond the register, well-known marks, passing off, defences, and first-to-file rules. Loaded by clearance, infringement-triage, and cease-desist when jurisdiction = ZA.
+    proposed: |-
+      This overlay covers SA trademark registration, the confusion test, clearance beyond the register, well-known marks, passing off, defences, and filing priority and prior use. Loaded by clearance, infringement-triage, and cease-desist when jurisdiction = ZA.
+  - path: jurisdictions/za/ip-legal/topics/trademarks.md
+    line: 7
+    current: |-
+      ## 1. Registration and first-to-file
+
+      South Africa operates a **first-to-file** trademark system. Priority in a class is determined by filing date, not by date of first use in trade. The Trade Marks Act 194 of 1993 (TMA) governs registration, infringement, and defences.
+    proposed: |-
+      ## 1. Registration, filing priority and prior use
+
+      South Africa is **neither purely first-to-file nor purely first-to-use**. The Trade Marks Act 194 of 1993 (TMA) governs registration, infringement, and defences.
+
+      - **Filing:** an earlier application blocks a later conflicting application (TMA s10(15)), subject to s14 and s10(16).
+      - **Existing rights:** an earlier filing is unregistrable, and can be expunged, if its registration is contrary to existing rights of the later applicant (s10(16)). In *Turbek Trading v A & D Spitz* [2009] ZASCA 158 paras 16–17 the right claimed was a common-law mark, and the claimant had to prove use to the point of reputation at the date of the earlier application, the same onus as in passing off. Plan to prove reputation; the Act does not define "existing rights", so do not treat *Turbek* as closing the list.
+      - **Bona fide claim to proprietorship (s10(3)):** the proprietor is the person who has appropriated the mark ("to take for one's own") for the goods or services (*New Balance v Dajee* [2012] ZASCA 3 paras 27–28, carrying the *Victoria's Secret* meaning into s10(3)). The challenger there failed because it had no evidence of use in SA before the registrant's (para 30). CIPC treats dishonesty, breach of confidence and sharp practice as relevant factors (Examination Guideline v3A para 3.3.5).
+      - **Deceptive use (s10(12)):** a mark whose use would be likely to deceive or cause confusion is unregistrable. The court asked whether the marks were confusingly similar and whether the challenger had a protectable reputation (*Grupo Bimbo v Takis Biltong* [2023] ZASCA 175 para 10, where reputation was conceded).
+      - **Good faith:** the applicant must not file mala fide (s10(7)). Honest concurrent use or other special circumstances may allow registration despite a conflict (s14).
+      - **Vested rights:** a registered proprietor cannot stop continuous bona fide use that began before the proprietor's first use or its registration, whichever is earlier (s36(1); *Etraction v Tyrecor* [2015] ZASCA 78). Registration dates from the filing date (s29(1)).
+      - **Use abroad alone** does not bar adoption and registration by another person in SA unless something more is shown, such as a well-known mark (s35) (*A M Moolla Group v The Gap* (SCA, 9 September 2005) para 9; *New Balance* paras 28 and 31–32).
+  - path: jurisdictions/za/ip-legal/topics/trademarks.md
+    line: 107
+    current: |-
+      ## 7. Defences (TMA s36)
+
+      | Defence | Statutory basis | Description |
+      |---|---|---|
+      | Own name use | TMA s36(1)(a) | Bona fide use of one's own name or the name of a predecessor in business |
+      | Descriptive use | TMA s36(1)(b) | Use of indications of kind, quality, quantity, intended purpose, value, geographical origin, or other characteristics of goods or services |
+      | Intended purpose | TMA s36(1)(c) | Use of the mark to indicate the intended purpose of a product (e.g., spare parts, consumables, compatible products) |
+
+      All s36 defences require that the use be **bona fide** and in accordance with fair practice in industry or commerce. Bad-faith use of a competitor's mark as a "descriptor" will not be protected.
+    proposed: |-
+      ## 7. Defences (TMA s34(2) and s36)
+
+      | Defence | Statutory basis | Description |
+      |---|---|---|
+      | Own name use | TMA s34(2)(a) | Bona fide use of one's own name, place of business, or that of a predecessor in business (not a juristic person's name registered after the mark) |
+      | Descriptive use | TMA s34(2)(b) | Use of a bona fide description or indication of kind, quality, quantity, intended purpose, value, geographical origin, or other characteristics of goods or services |
+      | Intended purpose | TMA s34(2)(c) | Bona fide use of the mark where reasonable to indicate the intended purpose of goods (including spare parts and accessories) or services |
+      | Prior use (vested rights) | TMA s36(1) | Continuous bona fide use from before the proprietor's first use or its registration, whichever is earlier |
+
+      The s34(2)(a)–(c) defences require that the use be **consistent with fair practice**. Bad-faith use of a competitor's mark as a "descriptor" will not be protected.
+  - path: jurisdictions/za/ip-legal/topics/trademarks.md
+    line: 142
+    current: |-
+      | **Priority based on use (common-law TM rights)** | SA is first-to-file. US recognises common-law priority from first use in commerce. SA recognises reputation-based passing off rights but not trademark priority from use alone. |
+    proposed: |-
+      | **Priority based on use (common-law TM rights)** | US recognises common-law priority from first use in commerce. In SA the earlier filing prevails between applications unless the other party proves existing rights in SA (s10(16); in *Turbek*, a common-law mark with reputation) or another ground such as s10(3), s10(7) or s10(12). Prior continuous bona fide use is a defence to enforcement (s36(1)). Use outside SA is not enough in itself. |
+  - path: jurisdictions/za/ip-legal/practice-profile-template.md
+    line: 351
+    current: |-
+      - **Trademarks:** Examined on absolute and relative grounds. Nice classification. Examination timeline approximately 10-12 months (significant backlog). First-to-file system.
+    proposed: |-
+      - **Trademarks:** Examined on absolute and relative grounds. Nice classification. Examination timeline approximately 10-12 months (significant backlog). Earlier filing blocks a later conflicting application, subject to existing rights from prior use (s10(15)–(16)).
+  - path: jurisdictions/za/ip-legal/practice-profile-template.md
+    line: 382
+    current: |-
+      **First-to-file:** SA is a first-to-file jurisdiction. Prior use does not automatically defeat a registered mark (unlike the US, where prior use confers rights).
+    proposed: |-
+      **Filing priority and prior use:** An earlier application blocks a later one (Trade Marks Act s10(15)), but it can be opposed or expunged if contrary to the later applicant's existing SA rights (s10(16); in *Turbek* [2009] ZASCA 158, a common-law mark with reputation at the earlier filing date), or attacked under s10(3) (bona fide claim to proprietorship) or s10(12) (use likely to deceive or confuse). Continuous bona fide use begun before the earlier of the proprietor's first use and its registration cannot be restrained (s36(1)). Use abroad alone gives no priority.
+  - path: jurisdictions/za/ip-legal/practice-profile-template.md
+    line: 388
+    current: |-
+      **Defences (Trade Marks Act s36):** Honest use of one's own name (bona fide use), descriptive use (kind, quality, geographical origin), and use to indicate intended purpose (spare parts, compatible products).
+    proposed: |-
+      **Defences (Trade Marks Act s34(2) and s36):** Bona fide use of one's own name, descriptive use (kind, quality, geographical origin), and use to indicate intended purpose (spare parts, compatible products) — s34(2)(a)–(c), consistent with fair practice; and vested rights from prior continuous bona fide use (s36(1)).
+  - path: jurisdictions/za/statutes/trade-marks.yaml
+    line: 57
+    current: '    ref: "Trade Marks Act s36"'
+    proposed: '    ref: "Trade Marks Act s34(2)"'
+  - path: jurisdictions/za/statutes/trade-marks.yaml
+    line: 61
+    current: |2-
+          effect: "Statutory defences to infringement include: honest use of one's own name or the name of a predecessor in business (bona fide use of name), use of indications of kind, quality, or geographical origin (descriptive use), and use of the trade mark to indicate the intended purpose of goods or services (e.g., spare parts, compatible products)."
+    proposed: |2-
+          effect: "A registered mark is not infringed by, among others: bona fide use of one's own name, place of business or a predecessor's (s34(2)(a)); bona fide descriptive use (s34(2)(b)); or bona fide use where reasonable to indicate the intended purpose of goods or services, including spare parts (s34(2)(c)) — each consistent with fair practice."
+
+        prior_use_saving:
+          ref: "Trade Marks Act s36(1)"
+          value: "continuous bona fide prior use"
+          effective_from: null
+          effective_until: null
+          effect: "A registered proprietor may not restrain use of an identical or nearly resembling mark by a person who, or whose predecessor, has made continuous and bona fide use of it for those goods or services from before the proprietor's first use or its registration, whichever is earlier."
+
+        filing_priority_existing_rights:
+          ref: "Trade Marks Act s10(3), s10(12), s10(15)-(16), s14"
+          value: "earlier application prevails subject to existing rights"
+          effective_from: null
+          effective_until: null
+          effect: "A mark conflicting with an earlier application is unregistrable (s10(15)), but the earlier-filed mark is itself unregistrable if contrary to existing rights of the later applicant (s10(16)): in Turbek [2009] ZASCA 158 paras 16-17, a common-law mark with reputation at the date of the earlier application. Other grounds: no bona fide claim to proprietorship (s10(3); New Balance v Dajee [2012] ZASCA 3 paras 27-30) and use likely to deceive or cause confusion (s10(12))."
+  sources:
+  - title: Trade Marks Act 194 of 1993 (dtic consolidation)
+    locator: s10(16)
+    url: https://www.thedtic.gov.za/wp-content/uploads/trade_marks_act.pdf
+    file: b3c/dtic-trade-marks-act.txt
+    quote: |-
+      a mark which is the subject of an earlier application as contemplated in paragraph (15), if the registration of that mark is contrary to existing rights of the person making the later application for registration as contemplated in that paragraph;
+    currency: |-
+      dtic consolidation including Act 38 of 1997, checked against the 1994 Gazette text and Act 38 of 1997. Later Acts checked: gov.za lists Companies Act 71 of 2008 as the only later amending Act in force (its Schedule 3 changes definitions and the registrar provisions only, checked in the DoJ text). Intellectual Property Laws Amendment Act 28 of 2013 (indigenous knowledge; does not touch this provision) is still shown by gov.za as to be proclaimed; no proclamation found by web search to 1 December 2026, and a 20 November 2026 report on the dtic's presentation to the Portfolio Committee says it is still not operational.
+  - title: Trade Marks Act 194 of 1993 (dtic consolidation)
+    locator: s10(15)
+    url: https://www.thedtic.gov.za/wp-content/uploads/trade_marks_act.pdf
+    file: b3c/dtic-trade-marks-act.txt
+    quote: |-
+      subject to the provisions of section 14 and paragraph (16), a mark which is identical to a mark which is the subject of an earlier application by a different person
+    currency: |-
+      dtic consolidation including Act 38 of 1997, checked against the 1994 Gazette text and Act 38 of 1997. Later Acts checked: gov.za lists Companies Act 71 of 2008 as the only later amending Act in force (its Schedule 3 changes definitions and the registrar provisions only, checked in the DoJ text). Intellectual Property Laws Amendment Act 28 of 2013 (indigenous knowledge; does not touch this provision) is still shown by gov.za as to be proclaimed; no proclamation found by web search to 1 December 2026, and a 20 November 2026 report on the dtic's presentation to the Portfolio Committee says it is still not operational.
+  - title: Trade Marks Act 194 of 1993 (dtic consolidation)
+    locator: s36(1)
+    url: https://www.thedtic.gov.za/wp-content/uploads/trade_marks_act.pdf
+    file: b3c/dtic-trade-marks-act.txt
+    quote: |-
+      that person or a predecessor in title of his has made continuous and bona fide use of that trade mark from a date anterior—
+    currency: |-
+      dtic consolidation including Act 38 of 1997, checked against the 1994 Gazette text and Act 38 of 1997. Later Acts checked: gov.za lists Companies Act 71 of 2008 as the only later amending Act in force (its Schedule 3 changes definitions and the registrar provisions only, checked in the DoJ text). Intellectual Property Laws Amendment Act 28 of 2013 (indigenous knowledge; does not touch this provision) is still shown by gov.za as to be proclaimed; no proclamation found by web search to 1 December 2026, and a 20 November 2026 report on the dtic's presentation to the Portfolio Committee says it is still not operational. s36 not amended by Act 38 of 1997.
+  - title: Trade Marks Act 194 of 1993 (dtic consolidation)
+    locator: s34(2) proviso
+    url: https://www.thedtic.gov.za/wp-content/uploads/trade_marks_act.pdf
+    file: b3c/dtic-trade-marks-act.txt
+    quote: Provided further that the use contemplated in paragraph (a), (b) or (c) is consistent with fair practice.
+    currency: |-
+      dtic consolidation including Act 38 of 1997, checked against the 1994 Gazette text and Act 38 of 1997. Later Acts checked: gov.za lists Companies Act 71 of 2008 as the only later amending Act in force (its Schedule 3 changes definitions and the registrar provisions only, checked in the DoJ text). Intellectual Property Laws Amendment Act 28 of 2013 (indigenous knowledge; does not touch this provision) is still shown by gov.za as to be proclaimed; no proclamation found by web search to 1 December 2026, and a 20 November 2026 report on the dtic's presentation to the Portfolio Committee says it is still not operational.
+  - title: Trade Marks Act 194 of 1993 (dtic consolidation)
+    locator: s29(1)
+    url: https://www.thedtic.gov.za/wp-content/uploads/trade_marks_act.pdf
+    file: b3c/dtic-trade-marks-act.txt
+    quote: the registrar shall register the trade mark as on the date of the lodging of the application for registration
+    currency: |-
+      dtic consolidation including Act 38 of 1997, checked against the 1994 Gazette text and Act 38 of 1997. Later Acts checked: gov.za lists Companies Act 71 of 2008 as the only later amending Act in force (its Schedule 3 changes definitions and the registrar provisions only, checked in the DoJ text). Intellectual Property Laws Amendment Act 28 of 2013 (indigenous knowledge; does not touch this provision) is still shown by gov.za as to be proclaimed; no proclamation found by web search to 1 December 2026, and a 20 November 2026 report on the dtic's presentation to the Portfolio Committee says it is still not operational.
+  - title: Turbek Trading CC v A & D Spitz Ltd [2009] ZASCA 158
+    locator: para 17
+    url: |-
+      https://www.supremecourtofappeal.org.za/index.php/judgements/send/24-judgments-2009/2345-turbek-trading-v-a-d-spitz-565-08-2009-zasca-158-27-november-2009
+    file: b3c/sca-turbek.txt
+    quote: |-
+      In other words, Spitz had to discharge the same onus in relation to reputation that it would have had under a passing-off claim
+    currency: SCA; no later contrary decision found.
+  - title: Etraction (Pty) Ltd v Tyrecor (Pty) Ltd [2015] ZASCA 78
+    locator: para 11
+    url: |-
+      https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/25-judgments-2015/2971-etraction-pty-ltd-v-tyrecor-pty-ltd-20185-2014-2015-zasca-78-28-may-2015?Itemid=0
+    file: b3c/sca-etraction.txt
+    quote: prevent a proprietor of a trade mark from exercising rights merely on the basis of priority of registration
+    currency: SCA; s36(1) unchanged since.
+  - title: A M Moolla Group Ltd v The Gap Inc (SCA, 9 September 2005)
+    locator: para 9
+    url: |-
+      https://www.sars.gov.za/wp-content/uploads/Legal/Judgments/SCA/LAPD-DRJ-SCA-2005-07-AM-Moola-Group-Limited-9-September-2005.pdf
+    file: b3c/sca-moolla.txt
+    quote: does not in itself constitute a bar to its adoption and registration by some other person in South Africa.
+    currency: SCA, quoting Victoria's Secret 1994 (3) SA 739 (A).
+  - title: CIPC Trade Marks Examination Guideline v3A (2019)
+    locator: 3.3.5
+    url: |-
+      https://www.cipc.co.za/wp-content/uploads/2021/04/Guideline_on_the_Examination_of_Trade_Marks_by_the_South_African_Trade_Marks_Office_-_Version_3A_August_2019.pdf
+    file: b3c/cipc-tm-guideline.txt
+    quote: |-
+      the proprietor of a trade mark is seen as the person who has bona fide (honestly and in good faith) first made use of, or appropriated, a mark
+    currency: Regulator guidance, support only.
+  - title: Spoor & Fisher guide (support only)
+    locator: ''
+    url: https://spoor.com/blog/trade-mark-registration-south-africa-international-brands/
+    file: b3c/spoor-tm.txt
+    quote: |-
+      South Africa operates on a “first-to-file” principle for registration, although it also recognises common-law rights established through “use in commerce”
+    currency: Shows the same firm the audit cited does use the first-to-file label for registration.
+  - title: |-
+      New Balance Athletic Shoe Inc v Dajee NO [2012] ZASCA 3
+    locator: |-
+      para 27
+    url: |-
+      https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/27-judgments-2012/2688-new-balance-athletic-shoe-inc-v-dajee-no-251-11-2012-zasca-3-2-march-2012?Itemid=0
+    file: b3rev/newbalance/newbalance.txt
+    quote: |-
+      Court in Victoria’s Secret Inc v Edgars Stores Ltd,7 and there is no basis 
+      for construing the word differently in s 10(3).
+    currency: |-
+      SCA; no later contrary decision found.
+  - title: |-
+      New Balance Athletic Shoe Inc v Dajee NO [2012] ZASCA 3
+    locator: |-
+      para 30
+    url: |-
+      https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/27-judgments-2012/2688-new-balance-athletic-shoe-inc-v-dajee-no-251-11-2012-zasca-3-2-march-2012?Itemid=0
+    file: b3rev/newbalance/newbalance.txt
+    quote: |-
+      it had not established that Mr Dajee was not the bona fide 
+      proprietor of his trade mark at the time he applied for its registration.
+    currency: |-
+      As above.
+  - title: |-
+      Grupo Bimbo v Takis Biltong [2023] ZASCA 175
+    locator: |-
+      para 10
+    url: |-
+      https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/48-judgment-2023/4148-grupo-bimbo-s-a-b-v-takis-biltong-293-2022-2023-zasca-175-14-december-2023?Itemid=0
+    file: b3c/sca-grupobimbo.txt
+    quote: |-
+      respondent enjoys a protectable reputation in its registered TAKIS LOGO mark.8
+    currency: |-
+      SCA; registered mark, reputation conceded.
+  - title: |-
+      Trade Marks Act 194 of 1993 (dtic consolidation)
+    locator: |-
+      s10(12)
+    url: |-
+      https://www.thedtic.gov.za/wp-content/uploads/trade_marks_act.pdf
+    file: b3c/dtic-trade-marks-act.txt
+    quote: |-
+      (12) a mark which is inherently deceptive or the use of which would be 
+      likely to deceive or cause confusion
+    currency: |-
+      As for s10(16) above.
+  knock_on:
+  - |-
+    evals/ip-legal/infringement-triage/case-03-passing-off.yaml: facts fit; could also expect s36(1) once registered. cease-desist/case-02-inbound-cd.yaml (inbound s34(1)(a) letter) could expect a check for prior use under s36(1). Not changed.
+  - |-
+    The Defences edits overlap the audit MED row (statutes/trade-marks.yaml:57; s36 cited for s34(2) defences); if that row is handled separately, apply once.
+  - |-
+    Not fixed here (MED row): s10(1), (10)-(11) citations in trademarks.md:15 and trade-marks.yaml:19; s34(1)(a) goods; s11 for well-known marks; trademarks.md:78-85 "infringement actions" under s35 is s35(3).
+  - |-
+    kazi-legal-za/data/za: no copy of these files there (its mirror holds only lpa, lpc-rules, courts, fica, prescription and contingency-fees statutes), so no mirror change.
+  second_opinion: |-
+    Perplexity described a first-to-file default qualified by prior SA rights, citing s10(15)-(16), Turbek, Etraction and Moolla; each was opened and supports it. It quoted Moorgate ("all else being equal, the application prior in point of time of filing should prevail") from a report that was not opened, so it is not relied on. The audit's "first-to-use generally superior" matches only a dated law-firm article; the overlay's "no priority from use alone" is wrong on s10(16) and s36. Asked about s10(3) and s10(12): Perplexity said mere prior use is not enough under s10(12), citing Turbek and Grupo Bimbo; Turbek concerns s10(16) and reputation was conceded in Grupo Bimbo, so the edit says only what each paragraph says.
+  confidence: high
+  fable: |-
+    View: develop s10(3) in a few lines, add s10(12) and present reputation as what Turbek required on its facts. Verified in New Balance v Dajee paras 27-32 (SCA site), Grupo Bimbo para 10, CIPC guideline 3.3.5 and the dtic text of s10(3) and s10(12). Victoria's Secret was not opened in an official copy; it is cited only as carried into s10(3) by New Balance.
+- id: P21
+  title: 'Designs: worldwide novelty, six-month release grace, duration (ss14, 22)'
+  verdict: confirmed
+  law: |-
+    Both kinds of design must be new against everything made available to the public anywhere by description, use or otherwise (s14(2)-(3)), judged at the earlier of application date and release date. The proprietor's own release is tolerated only if the application is lodged within six months (two years for integrated circuit topographies and mask works). Term: 15 years (aesthetic) or 10 years (functional) from the earlier of registration (which dates from application, s15(2)) and release date, subject to renewal fees (s22(1)).
+  edits:
+  - path: jurisdictions/za/statutes/designs.yaml
+    line: 26
+    current: |2-
+          effect: "An aesthetic design is registrable if it is new and original. The design must not have been published or used in SA before the filing date."
+    proposed: |2-
+          effect: "An aesthetic design is registrable if it is new and original (s14(1)(a)). New means different from the worldwide state of the art: everything made available to the public in SA or elsewhere by description, use or otherwise, plus earlier-dated applications (s14(3)), judged immediately before the application date or the release date, whichever is earlier. If released first, the application must be lodged within six months of the release date (two years for integrated circuit topographies and mask works) or the design is not new (s14(2))."
+  - path: jurisdictions/za/statutes/designs.yaml
+    line: 33
+    current: |2-
+          effect: "A functional design is registrable if it is new and not commonplace in the art. The threshold for functional designs is lower than for aesthetic designs (not commonplace vs original)."
+    proposed: |2-
+          effect: "A functional design is registrable if it is new and not commonplace in the art (s14(1)(b)). The same worldwide novelty test and release grace apply (s14(2)-(3)). The originality requirement for aesthetic designs is replaced by not commonplace."
+
+        release_date:
+          ref: "Designs Act s1(1) ('release date'), s14(2)"
+          value: 6
+          unit: "months to file after release"
+          effective_from: null
+          effective_until: null
+          effect: "Release date is when the design was first made available to the public, in SA or elsewhere, with the consent of the proprietor or a predecessor in title. Registration stays available if the application is lodged within six months of release (two years for integrated circuit topographies, mask works and series of mask works). The convention application date counts as the application date (s1(1), s44). Disclosure without the proprietor's consent is dealt with in s17."
+  - path: jurisdictions/za/statutes/designs.yaml
+    line: 36
+    current: |2-
+          ref: "Designs Act s27 (aesthetic)"
+          value: 15
+          unit: "years from filing date"
+          effective_from: null
+          effective_until: null
+          effect: "An aesthetic design registration is valid for up to 15 years from the filing date, subject to periodic renewal."
+
+        term_functional:
+          ref: "Designs Act s27 (functional)"
+          value: 10
+          unit: "years from filing date"
+          effective_from: null
+          effective_until: null
+          effect: "A functional design registration is valid for up to 10 years from the filing date, subject to periodic renewal."
+    proposed: |2-
+          ref: "Designs Act s22(1)(a)"
+          value: 15
+          unit: "years from registration (application) date or release date, whichever is earlier"
+          effective_from: null
+          effective_until: null
+          effect: "An aesthetic design registration lasts 15 years from the date of registration (which is the application date, s15(2)) or the release date, whichever is earlier, subject to renewal fees. A late fee can be paid within an extension of up to six months on application (s22(2))."
+
+        term_functional:
+          ref: "Designs Act s22(1)(b)"
+          value: 10
+          unit: "years from registration (application) date or release date, whichever is earlier"
+          effective_from: null
+          effective_until: null
+          effect: "A functional design registration lasts 10 years from the date of registration (which is the application date, s15(2)) or the release date, whichever is earlier, subject to renewal fees. A late fee can be paid within an extension of up to six months on application (s22(2))."
+  - path: jurisdictions/za/ip-legal/topics/ip-registration-and-renewal.md
+    line: 108
+    current: |-
+      | Aesthetic design | 15 years from filing date | Periodic renewals during the 15-year period |
+      | Functional design | 10 years from filing date | Periodic renewals during the 10-year period |
+    proposed: |-
+      | Aesthetic design | 15 years from the registration date (which is the filing date, s15(2)) or the release date, whichever is earlier (s22(1)) | Before the end of year 3 from that date, then annually (Reg 34) |
+      | Functional design | 10 years from the registration date or the release date, whichever is earlier (s22(1)) | Before the end of year 3 from that date, then annually (Reg 34) |
+
+      **Novelty and release grace:** Both kinds of design must be new against the **worldwide** state of the art (s14(2)–(3)). Disclosure anywhere with the proprietor's consent is the **release date**; the application must be lodged within **six months** of it (two years for integrated circuit topographies and mask works) or novelty is lost (s14(2)). This differs from patents, which have no general grace period. Diarise the six months from first disclosure, and calculate the term from the release date if earlier than filing.
+  - path: jurisdictions/za/ip-legal/topics/ip-registration-and-renewal.md
+    line: 115
+    current: |-
+      CIPC examines design applications for formalities. Substantive assessment for novelty/originality is also conducted, but enforcement of validity remains a matter for the courts.
+    proposed: |-
+      CIPC conducts a formal examination; no substantive novelty search (form and classification: Reg 26; s16; CIPC IP Reference Guide). Do not treat registration as confirming novelty or originality: validity is tested in court, on revocation (s31) or as a defence to infringement (s35(5)).
+  - path: jurisdictions/za/ip-legal/topics/ip-registration-and-renewal.md
+    line: 125
+    current: |-
+      | Design | Aesthetic | 15 years from filing | Periodic during term | Confirm with CIPC |
+      | Design | Functional | 10 years from filing | Periodic during term | Confirm with CIPC |
+    proposed: |-
+      | Design | Aesthetic | 15 years from the earlier of registration (filing) and release | Before end of year 3, then annually | Extension up to 6 months on application, with additional fee (s22(2)) |
+      | Design | Functional | 10 years from the earlier of registration (filing) and release | Before end of year 3, then annually | Extension up to 6 months on application, with additional fee (s22(2)) |
+  - path: jurisdictions/za/ip-legal/practice-profile-template.md
+    line: 288
+    current: |-
+      | Design — aesthetic (CIPC, Part A) | Up to 15 years from filing | Periodic renewal | Per CIPC schedule | Appearance judged by the eye. |
+      | Design — functional (CIPC, Part F) | Up to 10 years from filing | Periodic renewal | Per CIPC schedule | Features necessitated by function. |
+    proposed: |-
+      | Design — aesthetic (CIPC, Part A) | 15 years from the earlier of registration (filing) and release date | End of year 3, then annually | Up to 6 months on application (s22(2)) | Appearance judged by the eye. File within 6 months of first release anywhere (s14(2)). |
+      | Design — functional (CIPC, Part F) | 10 years from the earlier of registration (filing) and release date | End of year 3, then annually | Up to 6 months on application (s22(2)) | Features necessitated by function. File within 6 months of first release anywhere (s14(2)). |
+  - path: jurisdictions/za/ip-legal/practice-profile-template.md
+    line: 353
+    current: |-
+      - **Designs (Designs Act 195 of 1993):** Registered under Part A (aesthetic) or Part F (functional). Substantive examination for novelty and originality/not-commonplace.
+    proposed: |-
+      - **Designs (Designs Act 195 of 1993):** Registered under Part A (aesthetic) or Part F (functional). Formal examination; no substantive novelty search. Novelty and originality/not-commonplace are tested in litigation.
+  sources:
+  - title: Designs Act 195 of 1993 (dtic consolidation)
+    locator: s14(3)(a)
+    url: https://www.thedtic.gov.za/wp-content/uploads/designs_act.pdf
+    file: b3c/dtic-designs-act.txt
+    quote: |-
+      (a) all matter which has been made available to the public (whether in the Republic or elsewhere) by written description, by use or in any other way; and
+    currency: |-
+      dtic consolidation including Act 38 of 1997, checked against the 1994 Gazette text and Act 38 of 1997. Later Acts checked: gov.za lists Companies Act 71 of 2008 as the only later amending Act in force (its Schedule 3 changes definitions and the registrar provisions only, checked in the DoJ text). Intellectual Property Laws Amendment Act 28 of 2013 (indigenous knowledge; does not touch this provision) is still shown by gov.za as to be proclaimed; no proclamation found by web search to 1 December 2026, and a 20 November 2026 report on the dtic's presentation to the Portfolio Committee says it is still not operational.
+  - title: Designs Act 195 of 1993 (dtic consolidation)
+    locator: s14(2)
+    url: https://www.thedtic.gov.za/wp-content/uploads/designs_act.pdf
+    file: b3c/dtic-designs-act.txt
+    quote: |-
+      Provided that in the case of the release date thereof being the earlier, the design shall not be deemed to be new if an application for the registration of such design has not been lodged— (a) in the case of an integrated circuit topography, a mask work or a series of mask works, within two years; or (b) in the case of any other design, within six months, of such release date.
+    currency: |-
+      dtic consolidation including Act 38 of 1997, checked against the 1994 Gazette text and Act 38 of 1997. Later Acts checked: gov.za lists Companies Act 71 of 2008 as the only later amending Act in force (its Schedule 3 changes definitions and the registrar provisions only, checked in the DoJ text). Intellectual Property Laws Amendment Act 28 of 2013 (indigenous knowledge; does not touch this provision) is still shown by gov.za as to be proclaimed; no proclamation found by web search to 1 December 2026, and a 20 November 2026 report on the dtic's presentation to the Portfolio Committee says it is still not operational.
+  - title: Designs Act 195 of 1993 (dtic consolidation)
+    locator: s1(1) "release date"
+    url: https://www.thedtic.gov.za/wp-content/uploads/designs_act.pdf
+    file: b3c/dtic-designs-act.txt
+    quote: |-
+      design was first made available to the public (whether in the Republic or elsewhere) with the consent of the proprietor or any predecessor in title;
+    currency: |-
+      dtic consolidation including Act 38 of 1997, checked against the 1994 Gazette text and Act 38 of 1997. Later Acts checked: gov.za lists Companies Act 71 of 2008 as the only later amending Act in force (its Schedule 3 changes definitions and the registrar provisions only, checked in the DoJ text). Intellectual Property Laws Amendment Act 28 of 2013 (indigenous knowledge; does not touch this provision) is still shown by gov.za as to be proclaimed; no proclamation found by web search to 1 December 2026, and a 20 November 2026 report on the dtic's presentation to the Portfolio Committee says it is still not operational.
+  - title: Designs Act 195 of 1993 (as enacted)
+    locator: s22(1)
+    url: https://www.gov.za/documents/designs-act
+    file: b3c/lc-1993-195-designs.txt
+    quote: |-
+      (b) a functional design shall be ten years, from the date of registration thereof or from the release date, whichever date is earlier, subject to the payment of the prescribed renewal fee.
+    currency: |-
+      Act 38 of 1997 (the only later amendment of substance) does not amend s22; the dtic text is the same but misprints the closing words as a paragraph (c).
+  - title: Designs Act 195 of 1993 (dtic consolidation)
+    locator: s15(2)
+    url: https://www.thedtic.gov.za/wp-content/uploads/designs_act.pdf
+    file: b3c/dtic-designs-act.txt
+    quote: A design when registered shall be registered as from the date of application.
+    currency: |-
+      dtic consolidation including Act 38 of 1997, checked against the 1994 Gazette text and Act 38 of 1997. Later Acts checked: gov.za lists Companies Act 71 of 2008 as the only later amending Act in force (its Schedule 3 changes definitions and the registrar provisions only, checked in the DoJ text). Intellectual Property Laws Amendment Act 28 of 2013 (indigenous knowledge; does not touch this provision) is still shown by gov.za as to be proclaimed; no proclamation found by web search to 1 December 2026, and a 20 November 2026 report on the dtic's presentation to the Portfolio Committee says it is still not operational.
+  - title: Designs Act 195 of 1993 (dtic consolidation)
+    locator: s22(2)
+    url: https://www.thedtic.gov.za/wp-content/uploads/designs_act.pdf
+    file: b3c/dtic-designs-act.txt
+    quote: extend the period for payment of any such fee for a period not exceeding six months.
+    currency: |-
+      dtic consolidation including Act 38 of 1997, checked against the 1994 Gazette text and Act 38 of 1997. Later Acts checked: gov.za lists Companies Act 71 of 2008 as the only later amending Act in force (its Schedule 3 changes definitions and the registrar provisions only, checked in the DoJ text). Intellectual Property Laws Amendment Act 28 of 2013 (indigenous knowledge; does not touch this provision) is still shown by gov.za as to be proclaimed; no proclamation found by web search to 1 December 2026, and a 20 November 2026 report on the dtic's presentation to the Portfolio Committee says it is still not operational.
+  - title: Designs Regulations GN R843 of 1999 (CIPC copy)
+    locator: reg 34(1)(b)
+    url: https://www.cipc.co.za/wp-content/uploads/2020/10/Design_Regulations.pdf
+    file: b3c/cipc-design-regs.txt
+    quote: |-
+      (b) in the case of a design registered under the Act, it is desired at the expiration of the third year from the date referred to in section 22 (1) of the Act; or
+    currency: |-
+      CIPC copy amended to GN R1182 of 1 December 2006; no later amendment found by web search (not checked gazette by gazette).
+  - title: Designs Regulations GN R843 of 1999 (CIPC copy)
+    locator: reg 26(1)
+    url: https://www.cipc.co.za/wp-content/uploads/2020/10/Design_Regulations.pdf
+    file: b3c/cipc-design-regs.txt
+    quote: comply with prescribed requirements as to form, and that the design is classified,
+    currency: As above. Read with s16, under which the registrar refuses an application not made in the prescribed manner.
+  - title: |-
+      CIPC Intellectual Property Reference Guide for Small Law Firms and SMMEs
+    locator: |-
+      part 2, registered designs
+    url: |-
+      https://www.cipc.co.za/wp-content/uploads/2025/05/Intellectual-Property-Reference-Guide-for-Small-Law-Firms-SMMEs.pdf
+    file: b3rev/cipc-guide/cipc-guide.txt
+    quote: |-
+      Design applications are 
+      examined only for compliance 
+      with formal requirements and 
+      there is no assessment as to 
+      novelty.
+    currency: |-
+      Official CIPC guide uploaded May 2025; guidance.
+  knock_on:
+  - |-
+    evals/ip-legal/portfolio/case-02-design-dual-filing.yaml ("up to 15 years", "up to 10 years") remains right; could add the release-date check. invention-intake/case-01 concerns patents (no general grace period) and is unaffected.
+  - |-
+    statutes/designs.yaml:52 cites ss20-21 for infringement; relief is s35 and s21 is compulsory licences. ip-legal infringement-triage and portfolio do not load a designs topic; novelty advice lives in statutes/designs.yaml and the registration topic only.
+  - 'Spare parts: s14(6) denies functional-design rights in spare-part features; not in the overlay.'
+  - ip-registration-and-renewal.md:128 patents "Short grace" not checked here.
+  - |-
+    kazi-legal-za/data/za: no copy of these files there (its mirror holds only lpa, lpc-rules, courts, fica, prescription and contingency-fees statutes), so no mirror change.
+  second_opinion: |-
+    Perplexity gave the same worldwide-novelty, six-month and "registration or release, whichever is earlier" rules, checked in ss1, 14 and 22. It missed the two-year period for integrated circuit topographies and mask works added by Act 38 of 1997 s70, and cited the as-enacted Act. Its renewal rule (end of third year, then annually) was checked in reg 34.
+  confidence: high
+  fable: |-
+    View: use "formal examination; no substantive novelty search". Verified in reg 26(1), s16 and the CIPC IP reference guide, which says design applications are examined only for formal requirements with no assessment as to novelty; s15(1) still says the registrar registers if the application complies with the Act.
+- id: P31
+  title: Copyright Amendment Bill after Ex parte President [2026] ZACC 26
+  verdict: confirmed
+  law: |-
+    On 26 June 2026 the Constitutional Court held, on the President's s79(4)(b) referral, that ss12A (fair use), 12B, 12C, 12D(6)-(9), 19B and 19C of the Bill are constitutional within the scope of the referral, that s12D(1)-(5) is unconstitutional, and that the referral of ss6A, 7A and 8A was incompetent (not decided on the merits). The order applies to the Performers' Protection Amendment Bill too. That the Bill cannot be signed in its present form is an inference from s79(5) read with Liquor Bill [1999] ZACC 15 paras 17-18; the 2026 order does not say so. The Bill is not law: s12 fair dealing under the 1978 Act continues, with s19D (disability) read in since 7 May 2025 (Blind SA [2025] ZACC 9).
+  edits:
+  - path: jurisdictions/za/ip-legal/topics/copyright-and-fair-dealing.md
+    line: 78
+    current: |-
+      **Critical operational rule:** A use that would be defensible as fair use under US 17 USC §107 may be an infringing use in SA if it does not fall within one of the four listed purposes. Do not apply the US four-factor test. Do not invoke "transformative use" as a defence in SA.
+    proposed: |-
+      **Critical operational rule:** A use that would be defensible as fair use under US 17 USC §107 may be an infringing use in SA if it does not fall within one of the four listed purposes. Do not apply the US four-factor test. Do not invoke "transformative use" as a defence in SA.
+
+      ### Copyright Amendment Bill — not law (status at 1 December 2026)
+
+      The Copyright Amendment Bill [B13F-2017] would replace s12 fair dealing with a fair use provision (s12A) and further exceptions. It has not been assented to: **do not apply it; the 1978 Act and its closed list govern.** In *Ex parte President of the Republic of South Africa: In re Constitutionality of the Copyright Amendment Bill and the Performers' Protection Amendment Bill* [2026] ZACC 26 (26 June 2026) the Constitutional Court held, within the scope of the President's referral:
+
+      - ss12A (fair use), 12B, 12C, 12D(6)–(9), 19B and 19C are constitutional;
+      - s12D(1)–(5) (educational copying) is an arbitrary deprivation of property and unconstitutional;
+      - the referral of ss6A, 7A and 8A (royalties) was incompetent, so their merits were not decided;
+      - the same order applies to the Performers' Protection Amendment Bill.
+
+      The Court gave no remittal order. Constitution s79(5) requires assent only where the Court decides the Bill is constitutional, and in *Liquor Bill* [1999] ZACC 15 para 18 the Court said that if it withholds that finding, even in part, the President may not sign. **Inference from s79(5) and *Liquor Bill*, not stated in the 2026 order:** the Bill cannot be signed in its present form, and a corrected Bill must go through Parliament. Parliament's bill list of 13 November 2026 still showed it as referred to the Court. Check the status before advising.
+
+      **Disability exception in force:** s19D is read into the 1978 Act until remedial legislation commences (*Blind SA v President* [2025] ZACC 9, 7 May 2025): accessible format copies for persons with disabilities, on the conditions in the order, without the owner's authorisation.
+  - path: jurisdictions/za/statutes/copyright.yaml
+    line: 59
+    current: |2-
+          note: "SA fair dealing is narrower than US fair use. There is no 'transformative use' doctrine. A use that might be defensible as fair use in the US may be infringing in SA."
+    proposed: |2-
+          note: "SA fair dealing is narrower than US fair use. There is no 'transformative use' doctrine. A use that might be defensible as fair use in the US may be infringing in SA."
+
+        disability_accessible_format:
+          ref: "Copyright Act s19D (read in by Blind SA v President [2025] ZACC 9)"
+          value: true
+          effective_from: "2025-05-07"
+          effective_until: null
+          effect: "Until remedial legislation commences, the Act is deemed to include s19D: authorised entities, persons with disabilities and those acting for them may make, supply and import or export accessible format copies without the owner's authorisation, on a non-profit basis where the section so requires, with lawful access to the work, and with source and author indicated."
+
+        copyright_amendment_bill_status:
+          ref: "Copyright Amendment Bill B13F-2017; [2026] ZACC 26 (26 June 2026)"
+          value: "not law"
+          effective_from: null
+          effective_until: null
+          effect: "Not assented to at 1 December 2026; s12 of the 1978 Act continues to govern. Constitutional Court: ss12A, 12B, 12C, 12D(6)-(9), 19B and 19C constitutional within the scope of the referral; s12D(1)-(5) unconstitutional; referral of ss6A, 7A and 8A incompetent. Do not apply the Bill as law."
+  - path: jurisdictions/za/ip-legal/practice-profile-template.md
+    line: 396
+    current: |-
+      **Fair dealing (Copyright Act s12) — CLOSED LIST:** SA fair dealing permits use for specific enumerated purposes only: research or private study, personal or private use, criticism or review, reporting current events. This is a CLOSED LIST — not the open-ended US fair use test. There is no "transformative use" doctrine. A use that might be defensible as fair use in the US may be infringing in SA. Skills must apply the s12 enumerated purposes only — do NOT apply the US four-factor test.
+    proposed: |-
+      **Fair dealing (Copyright Act s12) — CLOSED LIST:** SA fair dealing permits use for specific enumerated purposes only: research or private study, personal or private use, criticism or review, reporting current events. This is a CLOSED LIST — not the open-ended US fair use test. There is no "transformative use" doctrine. A use that might be defensible as fair use in the US may be infringing in SA. Skills must apply the s12 enumerated purposes only — do NOT apply the US four-factor test. The Copyright Amendment Bill's fair use clause (s12A) is not law: although the Constitutional Court upheld it within the scope of the President's referral ([2026] ZACC 26, 26 June 2026), it found s12D(1)–(5) of the same Bill unconstitutional, and the Bill has not been assented to. s19D (accessible format copies) is read into the 1978 Act (*Blind SA v President* [2025] ZACC 9).
+  - path: jurisdictions/za/watchlist.yaml
+    line: 6
+    current: 'items:'
+    proposed: |-
+      items:
+
+        - item: "Copyright Amendment Bill [B13F-2017] and Performers' Protection Amendment Bill [B24F-2016]"
+          type: bill
+          status: "Not assented to. Constitutional Court (Ex parte President [2026] ZACC 26, 26 June 2026): s12D(1)-(5) unconstitutional; other referred exceptions (including s12A fair use) upheld within the referral; ss6A, 7A, 8A not decided. No corrected Bill found at 1 December 2026"
+          expected_effect: >
+            Would replace s12 fair dealing with fair use (s12A) plus specific exceptions, add royalty
+            provisions (ss6A, 7A, 8A) and amend performers' rights. Until a corrected Bill is passed, assented
+            to and commenced, the Copyright Act 98 of 1978 governs, with s19D read in (Blind SA v President
+            [2025] ZACC 9).
+          affected_statutes:
+            - copyright
+          affected_topics: []
+          source_url: "https://www.parliament.gov.za/bill/2291650"
+          last_checked: "2026-12-01"
+  sources:
+  - title: |-
+      Ex parte President of the RSA: In re Constitutionality of the Copyright Amendment Bill and the Performers' Protection Amendment Bill [2026] ZACC 26
+    locator: order para 4
+    url: https://collections.concourt.org.za/handle/20.500.12144/38600
+    file: b3c/zacc26.txt
+    quote: |-
+      The exceptions in subsections 12D(1)-(5) of the CAB constitute an arbitrary deprivation of property under section 25(1) of the Constitution and are unconstitutional.
+    currency: Judgment and media summary read from the Court's repository (CCT 306/24, decided 26 June 2026; majority Mhlantla J).
+  - title: Ex parte President [2026] ZACC 26
+    locator: order para 2
+    url: https://collections.concourt.org.za/handle/20.500.12144/38600
+    file: b3c/zacc26.txt
+    quote: |-
+      The fair use exception in section 12A of the CAB is not arbitrary and does not infringe the right to property under section 25(1) of the Constitution and is constitutional within the scope of the President’s referral.
+    currency: As above.
+  - title: Ex parte President [2026] ZACC 26
+    locator: order para 1
+    url: https://collections.concourt.org.za/handle/20.500.12144/38600
+    file: b3c/zacc26.txt
+    quote: |-
+      The referral by the President in terms of section 79 of the Constitution in respect of sections 6A, 7A and 8A of the Copyright Amendment Bill, 2017 (CAB) as a whole is incompetent.
+    currency: As above.
+  - title: Ex parte President [2026] ZACC 26
+    locator: order para 8
+    url: https://collections.concourt.org.za/handle/20.500.12144/38600
+    file: b3c/zacc26.txt
+    quote: |-
+      The orders in paragraphs 1-7 in relation to the CAB also apply to the relevant sections of the Performers’ Protection Amendment Bill, 2017.
+    currency: As above.
+  - title: Constitution of the RSA, 1996 (lexifina)
+    locator: s79(5)
+    url: https://www.justice.gov.za/constitution/SAConstitution-web-eng.pdf
+    file: b3c/lexifina-constitution-s79.txt
+    quote: If the Constitutional Court decides that the Bill is constitutional, the President must assent to and sign it.
+    currency: Constitution text; s79 unamended since 1996.
+  - title: 'Parliament: Proceedings on Bills 2026 (13 November 2026)'
+    locator: 2017 list
+    url: https://www.parliament.gov.za/storage/app/media/Docs/proc_bill/01ls62wggcmv4cgw4pprby2sv5efazqfhd.pdf
+    file: b3c/parl-bills-nov2026.txt
+    quote: 13F-2017 Copyright A/B (s76) Referred to CC
+    currency: Latest bill list found; no corrected or replacement Bill found in it or by web search to 1 December 2026.
+  - title: Blind SA v President of the RSA [2025] ZACC 9
+    locator: order para 3
+    url: https://collections.concourt.org.za/handle/20.500.12144/38537
+    file: b3c/blindsa-cct300-24.txt
+    quote: |-
+      3. The reading-in of section 19D shall remain in effect until the remedial legislation contemplated in paragraph 2 comes into force.
+    currency: Decided 7 May 2025; no remedial legislation commenced.
+  - title: SA Legal Academy Policy Watch, 20 November 2026 (support only)
+    locator: ''
+    url: |-
+      https://legalacademy.co.za/news/read/intellectual-property-parliamentary-committee-updated-on-status-of-amending-legislation
+    file: b3c/legalacademy-nov26.txt
+    quote: |-
+      The Bill cannot be enacted until Parliament passes a revised version remedying unconstitutional clauses identified in the June 2026 ruling.
+    currency: Reports the dtic's answers to the National Assembly committee.
+  - title: |-
+      Ex parte President: In re Constitutionality of the Liquor Bill [1999] ZACC 15
+    locator: |-
+      para 18
+    url: |-
+      https://collections.concourt.org.za/server/api/core/bitstreams/c4a08111-7fa9-4817-b2c5-4b5e21ed75e2/content
+    file: b3rev/liquorbill/liquorbill.txt
+    quote: |-
+      If it withholds such a finding — whether because the legislation is
+      unconstitutional as whole, or only in part — the President may not sign the Bill.
+    currency: |-
+      Constitutional Court; para 18 is quoted (without the last two sentences) in [2026] ZACC 26 para 20.
+  knock_on:
+  - |-
+    evals/ip-legal/infringement-triage/case-02-fair-dealing.yaml stays right (fair dealing, no four-factor test). A future eval could test that the model does not apply the Bill as law.
+  - copyright-and-fair-dealing.md:74 "Educational copying beyond personal study" (audit MED row, s12(4)) not changed here.
+  - Project commentary that calls the Bill "struck down" or "upheld" should be checked; neither is accurate.
+  - |-
+    kazi-legal-za/data/za: no copy of these files there (its mirror holds only lpa, lpc-rules, courts, fica, prescription and contingency-fees statutes), so no mirror change.
+  - watchlist items append at the top of the list; any other batch that edits "items:" must not collide.
+  second_opinion: |-
+    Perplexity agreed on the order, the absence of a remittal, s79(5) and the status (no tabled fix in November 2026). The order, s79(5) and the 13 November bill list were checked in the originals. The September 2026 Blind SA founding affidavit it cited was also opened: it says the Bill was not automatically referred back and no amendment Bill had been tabled, which is a party's statement and is used only as background. Asked specifically about signing a partly unconstitutional Bill: Perplexity cited Liquor Bill; I opened the judgment and paras 17-18 say so.
+  confidence: high
+  fable: |-
+    View: label "cannot be signed in present form" as an inference from s79(5). Verified, and the text goes further: Liquor Bill [1999] ZACC 15 paras 17-18 (opened on the Court's repository) says the President may not sign where the Bill is unconstitutional only in part. The 2026 order does not repeat that, so its application to this Bill is drafted as an inference from s79(5) and Liquor Bill.

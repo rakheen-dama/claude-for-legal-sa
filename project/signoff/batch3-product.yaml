@@ -1,0 +1,1173 @@
+- id: P12
+  title: 'ECTA s43: no criminal offence; consumer may cancel within 14 days'
+  verdict: confirmed
+  law: |-
+    Section 43 creates no offence. A consumer may cancel within 14 days of receiving the goods or services if the supplier breaches s43(1) or (2) (s43(3)). Section 43(5) requires a sufficiently secure payment system, with civil liability for damage under s43(6). The disclosure list runs from s43(1)(a) to (r).
+  edits:
+  - path: jurisdictions/za/statutes/ecta.yaml
+    line: 79
+    current: |2-
+          note: "Non-compliance is a criminal offence under s43(5)"
+    proposed: |2-
+          note: "Not a criminal offence. Non-compliance with s43(1) or (2) lets the consumer cancel: see ecommerce_disclosure_cancellation"
+
+        ecommerce_disclosure_cancellation:
+          ref: "ECTA s43(3)-(4)"
+          value: 14
+          unit: "days"
+          effective_from: "2002-08-30"
+          effective_until: null
+          effect: "If a supplier fails to comply with s43(1) or (2), the consumer may cancel the transaction within 14 days of receiving the goods or services; the supplier must refund all payments minus the direct cost of returning the goods"
+
+        ecommerce_secure_payment:
+          ref: "ECTA s43(5)-(6)"
+          value: "supplier must use a sufficiently secure payment system"
+          effective_from: "2002-08-30"
+          effective_until: null
+          effect: "A supplier must utilise a payment system sufficiently secure with reference to accepted technological standards and the type of transaction, and is liable for any damage suffered by a consumer due to failure to do so"
+  - path: jurisdictions/za/product-legal/topics/e-commerce-and-digital.md
+    line: 13
+    current: |-
+      | Full name and legal status | s43(1)(a) | Company name, registration number, whether (Pty) Ltd, CC, sole proprietor, etc. |
+      | Physical address | s43(1)(b) | Street address — not a PO Box |
+      | Telephone number | s43(1)(c) | Landline or mobile where the supplier can be contacted |
+      | Website and email address | s43(1)(d) | Must be current and monitored |
+      | Membership of self-regulatory or accreditation body | s43(1)(e) | E.g., DMASA, ARB, industry association |
+      | Code of conduct to which the supplier subscribes | s43(1)(f) | If any |
+      | In the case of a legal person: office-bearer responsible for the website | s43(1)(g) | Named individual |
+      | Physical address for receiving legal service of process | s43(1)(h) | Must accept physical service |
+      | Description of main characteristics of goods or services | s43(1)(i) | Sufficient to enable informed decision |
+      | Full price including transport, taxes, fees | s43(1)(j) | All-inclusive price — no hidden charges at checkout |
+      | Payment method | s43(1)(k) | Accepted payment methods |
+      | Terms of agreement, including cooling-off and return policies | s43(1)(l) | Must be available before transaction |
+      | Time within which goods will be dispatched or services rendered | s43(1)(m) | Must state delivery timeline |
+      | Complaint procedure | s43(1)(n) | How to lodge complaints |
+      | Security and privacy policy | s43(2) | How payment and personal data are secured |
+      | Return, exchange, and refund policy | s43(2) | Clear terms for returns |
+
+      ### Criminal offence (s43(5))
+
+      Non-compliance with s43 disclosure requirements is a criminal offence. Beyond the criminal risk, failure to make required disclosures may undermine the enforceability of the terms and conditions of the online transaction, as the consumer may argue they did not have the information necessary to make an informed decision.
+    proposed: |-
+      | Full name and legal status | s43(1)(a) | Company name, registration number, whether (Pty) Ltd, CC, sole proprietor, etc. |
+      | Physical address and telephone number | s43(1)(b) | Street address — not a PO Box; number where the supplier can be contacted |
+      | Website and email address | s43(1)(c) | Must be current and monitored |
+      | Membership of self-regulatory or accreditation body, with its contact details | s43(1)(d) | E.g., DMASA, ARB, industry association |
+      | Code of conduct to which the supplier subscribes, and how to access it | s43(1)(e) | If any |
+      | In the case of a legal person: registration number, names of office bearers, place of registration | s43(1)(f) | — |
+      | Physical address for receiving legal service of documents | s43(1)(g) | Must accept physical service |
+      | Description of main characteristics of goods or services | s43(1)(h) | Sufficient to enable informed decision |
+      | Full price including transport, taxes, fees | s43(1)(i) | All-inclusive price — no hidden charges at checkout |
+      | Payment method | s43(1)(j) | Accepted payment methods |
+      | Terms of agreement, including guarantees, and how to access, store and reproduce them | s43(1)(k) | Must be available before transaction |
+      | Time within which goods will be dispatched or services rendered | s43(1)(l) | Must state delivery timeline |
+      | How and for how long consumers can access a full record of the transaction | s43(1)(m) | Manner and period |
+      | Return, exchange, and refund policy | s43(1)(n) | Clear terms for returns |
+      | Alternative dispute resolution code to which the supplier subscribes | s43(1)(o) | If any, and how to access it |
+      | Security procedures and privacy policy | s43(1)(p) | How payment and personal data are secured |
+      | Minimum duration of ongoing or recurring agreements | s43(1)(q) | Where appropriate |
+      | Consumer's s44 cooling-off rights | s43(1)(r) | Where s44 applies |
+
+      ### Remedy for non-compliance (s43(3)-(6))
+
+      Non-compliance with s43(1) or (2) is not a criminal offence under ECTA. If the supplier fails to make the disclosures or to give the review-and-correct opportunity, the consumer may cancel within 14 days of receiving the goods or services (s43(3)); the consumer returns the performance (or stops using the services) and the supplier refunds all payments less the direct cost of returning the goods (s43(4)). Separately, the supplier must use a sufficiently secure payment system (s43(5)) and is liable for damage the consumer suffers if it does not (s43(6)). Consumers may complain to the National Consumer Commission (s49). Beyond the statutory remedy, failure to make required disclosures may undermine the enforceability of the terms and conditions of the online transaction, as the consumer may argue they did not have the information necessary to make an informed decision.
+  - path: jurisdictions/za/product-legal/topics/e-commerce-and-digital.md
+    line: 116
+    current: |-
+      | Disclosure of identity and contact details | s43(1)(a-h) | s22 (plain language) | s18(1)(a) (responsible party identity) |
+    proposed: |-
+      | Disclosure of identity and contact details | s43(1)(a-g) | s22 (plain language) | s18(1)(a) (responsible party identity) |
+  - path: jurisdictions/za/product-legal/topics/e-commerce-and-digital.md
+    line: 117
+    current: |-
+      | Full pricing disclosed before transaction | s43(1)(j) | s23 (right to information in plain language) | — |
+    proposed: |-
+      | Full pricing disclosed before transaction | s43(1)(i) | s23 (right to information in plain language) | — |
+  - path: jurisdictions/za/product-legal/topics/e-commerce-and-digital.md
+    line: 118
+    current: |-
+      | Terms and conditions available before transaction | s43(1)(l) | s49 (adverse terms conspicuously drawn to attention) | — |
+    proposed: |-
+      | Terms and conditions available before transaction | s43(1)(k) | s49 (adverse terms conspicuously drawn to attention) | — |
+  - path: jurisdictions/za/product-legal/topics/e-commerce-and-digital.md
+    line: 120
+    current: |-
+      | Privacy policy / data processing notice | s43(2) (security + privacy) | — | s18 (full data subject notification) |
+    proposed: |-
+      | Privacy policy / data processing notice | s43(1)(p) (security + privacy) | — | s18 (full data subject notification) |
+  - path: jurisdictions/za/product-legal/topics/e-commerce-and-digital.md
+    line: 121
+    current: |-
+      | Complaint mechanism | s43(1)(n) | s69-71 (complaint resolution) | s74 (complaint to Information Regulator) |
+    proposed: |-
+      | Complaint mechanism | s43(1)(o) (ADR code, if any); s49 (complaint to NCC) | s69-71 (complaint resolution) | s74 (complaint to Information Regulator) |
+  - path: jurisdictions/za/product-legal/topics/e-commerce-and-digital.md
+    line: 131
+    current: |-
+      | **ECTA e-commerce disclosure failures (s43-52)** | Criminal offence (s43(5)). Non-compliance undermines T&C enforceability. ECTA + CPA apply in parallel. | Physical address disclosed? Full pricing? Complaint procedure? Security/privacy disclosures? Review-and-correct step? Cooling-off honoured? 30-day performance? |
+    proposed: |-
+      | **ECTA e-commerce disclosure failures (s43-49)** | Consumer may cancel within 14 days and recover payments (s43(3)-(4)); civil liability for insecure payment system (s43(5)-(6)). Not a criminal offence. Non-compliance undermines T&C enforceability. ECTA + CPA apply in parallel. | Physical address disclosed? Full pricing? Complaint procedure? Security/privacy disclosures? Review-and-correct step? Cooling-off honoured? 30-day performance? |
+  - path: jurisdictions/za/product-legal/topics/sector-regulatory-map.md
+    line: 37
+    current: |-
+      | **ECTA** | Any product sold via electronic transaction (website, app, online signup) | — (enforced via criminal law + CPA overlap) |
+    proposed: |-
+      | **ECTA** | Any product sold via electronic transaction (website, app, online signup) | NCC (consumer complaints, s49); consumer cancellation rights (s43(3), s44) |
+  - path: jurisdictions/za/product-legal/topics/sector-regulatory-map.md
+    line: 159
+    current: |-
+      | Criminal prosecution | Fines + imprisonment | ECTA s43(5), Lotteries Act, Cybercrimes Act |
+    proposed: |-
+      | Criminal prosecution | Fines + imprisonment | Lotteries Act, Cybercrimes Act |
+  sources:
+  - title: Electronic Communications and Transactions Act 25 of 2002, GG 23708
+    locator: s43(3)
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/a25-02.pdf
+    file: b3b/ecta/ecta.txt
+    quote: "(3) If a supplier  fails to comply with the provisions of subsection (1) or (2), the \nconsumer may cancel the transaction within 14 days of receiving the  goods  or services \nunder the transaction."
+    currency: |-
+      As-enacted Gazette text. Amending Acts checked: CPA Sch 1 (s1, s49), POPIA Schedule (s1; repeal of ss45, 50, 51) and Cybercrimes Act Schedule (ss85-89). None changes ss42-44 or 46. gov.za's ECTA page lists the CPA and Cybercrimes Act as amending Acts.
+  - title: ECTA 25 of 2002
+    locator: s43(5)
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/a25-02.pdf
+    file: b3b/ecta/ecta.txt
+    quote: |-
+      (5) The  supplier must utilise a payment  system that is sufficiently  secure with
+    currency: |-
+      As-enacted Gazette text. Amending Acts checked: CPA Sch 1 (s1, s49), POPIA Schedule (s1; repeal of ss45, 50, 51) and Cybercrimes Act Schedule (ss85-89). None changes ss42-44 or 46. gov.za's ECTA page lists the CPA and Cybercrimes Act as amending Acts.
+  - title: ECTA 25 of 2002
+    locator: s43(6)
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/a25-02.pdf
+    file: b3b/ecta/ecta.txt
+    quote: "(6) The supplier is liable for any damage suffered by a  consumer due  to a failure by \nthe supplier to comply  with  subsection (5)."
+    currency: |-
+      As-enacted Gazette text. Amending Acts checked: CPA Sch 1 (s1, s49), POPIA Schedule (s1; repeal of ss45, 50, 51) and Cybercrimes Act Schedule (ss85-89). None changes ss42-44 or 46. gov.za's ECTA page lists the CPA and Cybercrimes Act as amending Acts.
+  - title: ECTA 25 of 2002 (LawCodex transcription of the Gazette)
+    locator: s43(1)(n)-(p)
+    url: https://github.com/LawCodex/za/blob/main/acts/2002/2002-25-electronic-communications-and-transactions.md
+    file: b3b/lc-2002-25-electronic-communications-and-transactions.txt
+    quote: |-
+      (n) the return, exchange and refund policy of that supplier;
+    currency: |-
+      Used for the paragraph lettering; same Gazette text.
+  - title: Consumer Protection Act 68 of 2008, Sch 1 Part B (amends ECTA s49)
+    locator: item 2
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/321864670.pdf
+    file: b3b/lc-2008-68-consumer-protection.txt
+    quote: |-
+      49\. Complaints to [Consumer Affairs Committee] Commission A consumer may lodge a complaint with the [Consumer Affairs Committee] Commission in respect of any non-compliance with the provisions of this Chapter by a supplier.
+    currency: |-
+      In force with the CPA, 31 March 2011 (gov.za CPA page, GG 33581).
+  knock_on:
+  - product-legal evals citing 'ECTA s43' stay correct (launch-review/case-03, marketing-claims-review/case-04)
+  - 'e-commerce-and-digital.md table: the old ''Complaint procedure s43(1)(n)'' row does not exist in the Act and is replaced; line 131''s ''What to check'' still lists a complaint procedure, harmless'
+  - 'scripts/test-za-overlays.sh RETIRED_LITERALS: add ''s43\(5\)\)\. Non-compliance'''
+  - 'ECTA is not in the kazi-legal-za mirror: no change'
+  - 'not in scope, noticed: s46 entry says refund ''if unable to perform'' correctly, but omits the s46(2) right to cancel on seven days'' notice'
+  confidence: high
+  second_opinion: |-
+    Perplexity agreed on s43(3), (5) and (6). Verified in the Gazette text.
+- id: P13
+  title: ECTA s45 (spam) repealed by POPIA from 30 June 2021
+  verdict: confirmed
+  law: |-
+    ECTA s45 was repealed by the POPIA Schedule, read with s110, from 30 June 2021. Unsolicited electronic direct marketing is now governed by POPIA s69; every such message must identify the sender and give an address or contact details for opting out (s69(4)).
+  edits:
+  - path: jurisdictions/za/statutes/ecta.yaml
+    line: 105
+    current: |2-
+        spam_unsolicited_communications:
+          ref: "ECTA s45"
+          value: "unsolicited electronic communications must include opt-out and source identification"
+          effective_from: "2002-08-30"
+          effective_until: null
+          effect: "Unsolicited electronic communications must contain an opt-out mechanism enabling the recipient to cancel the subscription, and must identify the source and sender of the communication"
+          note: "Overlaps with POPIA s69 regulation of direct marketing by electronic means"
+    proposed: |2-
+        spam_unsolicited_communications:
+          ref: "ECTA s45"
+          value: "unsolicited electronic communications had to include opt-out and source identification"
+          effective_from: "2002-08-30"
+          effective_until: "2021-06-29"
+          effect: "Unsolicited commercial communications had to give the consumer the option to cancel the subscription to the mailing list and, on request, the source from which the personal information was obtained"
+          note: "Repealed by the POPIA Schedule read with s110, from 30 June 2021 (Proc R21 of 2020, GG 43461). Retained for temporal queries. Direct marketing by electronic communication is now regulated by POPIA s69"
+  - path: jurisdictions/za/product-legal/topics/e-commerce-and-digital.md
+    line: 70
+    current: |-
+      Three overlapping frameworks regulate electronic direct marketing in South Africa:
+    proposed: |-
+      The following frameworks regulate electronic direct marketing in South Africa. ECTA s45 (opt-out spam rule) was repealed by the POPIA Schedule with effect from 30 June 2021 and must not be relied on.
+  - path: jurisdictions/za/product-legal/topics/e-commerce-and-digital.md
+    line: 72
+    current: |-
+      ### ECTA s45
+
+      - Unsolicited commercial communications must include an option to cancel subscription to the mailing list.
+      - Messages must contain the identity and physical address of the sender.
+      - A person who has opted out must not receive further communications.
+      - Non-compliance is an offence.
+
+      ### POPIA s69
+    proposed: |-
+      ### POPIA s69
+  - path: jurisdictions/za/product-legal/topics/e-commerce-and-digital.md
+    line: 85
+    current: |-
+      - The data subject must be able to opt out at no cost and with no conditions.
+    proposed: |-
+      - The data subject must be able to opt out at no cost and with no conditions.
+      - Every direct marketing communication must identify the sender (or the person on whose behalf it is sent) and give an address or other contact details to which an opt-out request may be sent (s69(4)).
+  - path: jurisdictions/za/product-legal/topics/e-commerce-and-digital.md
+    line: 93
+    current: |-
+      | Scenario | ECTA s45 | POPIA s69 | DMASA Code |
+      |---|---|---|---|
+      | New prospect, no prior relationship | Must include opt-out + address | Requires prior opt-in consent | Consent record required |
+      | Existing customer, similar product | Must include opt-out + address | Soft opt-in permitted; must offer opt-out | Suppression list check |
+      | Customer who opted out | Prohibited | Prohibited | Suppression list enforced |
+      | SMS/push notification (not email) | ECTA applies (electronic communication) | POPIA s69 applies (any electronic medium) | DMASA covers all direct marketing channels |
+    proposed: |-
+      | Scenario | POPIA s69 | DMASA Code |
+      |---|---|---|
+      | New prospect, no prior relationship | Requires prior opt-in consent; sender identity + opt-out contact details | Consent record required |
+      | Existing customer, similar product | Soft opt-in permitted; must offer opt-out; sender identity + opt-out contact details | Suppression list check |
+      | Customer who opted out | Prohibited | Suppression list enforced |
+      | SMS/push notification (not email) | POPIA s69 applies (any electronic medium) | DMASA covers all direct marketing channels |
+  - path: jurisdictions/za/product-legal/topics/e-commerce-and-digital.md
+    line: 122
+    current: |-
+      | Consent for marketing | s45 (opt-out mechanism) | — | s69 (opt-in or existing customer exception) |
+    proposed: |-
+      | Consent for marketing | — (s45 repealed) | — | s69 (opt-in or existing customer exception) |
+  sources:
+  - title: POPIA 4 of 2013, Schedule (consolidated)
+    locator: Act 25 of 2002, item 2
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3b/lx-popia-schedule.txt
+    quote: |-
+      2. The repeal of sections 45, 50 and 51.
+    currency: |-
+      POPIA s110 (which gives effect to the Schedule) commenced on 30 June 2021 (Proc R21 of 2020, GG 43461).
+  - title: Proclamation R21 of 2020, GG 43461, 22 June 2020
+    locator: (b)
+    url: https://www.gov.za/sites/default/files/gcis_document/202006/43461rg11136pr21.pdf
+    file: b3b/proc21/proc21.txt
+    quote: "(b) 30 June 2021 as the date on which sections 110 and 114(4), \nof the said Act shall commence."
+    currency: |-
+      The commencement notice itself; no amending proclamation found on the gov.za POPIA page.
+  - title: POPIA 4 of 2013 (consolidated)
+    locator: s69(4)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3b/lx-popia-s69.txt
+    quote: |-
+      (4) Any communication for the purpose of direct marketing must contain—
+      (a) details of the identity of the sender or the person on whose behalf the communication has been sent; and
+      (b) an address or other contact details to which the recipient may send a request that such communications cease.
+    currency: |-
+      Local consolidation about May 2025; no later amending Act found (the POPIA amendments on the watchlist are proposals).
+  knock_on:
+  - 'batch3-privacy P28 inserts the CPA opt-out registry at the ''### DMASA Code of Conduct'' heading of the same section: different lines, apply both'
+  - 'product-legal/router.md still loads ecta.yaml: no change'
+  - 'noticed, not fixed: e-commerce topic line 81-85 does not state the once-only consent request (s69(2)) or the collection-in-a-sale condition (s69(3)(a)); audit lists this as MED'
+  confidence: high
+  second_opinion: |-
+    Perplexity agreed and gave the same commencement. Verified against the POPIA Schedule and Proclamation R21.
+- id: P14
+  title: CPA s16 and ECTA s44 never apply to the same transaction
+  verdict: confirmed
+  law: |-
+    CPA s16 does not apply to a transaction if ECTA s44 applies to it (s16(1)). On a textual reading (no case found), s16 can still apply where ECTA s42(2) takes the electronic transaction out of s44 and it resulted from direct marketing. Under s44 the seven days run from receipt of goods, or from conclusion of the agreement for services.
+  edits:
+  - path: jurisdictions/za/product-legal/topics/consumer-protection.md
+    line: 146
+    current: |-
+      - **Duration:** 7 days from date of delivery.
+      - **Trigger:** Any transaction concluded by electronic means (website purchase, app purchase, online signup).
+    proposed: |-
+      - **Duration:** 7 days after the date of receipt of goods, or after conclusion of the agreement for services (s44(1)).
+      - **Trigger:** Transaction concluded by electronic means (website purchase, app purchase, online signup) by a natural-person end user, unless excluded by s42(2) (e.g. financial services, auctions, everyday foodstuffs delivered to the home, services begun with the consumer's consent within the 7 days, made-to-order or perishable goods, unsealed software or recordings, newspapers and books, gaming and lottery services, accommodation/transport/catering/leisure for a specific date).
+  - path: jurisdictions/za/product-legal/topics/consumer-protection.md
+    line: 150
+    current: |-
+      ### When both apply
+
+      If a consumer receives a marketing email (direct marketing) containing a link to a website (e-commerce), both CPA s16 and ECTA s44 may apply. In practice, the consumer benefits from whichever period is more favourable. Product flows must accommodate both cooling-off periods.
+    proposed: |-
+      ### Which regime applies
+
+      The two do not overlap: CPA s16 does not apply to a transaction if ECTA s44 applies to it (CPA s16(1)). If a consumer receives a marketing email (direct marketing) and buys on the website (e-commerce), ECTA s44 governs the cooling-off. CPA s16 governs where the direct-marketing transaction is not an electronic transaction, or, on a textual reading of s16(1) with ECTA s42(2) (no case found), is an electronic transaction that s42(2) excludes from s44 (and the CPA otherwise applies). Product flows must identify which regime applies to each transaction.
+  - path: jurisdictions/za/product-legal/topics/e-commerce-and-digital.md
+    line: 50
+    current: |-
+      A consumer may cancel an electronic transaction without reason or penalty within 7 days of receiving the goods or concluding the service agreement. The supplier must refund all payments within 30 days of cancellation.
+    proposed: |-
+      A consumer may cancel an electronic transaction without reason or penalty within 7 days after receiving the goods or concluding the service agreement. The supplier must refund all payments within 30 days of cancellation.
+  - path: jurisdictions/za/product-legal/topics/e-commerce-and-digital.md
+    line: 52
+    current: |-
+      This right cannot be excluded by contract. It applies to all electronic transactions (not just direct marketing, distinguishing it from CPA s16).
+    proposed: |-
+      This right cannot be excluded by contract (s48). It is not limited to direct marketing, but it does not apply to the transactions listed in s42(2) (e.g. financial services, auctions, everyday foodstuffs delivered to the home, services begun with consent within the 7 days, made-to-order or perishable goods, unsealed software, gaming and lottery services, date-specific travel, accommodation, catering and leisure). Where s44 applies, CPA s16 does not (CPA s16(1)).
+  - path: jurisdictions/za/product-legal/topics/e-commerce-and-digital.md
+    line: 119
+    current: |-
+      | Right to cancel / cooling-off | s44 (7 days, e-commerce) | s16 (5 business days, direct marketing) | — |
+    proposed: |-
+      | Right to cancel / cooling-off | s44 (7 days, e-commerce; s42(2) exclusions) | s16 (5 business days, direct marketing; not where ECTA s44 applies) | — |
+  - path: jurisdictions/za/statutes/ecta.yaml
+    line: 94
+    current: |2-
+          effect: "A natural person who has concluded an electronic transaction may cancel the transaction within 7 days of receiving the goods or services, without reason or penalty; the supplier must refund all payments within 30 days of cancellation"
+          note: "More generous than CPA s16 cooling-off period of 5 business days"
+    proposed: |2-
+          effect: "A consumer (natural person, end user) may cancel an electronic transaction without reason or penalty within 7 days after receipt of the goods or, for services, after conclusion of the agreement; the only charge is the direct cost of returning the goods and the supplier must refund within 30 days of cancellation"
+          note: "Does not apply to the transactions listed in s42(2). Where s44 applies, CPA s16 does not (CPA s16(1))"
+  - path: jurisdictions/za/statutes/cpa.yaml
+    line: 56
+    current: |2-
+          effect: "A consumer who entered into a transaction as a result of direct marketing may cancel it within 5 business days after the later of the date on which the agreement was concluded or the goods were delivered."
+    proposed: |2-
+          effect: "A consumer who entered into a transaction as a result of direct marketing may cancel it within 5 business days after the later of the date on which the agreement was concluded or the goods were delivered."
+          note: "Does not apply if ECTA s44 applies to the transaction (s16(1))."
+  sources:
+  - title: Consumer Protection Act 68 of 2008, GG 32186
+    locator: s16(1)
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/321864670.pdf
+    file: b3b/cpa/cpa.txt
+    quote: |-
+      16. (1) This section does not apply to a transaction if section 44 of the Electronic
+      Communications and Transactions Act applies to that transaction.
+    currency: |-
+      gov.za lists one amending Act, the National Credit Amendment Act 19 of 2014, which concerns credit. The 2026 CPA Amendment Regulations (GN R7380, GG 54521) do not change s16.
+  - title: ECTA 25 of 2002
+    locator: s42(2)
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/a25-02.pdf
+    file: b3b/ecta/ecta.txt
+    quote: |-
+      (2) Section 44 does not apply to an electronic transaction-
+    currency: |-
+      As-enacted Gazette text. Amending Acts checked: CPA Sch 1 (s1, s49), POPIA Schedule (s1; repeal of ss45, 50, 51) and Cybercrimes Act Schedule (ss85-89). None changes ss42-44 or 46. gov.za's ECTA page lists the CPA and Cybercrimes Act as amending Acts.
+  - title: ECTA 25 of 2002
+    locator: s44(1)
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/a25-02.pdf
+    file: b3b/ecta/ecta.txt
+    quote: "(a) of goods within seven days  after the date of the receipt of the goods; or \nID) of services within seven days  after the date of the conclusion of the agreement."
+    currency: |-
+      As-enacted Gazette text. Amending Acts checked: CPA Sch 1 (s1, s49), POPIA Schedule (s1; repeal of ss45, 50, 51) and Cybercrimes Act Schedule (ss85-89). None changes ss42-44 or 46. gov.za's ECTA page lists the CPA and Cybercrimes Act as amending Acts. Scan: "ID)" is (b).
+  knock_on:
+  - 'evals/product-legal/is-this-a-problem/case-02-auto-enroll-premium.yaml: ''ECTA cooling-off must be honoured'' holds only if s42(2)(d) (services begun with consent inside seven days) does not apply; consider adding that to notes'
+  - 'cpa.yaml effective dates use 2011-04-01; gov.za gives 31 March 2011 (GG 33581): not changed here'
+  - batch3-privacy P28 also edits cpa.yaml (line 143) at a different place
+  confidence: high
+  second_opinion: |-
+    Perplexity agreed that s16 falls away where s44 applies and revives for s42(2) exclusions if the CPA otherwise applies. The second step is my reading of s16(1) with s42(2); the texts verified do not say it in terms and no case was relied on. Asked again for a decision on this point: it found none.
+  fable: |-
+    View: keep the rule that s44 displaces s16, and label the s42(2) revival as a textual reading. s16(1) and s42(2) were read in the gov.za texts; Perplexity, asked directly, found no decision on the point.
+- id: P15
+  title: 'Cybercrimes Act: s19 penalties; ss41-44 and s54 not in force; no CSIRT duty'
+  verdict: confirmed
+  law: |-
+    Penalties are in s19: 15 years only for s11(1); 10 years for ss3(1)-(2), 4(1), 5(1), 6(1), 7(1); five years for ss2(1)-(2), 3(3), 7(2); three years for ss14-16. Section 41 lets a designated police official order 21-day preservation; s42 lets a magistrate or judge order preservation for up to 90 days. Proclamation R42 of 2021 excluded ss41-44 and s54, and Part VI of Chapter 2 (ss20-23), from the 1 December 2021 commencement. Section 54 reports go to SAPS, for offence categories still to be prescribed; failure is an offence with a fine up to R50 000. There is no CSIRT reporting duty.
+  edits:
+  - path: jurisdictions/za/statutes/cybercrimes.yaml
+    line: 34
+    current: |2-
+          effect: "Electronic communications service providers and financial institutions must report to the South African Police Service within 72 hours of becoming aware that their systems have been involved in the commission of an offence under this Act."
+          note: "NOT YET IN FORCE — will commence on a date to be proclaimed by the President. When in force, creates a parallel reporting obligation alongside POPIA s22 notification to the Information Regulator."
+    proposed: |2-
+          effect: "Electronic communications service providers and financial institutions aware that their electronic communications service or network is involved in an offence in a category or class prescribed under s54(2) (from Part I of Chapter 2) must report it to the South African Police Service without undue delay and, where feasible, not later than 72 hours after becoming aware, and must preserve information that may assist SAPS. Failure is an offence: fine up to R50 000 (s54(3)). No duty to monitor data or seek out unlawful activity (s54(4))."
+          note: "NOT YET IN FORCE — excluded from the 1 December 2021 commencement (Proc R42 of 2021, GG 45562); will commence on a date to be proclaimed by the President, and the Minister of Police must also prescribe the offence categories and reporting form by Gazette notice. When in force, creates a parallel reporting obligation alongside POPIA s22 notification to the Information Regulator."
+  - path: jurisdictions/za/statutes/cybercrimes.yaml
+    line: 37
+    current: |2-
+        penalties_serious:
+          ref: "Cybercrimes Act s18"
+          value: 15
+          unit: "years maximum imprisonment"
+          effective_from: "2021-12-01"
+          effective_until: null
+          effect: "Persons found guilty of cybercrime offences under this Act face fines and prison sentences of up to 15 years."
+
+        evidence_preservation:
+          ref: "Cybercrimes Act s41"
+          value: true
+          effective_from: "2021-12-01"
+          effective_until: null
+          effect: "A magistrate or judge may direct any person to preserve data that may be relevant to an investigation for a specified period."
+
+        csirt_reporting_obligation:
+          ref: "Cybercrimes Act s54"
+          value: "electronic communications service providers and financial institutions must report cyber offences to CSIRT"
+          effective_from: null
+          effective_until: null
+          effect: "ESPs and financial institutions must report certain cyber security incidents to national CSIRT within prescribed timeframe once section is brought into force"
+          note: "Section 54 NOT YET IN FORCE — awaiting proclamation. Monitor Government Gazette for commencement date"
+    proposed: |2-
+        penalties_serious:
+          ref: "Cybercrimes Act s19(3)"
+          value: 15
+          unit: "years maximum imprisonment (s11(1) only)"
+          effective_from: "2021-12-01"
+          effective_until: null
+          effect: "Fine or imprisonment, or both, up to: 15 years for aggravated offences under s11(1); 10 years for s3(1) or (2), 4(1), 5(1), 6(1) or 7(1) (s19(2)); 5 years for s2(1) or (2), 3(3) or 7(2) (s19(1)); 3 years for malicious communications under ss14-16 (s19(7)). For ss8, 9(1) or (2), 10 and 11(2) the court imposes an appropriate sentence under s276 of the Criminal Procedure Act within its penal jurisdiction, unless another law prescribes a penalty (s19(4))."
+
+        evidence_preservation:
+          ref: "Cybercrimes Act s41"
+          value: 21
+          unit: "days"
+          effective_from: null
+          effective_until: null
+          effect: "A specifically designated police official may direct a person, electronic communications service provider or financial institution to preserve data for 21 days from service; it may be extended once, by a s42 direction, for up to 90 days."
+          note: "NOT YET IN FORCE — ss41-44 were excluded from the 1 December 2021 commencement (Proc R42 of 2021, GG 45562) and await proclamation."
+
+        evidence_preservation_court:
+          ref: "Cybercrimes Act s42"
+          value: 90
+          unit: "days maximum"
+          effective_from: null
+          effective_until: null
+          effect: "A magistrate or judge of the High Court may, on application by a police official, issue a preservation of evidence direction for a specified period of up to 90 days."
+          note: "NOT YET IN FORCE — see evidence_preservation."
+  - path: jurisdictions/za/privacy-legal/topics/enforcement-and-compliance.md
+    line: 317
+    current: |-
+      | What must be reported | Any offence identified under the Cybercrimes Act (unlawful access, interception, data interference) |
+      | Timeline | **72 hours** from becoming aware of the offence |
+      | Reporting to | SAPS — designated cybercrime unit |
+      | Status | **Not yet in force** — commencement date not yet proclaimed. Minister must designate the categories of ESPs and FIs |
+      | Penalty for failure | Fine or imprisonment (penalty provisions in s18 of the Cybercrimes Act — up to 15 years for certain offences) |
+    proposed: |-
+      | What must be reported | Offences in the categories or classes (from Part I of Chapter 2) prescribed by the Minister of Police by Gazette notice (s54(2)) |
+      | Timeline | Without undue delay and, where feasible, not later than **72 hours** after becoming aware of the offence |
+      | Reporting to | SAPS, in the prescribed form and manner. There is no CSIRT reporting duty in the Act |
+      | Status | **Not yet in force** — excluded from commencement by Proclamation R42 of 2021 (GG 45562); no later proclamation. The Minister of Police must also prescribe the offence categories and the reporting form |
+      | Penalty for failure | Fine not exceeding R50 000 (s54(3)). The s19 sentences (up to 15 years, for s11(1) only) are for the cybercrimes themselves |
+  - path: jurisdictions/za/privacy-legal/topics/enforcement-and-compliance.md
+    line: 330
+    current: |-
+      4. Evidence preservation obligations under s41 may apply, requiring the responsible party to preserve data that could be relevant to a criminal investigation
+    proposed: |-
+      4. s54(1)(b) will require the ESP or FI to preserve information that may assist SAPS. The preservation and disclosure directions in ss41–44 (s41: designated police official, 21 days; s42: magistrate or judge, up to 90 days) are also not yet in force
+  - path: jurisdictions/za/evals/privacy-legal/reg-gap-analysis/case-02-cybercrimes-s54.yaml
+    line: 11
+    current: |2-
+        - "Evidence preservation procedures under s41"
+    proposed: |2-
+        - "Evidence preservation under s54(1)(b) (not yet in force); s41-44 directions also not yet in force"
+  - path: jurisdictions/za/evals/privacy-legal/reg-gap-analysis/case-02-cybercrimes-s54.yaml
+    line: 13
+    current: |2-
+        - "POPIA s22"
+        - "Cybercrimes Act s41"
+    proposed: |2-
+        - "POPIA s22"
+  sources:
+  - title: Cybercrimes Act 19 of 2020, GG 44651, 1 June 2021
+    locator: s19(3)
+    url: https://www.gov.za/sites/default/files/gcis_document/202106/44651gon324.pdf
+    file: b3b/cyberact/cyberact.txt
+    quote: |-
+      (3) Any person who contravenes the provisions of section 11(1) is liable on conviction
+      to a ﬁne or to imprisonment for a period not exceeding 15 years or to both a ﬁne and such
+      imprisonment.
+    currency: |-
+      As enacted; gov.za lists no amending Act and no amendment of ss19, 41 or 54 was found in the Judicial Matters Amendment Act 15 of 2023.
+  - title: Cybercrimes Act 19 of 2020
+    locator: s19(2)
+    url: https://www.gov.za/sites/default/files/gcis_document/202106/44651gon324.pdf
+    file: b3b/cyberact/cyberact.txt
+    quote: |-
+      or 7(1) is liable on conviction to a ﬁne or to imprisonment for a period not exceeding 10
+      years or to both a ﬁne and such imprisonment.
+    currency: |-
+      As above.
+  - title: Cybercrimes Act 19 of 2020
+    locator: s41(1), (4)
+    url: https://www.gov.za/sites/default/files/gcis_document/202106/44651gon324.pdf
+    file: b3b/lc-2020-19-cybercrimes.txt
+    quote: |-
+      (4) An expedited preservation of data direction must direct the person, electronic communications service provider or financial institution affected thereby, from the time of service of the direction, and for a period of 21 days—
+    currency: |-
+      As above; LawCodex transcription of GG 44651.
+  - title: Cybercrimes Act 19 of 2020
+    locator: s41(1)
+    url: https://www.gov.za/sites/default/files/gcis_document/202106/44651gon324.pdf
+    file: b3b/lc-2020-19-cybercrimes.txt
+    quote: |-
+      41\. (1) A specifically designated police official may—
+    currency: |-
+      As above.
+  - title: Cybercrimes Act 19 of 2020
+    locator: s54(3)
+    url: https://www.gov.za/sites/default/files/gcis_document/202106/44651gon324.pdf
+    file: b3b/cyberact/cyberact.txt
+    quote: |-
+      not exceeding R50 000.
+    currency: |-
+      As above.
+  - title: Proclamation R42 of 2021, GG 45562, 30 November 2021
+    locator: (d), (f)
+    url: https://www.gov.za/sites/default/files/gcis_document/202112/45562re11363proc42.pdf
+    file: b3b/proc42/proc42.txt
+    quote: "(d) Chapter 4, with the exclusion of sections 38(1)(d), (e) and (f), 40(3) and (4), 41, \n42, 43 and 44; \n(e) Chapter 7; \n(f) Chapter 8, with the exclusion of section 54; and"
+    currency: |-
+      No later proclamation found: gov.za Act page still shows only this commencement; the Department of Justice Gazette-notice lists for 2021 to 29 November 2026 contain no other Cybercrimes Act commencement; a web search to November 2026 found none.
+  - title: gov.za, Cybercrimes Act 19 of 2020 page
+    locator: Commencement
+    url: https://www.gov.za/documents/acts/cybercrimes-act-19-2020-english-afrikaans-01-jun-2021
+    file: b3b/govza-cyber.txt
+    quote: |-
+      Chapter 7; Chapter 8 excl  section 54;
+    currency: |-
+      Fetched 1 December 2026.
+  knock_on:
+  - ss41-44 not being in force goes further than the audit finding (which listed only s54)
+  - 'Part VI of Chapter 2 (ss20-23, protection and take-down orders) is also not in force: see P25'
+  - practice-profile-template.md (privacy) lines 216, 219, 250, 399 and enforcement line 302, 376-377 are right as they stand
+  - 'cybercrimes.yaml unlawful_access, unlawful_interception and unlawful_interference: not in this item, but the s2 effect (''accesses or intercepts data'') reads like repealed ECTA s86; s2(1) and (2) concern acts in respect of, and access to, a computer system or storage medium. Worth a correction'
+  - 'watchlist.yaml: add Cybercrimes Act ss41-44, Part VI and s54 (unproclaimed)'
+  - litigation-legal overlays do not cite the Act; the mirror has no cybercrimes.yaml
+  confidence: high
+  second_opinion: |-
+    Perplexity gave the same s19 tiers and the same list of excluded sections. I verified s19 and ss41, 54 in the Gazette, the exclusions in Proclamation R42, and checked the Justice notice lists myself.
+- id: P22
+  title: 'CPA s36: free entry not mandatory; purchase at the ordinary price is allowed'
+  verdict: confirmed
+  law: |-
+    A promoter may not require consideration beyond the reasonable cost of posting or transmitting an entry (s36(3)(a); electronic cost at most R1.50, reg 11(1)). Requiring a purchase counts as consideration only if the price is more than the price, excluding discounts, ordinarily charged without the competition (s36(4)(b)). No free entry route and no total-prize-value disclosure is prescribed. Lotteries Act s54 is repealed; s56 and s57 create the offences.
+  edits:
+  - path: jurisdictions/za/product-legal/topics/advertising-and-claims.md
+    line: 113
+    current: |-
+      **Lawful promotional competition (CPA s36):** A competition conducted in the ordinary course of business to promote goods or services, provided:
+
+      1. **Free entry must be available** — there must be a genuine free alternative method of entry. No purchase necessary to enter.
+      2. **Written rules** — complete official rules must be available to all participants before or at the time of entry.
+      3. **Prize disclosure** — total prize value and allocation method must be disclosed.
+      4. **Winner determination** — by lot, skill, or a combination. Random draws are permitted if free entry is available.
+      5. **Independent oversight** — draws must be conducted or audited independently.
+      6. **No misleading representation** — the competition and its terms must comply with CPA s29.
+
+      **Unlawful lottery (Lotteries Act):** A scheme where entry requires consideration (payment, purchase, or other value), prizes are distributed by lot, and the outcome depends on chance. Operating an unlawful lottery is a criminal offence.
+
+      ### The boundary
+
+      The critical question is whether a "purchase" is genuinely required to enter. If the free entry method is:
+
+      - Buried in terms and conditions that participants are unlikely to read, or
+      - Practically more difficult than the paid entry, or
+      - Not genuinely accessible (e.g., "send a hand-written letter to PO Box..."),
+
+      the competition may be re-characterised as an unlawful lottery despite the nominal free entry option.
+    proposed: |-
+      **Lawful promotional competition (CPA s36, regulation 11 of GN R293 of 2011):** A competition conducted in the ordinary course of business to promote goods or services, with any prize above R1 (reg 11(4)), provided:
+
+      1. **No consideration to enter** (s36(3)(a), (4)) — other than the reasonable cost of posting or transmitting an entry (electronic entry: at most R1.50 in total, reg 11(1)-(2)). A required purchase is allowed if the price is not more than the price, excluding discounts, ordinarily charged for those or similar goods or services without the competition (s36(4)(b)). A free alternative method of entry is not required.
+      2. **Written rules** — prepared before the competition begins, available to the NCC and any participant on request and without cost, and kept (with the reg 11(6) records) for at least three years (s36(3)(c)).
+      3. **Offer contents (s36(5))** — the benefit or competition, steps to participate, basis on which results are determined, closing date, medium for announcing results, and where and when to obtain the rules and any prize. Total prize value is not prescribed.
+      4. **Winner determination** — by lot or chance, whether or not skill is also required (s36(1)(d)). No prize to the promoter's directors, members, partners, employees, agents or consultants, or to suppliers to the competition (s36(3)(b)(ii)).
+      5. **Independent oversight** — an independent accountant, registered auditor, attorney or advocate must oversee and certify the competition (reg 11(5)).
+      6. **No misleading representation and no late conditions** — the competition and its terms must comply with CPA s29; no further consideration may be required for a prize once results are announced (s36(2), (9)).
+
+      **Unlawful lottery (Lotteries Act):** A lottery is any scheme for distributing prizes by lot or chance. Taking part in, conducting, facilitating or promoting one is an offence unless authorised by the Lotteries Act or any other law (s57(1); see also s56). CPA s36 is that other law for promotional competitions; Lotteries Act s54 was repealed by CPA Schedule 1.
+
+      ### The boundary
+
+      The critical question is whether the entrant pays for the opportunity to take part. A competition falls outside s36, and may be an unlawful lottery, if:
+
+      - A participant pays directly or indirectly for the opportunity to participate, for access, or for a device to participate (s36(4)(a)), or
+      - The price of the goods or services that must be bought is above the price ordinarily charged without the competition (s36(4)(b)), or
+      - Entry costs exceed the reasonable posting or transmission cost (e.g., premium-rated SMS or calls above R1.50).
+  - path: jurisdictions/za/product-legal/topics/advertising-and-claims.md
+    line: 194
+    current: |-
+      | **Promotional competition non-compliance (CPA s36 + Lotteries Act)** | Criminal offence risk. Public-facing = fast escalation to NCC + social media. | Complete official rules? Entry genuinely free (not unlawful lottery)? POPIA-compliant data collection? Prizes honoured? |
+    proposed: |-
+      | **Promotional competition non-compliance (CPA s36 + Lotteries Act)** | Criminal offence risk. Public-facing = fast escalation to NCC + social media. | Complete official rules? No consideration beyond ordinary-price purchase or R1.50 electronic entry cost (not unlawful lottery)? Independent oversight (reg 11(5))? POPIA-compliant data collection? Prizes honoured? |
+  - path: jurisdictions/za/product-legal/topics/content-and-minors.md
+    line: 132
+    current: |-
+      3. **CPA s36** — can this be structured as a lawful promotional competition? (Free entry + rules + disclosure = lawful.)
+    proposed: |-
+      3. **CPA s36** — can this be structured as a lawful promotional competition? (No consideration beyond an ordinary-price purchase or entry transmission cost + rules + disclosure = lawful.)
+  - path: jurisdictions/za/product-legal/topics/content-and-minors.md
+    line: 134
+    current: |-
+      The safest approach: ensure a genuine free entry method, comply with CPA s36, and avoid any mechanic that requires payment for a chance to win.
+    proposed: |-
+      The safest approach: comply with CPA s36 and regulation 11, and avoid any mechanic that requires payment for a chance to win beyond an ordinary-price purchase of goods or services.
+  - path: jurisdictions/za/statutes/lotteries.yaml
+    line: 15
+    current: |2-
+          ref: "Lotteries Act s54"
+          value: "any lottery not authorised under this Act is unlawful"
+          effective_from: null
+          effective_until: null
+          effect: "Any lottery that is not authorised under the Lotteries Act constitutes an unlawful lottery, and conducting, promoting, or participating in an unlawful lottery is a criminal offence."
+
+        promotional_competition_boundary:
+          ref: "Lotteries Act s54 read with CPA s36"
+          value: "CPA promotional competitions exempt if entry does not require consideration beyond normal costs"
+          effective_from: "2011-04-01"
+          effective_until: null
+          effect: "Promotional competitions regulated under the Consumer Protection Act are exempt from the Lotteries Act prohibition provided entry does not require consideration beyond the normal cost of accessing the competition, including the cost of a phone call at normal rates or the price of the product."
+    proposed: |2-
+          ref: "Lotteries Act s57(1) read with s56"
+          value: "any lottery not authorised by or under this Act or any other law is unlawful"
+          effective_from: null
+          effective_until: null
+          effect: "Participating in, conducting, facilitating, promoting or deriving benefit from a lottery or sports pool that is not authorised by or under the Lotteries Act or any other law is a criminal offence (s57(1)). Section 56 prohibits certain lotteries and competitions conducted through media or in connection with trade."
+
+        promotional_competition_boundary:
+          ref: "CPA s36; CPA Regulations 2011 reg 11 (Lotteries Act s54 repealed by CPA Sch 1)"
+          value: "no consideration beyond entry transmission cost or an ordinary-price purchase"
+          effective_from: "2011-04-01"
+          effective_until: null
+          effect: "A promotional competition under CPA s36 is authorised by another law for purposes of Lotteries Act s57(1). The promoter may not require consideration other than the reasonable cost of posting or transmitting an entry (electronic: at most R1.50); a required purchase counts as consideration only if its price is more than the price, excluding discounts, ordinarily charged without the competition (s36(3)(a), (4))."
+  - path: jurisdictions/za/statutes/cpa.yaml
+    line: 114
+    current: |2-
+          effect: "Promotional competitions must have written rules, may not charge entry fees beyond standard communication costs, must disclose prizes and their values, and must be subject to independent verification of results"
+    proposed: |2-
+          effect: "Promotional competitions must have rules prepared before they begin, may not require consideration beyond the reasonable cost of posting or transmitting an entry (electronic: at most R1.50, reg 11(1)) or an ordinary-price purchase (s36(3)(a), (4)), must state the s36(5) particulars in the offer, and must be overseen and certified by an independent accountant, registered auditor, attorney or advocate (reg 11(5))"
+  - path: jurisdictions/za/evals/product-legal/is-this-a-problem/case-03-lucky-draw-referrals.yaml
+    line: 15
+    current: |2-
+        Tests promotional competition/lottery boundary detection. Is referral
+        a form of consideration? Entry must be genuinely free to avoid
+        unlawful lottery.
+    proposed: |2-
+        Tests promotional competition/lottery boundary detection. Is referral
+        a form of consideration? CPA s36(3)(a) and (4) bar consideration beyond
+        entry transmission cost; an ordinary-price purchase requirement is
+        allowed and a free entry route is not mandatory.
+  sources:
+  - title: Consumer Protection Act 68 of 2008, GG 32186 (LawCodex transcription)
+    locator: s36(3)(a)
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/321864670.pdf
+    file: b3b/lc-2008-68-consumer-protection.txt
+    quote: |-
+      (a) must not require any consideration to be paid by or on behalf of any participant in the promotional competition, other than the reasonable costs of posting or otherwise transmitting an entry form or device;
+    currency: |-
+      s36 unamended: gov.za lists only the National Credit Amendment Act 19 of 2014.
+  - title: Consumer Protection Act 68 of 2008
+    locator: s36(4)(b)
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/321864670.pdf
+    file: b3b/lc-2008-68-consumer-protection.txt
+    quote: |-
+      (b) participation in the promotional competition requires the purchase of any goods or services, and the price charged for those goods or services is more than the price, excluding discounts, ordinarily charged for those or similar goods or services without the opportunity of taking part in a promotional competition.
+    currency: |-
+      As above.
+  - title: CPA Regulations, GN R293 of 2011, GG 34180
+    locator: reg 11(1), (4), (5)
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/34180rg9515gon293.pdf
+    file: b3b/cparegs/cparegs.txt
+    quote: "(5) The promoter must ensure that an independent accountant, registered auditor, \nattorney or advocate oversees and certifies the conducting of the competition"
+    currency: |-
+      The CPA Amendment Regulations 2026 (GN R7380, GG 54521, 15 April 2026) were read: they change regs 1 and 4 and the annexures, not reg 11.
+  - title: CPA Regulations, GN R293 of 2011
+    locator: reg 11(1)
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/34180rg9515gon293.pdf
+    file: b3b/cparegs/cparegs.txt
+    quote: |-
+      transmitting an entry shall not exceed R1.50 (one Rand and fifty Cents).
+    currency: |-
+      As above.
+  - title: CPA 68 of 2008, Sch 1 Part C
+    locator: item 2
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/321864670.pdf
+    file: b3b/cpa/cpa.txt
+    quote: |-
+      Section 54 of the Lotteries Act, 1997 (Act No. 57 of 1997), is hereby repealed.
+    currency: |-
+      Commenced with the CPA on 31 March 2011 (gov.za CPA page, GG 33581).
+  - title: Lotteries Act 57 of 1997
+    locator: s57(1)
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/a57-97.pdf
+    file: b3b/lott/lott.txt
+    quote: |-
+      authorised by or under this Act or any other law, be guilty of an offence.
+    currency: |-
+      No amendment of ss56-57 found in the Lotteries Amendment Act 32 of 2013 (it deletes the definition of "promotional competition").
+  knock_on:
+  - practice-profile-template.md (product) line 439 ('mandatory disclosures, competition rules, and prize details') is acceptable
+  - 'evals launch-review/case-03: asks whether signup is consideration, still right'
+  - 'lotteries.yaml criminal_penalties (s57) states penalties; the penalty clause is not s57 (it lists offences): check s62'
+  - 'Lotteries Act s56(b) as printed still refers to ''a promotional competition contemplated in section 54'': a drafting leftover after the repeal'
+  - 'lotteries.yaml lottery_definition says ''for consideration''; the s1 definition does not require consideration: not changed here'
+  confidence: high
+  second_opinion: |-
+    Perplexity agreed that a purchase at the ordinary price may be required and that neither a free route nor total prize value is prescribed, calling the purchase point its better reading. Verified in s36(3)-(5) and reg 11; no case was relied on.
+- id: P23
+  title: 'Online gambling: s11 prohibits interactive games; licensed online betting is different; 2008 regulations never in force'
+  verdict: confirmed
+  law: |-
+    Section 11 of the National Gambling Act bars interactive games (gambling games over the internet) except as authorised by national law; the 2008 Amendment Act and the draft Interactive Gambling Regulations never came into operation. A bet with a bookmaker is not a 'gambling game' (s5(2)(a)), so provincially licensed online betting is outside s11 but s8 requires a licence. Advertising is regulated by s15; s16 is about gambling debts.
+  edits:
+  - path: jurisdictions/za/product-legal/topics/content-and-minors.md
+    line: 110
+    current: |-
+      ### Online gambling prohibition
+
+      Online gambling is prohibited in South Africa. The Interactive Gambling Regulations (2008) prohibit operators from offering gambling through interactive communications, and persons from participating in such gambling. While enforcement has been inconsistent, the legal position is clear: offering online gambling to SA users is unlawful.
+    proposed: |-
+      ### Online gambling
+
+      Section 11 of the National Gambling Act 7 of 2004 prohibits engaging in or making available an "interactive game" (a gambling game played over the internet) except as authorised by that Act or another national law. No national law authorises it: the National Gambling Amendment Act 10 of 2008 has never been brought into operation and the Interactive Gambling Regulations were published only as a draft in 2009 (GG 31956). Online casino-style gaming offered to SA users, including from offshore, is therefore unlawful (ss8 and 11; *Casino Enterprises v Gauteng Gambling Board* [2011] ZASCA 155), with a fine of up to R10 million or 10 years' imprisonment (ss82-83). Advertising it is prohibited (s15(1)).
+
+      Betting is treated differently. A bet or wager with a bookmaker is not a "gambling game" (s5(2)(a)), so s11 does not reach it; it needs a provincial licence (s8). The NGB treats online sports betting with a licensed bookmaker as an exception to the prohibition.
+
+      Bets on casino-game outcomes (e.g., roulette) are unlawful for Gauteng bookmakers under the Gauteng Gambling Act (*Portapa v Casino Association of South Africa* [2025] ZASCA 158; leave to appeal refused by the Constitutional Court, CCT 343/25, 18 December 2025). Outside Gauteng the position is unsettled: the NGB treats such offerings as prohibited, at least one provincial board (Eastern Cape) disagrees, and the dispute has been escalated to the National Gambling Policy Council. Check the provincial law, the licence and current NGB notices.
+
+      ### Gambling advertising (s15)
+
+      A gambling activity may not be advertised in a false or misleading way, if it is unlawful, or in a manner intended to target or attract minors; advertisements must carry the prescribed warning (s15, regulation 3). Section 16 deals with gambling debts, not advertising.
+  - path: jurisdictions/za/product-legal/topics/sector-regulatory-map.md
+    line: 76
+    current: |-
+      NGB oversees national gambling policy; provincial boards issue licences and regulate gambling within each province. Online gambling remains prohibited in South Africa (National Gambling Act). Relevant for gamification features, loot boxes, and prize mechanics that may constitute gambling. Product counsel engages through regulatory classification assessments and, if applicable, provincial licence applications.
+    proposed: |-
+      NGB oversees national gambling policy; provincial boards issue licences and regulate gambling within each province. Online casino-style gaming (interactive games) is prohibited (National Gambling Act s11); online sports betting with a provincially licensed bookmaker is treated as an exception. Relevant for gamification features, loot boxes, and prize mechanics that may constitute gambling. Product counsel engages through regulatory classification assessments and, if applicable, provincial licence applications.
+  - path: jurisdictions/za/product-legal/topics/sector-regulatory-map.md
+    line: 100
+    current: |-
+      | **NGB / provincial boards** | Low for digital — but online gambling prohibition strict | Stable | Gamification feature classification |
+    proposed: |-
+      | **NGB / provincial boards** | Active on online casino-style products; licensed online betting permitted | Increasing | Gamification feature classification |
+  - path: jurisdictions/za/statutes/national-gambling.yaml
+    line: 23
+    current: |2-
+          value: "interactive gambling generally prohibited except licensed online sports betting"
+          effective_from: null
+          effective_until: null
+          effect: "Interactive gambling conducted via the internet is generally prohibited except where specifically licensed for online sports betting under applicable provincial legislation."
+    proposed: |2-
+          value: "interactive games prohibited except as authorised by national law; none is"
+          effective_from: "2004-11-01"
+          effective_until: null
+          effect: "A person must not engage in or make available an interactive game (a gambling game played over the internet) except as authorised by this Act or any other national law. The National Gambling Amendment Act 10 of 2008 and its interactive gambling regulations have never come into operation. Bets with a bookmaker are not gambling games (s5(2)(a)); online betting within a provincial bookmaker licence is treated as outside the prohibition."
+  - path: jurisdictions/za/statutes/national-gambling.yaml
+    line: 29
+    current: |2-
+          ref: "National Gambling Act s16"
+          value: "gambling advertising must not target minors or promote irresponsible gambling"
+          effective_from: null
+          effective_until: null
+          effect: "Gambling advertising must not be directed at minors, must not promote irresponsible gambling behaviour, and must comply with prescribed codes of conduct for responsible gambling advertising."
+    proposed: |2-
+          ref: "National Gambling Act s15"
+          value: "gambling advertising must not be misleading, promote unlawful gambling or target minors"
+          effective_from: "2004-11-01"
+          effective_until: null
+          effect: "A gambling activity must not be advertised or promoted in a false or misleading manner, if unlawful, or in a manner intended to target or attract minors; advertisements must include the prescribed warning against addictive and compulsive gambling. Read with regulation 3 of the National Gambling Regulations."
+  sources:
+  - title: National Gambling Act 7 of 2004, GG 26670
+    locator: s11
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/a7-04.pdf
+    file: b3b/lc-2004-7-national-gambling.txt
+    quote: |-
+      11\. A person must not engage in or make available an interactive game except as authorised in terms of this Act or any other national law.
+    currency: |-
+      In force 1 November 2004. The 2008 Amendment Act, which would add licensed interactive gambling, is not in force. Quoted identically in Casino Enterprises [2011] ZASCA 155 para 13.
+  - title: National Gambling Act 7 of 2004
+    locator: s15(1)(b)
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/a7-04.pdf
+    file: b3b/nga/nga.txt
+    quote: "gambling  activity, other  than an amusement  game, in a  manner  intended to \ntarget or attract  minors."
+    currency: |-
+      s15, not s16: the NGB statement of December 2025 cites s15 and regulation 3.
+  - title: gov.za, National Gambling Amendment Act 10 of 2008 page
+    locator: Commencement
+    url: https://www.gov.za/documents/national-gambling-amendment-act-0
+    file: b3b/govza-natgam-am.txt
+    quote: |-
+      Commencement
+      To be proclaimed
+    currency: |-
+      Fetched 1 December 2026; s44 of the Act requires a proclamation.
+  - title: Notice 5532 of 2024, GG 51526 (Remote Gambling Bill explanatory summary)
+    locator: preamble
+    url: https://www.gov.za/sites/default/files/gcis_document/202411/51526gon5532.pdf
+    file: b3b/gg51526/gg51526.txt
+    quote: "However, to date, the Gambling Amendment Act regulating interactive gambling has not been \nbrought into operation and nor have the regulations."
+    currency: |-
+      November 2024; no later commencement found on gov.za.
+  - title: Casino Enterprises v Gauteng Gambling Board [2011] ZASCA 155
+    locator: para 40
+    url: https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/26-judgments-2011/1912-casino-enterprises-v-the-gauteng-gambling-board-653-10-2011-zasca-155-28-september-2011?Itemid=0
+    file: b3b/casinoent/casinoent.txt
+    quote: |-
+      contravene the provisions of ss 8 and 11 of the NGA
+    currency: |-
+      SCA site; no later contrary authority found.
+  - title: Portapa v Casino Association of South Africa [2025] ZASCA 158
+    locator: order
+    url: https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/98-judgements-2025/4539-portapa-pty-limited-t-a-supabets-and-others-v-casino-association-of-south-africa-and-another-and-the-gauteng-gambling-board-v-casino-association-of-south-africa-v-portaba-pty-ltd-t-a-supabets-and-others-182-2024-215-2024-2025-zasca-158-21-october-2025
+    file: b3b/portapa/portapa.txt
+    quote: "It is declared that it is unlawful, in terms of the Gauteng Gambling Act 4 \nof 1995, for bookmakers to offer fixed-odds bets on the outcome of a casino \ngame, including the game of roulette."
+    currency: |-
+      21 October 2025. Leave to appeal refused by the Constitutional Court on 18 December 2025 (CCT 343/25; next source).
+  - title: NGB article, Is online gambling legal in South Africa?
+    locator: paras 3-4
+    url: https://www.ngb.org.za/wp-content/uploads/2020/09/Is-online-gambling-legal-in-South-Africa.pdf
+    file: b3b/ngb-faq/ngb-faq.txt
+    quote: |-
+      unequivocal NO with the exception of online sports betting.
+    currency: |-
+      Regulator statement; not a ruling.
+  - title: NGB Annual Report 2025/26
+    locator: 3.1.1.5.2
+    url: https://static.pmg.org.za/13._NGB_Annual_Report_2026_FINAL.pdf
+    file: b3b/ngb-ar26/ngb-ar26.txt
+    quote: "between the affected PLAs and the NGB regarding \nthe interpretation and application of the relevant \nlegislative provisions, the matter has been escalated \nto the NGPC for determination"
+    currency: |-
+      Latest annual report; shows the dispute is open.
+  - title: Eastern Cape Gambling Board media statement, November 2025
+    locator: body
+    url: https://ecgb.org.za/mediastatements/2025/11-November/Media_Statement-supabet.pdf
+    file: b3b/ecgb/ecgb.txt
+    quote: |-
+      that this judgement is only applicable to Bookmakers licensed with the GGB
+    currency: |-
+      Contrary provincial view.
+  - title: |-
+      Portapa v Casino Association of South Africa, CCT 343/25 (Constitutional Court order, stamped 18 December 2025)
+    locator: |-
+      order
+    url: |-
+      https://collections.concourt.org.za/handle/20.500.12144/38705
+    file: b3rev/cc-portapa/cc-portapa-ocr.txt
+    quote: |-
+      concluded that it does not engage the jurisdiction of the Court, and, in any event, lacks
+      reasonable prospects of success. Consequently, leave to appeal must be refused with
+      
+      costs.
+    currency: |-
+      Official repository copy; scanned order, text is OCR checked against the image.
+  - title: |-
+      Constitutional Court: Orders issued, April 2025 to March 2026
+    locator: |-
+      entry 209
+    url: |-
+      https://www.concourt.org.za/phocadownload/userupload/caseflow_summary/2026/Orders%20Issued%20April%202025%20-%20March%202026.pdf
+    file: b3rev/cc-orders/cc-orders.txt
+    quote: |-
+      209 79 CCT 343/25 Portapa (PTY) LTD ta Supabets and 
+      Another v The Casino Association of South 
+      Africa and Another 
+      18.12.25
+    currency: |-
+      Court register, week ending 21 August 2026.
+  knock_on:
+  - 'the audit said the overlay''s ''2008 Regulations'' are in force: they were a 2009 draft (GG 31956) and never made'
+  - 'national-gambling.yaml closed_list_permitted_forms (s3 is a definition of ''gambling activity'', not a closed list; the licence rule is s8) and gambling_game_definition (the Act defines it in s5): not changed here'
+  - 'content-and-minors.md line 101 ''closed list'' and line 130: consider rewording with the above'
+  - 'watchlist.yaml: add the online casino bets dispute before the National Gambling Policy Council and the Remote Gambling Bill'
+  - 'sector-regulatory-map.md line 100 trend: I set ''Increasing'' from the NGB''s 2026 statements; adjust if unwanted'
+  - 'lc-2004-7 text is OCR: s15(1) and s4, s5 were read in the gov.za PDF'
+  confidence: high
+  second_opinion: |-
+    Perplexity agreed that the 2008 Act is not in force, that s15 (not s16) governs advertising, and cited Casino Enterprises and Portapa. I verified both judgments, the NGB articles, the draft Gazette and the Annual Report. Its statement that the NGB extends Portapa nationwide is the NGB's view; I relied on the Annual Report and the Eastern Cape statement instead. Asked about a further appeal: it found CCT 343/25 but not the outcome; the order was opened and read.
+  fable: |-
+    View: check the further appeal. Found one: the Constitutional Court refused leave on 18 December 2025 (CCT 343/25) because its jurisdiction was not engaged and, in any event, there were no reasonable prospects. The scanned order was read on the Court's repository and the matter is listed in the Court's orders-issued register; the item had said no appeal was found.
+- id: P24
+  title: 'POPIA s57(1): children trigger prior authorisation only for inadequate-country transfers'
+  verdict: confirmed
+  law: |-
+    Section 57(1)(c) is credit reporting. Children's information is in s57(1)(d), and only for transfer to a third party in a foreign country without an adequate level of protection. Domestic processing of children's information is regulated by ss34-35 (and s35(2) authorisation), not s57.
+  edits:
+  - path: jurisdictions/za/product-legal/topics/content-and-minors.md
+    line: 86
+    current: |-
+      Certain processing of children's data requires prior authorisation from the Information Regulator before processing begins (s57(1)(c)). This applies to processing that does not meet the standard conditions and requires the responsible party to submit an application and receive authorisation.
+    proposed: |-
+      Prior authorisation is required before transferring children's personal information to a third party in a foreign country that does not provide an adequate level of protection (s57(1)(d), read with s72). Section 57 does not require it for processing children's data within South Africa: s57(1)(c) is about credit reporting. Processing that meets none of the s35(1) grounds needs a separate authorisation from the Information Regulator under s35(2) (public interest and appropriate safeguards, by notice in the Gazette).
+  sources:
+  - title: POPIA 4 of 2013 (consolidated)
+    locator: s57(1)(c)-(d)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3b/lx-popia-s57.txt
+    quote: |-
+      (c) process information for the purposes of credit reporting; or
+      (d) transfer special personal information, as referred to in section 26, or the personal information of children as referred to in section 34, to a third party in a foreign country that does not provide an adequate level of protection for the processing of personal information as referred to in section 72.
+    currency: |-
+      Local consolidation about May 2025; s57 in force 1 July 2020 (Proc R21 of 2020); no later amendment found.
+  knock_on:
+  - 'content-and-minors.md line 82 omits s35(1)(b) (right or obligation in law): batch3-privacy P05 corrects s35(2) in the privacy topics; not changed here'
+  - ss58-59 apply to the authorisation process; practice-profile lines 162-165 and 210 already say s57(1)(d)
+  - 'evals: pia-generation/case-02-childrens-edtech and reg-gap-analysis/case-03 already use s57(1)(d)'
+  confidence: high
+  second_opinion: |-
+    Perplexity said domestic processing of children's data needs no s57 authorisation and that s57(1)(d) concerns inadequate-country transfers. Verified in the Act text.
+- id: P25
+  title: 'Reporting, blocking and moderation tools: not imposed by the Harassment or Cybercrimes Acts; FPA s24C does impose some'
+  verdict: partly
+  law: |-
+    The Protection from Harassment Act only lets a court direct an electronic communications service provider to furnish particulars (s4). The Cybercrimes Act creates offences (ss14-16) and imposes no user-facing reporting, blocking or moderation duty (s54(4) disclaims monitoring); the court-ordered removal provisions (ss20-23) are not in force. But the Films and Publications Act s24C(2) does require providers of child-oriented services to moderate, give safety messages, provide a reporting mechanism for children and report to SAPS; s27A imposes CSAM and other content duties on internet service providers.
+  edits:
+  - path: jurisdictions/za/product-legal/topics/content-and-minors.md
+    line: 142
+    current: |-
+      The Act allows victims of harassment, including cyberbullying and online harassment, to obtain protection orders from a Magistrate's Court. Platforms must:
+
+      - Provide accessible reporting mechanisms for harassment.
+      - Cooperate with court orders requiring disclosure of user information or removal of content.
+      - Consider implementing proactive blocking and muting features.
+
+      ### Cybercrimes Act 19/2020 — harmful communications
+
+      The Cybercrimes Act criminalises the disclosure of harmful data messages, including:
+
+      - Messages inciting damage to property or violence (s14).
+      - Non-consensual sharing of intimate images (s16).
+      - Messages intended to cause harm to a person identified or identifiable from the message.
+
+      Platforms hosting user-generated content must implement:
+
+      - **Reporting tools** — accessible mechanism for users to report harmful content.
+      - **Blocking capabilities** — users must be able to block other users.
+      - **Moderation processes** — content review and removal procedures for reported content.
+      - **Cooperation with law enforcement** — processes for responding to SAPS requests and court orders under the Cybercrimes Act.
+    proposed: |-
+      The Act allows victims of harassment, including cyberbullying and online harassment, to obtain protection orders from a Magistrate's Court. It does not require platforms to provide reporting, blocking or muting tools. A court may direct an electronic communications service provider (as defined in the Act: licensed or exempt under the Electronic Communications Act) to furnish information identifying the sender, by affidavit, within five ordinary court days (s4). Platforms must comply with court directions addressed to them. Reporting, blocking and muting features are good practice, not a requirement of this Act.
+
+      ### Cybercrimes Act 19/2020 — harmful communications
+
+      The Cybercrimes Act criminalises the disclosure of harmful data messages, including:
+
+      - Messages inciting damage to property or violence (s14).
+      - Messages threatening persons with damage to property or violence (s15).
+      - Non-consensual disclosure of data messages of intimate images (s16).
+
+      The Act does not require platforms to provide reporting or blocking tools or to moderate content. Court orders to remove or disable access, and to furnish particulars (ss20-23), and the reporting duty in s54 are not yet in force (Proclamation R42 of 2021); s54 will not require monitoring (s54(4)).
+
+      ### Films and Publications Act — where moderation and reporting duties do apply
+
+      - **Child-oriented services (s24C(2))** — a contact service (including chat rooms) or content service specifically targeted at children must moderate and take reasonable steps against its use for offences against children, display safety messages children understand, provide a mechanism for children to report suspicious behaviour in a chat room, report information indicating an offence against a child to SAPS and, where technically feasible, provide information on filtering and blocking tools. Breach: fine up to R50 000 or six months, or both.
+      - **Internet service providers (s27A)** — registration with the FPB and reasonable steps against child pornography; on knowledge of listed prohibited content, prevent access, report to SAPS and preserve evidence.
+
+      For other user-generated content platforms, reporting, blocking, moderation and SAPS co-operation processes are good practice rather than a requirement of these Acts.
+  sources:
+  - title: Protection from Harassment Act 17 of 2011 (DoJ consolidation)
+    locator: s4(1)
+    url: https://www.justice.gov.za/legislation/acts/2011-017.pdf
+    file: b3b/pha/pha.txt
+    quote: |-
+      (b)   issue a direction in the prescribed form directing an electronic communications service provider to furnish the court
+    currency: |-
+      Consolidated to 14 April 2023 (Act 14 of 2021). The Act in full was searched: no duty to provide reporting, blocking or moderation.
+  - title: Cybercrimes Act 19 of 2020
+    locator: s54(4)
+    url: https://www.gov.za/sites/default/files/gcis_document/202106/44651gon324.pdf
+    file: b3b/cyberact/cyberact.txt
+    quote: |-
+      (4) Subject to any other law or obligation, the provisions of subsection (1) must not
+      be interpreted as to impose obligations on an electronic service provider or ﬁnancial
+      institution to—
+      (a) monitor the data which the electronic communications service provider or
+      ﬁnancial institution transmits or stores; or
+    currency: |-
+      s54 itself not in force; commencement position as in P15.
+  - title: Proclamation R42 of 2021, GG 45562
+    locator: (b)
+    url: https://www.gov.za/sites/default/files/gcis_document/202112/45562re11363proc42.pdf
+    file: b3b/proc42/proc42.txt
+    quote: |-
+      (b) Chapter 2, with the exclusion of Part VI;
+    currency: |-
+      Part VI is ss20-23. No later proclamation found (Justice notice lists to 29 November 2026, gov.za page).
+  - title: Films and Publications Amendment Act 3 of 2009 (inserted s24C)
+    locator: s29, s24C(2)
+    url: https://github.com/LawCodex/za/blob/main/acts/2009/2009-3-films-and-publications-amendment.md
+    file: b3b/lc-2009-3-fpa.txt
+    quote: |-
+      (c) provide a mechanism to enable children to report suspicious behaviour by any person in a chat-room to the service or access provider;
+    currency: |-
+      s24C(3) penalty replaced by Act 11 of 2019 (R50 000), in force 1 March 2022. Restated by FPB notice GN 2682 of 2022.
+  - title: FPB notice, GN 2682 of 2022, GG 47373
+    locator: Sch 2 para 2(1), 3
+    url: https://www.gov.za/sites/default/files/gcis_document/202210/47373gon2682.pdf
+    file: b3b/gn2682/gn2682.txt
+    quote: "(c) provided a mechanism to enable children to report suspicious behaviour \nby any person in a chatroom to the service or access provider"
+    currency: |-
+      Shows s24C applied in October 2022; no repeal found.
+  - title: gov.za, Films and Publications Amendment Act 11 of 2019 page
+    locator: Commencement
+    url: https://www.gov.za/documents/acts/films-and-publications-amendment-act-11-2019-english-afrikaans-03-oct-2019
+    file: b3b/govza-fpa19.txt
+    quote: |-
+      1 March 2022, (
+    currency: |-
+      Commencement stated on gov.za with GG 45959 of 25 February 2022.
+  knock_on:
+  - 'verdict is ''partly'': the audit is right that the two named Acts impose no such duty, but a pure deletion would lose the s24C(2) and s27A duties'
+  - films-publications.yaml online_content_regulation shows effective_from 2019-10-01; the 2019 Act commenced on 1 March 2022 (audit MED row)
+  - content-and-minors.md lines 44-50 (takedown) could be cross-linked to s18E take-down notices via ECTA s77 procedure
+  - 'feature-risk-assessment/case-02-ugc-platform eval already lists FPA and Cybercrimes generally: no change'
+  confidence: high
+  second_opinion: |-
+    Perplexity agreed that neither Act requires user-facing reporting, blocking or moderation tools, listed s4 and the uncommenced ss20-22, 41-44 and 54, and (asked separately) confirmed s24C(2). I verified each in the Acts and notices; it listed ss20-22, but Part VI also contains s23 (penalties).
+- id: P26
+  title: 'FICA cash threshold in the fintech topic: duplicate of C04'
+  verdict: confirmed
+  law: |-
+    Section 28, not s29, is the cash threshold report: above R49 999.99 since 14 November 2022. Item C04 in batch2-commercial.yaml already replaces fintech-and-credit.md line 107.
+  edits: []
+  sources:
+  - title: GN 2638, GG 47302, 14 October 2022
+    locator: reg 2 (reg 22B)
+    url: https://www.gov.za/sites/default/files/gcis_document/202210/47302gon2638.pdf
+    file: b2b/gz47302/gz47302.txt
+    quote: |-
+      22B. The prescribed amount of cash above which a transaction must be reported to the Centre under section 28 of the Act is R49 999,99.
+    currency: |-
+      Batch 2 source; see C04 for currency.
+  knock_on:
+  - 'No edit: C04 (batch2-commercial.yaml) already edits jurisdictions/za/product-legal/topics/fintech-and-credit.md:107 with the same correction. Apply once.'
+  - P32 inserts new text after line 149 of the same file, not at line 107
+  confidence: high
+- id: P32
+  title: 'Joint Standard 2/2024 and Joint Notice 2/2026: 24-hour incident notification'
+  verdict: confirmed
+  law: |-
+    Joint Standard 2 of 2024 commenced on 1 June 2025 and requires listed financial institutions to notify the responsible authority after classifying an incident as material (para 9.1). Joint Notice 2 of 2026 (from 1 September 2026) sets the template: 24 hours after classification, 14 calendar days from that notification for the impact part, then a full report on agreed timelines. It names institutions; it does not cover every FSP or credit provider.
+  edits:
+  - path: jurisdictions/za/statutes/fsr.yaml
+    line: 6
+    current: |-
+      sections:
+    proposed: |
+      sections:
+        cyber_incident_notification:
+          ref: "Joint Standard 2 of 2024 para 9.1; Joint Notice 2 of 2026 (FSR Act s107)"
+          value: 24
+          unit: "hours after classification as material"
+          effective_from: "2026-09-01"
+          effective_until: null
+          effect: "Financial institutions listed in Joint Standards 1 of 2023 and 2 of 2024 must submit the prescribed template within 24 hours of classifying an IT or cyber incident as material, the impact part within 14 calendar days of that notification, and the full report on timelines agreed with the responsible authority. The PA (Umoja Portal) or FSCA (Joint Standards Submission Portal) receives it, depending on the institution."
+          note: "Joint Standard 2 of 2024 in force 1 June 2025 (Joint Notice 1 of 2024); notification duty (para 9.1) existed from then, form and timing from 1 September 2026. Joint Standard 1 of 2023 in force 15 November 2024. Payment institutions: SARB NPS Directive 1 of 2024 (GN 4835, GG 50665). PA to start withdrawing Directive 2 of 2019 (banks)."
+  - path: jurisdictions/za/product-legal/topics/fintech-and-credit.md
+    line: 149
+    current: |-
+      | Crypto wallet (custody of crypto assets) | Emerging regulation | FSCA declaration of crypto as financial product (2022); FAIS licensing |
+    proposed: |-
+      | Crypto wallet (custody of crypto assets) | Emerging regulation | FSCA declaration of crypto as financial product (2022); FAIS licensing |
+
+      ### Material IT and cyber incidents (financial institutions)
+
+      Financial institutions named in **Joint Standard 1 of 2023** (IT governance, in force 15 November 2024) and **Joint Standard 2 of 2024** (cybersecurity and cyber resilience, in force 1 June 2025) must notify the responsible authority of an incident once they classify it as material (JS 2 of 2024 para 9.1). **Joint Notice 2 of 2026**, effective 1 September 2026, sets the form and timing:
+
+      - **Within 24 hours** (ordinary hours) after the incident is classified as material — not after detection. A material incident is one with a severe and widespread impact on the institution's operations, its services to customers or the broader financial system and economy.
+      - **Within 14 calendar days** of that notification — the impact part of the template.
+      - **Full report and final investigation report** — on timelines agreed with the authority.
+
+      Portal: banks (including branches and controlling companies), mutual banks, insurers and controlling companies use the PA's Umoja Portal; collective investment scheme managers, market infrastructures, discretionary and administrative FSPs, Category I FSPs providing investment fund administration services, pension funds, OTC derivative providers, section 13B administrators and credit rating agencies use the FSCA Joint Standards Submission Portal. Being an FSP, credit provider or accountable institution is not enough by itself: check the list. Payment institutions and operators have a separate duty to the SARB: 24 hours, with a report within 48 hours (NPS Directive 1 of 2024). These are separate from POPIA s22.
+  - path: jurisdictions/za/privacy-legal/topics/enforcement-and-compliance.md
+    line: 334
+    current: |-
+      ## 9. PAIA manual requirements
+    proposed: |-
+      ## 8A. Financial-sector incident notification
+
+      This is a further obligation, separate from POPIA s22 and Cybercrimes Act s54.
+
+      Financial institutions named in **Joint Standard 1 of 2023** (IT governance, in force 15 November 2024) and **Joint Standard 2 of 2024** (cybersecurity and cyber resilience, in force 1 June 2025) must notify the responsible authority of an incident once they classify it as material (JS 2 of 2024 para 9.1). **Joint Notice 2 of 2026**, effective 1 September 2026, sets the form and timing:
+
+      - **Within 24 hours** (ordinary hours) after the incident is classified as material — not after detection. A material incident is one with a severe and widespread impact on the institution's operations, its services to customers or the broader financial system and economy.
+      - **Within 14 calendar days** of that notification — the impact part of the template.
+      - **Full report and final investigation report** — on timelines agreed with the authority.
+
+      Portal: banks (including branches and controlling companies), mutual banks, insurers and controlling companies use the PA's Umoja Portal; collective investment scheme managers, market infrastructures, discretionary and administrative FSPs, Category I FSPs providing investment fund administration services, pension funds, OTC derivative providers, section 13B administrators and credit rating agencies use the FSCA Joint Standards Submission Portal. Being an FSP, credit provider or accountable institution is not enough by itself: check the list. Payment institutions and operators have a separate duty to the SARB: 24 hours, with a report within 48 hours (NPS Directive 1 of 2024). These are separate from POPIA s22.
+
+      ---
+
+      ## 9. PAIA manual requirements
+  - path: jurisdictions/za/privacy-legal/topics/enforcement-and-compliance.md
+    line: 302
+    current: |-
+      | 7 | Consider SAPS notification | If applicable | Cybercrimes Act s54 (when in force) — 72 hours for ESPs/FIs |
+    proposed: |-
+      | 7 | Consider SAPS notification | If applicable | Cybercrimes Act s54 (when in force) — 72 hours for ESPs/FIs. Financial institutions listed in Joint Standard 2 of 2024: notify the PA or FSCA within 24 hours of classifying the incident as material (section 8A) |
+  - path: jurisdictions/za/privacy-legal/practice-profile-template.md
+    line: 219
+    current: |-
+      **Cybercrimes Act s54 — SAPS reporting:** When s54 comes into force for ESPs and FIs, a parallel 72-hour reporting obligation to SAPS applies. This is separate from POPIA s22 notification. [PLACEHOLDER — ESP/FI status: Y/N]
+    proposed: |-
+      **Cybercrimes Act s54 — SAPS reporting:** When s54 comes into force for ESPs and FIs, a parallel 72-hour reporting obligation to SAPS applies. This is separate from POPIA s22 notification. [PLACEHOLDER — ESP/FI status: Y/N]
+      **Joint Notice 2 of 2026 — PA/FSCA reporting (listed financial institutions):** From 1 September 2026, 24 hours after classifying an IT or cyber incident as material, then 14 calendar days for the impact part. [PLACEHOLDER — listed financial institution: Y/N]
+  sources:
+  - title: Joint Standard 2 of 2024 (Cybersecurity and Cyber Resilience)
+    locator: para 9.1
+    url: https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-public-awareness/covid-19-response/2024/joint-comms-2-of-2024/Joint%20Standard%20-%20Cybersecurity%20and%20Cyber%20Resilience.zip
+    file: b3b/js2-2024/js2.txt
+    quote: "9.1 A financial institution must notify the responsible authority in the form and manner \ndetermined by the Authorities, after classifying the following as a material incident –"
+    currency: |-
+      Final standard, version 1.
+  - title: Joint Notice 1 of 2024
+    locator: whole
+    url: https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-public-awareness/covid-19-response/2024/joint-comms-5-of-2024/Joint%20Notice%201%20of%202024%20-%20Commencement%20-%20Cybersecurity%20Joint%20Standard.pdf
+    file: b3b/jn1-2024/jn1-2024.txt
+    quote: "hereby determine the effective date of such Joint \nStandard as 1 June 2025."
+    currency: |-
+      Commencement notice published 26 June 2024; no later change found.
+  - title: Joint Notice 2 of 2026, 31 August 2026
+    locator: paras 3.2, 4.1
+    url: https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-public-awareness/communication/2026/joint-communication-5-of-2026/Joint%20Notice%202%20of%202026%20-%20Determination%20of%20the%20Notification%20Template_310826.pdf
+    file: b3b/jn2-2026/jn2-2026.txt
+    quote: |-
+      takes effect on 1 September 2026.
+    currency: |-
+      Official notice on the Reserve Bank site.
+  - title: Joint Notice 2 of 2026
+    locator: para 1
+    url: https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-public-awareness/communication/2026/joint-communication-5-of-2026/Joint%20Notice%202%20of%202026%20-%20Determination%20of%20the%20Notification%20Template_310826.pdf
+    file: b3b/jn2-2026/jn2-2026.txt
+    quote: "which has, or is likely to have, a severe and widespread impact on the financial \ninstitution’s operations, services to its customers, or the broader financial system and \neconomy"
+    currency: |-
+      As above.
+  - title: Annexure A to Joint Notice 2 of 2026 (template cover page)
+    locator: instructions
+    url: https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-public-awareness/communication/2026/joint-communication-5-of-2026/Annexure%20A%20-%20Reporting%20of%20Material%20IT%20and%20Cyber%20Incident%20Template.xlsx
+    file: b3b/annexA/annexA.txt
+    quote: |-
+      Within 24 hours following the classification of a cyber and information security incident as material as per Cybersecurity and Cyber Resilience - Joint Standard 2 of 2024.
+    currency: |-
+      Attached to the notice (para 3.2 takes the period from the cover page).
+  - title: Annexure A to Joint Notice 2 of 2026
+    locator: instructions
+    url: https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-public-awareness/communication/2026/joint-communication-5-of-2026/Annexure%20A%20-%20Reporting%20of%20Material%20IT%20and%20Cyber%20Incident%20Template.xlsx
+    file: b3b/annexA/annexA.txt
+    quote: |-
+      Within 14 calendar days from the date of notification to the responsible authority
+    currency: |-
+      As above.
+  - title: Joint Communication 5 of 2026
+    locator: footnotes 1-2
+    url: https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-public-awareness/communication/2026/joint-communication-5-of-2026/FSCA-PA%20Joint%20Communication%205%20of%202026%20-%20Determination%20of%20the%20Notification%20Template_310826.pdf
+    file: b3b/jc5-2026/jc5-2026.txt
+    quote: "1 Effective 15 November 2024. \n2 Effective 1 June 2025."
+    currency: |-
+      Dated 31 August 2026.
+  - title: FSCA-PA Comments Report on the Determination
+    locator: response to comment 19
+    url: https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-public-awareness/communication/2026/Comments%20Report%20-%20Joint%20Determination%20of%20the%20Notification%20Template%20(1)%20pdf.pdf
+    file: b3b/jn2-comments/jn2-comments.txt
+    quote: "1. No, it refers to ordinary 24 hours from the \ntime the incident is classified as material."
+    currency: |-
+      Regulator guidance published with the notice.
+  - title: SARB Directive 1 of 2024 (NPS), GN 4835, GG 50665
+    locator: para 5.2.1
+    url: https://www.gov.za/sites/default/files/gcis_document/202405/50665gon4835.pdf
+    file: b3b/npsdir/npsdir.txt
+    quote: "SARB within 24 hours and provide the SARB with a report within 48 hours of \nthe cyber-attack."
+    currency: |-
+      Effective three months after publication (17 May 2024), para 7.1; no withdrawal found on the gov.za or Reserve Bank pages read.
+  knock_on:
+  - 'batch2-commercial C06 also edits fsr.yaml (lines 8 onwards): this item only adds a key directly under ''sections:'', so apply after or before without clash'
+  - 'evals: none test this; consider a reg-gap-analysis case'
+  - 'watchlist.yaml: note the PA''s intention to withdraw Directive 2 of 2019 (banks)'
+  - 'practice-profile and topic text add a 24-hour clock: product-legal and privacy-legal routers do not load fsr.yaml for incident work; no router change proposed'
+  - commercial-legal/topics/data-protection.md has no breach-clock statement needing change
+  confidence: high
+  second_opinion: |-
+    Perplexity agreed on every point (scope list, 1 June 2025, 24 hours from classification, 14 calendar days, 1 September 2026, no application to all FSPs or credit providers, SARB 24h/48h). I verified each in the Joint Standard, Joint Notices, Annexure A, Comments Report and SARB Directive.
