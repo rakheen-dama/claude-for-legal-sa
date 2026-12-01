@@ -79,7 +79,7 @@ This is a critical requirement that many vendor agreements fail to address: a cl
 | Written operator agreement | Is there a written agreement (or schedule/annexure) that specifically addresses POPIA s21 requirements? |
 | Security measures specified | Does the agreement specify the technical and organisational security measures the operator must implement (s19)? |
 | Processing-only-on-instruction | Does the agreement restrict the operator to processing only on the responsible party's instructions? |
-| Breach notification included | Does the agreement require the operator to notify the responsible party immediately of any security compromise (s22)? |
+| Breach notification included | Does the agreement require the operator to notify the responsible party immediately of any suspected security compromise (s21(2))? |
 | Sub-operator flow-down | Does the agreement require equivalent terms to flow down to sub-operators? |
 | Return/deletion clause | Does the agreement address what happens to personal information on termination? |
 
@@ -127,7 +127,7 @@ The notification must include:
 
 ### Operator's obligation
 
-The operator must notify the **responsible party** immediately upon becoming aware of a security compromise (s21(2)). The responsible party then bears the notification obligation to the Information Regulator and data subjects.
+The operator must notify the **responsible party** immediately where there are reasonable grounds to believe that personal information has been accessed or acquired by an unauthorised person (s21(2)). The responsible party then bears the notification obligation to the Information Regulator and data subjects.
 
 ### Enforcement context
 

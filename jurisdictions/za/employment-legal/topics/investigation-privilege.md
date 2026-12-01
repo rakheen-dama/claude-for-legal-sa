@@ -139,7 +139,7 @@ Consent (POPIA s11(1)(a)) is generally **not the appropriate basis** for process
 | **Minimality** | s10 | Collect only the personal information that is necessary and relevant to the investigation. Do not conduct a broad trawl of an employee's records beyond what the investigation requires. |
 | **Notification** | s18 | The data subject (employee being investigated) must be notified that their personal information is being processed — **unless** the investigation exemption applies: notification may be delayed where it would prejudice the investigation (POPIA s18(4)(b): processing is necessary for the enforcement of the law, or it would prejudice a lawful purpose of the collection). |
 | **Security** | s19 | Investigation materials (documents, witness statements, recordings) must be secured against unauthorised access. Restrict access to those involved in the investigation. |
-| **Retention** | s14 | Do not retain investigation records indefinitely. Consider CCMA referral timelines (30 days for unfair dismissal, 6 months for unfair labour practice) plus a reasonable buffer for litigation. A retention period of 3 years from the conclusion of the investigation or the resolution of any related dispute is common practice. |
+| **Retention** | s14 | Do not retain investigation records indefinitely. Consider CCMA referral timelines (30 days for unfair dismissal, 90 days for unfair labour practice: LRA s191(1)(b)) plus a reasonable buffer for litigation. A retention period of 3 years from the conclusion of the investigation or the resolution of any related dispute is common practice. |
 
 ### Investigation exemption for notification (POPIA s18(4)(b))
 

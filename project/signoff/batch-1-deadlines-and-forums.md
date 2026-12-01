@@ -1,6 +1,6 @@
 # Sign-off sheet
 
-Tick one box per item. Nothing is applied until you decide.
+**All 26 items approved by the practitioner on 2026-12-01 and applied.** Kept as the record of what was approved and why.
 
 | ID | Item | Finding | Confidence | Question for you |
 |---|---|---|---|---|
@@ -137,7 +137,7 @@ Tick one box per item. Nothing is applied until you decide.
 
 **Second opinions:** Perplexity (asked again on 1 December 2026; the first answer was not in the working files) and Fable agree that form does not decide and that the question is whether a debt is being enforced; Perplexity misreported Makate as holding the claim prescribed, whereas para 93 says it did not. Fable points out that Off-Beat is tied to s252 of the 1973 Companies Act. We verified paras 32, 34 and 53: para 34 characterises the claim by the legal provision relied on and rejects looking to the ultimate effects or aims of the relief, so the row says so.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -213,7 +213,7 @@ Notes:
 
 **Also affects:** docs/superpowers plan and spec of 2026-05-19 (historical) cite s30; kazi mirror has no arbitration.yaml; No eval cites s30; Remittal (s32(2)) also has a six-week limit; not mentioned in the overlay; Domestic awards only; international arbitration falls under Act 15 of 2017
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -322,7 +322,7 @@ Notes:
 
 **Also affects:** statutes/companies-act.yaml:217 (C13): absent holders; its "If the company and the shareholder cannot agree" text should match s164(14); Two further errors in the same section fixed here: s164(17) cited for s164(19), and the costs rule (lines 204-205); fundamental-transactions.md:203 ("willing buyer-willing seller") not verified; s164(16) valuation date is not stated; No eval states the timeline
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -424,7 +424,7 @@ Notes:
 
 **Also affects:** evals/privacy-legal/dpa-review/case-02-we-are-operator.yaml: 24-hour clause should be assessed against s21(2) "immediately"; operator-agreements.md:32,217,252 cite s21(2) for instruction-only processing; that is s20 (separate MED finding; left as is); statutes/popia.yaml has no s21(2) entry; could be added; kazi mirror has no popia.yaml
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -488,7 +488,7 @@ Notes:
 
 **Also affects:** No topic prose, eval or kazi mirror states the period; Printed layout runs "after notice is given" into (ii); read as governing both (i) and (ii), as in the parallel s77(5)(c)
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -530,7 +530,7 @@ Notes:
 
 **Also affects:** Audit wording ("internal appeal must be exhausted first") is too wide: it applies only where s74 gives an appeal; Court application is also conditional on exhausting s74 or s77A (s78(1)) and has its own 180 days (s78(2)); not in the overlay; paia.yaml:52 note (jurisdiction taken over from SAHRC) not checked
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -611,7 +611,7 @@ Notes:
 
 **Also affects:** eval termination-review/case-05 (edited above; expected_flags unaffected); lra.yaml:53 cites s191(5)(a) for the 90-day arbitration request; correct pinpoint is s136(1)(b) (separate MED row, not edited here); dismissal.md:170 and :173 no longer mention the earnings threshold; watchlist.yaml LRA Amendment Bill 2025 status (separate row); kazi-legal-za mirror: no lra.yaml copy, nothing to change; docs/superpowers/plans/2026-05-17-sa-employment-overlay.md is a historical plan; leave
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -656,7 +656,7 @@ Notes:
 
 **Also affects:** The audit missed the new CCMA Rules (23 Oct 2026); other CCMA Rules references in the overlay may need a check; dismissal.md:177 earnings_threshold pointer disappears, so drop it from the E08 list; No eval tests con-arb
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -707,7 +707,7 @@ Notes:
 
 **Also affects:** Depends on E04 for the s189A cross-reference to section 2.5
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -896,7 +896,7 @@ Notes:
 
 **Second opinions:** Perplexity and Fable agree that Industrial Oleo is ratio for s189A(7) and obiter for s189A(8), and that without a referral the s64(1)(a) periods never start, so an employer wishing to give notice should refer after day 30 and wait. We verified paras 47, 51, 55 and 58 and the quoted s189A(8) and s64(1)(a). The refer-and-wait step is a textual reading; Steenkamp v Edcon [2016] ZACC 1 and the LAC cases Fable mentions were not read and are not relied on.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -929,7 +929,7 @@ Notes:
 
 **Also affects:** investigation-privilege.md:199 and legal-clinic/topics/sa-procedural-rules.md:258 already say 90 days; lra.yaml has no ULP referral entry (gap, not edited)
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1066,7 +1066,7 @@ Notes:
 
 **Second opinions:** Perplexity found CSARS v Africa Cash and Carry and treated it as settling 15 years against 30; the judgment rejects three years and never mentions s11(a)(iii) or 30 years, and para 120 says the debt survived on either period. Fable agreed with the draft from the text and asked for the customs and municipal limits and a value that does not give 30 for SARS debts; all three are now in. We verified the 'tax Act' definition and Jordaan fn 59, which says rates 'appear' to be taxation and sewer and refuse only 'possibly'.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1142,7 +1142,7 @@ Notes:
 
 **Also affects:** kazi-legal-za/data/za/statutes/prescription.yaml mirror; prescription.yaml:74 and the template's 'without culpable delay' gloss have no basis in the s15 text; not changed here; court-structure-and-procedure.md:98 (re-institution after absolution is subject to prescription) is consistent with the new text
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1249,7 +1249,7 @@ Notes:
 
 **Second opinions:** Perplexity and Fable both read the closing phrase as limiting paragraphs (a) and (b). We checked the Act 15 of 2020 gazette: the phrase is set at the margin of the opening words, the long title says prescription does not run 'under certain circumstances', and s13(1)(a) refers to 'any offence referred to in section 12(4)'. The question is closed.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1331,7 +1331,7 @@ Notes:
 
 **Also affects:** kazi-legal-za/data/za/statutes/superior-courts.yaml mirror; superior-courts.yaml:36-48 wrong pinpoints (s19, s21) are a separate MED finding; court-structure-and-procedure.md:138 gives no time limit for the Constitutional Court application
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1447,7 +1447,7 @@ Notes:
 
 **Second opinions:** Perplexity read the proviso narrowly; Fable preferred the wider reading for barring (any pleading, but only to decide default). Neither found authority. We adopted the cautious position: diarise the un-extended date and treat the exclusion as protection against barring only. Rule 13(1) is a separate, unqualified proviso for the notice of intention to defend, so that caution is not applied to it.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1564,7 +1564,7 @@ Notes:
 
 **Second opinions:** Perplexity (asked again on 1 December 2026; the first answer was not in the working files) said the case saves identified-vehicle claims where compliance was impossible and found no authority applying it to reg 2; it also named Mdunjana v RAF [2022] ZAGPPHC 618, which we did not open and do not rely on. Fable agreed and thought an extension to reg 2 arguable but undecided. We verified paras 118 and 126 as the majority's reasoning and kept two years as absolute for hit-and-run.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1643,7 +1643,7 @@ Notes:
 
 **Also affects:** clinic-practice-areas.md:210 "asylum seeker permit" is now a visa, and the right to work is not automatic (Act 11 of 2017); not changed; practice-profile-template.md:217 lists asylum permit renewal under the Immigration Act; not changed; gap: Scalabrini [2026] ZACC 30 (7 July 2026) struck down ss4(1)(f), (h), (i) and 21(1B); Irankunda [2026] ZACC 18: no right to a subsequent application
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1703,7 +1703,7 @@ Notes:
 
 **Also affects:** criminal-procedure.yaml source_url points to SAFLII; practice-areas.md:152-156 bail schedules are a separate MED finding
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1761,7 +1761,7 @@ Notes:
 
 **Also affects:** paja.yaml:40 omits "exceptional circumstances" for exemption from internal remedies (s7(2)(c)); not changed; paja.yaml:23 summarises s5 correctly on periods
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1820,7 +1820,7 @@ Notes:
 
 **Also affects:** evals/legal-clinic/memo/case-01 refers only to s31, no change
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1868,7 +1868,7 @@ Notes:
 
 **Also affects:** sa-procedural-rules.md:91-92 rule pinpoints (LOW finding); Uniform Rule 32 is the same since 1 July 2019; court-structure-and-procedure.md:100 is silent on timing, no change
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2058,7 +2058,7 @@ Notes:
 
 **Second opinions:** Perplexity found RAF v Sheriff [2026] ZASCA 37; Fable did not, but reached the same reading of s1(2) from the text. We read paras 40-44 and the order: the rate takes effect by force of the statute and publication is confirmatory. Fable's count of every change from November 2024 matches the dates here, and it raised 1 October 2025 only to reject it.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2185,7 +2185,7 @@ Notes:
 
 **Second opinions:** Perplexity found RAF v Sheriff [2026] ZASCA 37, which decides that the rate does not depend on publication; Fable did not find it and called the point undecided, but reached the same result from the text. Both date 10.25% from 1 January 2026. We read paras 40-44 and the order, and confirmed that GenN 3887 (17 April 2026) is later than the judgment (24 March 2026).
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2305,7 +2305,7 @@ Notes:
 
 **Also affects:** scripts/test-za-overlays.sh RETIRED_LITERALS: add R20,000 small-claims literals (R20 ?000 / R20,000 in small-claims context); clinic installs that already copied practice-profile-template.md keep R20 000 until re-run; small-claims.yaml:24-43 other errors and sa-court-system.md:88-91 are separate MED findings; README/plugin data: kazi bundle does not include small-claims.yaml
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2390,7 +2390,7 @@ Notes:
 
 **Question for you:** Is the right revived where the accident was before 23 January 2026 and had already lapsed under the old 12-month s44? Unsettled: reg 2(2) covers earlier accidents, but Act 10 of 2022 has no revival clause except s63(1) for domestic employees. The overlay does not promise revival.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 

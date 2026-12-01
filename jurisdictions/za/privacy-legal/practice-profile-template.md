@@ -121,7 +121,7 @@ The deliverable should read like a partner wrote it. The meta-commentary goes in
 | Term | Our standard | Fallback | Never |
 |---|---|---|---|
 | Security safeguards (s19) | [PLACEHOLDER] | | |
-| Breach notification (s22) | [PLACEHOLDER] | | |
+| Breach notification (s21(2)) | [PLACEHOLDER] | | |
 | Subprocessor changes | [PLACEHOLDER] | | |
 | Data location | [PLACEHOLDER] | | |
 | Deletion on termination | [PLACEHOLDER] | | |
@@ -133,7 +133,7 @@ The deliverable should read like a partner wrote it. The meta-commentary goes in
 |---|---|---|---|
 | Written contract (s21(1)) | [PLACEHOLDER] | | |
 | Security safeguards (s19 flow-down) | [PLACEHOLDER] | | |
-| Breach notification (s22) | [PLACEHOLDER] | | |
+| Breach notification (s21(2)) | [PLACEHOLDER] | | |
 | Subprocessor changes | [PLACEHOLDER] | | |
 | Data location (s72 compliance) | [PLACEHOLDER] | | |
 | Deletion on termination | [PLACEHOLDER] | | |

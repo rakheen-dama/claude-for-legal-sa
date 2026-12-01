@@ -5,14 +5,25 @@ source_url: "https://www.saflii.org/za/legis/consol_act/scca1984214/"
 
 sections:
   monetary_jurisdiction:
-    ref: "Small Claims Courts Act s15, GG 42282 GoN 296"
+    ref: "Small Claims Courts Act ss15-16, GG 42282 GoN 296"
     value: 20000
     currency: "ZAR"
     unit: "maximum claim amount"
     effective_from: "2019-04-01"
-    effective_until: null
-    effect: "Small Claims Courts may hear claims not exceeding R20,000. Previous limit was R15,000."
+    effective_until: "2026-07-31"
+    effect: "Small Claims Courts could hear claims not exceeding R20,000. Previous limit was R15,000."
     gazette_date: "2019-03-05"
+    note: "Withdrawn with effect from 1 August 2026 by GoN 7717; see monetary_jurisdiction_2026. Retained for historical/temporal queries."
+
+  monetary_jurisdiction_2026:
+    ref: "Small Claims Courts Act ss15-16, GG 55038 GoN 7717"
+    value: 30000
+    currency: "ZAR"
+    unit: "maximum claim amount"
+    effective_from: "2026-08-01"
+    effective_until: null
+    effect: "Small Claims Courts may hear claims not exceeding R30,000. This is the current limit; the previous limit was R20,000."
+    gazette_date: "2026-07-20"
 
   no_legal_representation:
     ref: "Small Claims Courts Act s7"

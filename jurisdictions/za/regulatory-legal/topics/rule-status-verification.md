@@ -46,7 +46,7 @@ The Promotion of Administrative Justice Act 3 of 2000 (PAJA) provides the primar
 
 | Constraint | PAJA reference | Detail |
 |---|---|---|
-| Time limit | s7(1) | Proceedings for judicial review must be instituted within 180 days of the date the person became aware of the action and the reasons for it, or might reasonably have been expected to become aware |
+| Time limit | s7(1) | Proceedings for judicial review must be instituted without unreasonable delay and within 180 days of the date internal remedies were concluded or, where none exist, of the date the person was informed of the action, became aware of the action and the reasons for it, or might reasonably have been expected to become aware of both (extension: s9) |
 | Internal remedies | s7(2) | A court or tribunal may not review an administrative action unless any internal remedy provided by the empowering legislation has been exhausted — unless the court exempts the person on grounds of exceptional circumstances |
 
 ### 2.3 Constitutional Court review

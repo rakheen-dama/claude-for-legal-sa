@@ -26,11 +26,11 @@ sections:
     effect: "Constitutional right to legal representation in criminal proceedings. If accused cannot afford representation and substantial injustice would result, the State must provide it (via Legal Aid SA)."
 
   appeal_magistrate_court:
-    ref: "CPA s309"
-    value: "Appeal from Magistrate's Court lies to High Court on questions of fact and law"
+    ref: "CPA ss309(1)(a), 309B, 309C"
+    value: "Appeal from Magistrate's Court lies to High Court, subject to leave: 14 days to apply for leave, 21 days to petition if refused"
     effective_from: null
     effective_until: null
-    effect: "An appeal from a Magistrate's Court conviction or sentence lies to the High Court. Notice of appeal must be filed within 14 days of sentence."
+    effect: "An appeal from a Magistrate's Court conviction, sentence or order lies to the High Court if leave is granted. The accused must apply to the trial court for leave within 14 days after sentence or order, or a period extended on good cause (s309B(1)(b)). If leave, condonation or further evidence is refused, the accused may petition the Judge President within 21 days after the refusal, or an extended period (s309C(2)). Leave is not required where a regional court imposed life imprisonment under s51(1) of Act 105 of 1997 (s309(1)(a) first proviso), or for a child who was under 16 at the time of the offence, or 16 or 17 and sentenced to imprisonment not wholly suspended (Child Justice Act s84(1))."
 
   suspended_sentence:
     ref: "CPA s297"

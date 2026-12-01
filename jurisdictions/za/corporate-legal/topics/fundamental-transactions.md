@@ -184,25 +184,25 @@ Appraisal rights are available to shareholders who dissent from:
 
 ### Requirements for claiming appraisal rights
 
-1. **Advance notice** — the shareholder must have given the company written notice of their intention to oppose the resolution **before** the meeting at which the vote is taken.
+1. **Advance notice** — the shareholder must have given the company written notice objecting to the resolution **before** it is voted on (s164(3)), unless the company failed to give notice of the meeting or omitted the s164 statement from it (s164(6)).
 2. **Attendance and vote** — the shareholder must have been present at the meeting (in person or by proxy) and **voted against** the resolution.
-3. **Demand** — the shareholder must send a written demand for payment of fair value within **20 business days** after the resolution is adopted.
+3. **Demand** — the shareholder must deliver a written demand for payment of fair value, also delivered to the Panel (s164(8)), within **20 business days** after receiving the company's notice that the resolution was adopted (s164(4) — the company must send it within 10 business days of adoption) or, if no notice is received, within 20 business days after learning of the adoption (s164(7)).
 
 ### Fair value determination process
 
 | Step | Action | Timeline |
 |---|---|---|
-| 1 | Shareholder sends demand | Within 20 BD after resolution |
-| 2 | Company makes written offer of fair value | Within 5 BD of receiving demand |
-| 3 | Shareholder accepts or rejects offer | Within 30 BD of receiving offer |
-| 4 | If rejected: either party may apply to court | No statutory deadline |
+| 1 | Shareholder delivers demand | Within 20 BD after receiving the s164(4) notice, or after learning of adoption if no notice (s164(7)) |
+| 2 | Company makes written offer of fair value | Within 5 BD of the latest of: the action taking effect; the last day for demands under s164(7)(a); receipt of a demand under s164(7)(b) (s164(11)) |
+| 3 | Shareholder accepts or rejects offer | Offer lapses 30 BD after it was made (s164(12)(b)) |
+| 4 | If no offer, or the offer is inadequate: **shareholder** may apply to court | If an offer was made, before it lapses (s164(14)) |
 | 5 | Court determines fair value | As per court process |
 
 ### Key principles
 
 - "Fair value" is not defined in the Act — courts have adopted a willing buyer-willing seller approach, considering all relevant factors including synergy value in appropriate cases.
-- Payment of fair value **does not constitute a distribution** for purposes of the solvency and liquidity test (s164(17)). This means the company can pay dissenting shareholders without satisfying the distribution requirements of s46.
-- The company bears the costs of the court application unless the court orders otherwise.
+- Payment of fair value **does not constitute a distribution** and is not subject to the s4 solvency and liquidity test or s48 (s164(19)). If payment would leave the company unable to pay its debts as they fall due over the next 12 months, the company may ask the court to vary its obligations (s164(17)).
+- The court may make an appropriate costs order, having regard to the company's offer and the final fair value (s164(15)(c)(iv)).
 
 ---
 

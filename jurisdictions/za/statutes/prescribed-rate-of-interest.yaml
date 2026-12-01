@@ -6,54 +6,69 @@ source_url: "https://www.justice.gov.za/legislation/acts/1975-055.pdf"
 
 sections:
   formula:
-    ref: "Prescribed Rate of Interest Act s1(2)"
+    ref: "Prescribed Rate of Interest Act s1(1)-(2), as substituted by Judicial Matters Amendment Act 24 of 2015 s3"
     value: "SARB repurchase (repo) rate + 3.5% per annum"
-    effective_from: "2015-09-01"
+    effective_from: "2016-01-08"
     effective_until: null
-    effect: "Since the 2015 amendment, the prescribed rate of interest is the SARB repo rate plus 3.5% per annum. The Minister publishes the amended rate by notice in the Gazette when the repo rate is adjusted, but the rate changes automatically under s1(2)(c) and takes effect from the first day of the second month following the month in which the repo rate is determined. Practitioners rely on the statutory formula, as Gazette notices are sometimes late, missing, or inconsistent with the granular repo-linked path."
+    effect: "Since the 2015 amendment, the prescribed rate of interest is the SARB repo rate plus 3.5% per annum (s1(2)(a)). The Minister must publish the amended rate by notice in the Gazette when the repo rate is adjusted (s1(2)(b)); the rate takes effect from the first day of the second month following the month in which the repo rate is determined (s1(2)(c)). Notices are sometimes late, missing, or dated differently from s1(2)(c), but the rate operates by force of the statute and publication is confirmatory (RAF v Sheriff of the High Court, Pretoria East [2026] ZASCA 37 paras 41-43). The rate is fixed at the time interest begins to run, unless a court orders otherwise on the ground of special circumstances (s1(1)). Do not use the SARS interest tables for this purpose: they follow a different, later cycle."
 
-  prescribed_rate_2025_03:
-    ref: "Prescribed Rate of Interest Act s1(2); repo 7.75% + 3.5% [Perplexity — verify GN]"
+  prescribed_rate_2025_01:
+    ref: "Prescribed Rate of Interest Act s1(2); SARB repo 7.75% determined 21 November 2024"
     value: 11.25
     unit: "percent per annum"
-    effective_from: "2025-03-01"
-    effective_until: "2025-04-30"
-    effect: "Prescribed rate of interest (mora/judgment interest) of 11.25% per annum. Closed historical entry for temporal queries about interest running in this window."
-    note: "Intermediate-step determination; exact GN/Gazette not confirmed (the rate changes automatically under s1(2)(c)). [Perplexity — verify]"
+    effective_from: "2025-01-01"
+    effective_until: "2025-02-28"
+    effect: "Prescribed rate of interest of 11.25% per annum. Closed historical entry: applies to interest that began to run in this window."
 
-  prescribed_rate_2025_05:
-    ref: "Prescribed Rate of Interest Act s1(2); repo 7.50% + 3.5% [Perplexity — verify GN]"
+  prescribed_rate_2025_03:
+    ref: "Prescribed Rate of Interest Act s1(2); SARB repo 7.50% determined 30 January 2025"
     value: 11.00
     unit: "percent per annum"
-    effective_from: "2025-05-01"
-    effective_until: "2025-08-31"
-    effect: "Prescribed rate of interest of 11.00% per annum. Closed historical entry for temporal queries about interest running in this window."
-    note: "Intermediate-step determination; exact GN/Gazette not confirmed. [Perplexity — verify]"
+    effective_from: "2025-03-01"
+    effective_until: "2025-06-30"
+    effect: "Prescribed rate of interest of 11.00% per annum. Closed historical entry: applies to interest that began to run in this window."
 
-  prescribed_rate_2025_09:
-    ref: "Prescribed Rate of Interest Act s1(2); repo 7.25% + 3.5%; cf GN R6668 GG 53424 (26 Sep 2025) [Perplexity — verify]"
+  prescribed_rate_2025_07:
+    ref: "Prescribed Rate of Interest Act s1(2); SARB repo 7.25% determined 29 May 2025"
     value: 10.75
     unit: "percent per annum"
-    effective_from: "2025-09-01"
-    effective_until: "2025-10-31"
-    effect: "Prescribed rate of interest of 10.75% per annum. Closed historical entry for temporal queries about interest running in this window."
-    note: "The most recent located formal notice, GN R6668 GG 53424 (published 26 Sep 2025), states 10.5% 'as from 1 September 2025', which does not align with the granular repo-linked tracking (10.75% Sep–Oct, 10.50% from Nov). Values here follow the granular path; confirm against the gazetted notice for the exact date interest starts to run. [Perplexity — verify]"
+    effective_from: "2025-07-01"
+    effective_until: "2025-08-31"
+    effect: "Prescribed rate of interest of 10.75% per annum. Closed historical entry: applies to interest that began to run in this window."
 
-  prescribed_rate_2025_11:
-    ref: "Prescribed Rate of Interest Act s1(2); repo 7.00% + 3.5%; corroborated by SARS Interest Rates Table 1 (10.50% for 01.11.2025–28.02.2026) [Perplexity — verify]"
+  prescribed_rate_2025_09:
+    ref: "Prescribed Rate of Interest Act s1(2); SARB repo 7.00% determined 31 July 2025"
     value: 10.50
     unit: "percent per annum"
-    effective_from: "2025-11-01"
-    effective_until: "2026-02-28"
-    effect: "Prescribed rate of interest of 10.50% per annum. Closed historical entry for temporal queries about interest running in this window."
-    note: "Intermediate-step determination; see prescribed_rate_2025_09 note on the GN R6668 discrepancy. Note that GenN 3887 GG 54520 (17 Apr 2026) formally withdrew GN R6668. Window corroborated by SARS Interest Rates Table 1. [Perplexity — verify]"
+    effective_from: "2025-09-01"
+    effective_until: "2025-12-31"
+    effect: "Prescribed rate of interest of 10.50% per annum. Closed historical entry: applies to interest that began to run in this window."
+    note: "GN R6668, GG 53424 (26 Sep 2025) published 10.5% as from 1 September 2025, the s1(2)(c) date; it was withdrawn by GenN 3887, GG 54520 (17 Apr 2026), which dates the next rate (10.25%) from 1 March 2026. The end date here follows s1(2)(c). 1 October 2025 is not used for 10.50%: the SARB determined the rate on 31 July 2025 (effective 1 August), and s1(2)(c) counts from the month of determination, so the second month following is September."
 
-  prescribed_rate_2026_03:
-    ref: "Prescribed Rate of Interest Act s1(1); GenN 3887 GG 54520 (17 Apr 2026) [Gazette — confirmed]"
+  prescribed_rate_2026_01:
+    ref: "Prescribed Rate of Interest Act s1(2); SARB repo 6.75% determined 20 November 2025; GenN 3887, GG 54520 (17 Apr 2026)"
     value: 10.25
     unit: "percent per annum"
-    effective_from: "2026-03-01"
-    effective_until: null
-    effect: "Current prescribed rate of interest (mora interest under s1 and judgment interest) of 10.25% per annum, based on the SARB repo rate of 6.75% plus 3.5%. This is the rate in force. Applied to unliquidated debts and to judgment debts unless a contract or statute fixes a different rate."
+    effective_from: "2026-01-01"
+    effective_until: "2026-06-30"
+    effect: "Prescribed rate of interest (mora interest under s1 and judgment interest) of 10.25% per annum, based on the SARB repo rate of 6.75% plus 3.5%. Closed historical entry: applies to interest that began to run in this window."
     gazette_date: "2026-04-17"
-    note: "Gazetted: General Notice 3887 of 2026, GG 54520 (17 Apr 2026) — Minister of Justice publishes 10.25% per annum as from 1 March 2026 under s1(2)(b), and formally withdraws GN R.6668 of 26 Sep 2025 (the notice whose 10.5%-from-1-September wording conflicted with the repo-linked path). Corroborated by SARS Interest Rates Table 1 (10.25% from 01.03.2026). [Gazette — confirmed]"
+    note: "General Notice 3887 of 2026 publishes 10.25% as from 1 March 2026 under s1(2)(b) and withdraws GN R.6668 of 26 Sep 2025. The start date here follows s1(2)(c) (first day of the second month after November 2025), which takes effect by force of the statute, publication being confirmatory (RAF v Sheriff of the High Court, Pretoria East [2026] ZASCA 37 paras 41-43, 24 March 2026). The notice postdates that judgment and was not considered in it; for interest that began to run between 1 January and 28 February 2026 the notice date and the Act differ."
+
+  prescribed_rate_2026_07:
+    ref: "Prescribed Rate of Interest Act s1(2); SARB repo 7.00% determined 28 May 2026"
+    value: 10.50
+    unit: "percent per annum"
+    effective_from: "2026-07-01"
+    effective_until: "2026-10-31"
+    effect: "Prescribed rate of interest of 10.50% per annum. Closed historical entry: applies to interest that began to run in this window."
+    note: "By force of s1(2)(a) and (c), without a notice (RAF v Sheriff of the High Court, Pretoria East [2026] ZASCA 37 paras 41-43). No Gazette notice located as at 30 November 2026."
+
+  prescribed_rate_2026_11:
+    ref: "Prescribed Rate of Interest Act s1(2); SARB repo 7.25% determined 23 September 2026 (held 19 November 2026)"
+    value: 10.75
+    unit: "percent per annum"
+    effective_from: "2026-11-01"
+    effective_until: null
+    effect: "Current prescribed rate of interest (mora interest under s1 and judgment interest) of 10.75% per annum, based on the SARB repo rate of 7.25% plus 3.5%. Applies to interest that begins to run on or after 1 November 2026; the rate is fixed at the time interest begins to run (s1(1)). Applied to unliquidated debts and to judgment debts unless a contract or statute fixes a different rate."
+    note: "By force of s1(2)(a) and (c), without a notice (RAF v Sheriff of the High Court, Pretoria East [2026] ZASCA 37 paras 41-43). No Gazette notice located as at 30 November 2026."

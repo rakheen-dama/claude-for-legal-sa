@@ -31,7 +31,7 @@ POPIA s21 establishes the framework for the relationship between a responsible p
 | Written contract required | POPIA s21(1) | A responsible party must, in terms of a written contract, ensure the operator establishes and maintains security measures under s19 |
 | Processing on instruction only | POPIA s21(2) | The operator may process PI only with the knowledge or authorisation of the responsible party |
 | Operator treated as responsible party for security | POPIA s21(1) read with s19 | The operator must secure the integrity and confidentiality of PI as if it were a responsible party for purposes of s19 |
-| Breach notification | POPIA s22 | The operator must notify the responsible party immediately upon becoming aware of a security compromise |
+| Breach notification | POPIA s21(2) | The operator must notify the responsible party immediately where there are reasonable grounds to believe that personal information has been accessed or acquired by an unauthorised person |
 | Cross-border transfer | POPIA s72 | If the operator is in a foreign country, s72 safeguards must be in place |
 | Direct marketing restrictions | POPIA s69 | Operator processing PI for direct marketing must comply with s69 |
 
@@ -111,7 +111,7 @@ Based on s19 requirements and IR enforcement precedent, the operator agreement s
 | Access controls | Appropriate measures to prevent unauthorised access | Specify access controls: role-based access, multi-factor authentication, password policies |
 | Encryption | Appropriate measures to protect integrity | Specify encryption standards for data at rest and in transit |
 | Personnel security | Organisational measures | Confidentiality agreements for operator staff, background checks where appropriate |
-| Incident response | Breach notification via s22 | Notification timeline (contractual — POPIA says "as soon as reasonably possible"), escalation procedures |
+| Incident response | Breach notification via s21(2) and s22 | Operator notifies the responsible party immediately (s21(2)); the responsible party notifies the Regulator and data subjects "as soon as reasonably possible" (s22(2)); escalation procedures |
 | Regular testing | "Appropriate, reasonable" standard | Vulnerability assessments, penetration testing frequency |
 | Disposal | Prevent unauthorised access post-termination | Secure destruction/return of PI on termination |
 
@@ -219,7 +219,7 @@ When reviewing an operator agreement (whether received from an operator or draft
 | **Sub-processor engagement** | Prior authorisation of sub-operators | Not required by s21 | Include — responsible party cannot monitor what it does not know about |
 | **Assistance with data subject requests** | Operator assists with s23 access, s24 correction | Not explicitly required | Include — responsible party needs operator cooperation to fulfil s23–s25 |
 | **Assistance with DPIAs** | No DPIA in POPIA — s57 prior authorisation is responsible party's duty | N/A | Omit DPIA references. Include obligation to provide information for s57 applications if applicable |
-| **Breach notification** | Operator notifies responsible party of security compromise (s22 read with s21) | **Yes — s22** | Mandatory — specify timeline and content of notification |
+| **Breach notification** | Operator notifies responsible party of security compromise immediately (s21(2)) | **Yes — s21(2)** | Statutory duty — record "immediately"; specify content of notification |
 | **Data return/deletion on termination** | Secure disposal of PI | Not explicitly required by s21 | Include — critical for s14 retention limits and s19 security |
 | **Audit rights** | Responsible party's right to inspect operator's compliance | Not required by s21 | Include — necessary to fulfil s8 accountability |
 | **International transfers** | s72 cross-border safeguards | **Yes — if applicable** | Mandatory if operator is in or uses resources in a foreign country |
@@ -231,7 +231,7 @@ When negotiating an operator agreement, the following positions reflect SA marke
 
 | Clause | Responsible party position | Operator position | Resolution guidance |
 |---|---|---|---|
-| Breach notification timeline | "Immediately" or "within 24 hours" | "As soon as reasonably possible" (POPIA wording) | POPIA uses "as soon as reasonably possible" — contractual timelines beyond this are negotiable. Avoid "72 hours" (GDPR language) |
+| Breach notification timeline | "Immediately" or "within 24 hours" | "As soon as reasonably possible" (s22 wording, which applies to the responsible party, not the operator) | s21(2) requires the operator to notify **immediately** — do not agree a looser standard. An outer limit ("immediately, and in any event within 24 hours") and the content of the first notice are negotiable. Avoid "72 hours" (GDPR language) |
 | Sub-operator engagement | Prior written consent for all sub-operators | Notification with right to object | Prior consent is not a POPIA requirement but is prudent — the responsible party bears regulatory risk |
 | Audit rights | Unlimited audit right | Annual third-party audit report | Proportionate approach — annual SOC 2 or ISO 27001 report with right to specific audit on reasonable notice |
 | Data deletion timeline | "Within 7 days of termination" | "Within 90 days" | Negotiate based on technical feasibility. Specify secure deletion method and certification |
@@ -251,7 +251,7 @@ When acting as operator (processing PI on behalf of a client/responsible party),
 | 1 | Does the agreement clearly identify us as operator? | s21 | Status confusion — may be treated as responsible party with full s8 accountability |
 | 2 | Are instructions from the responsible party documented in writing? | s21(2) | Processing without authorisation may constitute unlawful processing |
 | 3 | Are security measure obligations reasonable and achievable? | s19 via s21 | Over-commitment creates contractual liability |
-| 4 | Is breach notification timeline realistic? | s22 | "Immediately" may not be technically possible — negotiate "as soon as reasonably possible" |
+| 4 | Is breach notification timeline realistic? | s21(2) | "Immediately" is the statutory standard and cannot be negotiated down — negotiate what the first notice must contain and when follow-up detail is due |
 | 5 | Are sub-operator arrangements addressed? | Good practice | If we use sub-operators, ensure mechanism for responsible party approval |
 | 6 | Does the agreement address cross-border considerations? | s72 | If we host or access data from outside SA, s72 binding agreement needed |
 | 7 | Are direct marketing restrictions clear? | s69 | If we conduct marketing on behalf of the responsible party, consent obligations must be specified |

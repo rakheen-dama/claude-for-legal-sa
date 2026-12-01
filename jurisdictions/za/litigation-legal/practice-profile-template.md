@@ -487,16 +487,16 @@ The canonical column maps to the cross-plugin severity floor described in `## Sh
 **Key periods (Prescription Act 68 of 1969):**
 - **3 years** — most ordinary debts, including contractual and delictual claims (s11(d))
 - **6 years** — bills of exchange, notarial contracts (s11(c))
-- **15 years** — debts owed to the state (taxes, levies) (s11(b))
-- **30 years** — judgment debts, debts secured by mortgage (s11(a))
+- **15 years** — debts owed to the state from a loan or advance, or a state sale or lease of land (s11(b))
+- **30 years** — judgment debts, debts secured by mortgage, taxation (s11(a)); SARS debts under a tax Act (not customs and excise): no recovery proceedings after 15 years from the assessment becoming final (TAA s171)
 
 **Knowledge requirement (s12(3)):** Prescription does not begin to run until the creditor has knowledge of the identity of the debtor and of the facts from which the debt arises. The "minimum facts" approach from *Truter v Deysel* applies: prescription runs once the creditor knows enough to sustain a cause of action.
 
 **Interruption:**
-- **By service of process (s15):** Service (not merely issue) of process claiming payment interrupts prescription. Service must occur without culpable delay after issue.
+- **By service of process (s15):** Service (not merely issue) of process claiming payment interrupts prescription. Service must occur without culpable delay after issue. Unless the debtor acknowledges liability, the interruption lapses retroactively if the claim is not prosecuted to final judgment, or the judgment is abandoned or set aside (s15(2)); if it is, prescription runs afresh when the judgment becomes executable (s15(4)).
 - **By acknowledgement of liability (s14):** Prescription runs afresh from the date of acknowledgement (express or by conduct such as part payment).
 
-**Delay (s13):** Prescription may be delayed (not interrupted) by impediments such as minority, insanity, or the debtor being outside the Republic.
+**Delay (s13):** Completion of prescription may be delayed (not interrupted) by impediments such as minority, mental incapacity, superior force, the debtor being outside the Republic, marriage between the parties, or a pending arbitration. If the period would be completed before, on, or within one year after the impediment ceases, it is completed only one year after that day.
 
 **Practical instruction:** When prescription is within 6 months of expiring, flag as 🔴 Blocking. When within 12 months, flag as 🟠 High. Diarise a conservative deadline (assume no interruption or delay unless already confirmed). Issue summons AND serve promptly — issuing without serving does not interrupt prescription.
 
@@ -533,7 +533,7 @@ The canonical column maps to the cross-plugin severity floor described in `## Sh
 - **AFSA (Arbitration Foundation of Southern Africa)** — the primary commercial arbitration body. Rules provide for expedited and standard procedures.
 - **Ad hoc arbitration** — under the Arbitration Act 42 of 1965. Parties agree their own rules or adopt institutional rules.
 - **Stay of proceedings (s6):** A party to an arbitration agreement may apply to stay court proceedings in favour of arbitration. Must be brought before delivering any pleading or taking any step in the proceedings.
-- **Setting aside (s30):** Limited grounds — misconduct by arbitrator, gross irregularity, arbitrator exceeding powers.
+- **Setting aside (s33):** Limited grounds — misconduct by arbitrator, gross irregularity, arbitrator exceeding powers, award improperly obtained. Apply within six weeks after publication of the award (s33(2)).
 - **Enforcement (s31):** An arbitral award can be made an order of court on application.
 
 **Mediation:**

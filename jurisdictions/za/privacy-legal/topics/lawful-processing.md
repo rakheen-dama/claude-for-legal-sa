@@ -246,7 +246,7 @@ The responsible party must:
 When PI is processed by an operator:
 
 1. The responsible party must ensure the operator establishes and maintains security measures (s21(1))
-2. The contract must require the operator to notify the responsible party of any security compromise (s22 read with s21)
+2. The operator must notify the responsible party immediately where there are reasonable grounds to believe that PI has been accessed or acquired by an unauthorised person (s21(2))
 3. The operator must treat the PI with the same level of security as if it were the responsible party
 
 #### s22 — Breach notification

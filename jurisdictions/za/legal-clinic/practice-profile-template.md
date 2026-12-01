@@ -118,7 +118,7 @@ When the role is supervising legal practitioner, candidate legal practitioner, o
 | District Magistrate's Court | R200 000 | Less serious offences | Most clinic civil matters land here |
 | Regional Magistrate's Court | R400 000 | Serious offences excl. murder, treason | Family matters (Children's Court, maintenance, DVA) |
 | High Court | Unlimited | All offences | Appeals from Magistrate's Court; constitutional matters |
-| Small Claims Court | R20 000 | N/A | No legal representation — candidates assist with preparation only |
+| Small Claims Court | R30 000 | N/A | No legal representation — candidates assist with preparation only |
 | CCMA | N/A (unfair dismissal, unfair labour practice) | N/A | Labour disputes; no legal representation at conciliation |
 | Equality Court | N/A (unfair discrimination) | N/A | Sits in Magistrate's or High Court |
 | Rental Housing Tribunal | N/A (rental disputes) | N/A | Provincial; no legal representation needed |

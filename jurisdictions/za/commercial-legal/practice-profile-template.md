@@ -82,7 +82,7 @@ The router maps each commercial-legal skill to the SA topic overlays and statute
 - Conventional Penalties Act 15 of 1962 — penalty clauses enforceable (opposite of US liquidated damages doctrine)
 - Competition Act 89 of 1998 — restrictive practices, B-BBEE procurement scoring
 - Broad-Based Black Economic Empowerment Act 53 of 2003 (B-BBEE Act) — procurement requirements, fronting prohibition
-- Prescription Act 68 of 1969 — limitation periods (3 years debt, 6 years other)
+- Prescription Act 68 of 1969 — limitation periods (3 years for most debts, s11(d); 6 years only for bills of exchange, negotiable instruments and notarial contracts, s11(c))
 - Copyright Act 98 of 1978 — IP assignment and works in course of employment
 
 ---
@@ -131,7 +131,7 @@ Key SA divergences from US/UK contract law that affect every commercial contract
 - **Shifren principle.** Non-variation clauses are strictly enforced — oral or informal amendments to a written contract with a non-variation clause are unenforceable. A non-variation clause must entrench itself (the clause must state that it too can only be varied in writing) to be effective.
 - **Exceptio non adimpleti contractus.** A party may withhold performance if the other party has not performed a reciprocal obligation. This common-law defence applies automatically unless the contract expressly excludes it.
 - **No consideration doctrine.** SA contract law does not require consideration for a binding contract. Agreement (consensus ad idem) and lawful cause (causa) suffice. Gratuitous promises in writing are enforceable.
-- **Prescription periods.** The Prescription Act 68 of 1969 sets default limitation periods: 3 years for debts, 6 years for other claims. Contractual limitation periods shorter than prescription may be unenforceable if unconscionably short (Barkhuizen v Napier — Constitutional Court).
+- **Prescription periods.** The Prescription Act 68 of 1969 sets default limitation periods: 3 years for any debt not listed elsewhere in s11 (s11(d)), which covers most contractual claims; 6 years only for debts from a bill of exchange, other negotiable instrument or notarial contract (s11(c)). Contractual limitation periods shorter than prescription may be unenforceable if unconscionably short (Barkhuizen v Napier — Constitutional Court).
 
 *For detailed treatment of each topic, see the overlays listed in `jurisdictions/za/commercial-legal/router.md`.*
 

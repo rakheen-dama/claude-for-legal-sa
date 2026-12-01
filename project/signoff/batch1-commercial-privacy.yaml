@@ -1,4 +1,5 @@
 - id: C02
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'Prescription periods in contract prose: 3 years, not 6, for "other" claims'
   verdict: confirmed
   law: |-
@@ -111,6 +112,7 @@
   second_opinion: |-
     Perplexity (asked again on 1 December 2026; the first answer was not in the working files) and Fable agree that form does not decide and that the question is whether a debt is being enforced; Perplexity misreported Makate as holding the claim prescribed, whereas para 93 says it did not. Fable points out that Off-Beat is tied to s252 of the 1973 Companies Act. We verified paras 32, 34 and 53: para 34 characterises the claim by the legal provision relied on and rejects looking to the ultimate effects or aims of the relief, so the row says so.
 - id: C03
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'Arbitration award: set aside under s33, six weeks, excess of powers'
   verdict: confirmed
   law: 'Setting aside is s33(1): misconduct, gross irregularity or exceeding powers, or award improperly obtained. The application must be made within six weeks after publication of the award; for a listed corruption offence, six weeks after discovery and at most three years after publication (s33(2)). The court may extend any period on good cause (s38). Section 30 only allows correction of clerical mistakes.'
@@ -186,6 +188,7 @@
   - Domestic awards only; international arbitration falls under Act 15 of 2017
   confidence: high
 - id: C12
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: Appraisal rights timeline (s164)
   verdict: confirmed
   law: 'Demand: within 20 business days after receiving the company''s s164(4) notice (due within 10 business days of adoption) or, if none, after learning of adoption (s164(7)), copied to the Panel (s164(8)). The company must offer within 5 business days of the latest of three dates (s164(11)); the offer lapses 30 business days after it was made (s164(12)(b)). Only the shareholder may apply to court to determine fair value, if no offer was made or the offer is inadequate and has not lapsed (s164(14)).'
@@ -295,6 +298,7 @@
   - No eval states the timeline
   confidence: high
 - id: P04
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: Operator must notify the responsible party immediately (s21(2))
   verdict: confirmed
   law: An operator must notify the responsible party immediately where there are reasonable grounds to believe personal information has been accessed or acquired by an unauthorised person (s21(2)). "As soon as reasonably possible" (s22(2)) is the responsible party's standard for notifying the Regulator and data subjects. The operator's duty is statutory; a contract cannot loosen it.
@@ -387,6 +391,7 @@
   - kazi mirror has no popia.yaml
   confidence: high
 - id: P10
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'PAIA internal appeal: s75(1)(a), 60 or 30 days'
   verdict: confirmed
   law: An internal appeal must be lodged within 60 days, or within 30 days where notice to a third party is required by s49(1)(b), after notice of the decision is given to the appellant or, if notice is not required, after the decision was taken (s75(1)(a)). It lies only against a national, provincial or municipal body (s74, "public body" para (a)). Late lodging must be allowed on good cause (s75(2)).
@@ -449,6 +454,7 @@
   - Printed layout runs "after notice is given" into (ii); read as governing both (i) and (ii), as in the parallel s77(5)(c)
   confidence: high
 - id: P11
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'PAIA complaint to the Regulator: exhaust internal appeal where one lies'
   verdict: partly
   law: Where an internal appeal lies (national, provincial or municipal bodies, s74), it must be exhausted before a complaint (s77A(1)). For other public bodies and private bodies there is no internal appeal and the complaint goes straight to the Regulator (s77A(2)(c)-(d), (3)(b)-(c)). The complaint must be made within 180 days of the decision.

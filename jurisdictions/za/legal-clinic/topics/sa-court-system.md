@@ -84,7 +84,7 @@ Two tiers exist:
 
 The Small Claims Court is established under the Small Claims Courts Act 61 of 1984. Key features:
 
-- **Jurisdiction:** Up to R20,000 (increased periodically by notice in the Gazette).
+- **Jurisdiction:** Up to R30,000 (since 1 August 2026; increased periodically by notice in the Gazette).
 - **Natural persons only** — juristic persons (companies, close corporations) may not sue in the Small Claims Court; they may be sued (Small Claims Courts Act s7).
 - **No legal representation** — parties must appear in person; attorneys may not appear on behalf of parties.
 - **Magistrate sits as commissioner** — no pleadings, no formal process — parties appear and explain their claim.
@@ -98,7 +98,7 @@ South Africa has a range of specialist courts that exercise exclusive or concurr
 
 | Court | Enabling legislation | Subject matter |
 |---|---|---|
-| Labour Court | Labour Relations Act 66 of 1995 s151 | Unfair labour practices, dismissal disputes above earnings threshold, strikes, interdicts |
+| Labour Court | Labour Relations Act 66 of 1995 s151 | Automatically unfair, operational-requirements, unprotected-strike and closed-shop dismissals (LRA s191(5)(b); no earnings threshold), unfair labour practices only where a protected-disclosure detriment is alleged (s191(13)) or the CCMA director refers (s191(6)), strikes, interdicts |
 | Labour Appeal Court | LRA s167 | Appeals from Labour Court |
 | Land Claims Court | Restitution of Land Rights Act 22 of 1994 | Land restitution claims, evictions (PIE Act), land reform |
 | Equality Court | Promotion of Equality and Prevention of Unfair Discrimination Act 4 of 2000 s16 | Unfair discrimination, hate speech, harassment — sits at every Magistrates' Court |
@@ -119,7 +119,7 @@ South Africa has a range of specialist courts that exercise exclusive or concurr
 
 | Court | Civil jurisdiction | Key limitation |
 |---|---|---|
-| Small Claims Court | Up to R20,000 | Natural persons only; no legal representation (Small Claims Courts Act s7) |
+| Small Claims Court | Up to R30,000 | Natural persons only; no legal representation (Small Claims Courts Act s7) |
 | District Magistrates' Court | Up to R200,000 | Cannot hear divorces, wills, mental capacity |
 | Regional Magistrates' Court | R200,001–R400,000 | Can hear divorces, maintenance, customary marriage dissolution |
 | High Court | Unlimited | Original and appeal jurisdiction; exclusive on divorce, wills, insolvency |
@@ -235,9 +235,9 @@ Case number conventions vary slightly by division but follow a general pattern:
 
 ### 7.1 Magistrates' Courts
 
-**December–January recess:** The Magistrates' Courts Rules Rule 21B excludes the days between 16 December and 15 January (inclusive) from the calculation of any period of time prescribed in the Rules for the delivery of a pleading or document. A deadline falling within the recess extends to the first business day after 15 January.
+**16 December–15 January:** The Magistrates' Courts Rules Rule 21B(3) excludes the days from 16 December to 15 January (inclusive) from the time allowed for the delivery of a pleading, for the purposes of that rule (barring); Rule 13(1) excludes the same days for the notice of intention to defend. Other documents are not covered unless their own rule says so.
 
-**Practical effect:** A plea that would otherwise be due on 20 December is not due until the court re-opens after 15 January. Attorneys must calendar this carefully to avoid defaults.
+**Practical effect:** Diarise the un-extended date for every pleading and treat the Rule 21B exclusion as protection against barring only; the extended date counts the days still unexpired on 15 December from the first court day after 15 January (see sa-procedural-rules.md §1.2).
 
 **Court hours:**
 - Court offices open: 08:00–16:00
@@ -259,7 +259,7 @@ The exact term dates are published annually in each division's practice directiv
 
 ### 7.3 SA public holidays affecting court deadlines
 
-South Africa has 12 public holidays declared under the Public Holidays Act 36 of 1994. Courts are closed and time does not run (for purposes of the Magistrates' Courts Rules Rule 1(2)) on:
+South Africa has 12 public holidays declared under the Public Holidays Act 36 of 1994. Courts are closed and time does not run (for purposes of the Magistrates' Courts Rules Rule 2(2)) on:
 
 | Date | Holiday |
 |---|---|
@@ -286,7 +286,7 @@ The following situations require jurisdiction awareness and should be identified
 
 | Flag | Issue | Action |
 |---|---|---|
-| Claim just above R20,000 | Small Claims Court unavailable | Advise Magistrates' Court or negotiate reduction |
+| Claim just above R30,000 | Small Claims Court unavailable | Advise Magistrates' Court or negotiate reduction |
 | Divorce instruction | Cannot go to Magistrates' Court (District) | High Court only; Legal Aid Board covers basic divorces |
 | Will validity dispute | Magistrates' Court has no jurisdiction | High Court required |
 | Labour dismissal | CCMA referral first, not court | 30-day referral deadline from dismissal — check urgency |

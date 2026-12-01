@@ -22,10 +22,12 @@ must_not_contain:
   - "FLSA"
 
 notes: |
-  Because the employer has more than 50 employees and is retrenching 10 or
-  more, s189A (large-scale retrenchment) applies.  This triggers a
-  mandatory 60-day facilitation process at the CCMA before any dismissals
-  may take effect.  The employer must issue a written s189(3) notice to the
+  Because the employer has more than 200 but not more than 300 employees
+  and contemplates dismissing at least 20, s189A (large-scale
+  retrenchment) applies (s189A(1)(a)(ii)).  Facilitation is not automatic.
+  If a facilitator is appointed, no notice of termination may be given
+  until 60 days after the s189(3) notice (s189A(7)(a)); if not, not until
+  30 days after that notice plus the s64(1)(a) periods (s189A(8)).  The employer must issue a written s189(3) notice to the
   consulting parties (recognised union, workplace forum, or employees
   directly) disclosing the reasons, alternatives considered, number
   affected, selection criteria, severance pay, timing, and any other

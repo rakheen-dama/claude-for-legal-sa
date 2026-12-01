@@ -144,7 +144,7 @@ An indemnity operates differently from a damages claim:
 | Trigger | Third-party loss or specified event | Breach of contract |
 | Remoteness test | As specified in the indemnity clause | General/special damages (Lavery v Jungheinrich) |
 | Interaction with penalty clause | Typically not a penalty (different trigger) | Subject to Conventional Penalties Act if penalty stipulated |
-| Prescription | 3 years from when indemnity obligation arises | 3 years from breach (debt) or 6 years (other) |
+| Prescription | 3 years from when indemnity obligation arises | 3 years from when the debt is due (s11(d), s12); 6 years if the debt arises from a negotiable instrument or notarial contract (s11(c)) |
 
 ### CPA constraints
 
@@ -161,7 +161,9 @@ The Prescription Act sets time limits within which claims must be brought. Once 
 | Claim type | Period |
 |---|---|
 | Debt (including contractual claims for money) | 3 years |
-| Any other claim (including specific performance, interdict) | 6 years |
+| Any other debt (including a claim to deliver goods, render services or transfer property) | 3 years (s11(d)) |
+| Debt arising from a bill of exchange, other negotiable instrument or notarial contract | 6 years (s11(c)) |
+| Interdict, declaratory order or other claim | Not exempt by form. Prescribes as a debt only if the claim, read by the legal provision it rests on, enforces an obligation to pay money, deliver goods or render services; otherwise s11 does not apply (*Makate v Vodacom* [2016] ZACC 13 paras 92–93; *Off-Beat Holiday Club* [2017] ZACC 15 paras 32–34, 53) |
 | Claim against the state (State Liability Act) | 3 years |
 | Mortgage bond | 30 years |
 | Judgment debt | 30 years |
@@ -172,12 +174,16 @@ Prescription begins to run when the debt becomes **due** — meaning when the cr
 
 ### Delay of prescription (s13)
 
-Prescription is delayed (does not run) during certain periods:
+Prescription keeps running, but if it would be completed before, on, or within one year after the day one of these impediments ceases, it is not completed until one year after that day (s13(1)):
 
-- While the creditor is a minor, mentally ill, or under curatorship
-- While the debtor is outside the Republic and the cause of action cannot be pursued in SA courts
-- While the creditor and debtor are married to each other
-- While there are pending negotiations that could lead to settlement (interruption, not delay)
+- The creditor is a minor, has a mental or intellectual disability, disorder or incapacity, is under curatorship, or is prevented by superior force from interrupting prescription
+- The debtor is outside the Republic
+- The creditor and debtor are married to each other, or are partners and the debt arose out of the partnership
+- The creditor is a juristic person and the debtor is a member of its governing body
+- The debt is the object of a dispute subjected to arbitration, or of a claim filed against a deceased or insolvent estate or a company in liquidation
+- The creditor or debtor is deceased and no executor has been appointed
+
+Settlement negotiations are not a listed impediment; only an acknowledgement of liability (s14) or service of process (s15) interrupts prescription.
 
 ### Barkhuizen v Napier — contractual limitation periods
 

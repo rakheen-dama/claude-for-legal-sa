@@ -107,7 +107,7 @@ South Africa has **11 official languages**: English, Afrikaans, isiZulu, isiXhos
 | Labour or employment dispute (unfair dismissal, unfair labour practice) | CCMA — Commission for Conciliation, Mediation and Arbitration | File referral at nearest CCMA office; CCMA referral form available online |
 | Unfair discrimination (race, gender, disability, etc.) | Equality Court (located at every Magistrate's Court) | Application to clerk of court; no filing fee |
 | Human rights violation | South African Human Rights Commission (SAHRC) | Complaint via SAHRC regional offices or online portal; no fee |
-| Small claim under R20,000 | Small Claims Court (at every Magistrate's Court) | Application to clerk of court; no legal representation permitted — clinic advises and assists only |
+| Small claim up to R30,000 | Small Claims Court (at every Magistrate's Court) | Application to clerk of court; no legal representation permitted — clinic advises and assists only |
 | Residential rental dispute | Rental Housing Tribunal (provincial) | Complaint form to provincial tribunal; free and no legal representation required |
 | Consumer goods or service complaint | National Consumer Commission (NCC) or Consumer Goods and Services Ombud (CGSO) | Online or telephonic complaint to NCC; CGSO for goods and services sector members |
 | Over-indebtedness or debt review | Registered debt counsellor under NCA s86 | Referral to NCR-registered counsellor; client must apply directly |

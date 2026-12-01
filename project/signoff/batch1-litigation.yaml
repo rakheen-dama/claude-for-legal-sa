@@ -1,4 +1,5 @@
 - id: L01
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'Tax debts: 30 years under s11(a)(iii), but SARS recovery stops at 15 years under the TAA'
   verdict: partly
   law: |-
@@ -142,6 +143,7 @@
   second_opinion: |-
     Perplexity found CSARS v Africa Cash and Carry and treated it as settling 15 years against 30; the judgment rejects three years and never mentions s11(a)(iii) or 30 years, and para 120 says the debt survived on either period. Fable agreed with the draft from the text and asked for the customs and municipal limits and a value that does not give 30 for SARS debts; all three are now in. We verified the 'tax Act' definition and Jordaan fn 59, which says rates 'appear' to be taxation and sewer and refuse only 'possibly'.
 - id: L02
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: Judicial interruption lapses unless the claim is prosecuted to final judgment
   verdict: confirmed
   law: Service of process interrupts prescription (s15(1)), but unless the debtor acknowledges liability the interruption lapses as if it never happened if the creditor does not successfully prosecute the claim to final judgment, abandons the judgment, or it is set aside (s15(2)). If it is so prosecuted, prescription runs afresh from the day the judgment becomes executable (s15(4)).
@@ -213,6 +215,7 @@
   - court-structure-and-procedure.md:98 (re-institution after absolution is subject to prescription) is consistent with the new text
   confidence: high
 - id: L03
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'Delay of prescription: one year after the impediment ceases; s13(1)(f) is arbitration'
   verdict: confirmed
   law: |-
@@ -320,6 +323,7 @@
   second_opinion: |-
     Perplexity and Fable both read the closing phrase as limiting paragraphs (a) and (b). We checked the Act 15 of 2020 gazette: the phrase is set at the margin of the opening words, the long title says prescription does not run 'under certain circumstances', and s13(1)(a) refers to 'any offence referred to in section 12(4)'. The question is closed.
 - id: L04
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'Leave to appeal: court days do not exclude recess; one month to the SCA'
   verdict: confirmed
   law: The 15 days run under Uniform Rule 49(1)(b), not s17(1), and only Saturdays, Sundays and public holidays are excluded (Rule 1); recess days count. If leave is refused, the application to the SCA must be filed within one month of the refusal (Superior Courts Act s17(2)(b)).
@@ -400,6 +404,7 @@
   - court-structure-and-procedure.md:138 gives no time limit for the Constitutional Court application
   confidence: high
 - id: L05
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'MC Rules: 16 Dec-15 Jan exclusion covers pleadings only; weekends never count'
   verdict: confirmed
   law: |-
@@ -511,6 +516,7 @@
   second_opinion: |-
     Perplexity read the proviso narrowly; Fable preferred the wider reading for barring (any pleading, but only to decide default). Neither found authority. We adopted the cautious position: diarise the un-extended date and treat the exclusion as protection against barring only. Rule 13(1) is a separate, unqualified proviso for the notice of intention to defend, so that caution is not applied to it.
 - id: L06
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'RAF: five years from cause of action, served; hit-and-run two years even under disability'
   verdict: confirmed
   law: |-
@@ -629,6 +635,7 @@
   second_opinion: |-
     Perplexity (asked again on 1 December 2026; the first answer was not in the working files) said the case saves identified-vehicle claims where compliance was impossible and found no authority applying it to reg 2; it also named Mdunjana v RAF [2022] ZAGPPHC 618, which we did not open and do not rely on. Fable agreed and thought an extension to reg 2 arguable but undecided. We verified paras 118 and 126 as the majority's reasoning and kept two years as absolute for hit-and-run.
 - id: L07
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'Asylum appeals: 10 working days to the Refugee Appeals Authority (s24B)'
   verdict: confirmed
   law: An application rejected as unfounded (s24(3)(c)) may be appealed under s24B to the Refugee Appeals Authority within 10 working days of receipt of the rejection letter (Refugees Regulations reg 16(1)(a)). The Refugee Appeal Board was dissolved. Applications rejected as manifestly unfounded, abusive or fraudulent (s24(3)(b)) are reviewed by the Standing Committee under s24A, with no s24B appeal.
@@ -706,6 +713,7 @@
   - 'gap: Scalabrini [2026] ZACC 30 (7 July 2026) struck down ss4(1)(f), (h), (i) and 21(1B); Irankunda [2026] ZACC 18: no right to a subsequent application'
   confidence: high
 - id: L08
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'Criminal appeals from lower courts: leave within 14 days, petition within 21'
   verdict: confirmed
   law: An accused who wishes to appeal must apply to the lower court for leave within 14 days of sentence or order (CPA s309B(1)(b)), and if refused petition the Judge President within 21 days (s309C(2)(b)). No leave is needed where a regional court imposed life under s51(1) of Act 105 of 1997 (s309(1)(a) proviso), or for certain children (Child Justice Act s84(1)).
@@ -764,6 +772,7 @@
   - practice-areas.md:152-156 bail schedules are a separate MED finding
   confidence: high
 - id: L09
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'PAJA 180 days: from end of internal remedies, else knowledge of action and reasons'
   verdict: confirmed
   law: Review must be instituted without unreasonable delay and within 180 days of the conclusion of internal remedies, or, where none exist, of the date the person was informed of the action, became aware of the action and the reasons for it, or might reasonably have been expected to (PAJA s7(1)). Extension is by agreement or by court under s9.
@@ -816,6 +825,7 @@
   - paja.yaml:23 summarises s5 correctly on periods
   confidence: high
 - id: L12
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'Maintenance default: up to three years since 9 September 2015'
   verdict: confirmed
   law: Failure to make a payment under a maintenance order carries a fine, or imprisonment up to three years, or such imprisonment without the option of a fine (Maintenance Act s31(1), as amended by Act 9 of 2015 from 9 September 2015). The Act does not say 'or both'.
@@ -870,6 +880,7 @@
   - evals/legal-clinic/memo/case-01 refers only to s31, no change
   confidence: high
 - id: L15
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'MC summary judgment: within 15 days after service of the plea'
   verdict: confirmed
   law: Since 9 March 2020 the plaintiff may apply for summary judgment only after the defendant has served a plea, within 15 days after service of the plea; the application is set down at least 15 days after its delivery, and the defendant's affidavit is due five days before the hearing (MCR 14(1)-(3)).
@@ -915,6 +926,7 @@
   - Uniform Rule 32 is the same since 1 July 2019; court-structure-and-procedure.md:100 is silent on timing, no change
   confidence: high
 - id: L16
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'Prescribed rate path 2025: overlay followed the SARS table, not the Act'
   verdict: confirmed
   law: |-
@@ -1117,6 +1129,7 @@
   second_opinion: |-
     Perplexity found RAF v Sheriff [2026] ZASCA 37; Fable did not, but reached the same reading of s1(2) from the text. We read paras 40-44 and the order: the rate takes effect by force of the statute and publication is confirmatory. Fable's count of every change from November 2024 matches the dates here, and it raised 1 October 2025 only to reject it.
 - id: L17
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'Prescribed rate now: 10.50% from 1 July 2026, 10.75% from 1 November 2026 by formula, no notice'
   verdict: confirmed
   law: |-
@@ -1251,6 +1264,7 @@
   second_opinion: |-
     Perplexity found RAF v Sheriff [2026] ZASCA 37, which decides that the rate does not depend on publication; Fable did not find it and called the point undecided, but reached the same result from the text. Both date 10.25% from 1 January 2026. We read paras 40-44 and the order, and confirmed that GenN 3887 (17 April 2026) is later than the judgment (24 March 2026).
 - id: L18
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: Small Claims Court limit R30,000 from 1 August 2026
   verdict: confirmed
   law: GoN 7717 (GG 55038, 20 July 2026) determines R30 000 for sections 15 and 16 of the Small Claims Courts Act from 1 August 2026 and withdraws GN R296 (R20 000) from the same date.
@@ -1363,6 +1377,7 @@
   - 'README/plugin data: kazi bundle does not include small-claims.yaml'
   confidence: high
 - id: L19
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'COIDA: right lapses after 3 years (s44), but the s43 12-month lodging text remains'
   verdict: partly
   law: |-
