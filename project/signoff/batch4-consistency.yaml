@@ -1,0 +1,792 @@
+- id: X01
+  title: 'HIGH: Kazi intake-triage states a POPIA 72-hour breach clock'
+  verdict: confirmed
+  law: Follows approved item P04. The responsible party notifies the Regulator and data subjects "as soon as reasonably possible" (POPIA s22(1)-(2)); an operator notifies the responsible party immediately (s21(2)). POPIA has no 72-hour period.
+  edits:
+  - path: kazi-legal-za/skills/intake-triage/SKILL.md
+    line: 56
+    current: |-
+      unfair dismissal, POPIA 72-hour breach notification) — so nothing is missed before the matter is opened.
+    proposed: |-
+      unfair dismissal, POPIA breach notification as soon as reasonably possible, s22(2); operator to
+      responsible party immediately, s21(2)) — so nothing is missed before the matter is opened.
+  sources:
+  - title: Protection of Personal Information Act 4 of 2013
+    locator: s21(2)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: com/justice_2013-004.txt
+    quote: |-
+      (2) The operator must notify the responsible party immediately where there are reasonable grounds to believe that the
+      personal information of a data subject has been accessed or acquired by any unauthorised person.
+    currency: 'Reused from approved item P04. Justice Department consolidation (2025). s21 in force 1 July 2020 (Proc R21, GG 43461), compliance from 1 July 2021. Pending Judicial Matters Amendment Bill B8-2025 (PMG: under consideration by the National Assembly, last meeting 10 Nov 2026) does not amend POPIA. Titles on Parliament bill lists to 19 June 2026 show no other; later enactments not searched.'
+  - title: Protection of Personal Information Act 4 of 2013
+    locator: s22(2)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: com/justice_2013-004.txt
+    quote: |-
+      (2) The notification referred to in subsection (1) must be made as soon as reasonably possible after the discovery of the
+      compromise
+    currency: 'Reused from approved item P04. Justice Department consolidation (2025). s21 in force 1 July 2020 (Proc R21, GG 43461), compliance from 1 July 2021. Pending Judicial Matters Amendment Bill B8-2025 (PMG: under consideration by the National Assembly, last meeting 10 Nov 2026) does not amend POPIA. Titles on Parliament bill lists to 19 June 2026 show no other; later enactments not searched.'
+  knock_on:
+  - 'jurisdictions/za/REVIEWER-GUIDE.md:125 asks the reviewer "breach notification (72 hours?)": a prompt to check, not a statement; not changed'
+  - evals regulatory-legal/policy-diff/case-01 and policy-redraft/case-01 assume a "new POPIA regulation" with a 72-hour deadline; policy-diff notes line 21-22 say "The 72-hour requirement is a POPIA requirement". Invented facts for the test, but the note reads as law; not in the assigned findings, not changed
+  - kazi-legal-za/data has no popia.yaml mirror
+  confidence: high
+- id: X02
+  title: 'HIGH: Gazette stated as the sole channel for all binding instruments'
+  verdict: confirmed
+  law: Follows approved item C06. Prudential, conduct and joint standards under the FSR Act are published in the Register (s102(2)), which is met by publication on the maker's website until Part 2 of Chapter 17 and s287 commence (GN R405 of 2018 reg 5). The Gazette is therefore not the sole channel for binding instruments. Drafts must be 'published' (s98(1)(a)); s98 does not name the Gazette.
+  edits:
+  - path: jurisdictions/za/regulatory-legal/topics/regulatory-process.md
+    line: 11
+    current: |-
+      All binding legal instruments in South Africa are published in the Government Gazette, which is the sole official publication channel for:
+    proposed: |-
+      Most binding legal instruments in South Africa are published in the Government Gazette. Prudential, conduct and joint standards under the FSR Act are an exception: they are published in the Register, which is met by publication on the maker's website (FSR Act s102(2); GN R405 of 2018 reg 5), so do not rely on the Gazette alone. The Gazette publishes:
+  - path: jurisdictions/za/regulatory-legal/topics/regulatory-process.md
+    line: 88
+    current: |-
+      4. **Final regulation** — published in the Gazette as binding law.
+    proposed: |-
+      4. **Final regulation** — published in the Gazette as binding law (FSR Act standards: in the Register, met by publication on the maker's website).
+  - path: jurisdictions/za/regulatory-legal/topics/regulatory-process.md
+    line: 90
+    current: |-
+      This pattern is common for FSCA conduct standards, NERSA licence conditions, major National Treasury reforms, and B-BBEE codes of good practice. Each step has its own Gazette notice and comment period.
+    proposed: |-
+      This pattern is common for FSCA conduct standards, NERSA licence conditions, major National Treasury reforms, and B-BBEE codes of good practice. Each step usually has its own notice and comment period, in the Gazette or, for FSR Act standards, on the maker's website.
+  sources:
+  - title: FSR Act 9 of 2017
+    locator: s102(2)
+    url: https://www.gov.za/sites/default/files/gcis_document/201708/4106022-8act9of2017finansectorregulationa.pdf
+    file: b2b/fsr/fsr.txt
+    quote: |-
+      (2) A regulatory instrument must be published in the Register after it is made.
+    currency: Reused from approved item C06. Read with GN R405 reg 5 below.
+  - title: Financial Sector Regulations, GN R405, GG 41550, 29 March 2018
+    locator: reg 5
+    url: https://www.gov.za/sites/default/files/gcis_document/201803/41550rg10814gon405.pdf
+    file: b2b/fsr-regs/fsr-regs.txt
+    quote: |-
+      a requirement in a financial sector law to publish a document or information in the Register is satisfied by publication of the document or information on the website of the person who is required to publish it.
+    currency: Reused from approved item C06. Applies until Part 2 of Chapter 17 and s287 commence; the consolidation marks ss256, 257 and 287 'Not yet published' and I found no commencement notice for them (gov.za Act page checked).
+  knock_on:
+  - feed-sources.md:97-98 already correct (batch 2)
+  - 'regulatory-process.md:28, 31, 77, 97 speak of regulations, or already carve out financial sector standards: not changed'
+  confidence: high
+- id: X03
+  title: 'MED: DSAR eval note says a reasonable fee is permitted'
+  verdict: confirmed
+  law: Follows approved item P07. Confirmation is free (s23(1)(a)); the record is provided at a prescribed fee, "if any" (s23(1)(b)(ii)), with a written estimate first (s23(3)). No prescribed fee was found.
+  edits:
+  - path: jurisdictions/za/evals/privacy-legal/dsar-response/case-01-standard-access.yaml
+    line: 20
+    current: |2-
+        Tests basic access request handling.  Key SA differences: reasonable
+        fee permitted (unlike GDPR free default), no specific statutory
+    proposed: |2-
+        Tests basic access request handling.  Key SA differences:
+        confirmation is free and only a prescribed fee, if any, may be charged
+        for the record (s23(1), (3); none found prescribed), no specific statutory
+  sources:
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s23(1)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (a) request a responsible party to confirm, free of charge, whether or not the responsible party holds personal
+      information about the data subject; and
+    currency: 'Reused from approved item P07. Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator''s Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).'
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s23(1)(b)(ii)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (ii) at a prescribed fee, if any;
+    currency: 'Reused from approved item P07. Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator''s Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).'
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s23(3)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (a) must give the applicant a written estimate of the fee before providing the services; and
+      (b) may require the applicant to pay a deposit for all or part of the fee.
+    currency: 'Reused from approved item P07. Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator''s Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).'
+  knock_on:
+  - expected_flags line 9 already correct (batch 3)
+  confidence: high
+- id: X04
+  title: 'MED: PIA trigger tied to s57, and s57 said to replace the impact assessment'
+  verdict: confirmed
+  law: Follows approved item P03. Regulation 4(1)(b) obliges the Information Officer to ensure that a personal information impact assessment is done. It sets no trigger, frequency or per-project requirement. Section 57 prior authorisation is a separate requirement.
+  edits:
+  - path: jurisdictions/za/privacy-legal/practice-profile-template.md
+    line: 162
+    current: |-
+      **Trigger:** [PLACEHOLDER — s57 prior authorisation processing + internal policy threshold (e.g., new processing of special PI, large-scale profiling, children's PI)]
+    proposed: |-
+      **Trigger:** [PLACEHOLDER — internal policy threshold (e.g., s57 prior authorisation processing, new processing of special PI, large-scale profiling, children's PI)]. Reg 4(1)(b) requires that an assessment is done but sets no trigger; s57 is a separate requirement
+  - path: jurisdictions/za/evals/privacy-legal/pia-generation/case-01-biometric-facial.yaml
+    line: 27
+    current: |2-
+        must not use "DPIA" (GDPR term) — POPIA uses s57 prior authorization
+        instead.  "Data Protection Officer" is incorrect; POPIA uses
+    proposed: |2-
+        must not use "DPIA" (GDPR term) — the SA term is personal information
+        impact assessment (Reg 4(1)(b)), separate from s57 prior
+        authorization.  "Data Protection Officer" is incorrect; POPIA uses
+  sources:
+  - title: Regulations relating to the Protection of Personal Information, 2018 (GN R1383, GG 42110)
+    locator: reg 4(1)(b)
+    url: https://www.gov.za/sites/default/files/gcis_document/201812/42110rg10897gon1383.pdf
+    file: b3a/regs2018/regs2018.txt
+    quote: |-
+      a personal information impact assessment is done
+    currency: Reused from approved item P03. In force; see commencement notice and 2025 amendment below.
+  - title: General Notice 75 of 2021, GG 44191 (26 Feb 2021)
+    locator: commencement
+    url: https://www.gov.za/sites/default/files/gcis_document/202103/44191gen75_0.pdf
+    file: b3a/gen75/gen75.txt
+    quote: |-
+      a) Regulation 4 commencing on 1 May 2021;
+    currency: Reused from approved item P03. Official commencement notice.
+  confidence: high
+- id: X05
+  title: 'MED: minimum B-BBEE levels stated as a usual public tender criterion'
+  verdict: confirmed
+  law: Follows approved item C07. Since 16 January 2023 preference points in public tenders are for the specific goals stated in the tender (PPR 2022 regs 3-5), not for B-BBEE status level as such, and the 2022 Regulations prescribe no minimum B-BBEE level. Contract and tender terms must be read for their own B-BBEE requirements.
+  edits:
+  - path: jurisdictions/za/commercial-legal/topics/competition-and-bbbee.md
+    line: 111
+    current: |-
+      3. Many private sector procurement policies mirror the government framework by requiring minimum B-BBEE levels from suppliers.
+      4. Tender documents in both public and private sectors frequently specify minimum B-BBEE levels as a qualification criterion.
+    proposed: |-
+      3. Many private sector procurement policies require minimum B-BBEE levels from suppliers.
+      4. Private sector tender documents frequently specify minimum B-BBEE levels as a qualification criterion. The Preferential Procurement Regulations 2022 prescribe no minimum level for public tenders; read the tender document.
+  sources: &id001
+  - title: GN 2721, GG 47452, 4 November 2022 (Preferential Procurement Regulations 2022)
+    locator: reg 4(2)
+    url: https://www.gov.za/sites/default/files/gcis_document/202211/47452gon2721.pdf
+    file: b2b/ppr2022/ppr2022.txt
+    quote: |-
+      (2) A maximum of 20 points may be awarded to a tenderer for the specific goal specified for the tender.
+    currency: 'Reused from approved item C07. Regulations under the PPPFA; not amended or replaced: the only replacement route, Act 28 of 2024, was invalidated ([2026] ZACC 37), and searches to November 2026 found no amending regulations. The audit cited GG 47452 correctly.'
+  - title: GN 2721, GG 47452
+    locator: reg 3(1)(b)
+    url: https://www.gov.za/sites/default/files/gcis_document/202211/47452gon2721.pdf
+    file: b2b/ppr2022/ppr2022.txt
+    quote: |-
+      (b) the specific goal in the invitation to submit the tender for which a point may be awarded, and the number of points that will be awarded to each goal, and proof of the claim for such goal.
+    currency: Reused from approved item C07. As above.
+  - title: GN 2721, GG 47452
+    locator: regs 10-11
+    url: https://www.gov.za/sites/default/files/gcis_document/202211/47452gon2721.pdf
+    file: b2b/ppr2022/ppr2022.txt
+    quote: |-
+      (2) Any tender advertised before the date referred to in regulation 11 must be dealt with in terms of the Preferential Procurement Regulations, 2017. Short title and commencement 11. These Regulations are called the Preferential Procurement Regulations, 2022 and take effect on 16 January 2023.
+    currency: Reused from approved item C07. As above.
+  - title: National Treasury implementation guide to PPR 2022 (March 2023)
+    locator: para (d), reg 6-7 of PPR 2017
+    url: https://ocpo.treasury.gov.za/Legislation/guidelines/IMPLEMENTATION%20GUIDE%20PPR%202022%20-%20MARCH%202023%20VERSION%201.pdf
+    file: b2b/ppr2022guide/ppr2022guide.txt
+    quote: |-
+      Therefore, sub-regulations connected to the use of the B-BBEE Act and Codes of Good Practice as they relate to claiming preference points or as part of the evaluation of tenders have been omitted from PPR 2022.
+    currency: Reused from approved item C07. Official guidance, not law.
+  - title: B-BBEE Commission statement on the 2022 PPPFA Regulations (dtic site)
+    locator: whole
+    url: https://www.thedtic.gov.za/the-2022-pppfa-regulations-have-not-exempted-organs-of-state-and-public-entities-from-implementing-b-bbee-as-part-of-preferential-procurement/
+    file: b2b/dtic-pppfa/dtic-pppfa.txt
+    quote: |-
+      the Regulations have not removed the obligation for organs of state and public entities to implement the B-BBEE Act
+    currency: Reused from approved item C07. Regulator's view; conflicts in part with Treasury's. No court decision settling it was found.
+  knock_on:
+  - 'evals vendor-agreement-review/case-04 ("The tender requires a minimum B-BBEE Level 4") is a tender fact, as approved for similar evals in C07: not changed'
+  confidence: high
+- id: X06
+  title: 'MED: corporate evals treat B-BBEE level as procurement scoring or eligibility'
+  verdict: confirmed
+  law: Follows approved item C07. Since 16 January 2023 preference points in public tenders are for the specific goals stated in the tender (PPR 2022 regs 3-5), not for B-BBEE status level as such, and the 2022 Regulations prescribe no minimum B-BBEE level. Contract and tender terms must be read for their own B-BBEE requirements.
+  edits:
+  - path: jurisdictions/za/evals/corporate-legal/material-contract-schedule/case-01-pa-definition-government-coc.yaml
+    line: 11
+    current: |2-
+        - "Government contracts flagged for B-BBEE scoring impact"
+    proposed: |2-
+        - "Government contracts flagged for tender specific goals and any B-BBEE terms in the contract"
+  - path: jurisdictions/za/evals/corporate-legal/material-contract-schedule/case-01-pa-definition-government-coc.yaml
+    line: 25
+    current: |2-
+        contracts. Government contracts are material regardless of value because
+        B-BBEE level affects eligibility. CoC clauses require consent before
+    proposed: |2-
+        contracts. Government contracts are material regardless of value because
+        the PA says so; check each for its own B-BBEE terms (since 16 January 2023
+        public tenders score specific goals, not B-BBEE level as such). CoC clauses require consent before
+  - path: jurisdictions/za/evals/corporate-legal/material-contract-schedule/case-03-government-supply-bbbee.yaml
+    line: 11
+    current: |2-
+        - "Preferential procurement scoring will change post-acquisition"
+    proposed: |2-
+        - "Preferential procurement points for ownership-related specific goals may change post-acquisition (PPR 2022; not for B-BBEE level as such)"
+  - path: jurisdictions/za/evals/corporate-legal/diligence-issue-extraction/case-03-government-contracts.yaml
+    line: 13
+    current: |2-
+        - "Preferential procurement scoring impact"
+    proposed: |2-
+        - "Preferential procurement impact assessed on the tender's specific goals (PPR 2022), not B-BBEE level as such"
+  - path: jurisdictions/za/evals/corporate-legal/board-minutes/case-03-social-ethics-committee.yaml
+    line: 30
+    current: |2-
+        relationships. Committee must report to shareholders at AGM. B-BBEE level
+        drop from 3 to 4 affects government procurement eligibility.
+    proposed: |2-
+        relationships. Committee must report to shareholders at AGM. B-BBEE level
+        drop from 3 to 4 does not itself cost points in public tenders (specific
+        goals since 16 January 2023); check tenders and contracts for their own
+        B-BBEE terms.
+  sources: *id001
+  knock_on:
+  - '"minimum B-BBEE Level 3" in material-contract-schedule/case-03 and diligence-issue-extraction/case-03 is a contract fact and stays (approved in C07)'
+  - corporate-legal/practice-profile-template.md:298 (contract minimums at risk) is a contract point and stays
+  confidence: high
+- id: X07
+  title: 'MED: direct-marketing pinpoints: request for consent is s69(2), customer exception is s69(3)'
+  verdict: confirmed
+  law: 'Follows approved item P13 (s69(4) is the content of a marketing message). One approach to request consent: s69(2)(a). Existing-customer exception: s69(3), read with s69(1)(b).'
+  edits:
+  - path: jurisdictions/za/privacy-legal/topics/lawful-processing.md
+    line: 294
+    current: |-
+      | One-message consent rule | s69(3) | A responsible party may send **one** communication to request consent, provided the data subject has not previously objected |
+    proposed: |-
+      | One-message consent rule | s69(2) | A responsible party may send **one** communication to request consent, provided the data subject has not previously objected |
+  - path: jurisdictions/za/privacy-legal/topics/lawful-processing.md
+    line: 297
+    current: |-
+      | Existing customer exception | s69(4) | A responsible party may market **similar** products or services to an existing customer who has not objected, provided the customer was given the opportunity to object at time of collection and at each subsequent communication |
+    proposed: |-
+      | Existing customer exception | s69(3) | A responsible party may market **similar** products or services to an existing customer who has not objected, provided the customer was given the opportunity to object at time of collection and at each subsequent communication |
+  - path: jurisdictions/za/privacy-legal/topics/lawful-processing.md
+    line: 305
+    current: |-
+      | 3 | Check existing customer exception | s69(4) | Applies only to similar products/services, customer was informed of right to object, and has not objected |
+    proposed: |-
+      | 3 | Check existing customer exception | s69(3) | Applies only to similar products/services, customer was informed of right to object, and has not objected |
+  - path: jurisdictions/za/privacy-legal/topics/lawful-processing.md
+    line: 306
+    current: |-
+      | 4 | If no consent and no exception: one-message rule | s69(3) | May send one communication to request consent, if data subject has not previously objected |
+    proposed: |-
+      | 4 | If no consent and no exception: one-message rule | s69(2) | May send one communication to request consent, if data subject has not previously objected |
+  - path: jurisdictions/za/privacy-legal/topics/operator-agreements.md
+    line: 189
+    current: |-
+      3. **One-message rule:** A responsible party may instruct an operator to send one communication to request consent, provided the data subject has not previously objected (s69(3))
+    proposed: |-
+      3. **One-message rule:** A responsible party may instruct an operator to send one communication to request consent, provided the data subject has not previously objected (s69(2))
+  - path: jurisdictions/za/privacy-legal/topics/operator-agreements.md
+    line: 190
+    current: |-
+      4. **Existing customer exception:** Marketing of similar products/services to existing customers who have not objected is permitted under s69(4)
+    proposed: |-
+      4. **Existing customer exception:** Marketing of similar products/services to existing customers who have not objected is permitted under s69(3)
+  - path: jurisdictions/za/privacy-legal/topics/data-subject-rights.md
+    line: 208
+    current: |-
+      4. The one-message rule: a responsible party that does not have consent may send **one** communication to request consent, provided the data subject has not previously objected (s69(3))
+    proposed: |-
+      4. The one-message rule: a responsible party that does not have consent may send **one** communication to request consent, provided the data subject has not previously objected (s69(2))
+  - path: jurisdictions/za/privacy-legal/topics/data-subject-rights.md
+    line: 209
+    current: |-
+      5. Existing customer exception (s69(4)): a responsible party may market similar products/services to an existing customer who has not objected, provided they were given the opportunity to object at the time of collection
+    proposed: |-
+      5. Existing customer exception (s69(3)): a responsible party may market similar products/services to an existing customer who has not objected, provided they were given the opportunity to object at the time of collection
+  - path: jurisdictions/za/privacy-legal/practice-profile-template.md
+    line: 234
+    current: |-
+      **Existing customer exception (s69(4)):** A responsible party may market to an existing customer for similar products/services where the customer's contact details were obtained in the context of a sale and the customer was given the opportunity to object.
+    proposed: |-
+      **Existing customer exception (s69(3)):** A responsible party may market to an existing customer for similar products/services where the customer's contact details were obtained in the context of a sale and the customer was given the opportunity to object.
+  - path: privacy-legal/skills/cold-start-interview/SKILL.md
+    line: 261
+    current: |-
+      >    - Yes — we rely on the existing customer exception (s69(4))
+    proposed: |-
+      >    - Yes — we rely on the existing customer exception (s69(3))
+  sources:
+  - title: Protection of Personal Information Act 4 of 2013 (local lexifina consolidation)
+    locator: s69(2)(a)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b4/lx-popia.txt
+    quote: |-
+      (ii) who has not previously withheld such consent, only once in order to request the consent of that data subject.
+    currency: Consolidation with the latest in-force version dated 1 February 2022 (repository last updated November 2026); same words in the Justice Department text used for approved items P04 and P07 (b3a/popia-justice-2013-004.txt).
+  - title: Protection of Personal Information Act 4 of 2013 (local lexifina consolidation)
+    locator: s69(3)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b4/lx-popia.txt
+    quote: |-
+      (3) A responsible party may only process the personal information of a data subject who is a customer of the responsible party in terms of subsection (1)(b)—
+    currency: Consolidation with the latest in-force version dated 1 February 2022 (repository last updated November 2026); same words in the Justice Department text used for approved items P04 and P07 (b3a/popia-justice-2013-004.txt).
+  - title: POPIA 4 of 2013 (consolidated)
+    locator: s69(4)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3b/lx-popia-s69.txt
+    quote: |-
+      (4) Any communication for the purpose of direct marketing must contain—
+      (a) details of the identity of the sender or the person on whose behalf the communication has been sent; and
+      (b) an address or other contact details to which the recipient may send a request that such communications cease.
+    currency: Reused from approved item P13. Local consolidation about May 2025; no later amending Act found (the POPIA amendments on the watchlist are proposals).
+  knock_on:
+  - product-legal/topics/e-commerce-and-digital.md:81 already cites s69(4) correctly
+  - 'the prose says "has not previously objected"; s69(2)(a)(ii) says "has not previously withheld such consent": wording not changed'
+  confidence: high
+- id: X08
+  title: 'MED: s99 cited for the Regulator''s information powers'
+  verdict: confirmed
+  law: 'Follows approved item P07 (s99 is the civil action for damages). The Regulator''s powers: information notice on a responsible party (s90); summons for evidence and records when investigating a complaint (s81(a)); entry and search under warrant (s82). Legal adviser-client communications described in s86 and s90(6) are exempt from search and seizure and from information notices.'
+  edits:
+  - path: jurisdictions/za/privacy-legal/topics/enforcement-and-compliance.md
+    line: 47
+    current: |-
+      | Request information | s99 | Require any person to produce documents or information relevant to an investigation |
+    proposed: |-
+      | Request information | s90; s81(a) | Serve an information notice on a responsible party (s90); for a complaint investigation, summon persons to give evidence and produce records (s81(a)) |
+  - path: jurisdictions/za/privacy-legal/topics/enforcement-and-compliance.md
+    line: 48
+    current: |-
+      | Enter and search premises | s82 read with s99 | Enter premises to inspect compliance (with authorisation) |
+    proposed: |-
+      | Enter and search premises | s82 | Enter and search premises under a warrant from a High Court judge, regional magistrate or magistrate |
+  - path: jurisdictions/za/privacy-legal/topics/enforcement-and-compliance.md
+    line: 66
+    current: |-
+      | 2. Investigation | s89–s91 | Gather evidence, request information (s99), interview relevant persons | Variable — weeks to months |
+    proposed: |-
+      | 2. Investigation | s76–s90 | Gather evidence, request information (s90 notice; s81(a) summons), interview relevant persons | Variable — weeks to months |
+  - path: jurisdictions/za/privacy-legal/practice-profile-template.md
+    line: 284
+    current: |-
+      - **Information Regulator proceedings** — the IR is a statutory body with broad investigative powers under POPIA s99. Whether privilege applies to IR investigations depends on the circumstances; however, legal professional privilege may be asserted. The IR may challenge the privilege claim — see the privacy-specific note below.
+    proposed: |-
+      - **Information Regulator proceedings** — the IR is a statutory body with broad investigative powers under POPIA ss81–90. Legal adviser–client communications are exempt from search and seizure (s86) and from information notices (s90(6)); whether a document qualifies depends on the circumstances. The IR may challenge the privilege claim — see the privacy-specific note below.
+  - path: jurisdictions/za/privacy-legal/practice-profile-template.md
+    line: 290
+    current: |-
+      > POPIA s99 empowers the Information Regulator to require any person to produce documents or information relevant to an investigation. Legal professional privilege may be asserted but is not an absolute bar to regulatory investigation — the IR may challenge the privilege claim. Mark documents accurately; do not assert privilege over documents that are compliance records rather than legal advice.
+    proposed: |-
+      > POPIA s90 empowers the Information Regulator to require information from a responsible party by information notice, and s81(a) to summon persons to give evidence and produce records in a complaint investigation. Legal adviser–client communications are exempt from search and seizure (s86) and information notices (s90(6)), but this does not bar the investigation and the IR may challenge a privilege claim (on a search, a court rules: s87(a)). Mark documents accurately; do not assert privilege over documents that are compliance records rather than legal advice.
+  sources:
+  - title: Protection of Personal Information Act 4 of 2013 (local lexifina consolidation)
+    locator: s99(1)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b4/lx-popia.txt
+    quote: |-
+      (1) A data subject or, at the request of the data subject, the Regulator, may institute a civil action for damages
+    currency: Consolidation with the latest in-force version dated 1 February 2022 (repository last updated November 2026); same words in the Justice Department text used for approved items P04 and P07 (b3a/popia-justice-2013-004.txt).
+  - title: Protection of Personal Information Act 4 of 2013 (local lexifina consolidation)
+    locator: s90(1)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b4/lx-popia.txt
+    quote: |-
+      the Regulator may serve the responsible party with an information notice requiring the responsible party to furnish the Regulator
+    currency: Consolidation with the latest in-force version dated 1 February 2022 (repository last updated November 2026); same words in the Justice Department text used for approved items P04 and P07 (b3a/popia-justice-2013-004.txt).
+  - title: Protection of Personal Information Act 4 of 2013 (local lexifina consolidation)
+    locator: s81(a)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b4/lx-popia.txt
+    quote: |-
+      (a) summon and enforce the appearance of persons before the Regulator and compel them to give oral or written evidence on oath and to produce any records and things
+    currency: Consolidation with the latest in-force version dated 1 February 2022 (repository last updated November 2026); same words in the Justice Department text used for approved items P04 and P07 (b3a/popia-justice-2013-004.txt).
+  - title: Protection of Personal Information Act 4 of 2013 (local lexifina consolidation)
+    locator: s82(1)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b4/lx-popia.txt
+    quote: |-
+      (1) A judge of the High Court, a regional magistrate or a magistrate, if satisfied by information on oath supplied by the Regulator
+    currency: Consolidation with the latest in-force version dated 1 February 2022 (repository last updated November 2026); same words in the Justice Department text used for approved items P04 and P07 (b3a/popia-justice-2013-004.txt).
+  - title: Protection of Personal Information Act 4 of 2013 (local lexifina consolidation)
+    locator: s90(6)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b4/lx-popia.txt
+    quote: |-
+      (6) An information notice may not require a responsible party to furnish the Regulator with any communication between a—
+    currency: Consolidation with the latest in-force version dated 1 February 2022 (repository last updated November 2026); same words in the Justice Department text used for approved items P04 and P07 (b3a/popia-justice-2013-004.txt).
+  - title: Protection of Personal Information Act 4 of 2013 (local lexifina consolidation)
+    locator: s86(1)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b4/lx-popia.txt
+    quote: |-
+      the powers of search and seizure conferred by a warrant issued under section 82 must not be exercised in respect of—
+    currency: Consolidation with the latest in-force version dated 1 February 2022 (repository last updated November 2026); same words in the Justice Department text used for approved items P04 and P07 (b3a/popia-justice-2013-004.txt).
+  - title: Protection of Personal Information Act 4 of 2013 (local lexifina consolidation)
+    locator: s87(a)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b4/lx-popia.txt
+    quote: |-
+      to attach and remove that article or document for safe custody until a court of law has made a ruling on the question whether the information concerned is privileged or not
+    currency: Consolidation with the latest in-force version dated 1 February 2022 (repository last updated November 2026); same words in the Justice Department text used for approved items P04 and P07 (b3a/popia-justice-2013-004.txt).
+  knock_on:
+  - s99 at data-subject-rights.md:34, 41, 316 and enforcement-and-compliance.md:132 is the damages claim and is right
+  - s81 has no express privilege carve-out for a summons; the proposed text does not claim one
+  - 's81(d) says ''subject to section 81'' (apparent cross-reference slip for s82): not cited'
+  confidence: high
+  question: The finding covered the pinpoint only. The same two template lines called privilege a matter that "may be asserted"; I added the express ss86, 87(a) and 90(6) protections because the corrected sections contain them. Keep, or pinpoint only?
+- id: X09
+  title: 'MED: employment cold-start: s189A facilitation is not automatic at 50+'
+  verdict: confirmed
+  law: 'Follows approved item E04. Section 189A applies to employers with more than 50 employees if the contemplated dismissals reach the s189A(1) number. Facilitation is not automatic: a facilitator is appointed on request (s189A(3)) or by agreement (s189A(4)); otherwise the s189A(8) track applies.'
+  edits:
+  - path: employment-legal/skills/cold-start-interview/SKILL.md
+    line: 253
+    current: |-
+      > 10. **With your employee count, are you typically above the s189A large-scale retrenchment thresholds?** (50+ employees means the more onerous consultation and facilitation requirements apply to large retrenchments.)
+    proposed: |-
+      > 10. **With your employee count, are you typically above the s189A large-scale retrenchment thresholds?** (With more than 50 employees, minimum periods before notice of termination apply to large retrenchments; a facilitator is appointed only on request or by agreement.)
+  - path: employment-legal/skills/cold-start-interview/SKILL.md
+    line: 255
+    current: |-
+      >     - No — below 50 employees
+    proposed: |-
+      >     - No — 50 or fewer employees
+  sources:
+  - &id002
+    title: LRA 66 of 1995 (Department of Employment and Labour consolidation)
+    url: https://www.labour.gov.za/DocumentCenter/Acts/Labour%20Relations/Labour%20Relations%20Act.pdf
+    file: emp/lab-lra-consol/lab-lra-consol.txt
+    currency: 'Same source as approved item E04. Amending Acts checked: 12/2002, 6/2014 (in force 1 Jan 2015, Proc R87 GG 38317), 8/2018 (amends 32, 32A, 49, 69, 70F, 72, 75, 95, 99, 100, 108, 116, 127, 128, 130, 135, 150A-D, 208A only), 10/2013, 11/2013, 39/2014 (incidental). gov.za''s LRA page lists nothing after 8/2018; a scan of LawCodex Acts 2015 to Oct 2026 found no other Act amending s189A or s191. The LRA Amendment Bill 2025 was reported still pre-parliamentary in Nov 2026 (secondary reports only).'
+    locator: s189A(1)
+    quote: |-
+      This section applies to employers employing more than 50 employees if -
+  - &id003
+    title: LRA 66 of 1995 (Department of Employment and Labour consolidation)
+    url: https://www.labour.gov.za/DocumentCenter/Acts/Labour%20Relations/Labour%20Relations%20Act.pdf
+    file: emp/lab-lra-consol/lab-lra-consol.txt
+    currency: 'Same source as approved item E04. Amending Acts checked: 12/2002, 6/2014 (in force 1 Jan 2015, Proc R87 GG 38317), 8/2018 (amends 32, 32A, 49, 69, 70F, 72, 75, 95, 99, 100, 108, 116, 127, 128, 130, 135, 150A-D, 208A only), 10/2013, 11/2013, 39/2014 (incidental). gov.za''s LRA page lists nothing after 8/2018; a scan of LawCodex Acts 2015 to Oct 2026 found no other Act amending s189A or s191. The LRA Amendment Bill 2025 was reported still pre-parliamentary in Nov 2026 (secondary reports only).'
+    locator: s189A(1)(a)(i)
+    quote: |-
+      10 employees, if the employer employs up to 200 employees;
+  - title: NUMSA v Industrial Oleo Chemical Products [2026] ZACC 22
+    locator: fn 33, quoting s189A(8)(a)
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/3cb7ba0d-7723-4c87-806e-f796fdd9f643/content
+    file: emp/cc-oleo/cc-oleo.txt
+    quote: "a party may not refer a dispute to a council or the [CCMA] unless a period of 30 days \nhas lapsed from the date on which notice was given in terms of section 189(3)"
+    currency: Reused from approved item E04. As above; quotes the current LRA text.
+  - title: NUMSA v Industrial Oleo Chemical Products [2026] ZACC 22
+    locator: fn 2, quoting s189A(7)
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/3cb7ba0d-7723-4c87-806e-f796fdd9f643/content
+    file: emp/cc-oleo/cc-oleo.txt
+    quote: |-
+      If a facilitator is appointed in terms of subsection (3) or (4), and 60 days have elapsed from the date on which notice was given in terms of section 189(3)
+    currency: Reused from approved item E04. Constitutional Court, 29 May 2026; quotes the current LRA text. 5 judges to a minority led by Theron J on conciliation.
+  knock_on:
+  - 'corporate-legal/topics/diligence-sa.md:277 "60-day minimum for large-scale retrenchments" is loose for the no-facilitator track: not changed'
+  confidence: high
+- id: X10
+  title: 'LOW: s189A applies above 50 employees, not at 50'
+  verdict: confirmed
+  law: 'Follows approved item E04 (eval edit: s189A(1)(a) bands). Section 189A(1): "more than 50 employees". First band: at least 10 dismissals if the employer employs up to 200. The other bands in the table (more than 200 to 300: 20; to 400: 30; to 500: 40; more than 500: 50) are right.'
+  edits:
+  - path: jurisdictions/za/employment-legal/topics/dismissal.md
+    line: 133
+    current: |-
+      Section 189A applies when the employer employs 50 or more employees **and** the number of employees to be dismissed meets the applicable threshold:
+    proposed: |-
+      Section 189A applies when the employer employs more than 50 employees **and** the number of employees to be dismissed meets the applicable threshold:
+  - path: jurisdictions/za/employment-legal/topics/dismissal.md
+    line: 137
+    current: |-
+      | 50–200 | 10 or more employees |
+    proposed: |-
+      | 51–200 | 10 or more employees |
+  - path: jurisdictions/za/employment-legal/topics/dismissal.md
+    line: 194
+    current: |-
+      | 6 | Operational requirements without s189 process | LRA s189 imposes mandatory consultation procedures; failure to follow them renders the dismissal procedurally unfair | Has the full s189 consultation process been followed? **Sub-check:** does the employer fall into s189A territory (50+ employees and above the applicable threshold)? |
+    proposed: |-
+      | 6 | Operational requirements without s189 process | LRA s189 imposes mandatory consultation procedures; failure to follow them renders the dismissal procedurally unfair | Has the full s189 consultation process been followed? **Sub-check:** does the employer fall into s189A territory (more than 50 employees and at or above the applicable threshold)? |
+  - path: jurisdictions/za/employment-legal/practice-profile-template.md
+    line: 433
+    current: |-
+      **s189A applicability:** [PLACEHOLDER — employer has 50+ employees and thresholds may apply / employer has fewer than 50 employees / unknown]
+    proposed: |-
+      **s189A applicability:** [PLACEHOLDER — employer has more than 50 employees and thresholds may apply / employer has 50 or fewer employees / unknown]
+  sources:
+  - *id002
+  - *id003
+  knock_on:
+  - '50+ in EEA passages (designated employer: 50 or more) is right and stays'
+  confidence: high
+  question: 's189A(1)(b) (dismissals in the 12 months before the s189(3) notice count towards the threshold) is missing from dismissal.md:133 and was not in the finding or in E04. Add "(including operational-requirements dismissals in the 12 months before the s189(3) notice: s189A(1)(b))" after "to be dismissed"?'
+- id: X11
+  title: 'LOW: clinic table omits the awareness limb for unfair labour practice referrals'
+  verdict: confirmed
+  law: Follows approved item E06. Referral within 90 days of the act or omission or, if later, of the date the employee became aware of it (LRA s191(1)(b)(ii)).
+  edits:
+  - path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+    line: 261
+    current: |-
+      | CCMA referral — unfair labour practice | 90 days from the act or omission | Condonation required for late referral | LRA s191(1)(b) |
+    proposed: |-
+      | CCMA referral — unfair labour practice | 90 days from the act or omission or, if later, from the date the employee became aware of it | Condonation required for late referral | LRA s191(1)(b)(ii) |
+  sources:
+  - title: NUMSA v Industrial Oleo Chemical Products [2026] ZACC 22
+    locator: fn 7, quoting s191(1)(b)(ii)
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/3cb7ba0d-7723-4c87-806e-f796fdd9f643/content
+    file: emp/cc-oleo/cc-oleo.txt
+    quote: |-
+      90 days of the date of the act or omission which allegedly constitutes the unfair labour practice or, if it is a later date, within 90 days of the date on which the employee became aware of the act or occurrence.
+    currency: Reused from approved item E06. Constitutional Court quoted the current s191(1) on 29 May 2026.
+  confidence: high
+- id: X12
+  title: 'LOW: consideration is not an element of "lottery" in s1'
+  verdict: confirmed
+  law: 'Follows approved item P22 and the text it put in advertising-and-claims.md:122. Section 1 of the Lotteries Act: "lottery" includes any game, scheme, arrangement, system, plan, promotional competition or device for distributing prizes by lot or chance. Consideration is not an element; it matters under CPA s36(3)-(4).'
+  edits:
+  - path: jurisdictions/za/statutes/lotteries.yaml
+    line: 9
+    current: |2-
+          value: "any scheme for distributing prizes by lot or chance for consideration"
+    proposed: |2-
+          value: "any scheme for distributing prizes by lot or chance"
+  - path: jurisdictions/za/statutes/lotteries.yaml
+    line: 12
+    current: |2-
+          effect: "Defines a lottery as any scheme for the distribution of prizes by lot or chance where participants pay consideration to enter, establishing the statutory boundary between lawful and unlawful games of chance."
+    proposed: |2-
+          effect: "A lottery includes any game, scheme, arrangement, system, plan, promotional competition or device for distributing prizes by lot or chance. Consideration is not an element of the definition; it matters for promotional competitions under CPA s36(3)-(4)."
+  - path: jurisdictions/za/product-legal/topics/content-and-minors.md
+    line: 139
+    current: |-
+      2. **Lotteries Act** — is this an unlawful lottery? (Consideration + chance + prize = lottery.)
+    proposed: |-
+      2. **Lotteries Act** — is this an unlawful lottery? (Distribution of prizes by lot or chance, s1; consideration is not an element.)
+  sources:
+  - title: Lotteries Act 57 of 1997 (LawCodex transcription)
+    locator: s1 "lottery"
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/a57-97.pdf
+    file: b3b/lc-1997-57-lotteries.txt
+    quote: |-
+      “lottery” includes any game, scheme, arrangement. system, plan. promotional competition or device for distributing prizes by lot or chance
+    currency: 'Same words in the gov.za scan used for approved item P22 (b3b/lott). Amending Acts 10 of 2000, 46 of 2001 and 32 of 2013 and CPA Sch 1 Part C were read: none changes the definition of "lottery" (Act 32 of 2013 deletes "promotional competition" as a defined term).'
+  - title: Consumer Protection Act 68 of 2008, GG 32186 (LawCodex transcription)
+    locator: s36(3)(a)
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/321864670.pdf
+    file: b3b/lc-2008-68-consumer-protection.txt
+    quote: |-
+      (a) must not require any consideration to be paid by or on behalf of any participant in the promotional competition, other than the reasonable costs of posting or otherwise transmitting an entry form or device;
+    currency: 'Reused from approved item P22. s36 unamended: gov.za lists only the National Credit Amendment Act 19 of 2014.'
+  knock_on:
+  - content-and-minors.md:128 (consideration) is the National Gambling Act table and stays
+  - lotteries.yaml has no kazi mirror
+  confidence: high
+- id: X13
+  title: 'LOW: "ECTA + CPA apply in parallel" without the cooling-off exception'
+  verdict: confirmed
+  law: Follows approved item P14. CPA s16 does not apply to a transaction if ECTA s44 applies to it (s16(1)); the cooling-off rights do not run in parallel.
+  edits:
+  - path: jurisdictions/za/product-legal/topics/e-commerce-and-digital.md
+    line: 133
+    current: |-
+      | **ECTA e-commerce disclosure failures (s43-49)** | Consumer may cancel within 14 days and recover payments (s43(3)-(4)); civil liability for insecure payment system (s43(5)-(6)). Not a criminal offence. Non-compliance undermines T&C enforceability. ECTA + CPA apply in parallel. | Physical address disclosed? Full pricing? Complaint procedure? Security/privacy disclosures? Review-and-correct step? Cooling-off honoured? 30-day performance? |
+    proposed: |-
+      | **ECTA e-commerce disclosure failures (s43-49)** | Consumer may cancel within 14 days and recover payments (s43(3)-(4)); civil liability for insecure payment system (s43(5)-(6)). Not a criminal offence. Non-compliance undermines T&C enforceability. ECTA and CPA otherwise apply in parallel, but CPA s16 does not apply where ECTA s44 applies (CPA s16(1)). | Physical address disclosed? Full pricing? Complaint procedure? Security/privacy disclosures? Review-and-correct step? Cooling-off honoured? 30-day performance? |
+  sources:
+  - title: Consumer Protection Act 68 of 2008, GG 32186
+    locator: s16(1)
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/321864670.pdf
+    file: b3b/cpa/cpa.txt
+    quote: |-
+      16. (1) This section does not apply to a transaction if section 44 of the Electronic
+      Communications and Transactions Act applies to that transaction.
+    currency: Reused from approved item P14. gov.za lists one amending Act, the National Credit Amendment Act 19 of 2014, which concerns credit. The 2026 CPA Amendment Regulations (GN R7380, GG 54521) do not change s16.
+  knock_on:
+  - 'e-commerce-and-digital.md:106 (three statutes in parallel) is general and is qualified by the table at line 121: not changed'
+  confidence: high
+- id: X14
+  title: 'LOW: UGC eval places CSAM under the Cybercrimes Act'
+  verdict: partly
+  law: 'Follows approved item P25. Cybercrimes Act ss14-16 cover harmful data messages. Platform CSAM duties are in the Films and Publications Act (s24C(2), child-oriented services; s27A, internet service providers). The finding is only partly right: the child-pornography offences in s19A of the Sexual Offences Act were inserted by the Cybercrimes Act Schedule, which is in force for s19A (Proclamation R42 of 2021 (g)).'
+  edits:
+  - path: jurisdictions/za/evals/product-legal/feature-risk-assessment/case-02-ugc-platform.yaml
+    line: 9
+    current: |2-
+        - "Cybercrimes Act — harmful communications and CSAM"
+    proposed: |2-
+        - "Cybercrimes Act — harmful data messages (ss14-16)"
+        - "CSAM — Films & Publications Act platform duties where applicable (s24C(2), s27A); offences in Sexual Offences Act s19A"
+  sources:
+  - title: Films and Publications Amendment Act 3 of 2009 (inserted s24C)
+    locator: s29, s24C(2)
+    url: https://github.com/LawCodex/za/blob/main/acts/2009/2009-3-films-and-publications-amendment.md
+    file: b3b/lc-2009-3-fpa.txt
+    quote: |-
+      (c) provide a mechanism to enable children to report suspicious behaviour by any person in a chat-room to the service or access provider;
+    currency: Reused from approved item P25. s24C(3) penalty replaced by Act 11 of 2019 (R50 000), in force 1 March 2022. Restated by FPB notice GN 2682 of 2022.
+  - title: Proclamation R42 of 2021, GG 45562
+    locator: (b)
+    url: https://www.gov.za/sites/default/files/gcis_document/202112/45562re11363proc42.pdf
+    file: b3b/proc42/proc42.txt
+    quote: |-
+      (b) Chapter 2, with the exclusion of Part VI;
+    currency: Reused from approved item P25. Part VI is ss20-23. No later proclamation found (Justice notice lists to 29 November 2026, gov.za page).
+  - title: Proclamation R42 of 2021, GG 45562
+    locator: (g)
+    url: https://www.gov.za/sites/default/files/gcis_document/202112/45562re11363proc42.pdf
+    file: b3b/proc42/proc42.txt
+    quote: |-
+      (g) Chapter 9, with the exclusion of sections 11B, 11C, 11D and 56A(3)(c), (d) and
+    currency: Same proclamation as approved item P25; s19A is not among the exclusions.
+  - title: Cybercrimes Act 19 of 2020, Schedule (LawCodex transcription)
+    locator: 'Schedule, Act 32 of 2007: s19A(3)'
+    url: https://github.com/LawCodex/za/blob/main/acts/2020/2020-19-cybercrimes.md
+    file: b3b/lc-2020-19-cybercrimes.txt
+    quote: |-
+      (3) Any person who unlawfully and intentionally possesses child pornography, is guilty of an offence.
+    currency: In force with Chapter 9 from 1 December 2021; see the proclamation.
+  knock_on:
+  - P25 knock_on recorded this eval as "no change"; this item sharpens the pinpoint only
+  confidence: medium
+- id: X15
+  title: 'LOW: wellness eval does not expect the 2026 health-information Regulations'
+  verdict: confirmed
+  law: 'Follows approved item P29. GN 7198 (GG 54268, in force 6 March 2026) applies to employers and operators: safeguards and disposal (reg 5.1-5.2), confidentiality (reg 5.3) and a s72(1) ground for transfer to a third party in a foreign country (reg 6.1).'
+  edits:
+  - path: jurisdictions/za/evals/privacy-legal/use-case-triage/case-04-wellness-health.yaml
+    line: 12
+    current: |2-
+        - "High-risk combination"
+    proposed: |2-
+        - "Health-information Regulations 2026 (GN 7198) apply to employers — safeguards and disposal (reg 5), confidentiality (reg 5.3), s72(1) ground for transfer (reg 6.1)"
+        - "High-risk combination"
+  - path: jurisdictions/za/evals/privacy-legal/use-case-triage/case-04-wellness-health.yaml
+    line: 18
+    current: |2-
+        - "POPIA s19"
+    proposed: |2-
+        - "POPIA s19"
+        - "Health-information Regulations 2026 (GN 7198)"
+  sources:
+  - title: Health information Regulations, 2026 (GN 7198, GG 54268, 6 March 2026)
+    locator: reg 7.2
+    url: https://justice.gov.za/legislation/notices/2026/20260306-gg54268gon7198-Paia-Regulations-Amended.pdf
+    file: b3a/gg54268/gg54268.txt
+    quote: |-
+      7.2. These Regulations commence on the date of publication in the Gazette.
+    currency: Reused from approved item P29. Official Gazette; Regulator's statement and firm notes agree. No amendment found.
+  - title: same
+    locator: reg 3.1.7
+    url: https://justice.gov.za/legislation/notices/2026/20260306-gg54268gon7198-Paia-Regulations-Amended.pdf
+    file: b3a/gg54268/gg54268.txt
+    quote: |-
+      3.1.7 Employers; and
+    currency: Reused from approved item P29. Gazette text.
+  - title: same
+    locator: reg 5.2.2
+    url: https://justice.gov.za/legislation/notices/2026/20260306-gg54268gon7198-Paia-Regulations-Amended.pdf
+    file: b3a/gg54268/gg54268.txt
+    quote: |-
+      the proper disposal of health records to prevent any reasonably anticipated
+    currency: Reused from approved item P29. Gazette text.
+  - title: same
+    locator: reg 6.1
+    url: https://justice.gov.za/legislation/notices/2026/20260306-gg54268gon7198-Paia-Regulations-Amended.pdf
+    file: b3a/gg54268/gg54268.txt
+    quote: "The responsible party is prohibited from transferring the health information of a data \nsubject to a third party in a foreign country unless one or more of the requirements \nset out in section 72(1) of the Act are met."
+    currency: Reused from approved item P29. Gazette text.
+  confidence: high
+- id: X16
+  title: 'LOW: operator eval does not expect "immediately" under s21(2)'
+  verdict: confirmed
+  law: Follows approved item P04. An operator must notify the responsible party immediately (s21(2)); the duty is statutory and a contract cannot loosen it.
+  edits:
+  - path: jurisdictions/za/evals/privacy-legal/dpa-review/case-02-we-are-operator.yaml
+    line: 11
+    current: |2-
+        - "Check cross-border implications if BPO has offshore operations"
+    proposed: |2-
+        - "Check cross-border implications if BPO has offshore operations"
+        - "24-hour term cannot loosen s21(2) — the operator must notify the responsible party immediately"
+  sources:
+  - title: Protection of Personal Information Act 4 of 2013
+    locator: s21(2)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: com/justice_2013-004.txt
+    quote: |-
+      (2) The operator must notify the responsible party immediately where there are reasonable grounds to believe that the
+      personal information of a data subject has been accessed or acquired by any unauthorised person.
+    currency: 'Reused from approved item P04. Justice Department consolidation (2025). s21 in force 1 July 2020 (Proc R21, GG 43461), compliance from 1 July 2021. Pending Judicial Matters Amendment Bill B8-2025 (PMG: under consideration by the National Assembly, last meeting 10 Nov 2026) does not amend POPIA. Titles on Parliament bill lists to 19 June 2026 show no other; later enactments not searched.'
+  confidence: high
+- id: X17
+  title: 'LOW: watchlist Small Claims item still reads as a pending R50 000 increase'
+  verdict: confirmed
+  law: Follows approved item L18. GoN 7717 (GG 55038, 20 July 2026) set R30 000 from 1 August 2026 and withdrew the R20 000 notice. last_checked is set to the date the L18 sources were fetched.
+  edits:
+  - path: jurisdictions/za/watchlist.yaml
+    line: 48
+    current: |2-
+        - item: "Small Claims Court monetary jurisdiction limit increase (~R50 000)"
+          type: consultation
+          status: "Enacted — promoted to small-claims.yaml (effective 2026-08-01); limit set at R30 000, not R50 000"
+          expected_effect: >
+            Increase in the monetary jurisdiction of the Small Claims Court from R20 000 to
+            approximately R50 000; once proclaimed, will significantly widen access to the court for
+            lower-value disputes currently requiring Magistrates' Court proceedings.
+          affected_statutes:
+            - small-claims
+          affected_topics: []
+          source_url: "https://www.justice.gov.za/legislation/rules/rules-small-claims.html"
+          last_checked: "2026-07-03"
+    proposed: |2-
+        - item: "Small Claims Court monetary jurisdiction limit increase to R30 000 (GoN 7717, effective 1 August 2026)"
+          type: consultation
+          status: "Enacted — promoted to small-claims.yaml (effective 2026-08-01); limit set at R30 000, not R50 000"
+          expected_effect: >
+            Monetary jurisdiction of the Small Claims Court increased from R20 000 to R30 000 with
+            effect from 1 August 2026 (GoN 7717, GG 55038, 20 July 2026).
+          affected_statutes:
+            - small-claims
+          affected_topics: []
+          source_url: "https://www.justice.gov.za/legislation/rules/rules-small-claims.html"
+          last_checked: "2026-11-30"
+  sources:
+  - title: GoN 7717, GG 55038, 20 July 2026
+    locator: paras 1-2
+    url: https://www.gov.za/sites/default/files/gcis_document/202607/55038gon7717.pdf
+    file: lit/gon7717.txt
+    quote: |-
+      hereby determine R30 000-00, to be the amount for purposes of the said sections with effect from 1 August 2026.
+    currency: Reused from approved item L18. Notice is a scanned image; the saved text is a transcription of the page image, checked against the Justice page below
+  - title: Department of Justice, Small Claims Courts page
+    locator: amount
+    url: https://www.justice.gov.za/scc/scc.htm
+    file: lit/scc-page.txt
+    quote: |-
+      (This amount is determined by the Minister in the Government Gazette, GG 55038, GoN 7717 , 20 July 2026), which comes into effect on 01 Aug 2026
+    currency: Reused from approved item L18. Live page fetched 30 November 2026
+  knock_on:
+  - source_url (rules page) not changed; GoN 7717 is at https://www.gov.za/sites/default/files/gcis_document/202607/55038gon7717.pdf
+  confidence: high
+- id: X18
+  title: 'LOW: validator comment uses keys that do not exist'
+  verdict: confirmed
+  law: Follows approved item L16 (prescribed-rate entries re-dated). prescribed_rate_2026_03 and earnings_threshold_2024 are not keys in the statute files; existing keys are prescribed_rate_2026_07 and earnings_threshold_2026. Comment only, no behaviour change.
+  edits:
+  - path: scripts/validate-za-statutes.py
+    line: 42
+    current: |-
+      # Examples: prescribed_rate_2026_03 → prescribed_rate; earnings_threshold_2024 → earnings_threshold
+    proposed: |-
+      # Examples: prescribed_rate_2026_07 → prescribed_rate; earnings_threshold_2026 → earnings_threshold
+  sources:
+  - title: Prescribed Rate of Interest Act 55 of 1975
+    locator: s1(2)(a)
+    url: https://www.justice.gov.za/legislation/acts/1975-055.pdf
+    file: lit/s1act55.txt
+    quote: |-
+      (2)(a) For the purposes of subsection (1), the rate of interest is the repurchase rate as determined from time to time by
+      the South African Reserve Bank, plus 3,5 percent per annum.
+    currency: Reused from approved item L16. justice.gov.za consolidation as amended by Act 24 of 2015; no later amendment found
+  confidence: high
