@@ -69,6 +69,8 @@ def render(it):
         r.append("**Also affects:** " + ("; ".join(map(str, k)) if isinstance(k, list) else str(k)) + "\n")
     if it.get("second_opinion"):
         r.append(f"**Second opinions:** {str(it['second_opinion']).strip()}\n")
+    if it.get("fable"):
+        r.append(f"**Fable:** {str(it['fable']).strip()}\n")
     if it.get("question"):
         r.append(f"**Question for you:** {it['question']}\n")
     r.append("- [ ] Approve  - [ ] Approve with changes  - [ ] Reject\n\nNotes:\n\n---\n")

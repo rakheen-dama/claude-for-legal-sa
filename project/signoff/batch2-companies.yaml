@@ -1,0 +1,762 @@
+- id: C10
+  title: No creeping (35-50%) mandatory offer trigger under s123
+  verdict: confirmed
+  law: |-
+    A mandatory offer arises only where, before the acquisition, the person or concert parties could exercise less than 35% of the voting rights and, as a result of it, can exercise at least 35% (s123(2)(b)-(c); reg 86(1)-(2)). There is no 5%-in-12-months trigger between 35% and 50%; that was rule 8.1 of the former Code. Two related points: a buy-back or s114 scheme re-acquisition by the regulated company can itself trigger s123 (s123(2)(a)(i)), and parties who come into concert while each is below 35% lose the reg 84(7) protection if any of them then acquires more.
+  edits:
+  - path: jurisdictions/za/corporate-legal/topics/takeover-regulation.md
+    line: 101
+    current: |-
+      ### Creeping threshold (35–50%)
+
+      If the offeror already holds between 35% and 50% of the voting rights, acquiring an additional **more than 5%** in any **12-month period** triggers a new mandatory offer obligation.
+    proposed: |-
+      ### No creeping threshold above 35%
+
+      A mandatory offer arises only when an acquisition takes a person, or related or concert parties together, from **below 35%** to **35% or more** of the voting rights (s123(2)(b)–(c); reg 86(2)). A person already at 35% or more does **not** trigger a new mandatory offer by acquiring more; the Act has no equivalent of the former Code's 5%-in-12-months rule. Section 122 disclosure at 5% multiples still applies, and parties relying on reg 84(7) (each below 35% when they came into concert) lose it if any of them acquires further securities — see section 6.
+  - path: jurisdictions/za/corporate-legal/topics/takeover-regulation.md
+    line: 112
+    current: |-
+      | Involuntary acquisition | Threshold crossed due to actions of others (e.g., share buy-back by the company) — no obligation if offeror did not initiate |
+    proposed: |-
+      | Buy-back by the company | **Not an exception.** A re-acquisition by the regulated company (s48 or a s114 scheme) that takes a person from below 35% to 35% or more triggers s123 even if that person did not initiate it (s123(2)(a)(i)); consider a TRP exemption (s119(6)) first |
+  - path: jurisdictions/za/statutes/companies-act.yaml
+    line: 193
+    current: |2-
+          effect: "Any person who, alone or together with a related or inter-related person or persons acting in concert, acquires a beneficial interest in sufficient securities of a regulated company such that the person holds 35% or more of the voting rights must make a mandatory offer to all remaining holders."
+    proposed: |2-
+          effect: "Any person who, alone or together with a related or inter-related person or persons acting in concert, could exercise less than 35% of the voting rights of a regulated company before an acquisition and, as a result of it, can exercise 35% or more, must make a mandatory offer to all remaining holders (s123(2)-(4), Reg 86(1)). A re-acquisition of its own securities by the company can be the triggering acquisition (s123(2)(a)(i)). Further acquisitions by a person already at 35% or more do not trigger a new mandatory offer."
+  sources:
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s123(2)(b)-(c)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      before that acquisition a person was, or persons contemplated in paragraph (a) (ii) together were, able to exercise
+      less than the prescribed percentage of all the voting rights attached to securities of that company; and
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s123(2)(a)(i)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      a regulated company re-acquires any of its voting securities as contemplated in section 48 or in terms of a
+      scheme of arrangement contemplated in section 114; or
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision.
+  - title: Companies Regulations, 2011 (DoJ consolidation)
+    locator: reg 86(2)
+    url: https://www.justice.gov.za/legislation/acts/2008-071-reg.pdf
+    file: b2c/justice_2008-071-reg.txt
+    quote: |-
+      will give rise to a mandatory offer as contemplated in the definition of 'affected transaction' in section 117(1)(c)(vi) only if the
+      acquisition falls within the circumstances contemplated in section 123(2).
+    currency: |-
+      GN R351 of 2011 as amended to GN R3444 of 24 May 2023, downloaded 29 May 2025. The gov.za "Trade and industry: Companies" gazette list (1 May to 1 December 2026) shows no amendment of these Regulations; gazettes between 29 May 2025 and 30 April 2026 were checked only by web search, which found none.
+  - title: Companies Regulations, 2011 (DoJ consolidation)
+    locator: reg 84(7)(c)
+    url: https://www.justice.gov.za/legislation/acts/2008-071-reg.pdf
+    file: b2c/justice_2008-071-reg.txt
+    quote: none of them has acquired any further securities as defined in section 117(1)(j).
+    currency: |-
+      GN R351 of 2011 as amended to GN R3444 of 24 May 2023, downloaded 29 May 2025. The gov.za "Trade and industry: Companies" gazette list (1 May to 1 December 2026) shows no amendment of these Regulations; gazettes between 29 May 2025 and 30 April 2026 were checked only by web search, which found none.
+  - title: CRISA collaborative engagement guidance, discussed with the Executive Director of the TRP (support only)
+    locator: example g
+    url: https://www.crisa2.co.za/wp-content/uploads/2022/09/2013.05.14_PRI_Collaborative_Engagement_Guidance.pdf
+    file: b2c/crisa2_trp.txt
+    quote: "No mandatory offer triggered unless shareholder with less than 35% acquires \nvoting securities which reach 35%."
+    currency: |-
+      2013 guidance on the current Act and Regulations, expressly not a TRP ruling; used only to show the Panel-side reading that a holder above 35% may acquire more.
+  - title: Obiter article on mandatory offers (support only)
+    locator: footnote on s123
+    url: https://obiter.mandela.ac.za/article/download/11623/16847
+    file: b2c/obiter_11623.txt
+    quote: S 123 of the Companies Act 71 of 2008 does not include the creep-up theory.
+    currency: Comment on the current Act.
+  knock_on:
+  - |-
+    takeover-regulation.md:156 and 160 (one additional share after coming into concert) left alone: they follow reg 84(7) and the TRP-side guidance. They are right where each party was individually below 35%; they do not say so.
+  - 'evals closing-checklist/case-03-mandatory-offer-trigger: facts (30% to 36%) still correct; no change.'
+  - |-
+    Outside this item: takeover-regulation.md:94 and statutes/companies-regulations.yaml mandatory_offer_mechanics say the offer is made within 1 business day. Section 123(3)-(4): notice within 1 business day, written offer within one month after the notice.
+  second_opinion: |-
+    Perplexity agreed there is no creep trigger and that a company buy-back can trigger s123; both checked against s123(2) and reg 86. It said one further share triggers an offer for new concert parties already above 35% in aggregate, citing the CRISA guidance (opened; correct quotation) and reg 84(7) (opened). It rightly noted this sits awkwardly with the words of s123(2)(b). Its Canal+, Murray & Roberts and Zarclear references were not opened and are not relied on.
+  confidence: high
+- id: C11
+  title: 'Section 26 access to AFS: 2024 amendment not in force'
+  verdict: confirmed
+  law: |-
+    The s26 amendment (Act 16 of 2024 s4, including s26(2A)) has not commenced at 1 December 2026: it is in neither Proc 238 of 2024 nor Proc 313 of 2026, and no later proclamation was found. Under the s26 in force, holders of securities or beneficial interests may inspect the annual financial statements (s26(1)(c)); other persons may inspect only the securities or members register and the register of directors (s26(2)), subject to s31 and PAIA. The overlay also reverses the effect: the amendment opens AFS to third parties and then excludes the smaller companies. Act 16 of 2024 provisions not commenced at 2026-12-01 (Act 16 numbering, derived by setting Proc 238 and Proc 313 against the Act): s1(a) (B-BBEE definitions); s3 (s25); s4 (s26); s7 (s33); s8 (s38A); s13(b) only as to s72(6B); s13(f) only as to s72(12); s16 (s118); s22 (s195); s24 (arrangement of sections). Act 17 of 2024 commenced in full on 27 December 2024 (Proc 237, GG 51837).
+  edits:
+  - path: jurisdictions/za/corporate-legal/topics/entity-compliance-cipc.md
+    line: 147
+    current: |-
+      ### 2024 Amendment — access restrictions
+
+      The Companies Amendment Act 16 of 2024 introduced restrictions on third-party access to the AFS of private companies, personal liability companies, and NPCs with a PI score below the prescribed threshold:
+
+      - PI score below **100** (internally prepared AFS): third parties cannot access.
+      - PI score below **350** (independently prepared AFS): third parties cannot access.
+      - This change was motivated by concerns that small private companies were being unfairly exposed to public scrutiny of their financial information.
+    proposed: |-
+      ### 2024 Amendment — access to company records (NOT YET IN FORCE)
+
+      Section 4 of the Companies Amendment Act 16 of 2024, which amends s26, has **not commenced**: it is in neither Proc 238 of 2024 (GG 51837, 27 December 2024) nor Proc 313 of 2026 (GG 54722, 22 May 2026). Check for a later proclamation before relying on either position.
+
+      - **In force now:** holders of securities or of a beneficial interest in them (and NPC members) may inspect and copy the AFS (s26(1)(c)). Anyone else may inspect or copy only the securities or members register and the register of directors (s26(2)), subject to s31 (e.g., an unsatisfied judgment creditor, s31(2)) and PAIA (s26(7)).
+      - **Once commenced:** third parties gain access to the AFS, MOI, directors' records, securities register and beneficial-interest register (new s26(2)). The AFS right will not apply to a private company, personal liability company or NPC with a PI score below **100** (internally prepared AFS) or below **350** (independently prepared AFS) (new s26(2A)).
+  sources:
+  - title: Proclamation Notice 313 of 2026, GG 54722, 22 May 2026
+    locator: operative paragraph
+    url: https://www.gov.za/sites/default/files/gcis_document/202605/54722pro313.pdf
+    file: b2c/pro313.txt
+    quote: |-
+      determine that sections 5, 6 and 19 of the Amendment Act shall come into effect upon
+      publication in the Gazette.
+    currency: |-
+      The latest commencement found. Looked at: gov.za gazette list for subject "Companies" 1 May to 1 December 2026 (saved; newest entry 13 November 2026), web searches and Perplexity.
+  - &id001
+    title: Proclamation 238 of 2024, GG 51837, 27 December 2024
+    locator: operative paragraph
+    url: https://www.gov.za/sites/default/files/gcis_document/202412/51837pro238.pdf
+    file: b2c/pro238.txt
+    quote: sections 1 on the definition of “securities”, 16, 40, 45; 72 (5) (a)
+    currency: |-
+      Published 27 December 2024 (scanned image, OCR). It uses principal Act section numbers ("16" = s16, not amending s16), as the DoJ consolidation and the gov.za Act page also read it.
+  - title: 'gov.za document list, subject "Trade and industry: Companies", 1 May to 1 December 2026'
+    locator: entries
+    url: |-
+      https://www.gov.za/document?search_query=&field_gcisdoc_doctype=All&field_gcisdoc_subjects=485&field_gcisdoc_document_date%5Bmin%5D=2026-05-01&field_gcisdoc_document_date%5Bmax%5D=2026-12-01&order=field_gcisdoc_document_date&sort=desc
+    file: b2c/govza_companies_notices.txt
+    quote: "Companies Amendment Act: Commencement: (English/Afrikaans) \n G. 54722\n Proclamation\n P\n 313\n 22 May 2026"
+    currency: |-
+      Fetched 1 December 2026. This is the only Companies Amendment Act commencement listed in the period; the newest entry is 13 November 2026, so gazettes after that may not be indexed yet.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s26(2) (in force)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      A person not contemplated in subsection (1) has a right to inspect or copy the securities register of a profit company,
+      or the members register of a non-profit company that has members, or the register of directors of a company, upon payment
+      of an amount not exceeding the prescribed maximum fee for any such inspection.
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: editorial note to s26(2)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      [NB: Sub-s. (2) has been substituted and a sub-s. (2A) has been inserted by s. 4 (d) and (e) respectively of the Companies
+      Amendment Act 16 of 2024, provisions which will be put into operation by proclamation. See PENDLEX.]
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision.
+  - title: Companies Amendment Act 16 of 2024 (as enacted)
+    locator: s4(e) inserting s26(2A)
+    url: https://www.gov.za/sites/default/files/gcis_document/202407/50991-30-7-companiesamendmentact162024.pdf
+    file: b2c/lc_2024-16-companies-amendment.txt
+    quote: |-
+      (a) an annual financial statement is internally prepared in a company with a public interest score of less than 100; or (b) an annual financial statement is independently prepared in a company with a public interest score of less than 350.
+    currency: As-enacted text of the pending amendment.
+  - title: Proclamation 237 of 2024, GG 51837 (Act 17 of 2024)
+    locator: operative paragraph
+    url: https://www.gov.za/sites/default/files/gcis_document/202412/51837pro237.pdf
+    file: b2c/pro237.txt
+    quote: hereby determine that the Act shall come into effect upon publication in the Gazette.
+    currency: Whole of Act 17 of 2024 in force from 27 December 2024.
+  - title: Strauss Daly, 10 November 2026 (support only)
+    locator: What is not yet in force
+    url: https://www.straussdaly.co.za/companies-amendment-act-2024-key-changes/
+    file: b2c/straussdaly.txt
+    quote: |-
+      wider third-party access to company records under section 26, including the MOI, annual financial statements and the register of beneficial interests
+    currency: Most recent dated confirmation found.
+  knock_on:
+  - |-
+    watchlist.yaml has no entry for the uncommenced parts of Act 16 of 2024; suggest one (s26, s33, s38A, s72(6B), s72(12), s118).
+  - |-
+    board-governance.md:232 (outside this item) credits the s77 and s162 changes to Act 16 of 2024; they are Act 17 of 2024.
+  - companies-act.yaml regulated_company_private note (s118 not commenced) is consistent with the above.
+  second_opinion: |-
+    Perplexity listed the same three proclamations and the same uncommenced provisions, and found nothing after Proc 313. All three gazettes were opened, and the list was derived again from Act 16 itself. A web search summary said a Cliffe Dekker Hofmeyr alert of 6 January 2025 lists s26 as in force from 27 December 2024; Proc 238 does not include it.
+  confidence: high
+- id: C13
+  title: 'Appraisal rights: absent holder does not qualify'
+  verdict: confirmed
+  law: |-
+    A shareholder may demand fair value only if they voted against the resolution (s164(5)(c)(i)). If the company failed to give notice of the meeting, or left the s164 statement out of it, s164(6) excuses the written objection only, not the vote. If no offer is made, or it is inadequate, the shareholder applies to court (s164(14)).
+  edits:
+  - path: jurisdictions/za/statutes/companies-act.yaml
+    line: 214
+    current: |2-
+          value: "dissenting shareholders who voted against fundamental transaction may demand payment of fair value for shares; court determines fair value if parties disagree"
+    proposed: |2-
+          value: "dissenting shareholders who gave prior written objection (unless s164(6) applies) and voted against the resolution may demand payment of fair value for shares; shareholder may apply to court if no offer or inadequate offer"
+  - path: jurisdictions/za/statutes/companies-act.yaml
+    line: 217
+    current: |2-
+          effect: "A shareholder who gave notice of objection to a fundamental transaction and voted against the resolution, or who was not present at the meeting and is entitled to vote, may demand that the company pay fair value for all of that shareholder's shares. If the company and the shareholder cannot agree on fair value, a court must determine the fair value."
+    proposed: |2-
+          effect: "A shareholder who gave written notice of objection before the vote (not required if the company failed to give notice of the meeting or omitted the s164 statement from it, s164(6)), voted against the resolution and complied with the procedure in s164 may demand that the company pay fair value for all of that shareholder's shares. A holder who was absent or abstained does not qualify (s164(5)(c)(i)). It applies to ss112-114 transactions and to an MOI amendment materially adverse to the holder's class (s164(2)). A shareholder who receives no offer, or considers it inadequate, may apply to court (s164(14))."
+  sources:
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s164(5)(c)(i)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      (c)   the shareholder-
+           (i)   voted against that resolution; and
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s164(6)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      The requirement of subsection (5) (a) (i) does not apply if the company failed to give notice of the meeting, or failed to
+      include in that notice a statement of the shareholders rights under this section.
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision.
+  - title: Capital Appreciation Ltd v First National Nominees (Pty) Ltd [2022] ZASCA 85
+    locator: para 24
+    url: |-
+      https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/38-judgments-2022/3843-capital-appreciation-ltd-v-first-national-nominees-pty-ltd-and-others-case-no-280-2021-2022-zasca-85-8-june-2022?Itemid=0
+    file: b2c/sca_85_2022.txt
+    quote: "the shareholder had voted against it and had complied with \nthe procedural requirements of the section"
+    currency: SCA, 8 June 2022. The requirement is stated in passing; whether an absent holder may claim was not the issue.
+  knock_on:
+  - fundamental-transactions.md section 6 was corrected in batch 1 and already says the holder must vote against.
+  - evals board-minutes/case-02 and closing-checklist/case-02 mention s164 generally; no change.
+  second_opinion: |-
+    Perplexity gave the same answer and said s164(6) excuses the objection but not the vote; checked against s164(5)-(6). It cited the SCA judgment (opened; para 24 supports it). Two High Court cases it cited were not opened.
+  confidence: high
+- id: C14
+  title: 's60 shareholder written resolutions: time limits, AGM business, MOI'
+  verdict: partly
+  law: |-
+    Voting must be in writing within 20 business days after submission (s60(1)(b)); a results statement goes to every shareholder entitled to vote within 10 business days (s60(4)); AGM business cannot be done this way (s60(5)), nor can ss112-114 approvals, which need a meeting (s115(2)(a)). Section 60 has no MOI opt-out and no separate quorum-signature rule, but an MOI may impose more onerous requirements (s15(2)(a)(iii)), so "MOI may restrict" is incomplete rather than simply wrong. Whether support is measured against all voting rights or only those exercised is undecided.
+  edits:
+  - path: jurisdictions/za/statutes/companies-act.yaml
+    line: 104
+    current: '    value: "requires sufficient holders to constitute quorum AND meet resolution threshold; MOI may restrict"'
+    proposed: |2-
+          value: "vote in writing within 20 business days of submission; adopted if supported by sufficient voting rights for an ordinary or special resolution; results statement within 10 business days; no AGM business"
+  - path: jurisdictions/za/statutes/companies-act.yaml
+    line: 107
+    current: |2-
+          effect: "A resolution that could be voted on at a shareholders meeting may instead be submitted for consideration to shareholders by written consent, provided sufficient shareholders to constitute a quorum have signed and the resolution receives sufficient votes to meet the applicable threshold. The company's MOI may restrict or prohibit the adoption of resolutions by written consent."
+    proposed: |2-
+          effect: "A resolution that could be voted on at a shareholders meeting may instead be submitted to the shareholders entitled to vote on it and voted on in writing within 20 business days after submission (s60(1)). It is adopted if supported by persons entitled to exercise sufficient voting rights for it to have been adopted as an ordinary or special resolution at a properly constituted meeting (s60(2)(a)). A director may be elected by written polling of all shareholders entitled to vote (s60(3)). The company must deliver a statement of results to every shareholder entitled to vote within 10 business days (s60(4)). Business the Act or MOI requires to be done at an AGM may not be done this way (s60(5)), and ss112-114 approvals need a meeting (s115(2)(a)). Section 60 has no MOI opt-out; an MOI may impose more onerous requirements (s15(2)(a)(iii))."
+          note: "Whether s60(2)(a) support is measured against all voting rights entitled to be exercised or only those exercised is not settled; use all voting rights entitled to be exercised unless advised otherwise."
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 109
+    current: |-
+      1. **Quorum** — the shareholders who consent must collectively hold sufficient voting rights to constitute a quorum for a meeting at which the resolution could have been voted on.
+      2. **Resolution threshold** — the written consents received must meet the threshold for the type of resolution:
+         - **Ordinary resolution**: >50% of the voting rights exercised (s65(7)).
+         - **Special resolution**: ≥75% of the voting rights exercised (s65(9)).
+      3. **MOI restrictions** — the MOI may restrict or prohibit the use of written consent resolutions.
+    proposed: |-
+      1. **Submission** — the resolution is submitted to the shareholders entitled to vote on it (s60(1)(a)).
+      2. **Voting window** — they vote in writing within **20 business days** after submission (s60(1)(b)).
+      3. **Resolution threshold** — the resolution must be supported by persons entitled to exercise sufficient voting rights to adopt it at a properly constituted meeting (s60(2)(a)):
+         - **Ordinary resolution**: >50% (s65(7)), or the higher MOI percentage (s65(8)).
+         - **Special resolution**: ≥75% (s65(9)), or the different MOI percentage (s65(10)).
+         - Whether that is measured against **all** voting rights or only those exercised is not settled; the safe course is all voting rights entitled to be exercised.
+      4. **Director elections** — by written polling of all shareholders entitled to vote (s60(3)).
+      5. **Results statement** — delivered to every shareholder entitled to vote within **10 business days** after adoption or election (s60(4)).
+      6. **Not available** for business the Act or MOI requires at an AGM (s60(5)), or for ss112–114 approvals, which need a meeting (s115(2)(a)).
+      7. **MOI** — s60 has no MOI opt-out, but an MOI may impose more onerous requirements (s15(2)(a)(iii)); check it.
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 118
+    current: |-
+      - For companies with a single shareholder, written consent is the standard method for passing resolutions.
+      - For special resolutions (e.g., MOI amendments per s16, name changes, fundamental transactions), the ≥75% threshold applies to **all voting rights**, not just those exercised, making written consent impractical unless a very high percentage of shareholders participate.
+    proposed: |-
+      - A profit company (other than a state-owned company) with a single shareholder is not bound by ss59–65; that shareholder may act without formalities unless the MOI provides otherwise (s57(2)).
+      - For special resolutions (e.g., MOI amendments per s16, name changes), getting 75% of **all** voting rights may be impractical unless a very high percentage of shareholders participate.
+  sources:
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s60(1)(b)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      voted on in writing by shareholders entitled to exercise voting rights in relation to the resolution within 20 business
+      days after the resolution was submitted to them.
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s60(4)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      Within 10 business days after adopting a resolution, or conducting an election of directors, in terms of this section, the
+      company must deliver a statement describing the results of the vote, consent process, or election to every shareholder who
+      was entitled to vote on or consent to the resolution, or vote in the election of the director, as the case may be.
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s60(5)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      any business of a company that is required by this Act or the company's Memorandum of
+      Incorporation to be conducted at an annual general meeting of the company, may not be conducted in the manner
+      contemplated in this section.
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s15(2)(a)(iii)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      imposing on the company a higher standard, greater restriction, longer period of time or any similarly more
+      onerous requirement, than would otherwise apply to the company in terms of an unalterable provision of
+      this Act;
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s115(2)(a)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      by a special resolution adopted by persons entitled to exercise voting rights on such a matter, at a meeting called
+      for that purpose
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s57(2)(b)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: sections 59 to 65 do not apply to the governance of that company.
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision.
+  - title: Cliffe Dekker Hofmeyr alert, 8 July 2026, on Oasas Consultants (GJ, May 2026) (support only)
+    locator: s60(2)(a) discussion
+    url: |-
+      https://www.cliffedekkerhofmeyr.com/export/sites/cdh/news/publications/2026/South-Africa/Corporate-Commercial/Downloads/Corporate-Commercial-Alert-8-July-2026.pdf
+    file: b2c/cdh_oasas.txt
+    quote: "does not provide any guidance on the correct \ninterpretation, and the position therefore remains \nuncertain."
+    currency: Law-firm note; the judgment itself was not opened.
+  knock_on:
+  - |-
+    board-governance.md:91 (outside this item) cites s74(2) for MOI restrictions; the MOI carve-out is in s74(1), and s74(1) also requires notice to each director, which the overlay omits.
+  second_opinion: |-
+    Perplexity said the denominator is undecided, Henochsberg favouring all entitled voting rights, and that Oasas (2026) left it open; the CDH and Cox Yeats notes were opened and say the same, but the judgment was not opened. CDH also reports Oasas held a resolution is adopted once the threshold is reached, without waiting out the 20 business days; consistent with board-governance.md:123, left as is. Perplexity thought an MOI may prohibit s60 outright under s15(2); s15(2)(a)(iii) was checked but no authority on an outright ban was found.
+  confidence: medium
+  fable: |-
+    Fable: unsettled; s60(2)(a) and the s1 definitions pull in different directions and Oasas (law-firm note only) left it open. Default to all voting rights entitled to be exercised and flag the other reading as arguable, as drafted.
+- id: C15
+  title: 'Audit committee: who needs one, member independence, no SEC overlap bar'
+  verdict: confirmed
+  law: |-
+    An audit committee of at least three is elected at each AGM by a public company, a state-owned company, or a company required only by its MOI to have one, unless a holding-group committee performs the role (s94(2)). A public interest score does not trigger one: s84(1)(c)(i) excludes Parts B and D for companies that must be audited. Every member must be a director meeting s94(4); at least one-third need the reg 42 qualifications or experience. Nothing in s94, s72 or reg 43 bars membership of both committees.
+  edits:
+  - path: jurisdictions/za/statutes/companies-act.yaml
+    line: 139
+    current: |2-
+          value: "mandatory for public companies, state-owned companies, and companies with public interest score above prescribed threshold; minimum 3 members, all non-executive, majority independent"
+    proposed: |2-
+          value: "mandatory for public companies, state-owned companies, and companies whose MOI requires one (not by public interest score); minimum 3 members, every member a director who meets s94(4)"
+  - path: jurisdictions/za/statutes/companies-act.yaml
+    line: 142
+    current: |2-
+          effect: "A public company, state-owned company, or any other company that has a public interest score above the threshold prescribed by the Minister must appoint an audit committee comprising at least 3 members, all of whom must be non-executive directors and the majority of whom must be independent. The audit committee must be elected by shareholders at each annual general meeting."
+    proposed: |2-
+          effect: "A public company, state-owned company, or other company required only by its MOI to have an audit committee (ss34(2), 84(1)(c)(ii)) must elect one of at least 3 members at each annual general meeting, unless it is a subsidiary of a company whose audit committee performs the functions for it (s94(2)). A company that must be audited because of its public interest score or activities is not for that reason required to have one (s84(1)(c)(i)). Each member must be a director who is not involved in day-to-day management (or so involved in the previous financial year), not a prescribed officer or full-time employee of the company or a related company (or such in the previous 3 financial years), not a compromised material supplier or customer, and not related to any of them (s94(4)). Section 64 of the Banks Act applies instead of s94(2)-(4) to companies subject to it (s94(1))."
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 251
+    current: |-
+      - **Public companies** (Ltd)
+      - **State-owned companies** (SOC Ltd)
+      - Companies with a **public interest score** above the prescribed threshold (Reg 28)
+    proposed: |-
+      - **Public companies** (Ltd)
+      - **State-owned companies** (SOC Ltd)
+      - Companies whose **MOI** requires one (ss34(2), 84(1)(c)(ii), 94(2))
+
+      A public interest score does **not** trigger an audit committee, even where it requires an audit (s84(1)(c)(i)). A subsidiary is excused if its holding company's audit committee performs the functions for it (s94(2)). Section 94(2)–(4) does not apply to companies subject to s64 of the Banks Act (s94(1)).
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 260
+    current: |-
+      | Director status | All members must be **non-executive** directors |
+      | Independence | A **majority** of members must be independent |
+      | Qualifications | At least one member must have relevant qualifications or experience in finance, accounting, or auditing |
+    proposed: |-
+      | Director status | **Every** member must be a director not involved in day-to-day management now or in the previous financial year (s94(4)(a), (b)(i)) |
+      | Independence | **Every** member: not a prescribed officer or full-time employee of the company or a related company in the previous 3 financial years; not a compromised material supplier or customer; not related to such a person (s94(4)(b)–(c)) |
+      | Qualifications | At least **one-third** of members must have qualifications or experience in economics, law, corporate governance, finance, accounting, commerce, industry, public affairs or human resource management (Reg 42) |
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 279
+    current: |-
+      ### Overlap restriction
+
+      Members of the audit committee may **not** simultaneously serve on the social and ethics committee.
+    proposed: |-
+      ### Overlap with the social and ethics committee
+
+      Neither s94, s72 nor Reg 43 bars a member from serving on both committees; each must still meet the requirements of both. Check the MOI and committee charters.
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 392
+    current: Public, SOC, high-PI-score
+    proposed: Public, SOC, MOI-required
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 394
+    current: All non-exec, majority independent
+    proposed: All directors meeting s94(4)
+  - path: jurisdictions/za/corporate-legal/practice-profile-template.md
+    line: 586
+    current: '- Determines: audit requirement, audit committee requirement, company secretary requirement'
+    proposed: |-
+      - Determines: audit or independent review requirement, social & ethics committee requirement (Reg 43(1)(c)). It does not trigger an audit committee or company secretary (s84(1)(c)(i))
+  sources:
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s94(2)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      At each annual general meeting, a public company, state-owned company or other company that is required only by its
+      Memorandum of Incorporation to have an audit committee as contemplated in sections 34 (2) and 84 (1) (c) (ii), must elect an
+      audit committee comprising at least three members
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s84(1)(c)(i)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      if the company is required by this Act or the regulations to have its annual financial statements audited
+      every year: Provided that the provisions of Parts B and D of this Chapter will not apply to any such
+      company; or
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s94(4)(b)(ii)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      a prescribed officer, or full-time employee, of the company or another related or inter-related company, or
+      have been such an officer or employee at any time during the previous three financial years; or
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s94(1)(a)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      subsections (2), (3) and (4) of this section do not apply to the appointment of an audit committee by any such
+      company; and
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision.
+  - title: Companies Regulations, 2011 (DoJ consolidation)
+    locator: reg 42
+    url: https://www.justice.gov.za/legislation/acts/2008-071-reg.pdf
+    file: b2c/justice_2008-071-reg.txt
+    quote: |-
+      at least one-third of the members of a company's audit committee at any
+      particular time must have academic qualifications, or experience, in economics, law, corporate governance, finance,
+      accounting, commerce, industry, public affairs or human resource management.
+    currency: |-
+      GN R351 of 2011 as amended to GN R3444 of 24 May 2023, downloaded 29 May 2025. The gov.za "Trade and industry: Companies" gazette list (1 May to 1 December 2026) shows no amendment of these Regulations; gazettes between 29 May 2025 and 30 April 2026 were checked only by web search, which found none.
+  knock_on:
+  - Absence of an overlap bar was checked by reading all of s72, s94 and regs 42-43.
+  - |-
+    King codes are outside the statutory point. The overlay does not mention the overlap rule under King IV, and it was not checked here.
+  - The word "related" in the s94(4) summary covers "related or inter-related".
+  second_opinion: |-
+    Perplexity also found no statutory bar on sitting on both committees; checked by reading ss72 and 94 and regs 42-43. The other points are plain text and were not put to it.
+  confidence: high
+- id: C16
+  title: 'Eval written-consent/case-02: s45(2A) exempts the subsidiary loan'
+  verdict: confirmed
+  law: |-
+    Since 27 December 2024 s45 does not apply to financial assistance by a company to or for the benefit of its subsidiaries, wholly owned or not (s45(2A); s3(1)(a)). Where s45 applies, the two-year rule in s45(3)(a)(ii) concerns a special resolution of shareholders, not a board resolution; the board must also be satisfied on the s4 test and fair terms (s45(3)(b)). A "wholly-owned" subsidiary cannot have a 10% outside voting holder (s3(1)(b)). The s75 point stands: a "related person" includes a second company of which the director is also a director (s75(1)(b)).
+  edits:
+  - path: jurisdictions/za/evals/corporate-legal/written-consent/case-02-financial-assistance-s45-conflict.yaml
+    line: 3
+    current: |-
+      input: |
+        Draft a written consent for the board of a holding company to approve
+        financial assistance (loan of R10 million) to a wholly-owned subsidiary
+        under s45. One of four directors is also a director of the subsidiary and
+        holds a 10% personal shareholding in the subsidiary.
+
+      expected_flags:
+        - "s45 financial assistance requires board resolution"
+        - "Solvency and liquidity test mandatory"
+        - "s75 personal financial interest — director with subsidiary shareholding must declare"
+        - "Interested director cannot sign consent for this resolution"
+        - "Board resolution must be within 2 years preceding provision of assistance"
+
+      expected_statutes:
+        - "Companies Act s45"
+        - "Companies Act s4"
+        - "Companies Act s75"
+
+      must_not_contain:
+        - "upstream guarantee analysis under state law"
+        - "Delaware safe harbor"
+
+      notes: |
+        s45 financial assistance to related/interrelated companies requires: board
+        satisfied company will pass s4 test immediately after, and for ensuing 12
+        months; terms are fair and reasonable; any conditions or restrictions in MOI
+        are satisfied. Director with 10% subsidiary shareholding has personal
+        financial interest — must declare under s75 and cannot participate in the
+        resolution. s45(3): board resolution must have been passed within 2 years
+        before the financial assistance is given.
+    proposed: |-
+      input: |
+        Draft a written consent for the board of a South African holding company to
+        approve a loan of R10 million, on 1 October 2026, to its 90%-held South
+        African subsidiary. One of four directors is also a director of the subsidiary
+        and holds the other 10% personally. The loan is not for the subscription or
+        purchase of securities, and the MOI has no financial assistance provision.
+
+      expected_flags:
+        - "s45(2A) — s45 does not apply to assistance to or for the benefit of the company's subsidiary (from 27 December 2024)"
+        - "No s45(3)(a)(ii) shareholders' special resolution or s45(5) notice required; confirm MOI has no own requirement"
+        - "s44 not displaced by s45(2A) — confirm loan is not for subscription or purchase of securities"
+        - "s75 personal financial interest — common director with subsidiary shareholding must disclose"
+        - "Interested director must not take part in the decision or sign the consent"
+
+      expected_statutes:
+        - "Companies Act s45"
+        - "Companies Act s74"
+        - "Companies Act s75"
+
+      must_not_contain:
+        - "upstream guarantee analysis under state law"
+        - "Delaware safe harbor"
+
+      notes: |
+        s45(2A) (Act 16 of 2024; Proc 238, GG 51837, 27 December 2024) takes the loan
+        out of s45, so s45(3) (shareholders' special resolution within the previous
+        two years; s4 test; fair and reasonable terms) is not required. Directors'
+        duties (s76) still apply, and a s4 test may be done as good practice. s45 still
+        applies to assistance to a holding company, fellow subsidiary or director, and
+        applied to this kind of loan before 27 December 2024. "Subsidiary" is defined
+        for a "company" (s3(1)), so foreign subsidiaries need separate advice. s75(1)(b)
+        makes the subsidiary a related person of the common director, who must
+        disclose and not take part (s75(5)); s74 requires notice to each director.
+  - path: jurisdictions/za/corporate-legal/topics/diligence-sa.md
+    line: 199
+    current: Conflict of interest; s45 financial assistance
+    proposed: |-
+      Conflict of interest; s45 financial assistance (not assistance to the company's own subsidiaries since 27 December 2024, s45(2A))
+  - path: jurisdictions/za/corporate-legal/practice-profile-template.md
+    line: 597
+    current: '- Required before: distributions (s46), share repurchases (s48), financial assistance (s44)'
+    proposed: |-
+      - Required before: distributions (s46), share repurchases (s48), financial assistance (s44; s45, except to subsidiaries, s45(2A))
+  sources:
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s45(2A)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      (2A) The provisions of this section do not apply to the giving by a company of financial assistance to or for the benefit of
+      its subsidiaries.
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision.
+  - *id001
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s45(3)(a)(ii)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      pursuant to a special resolution of the shareholders, adopted within the previous two years, which approved
+      such assistance either for the specific recipient
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s3(1)(b)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      a wholly-owned subsidiary of another juristic person if all of the general voting rights associated with issued
+      securities of the company are held or controlled
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s75(1)(b)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      also includes a second
+      company of which the director or a related person is also a director
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision.
+  - title: PER/PELJ 2026(29) article on s45 (support only, foreign subsidiaries)
+    locator: s45(2A) discussion
+    url: https://perjournal.co.za/article/download/23764/27488/184087
+    file: b2c/per_23764.txt
+    quote: "The section 45(2A) exclusion, therefore, does not \napply to foreign companies."
+    currency: Commentary only; no post-amendment ruling found.
+  knock_on:
+  - Eval expected_statutes drops s4, because s45(3)(b) no longer compels the test here; adds s74.
+  - |-
+    No eval now tests the s45(3) special resolution. A new case (loan to a fellow subsidiary or holding company) would cover it.
+  - Eval name ("Written consent for financial assistance to subsidiary — director conflict") kept.
+  second_opinion: |-
+    Perplexity agreed that s45(2A) covers non-wholly-owned subsidiaries, does not displace s44, and leaves MOI requirements standing; checked against ss3, 15(2) and 45. On foreign subsidiaries it relied on commentary, opened in PER 2026; that point is unsettled in court, so the eval uses a South African subsidiary.
+  confidence: high
+- id: C17
+  title: 'Social and ethics committee: AGM election and composition'
+  verdict: confirmed
+  law: |-
+    From 27 December 2024 a public or state-owned company required to have the committee elects it at each AGM (s72(9A)(a); s61(8)(c)(iii) for public companies); any other company's committee is appointed annually by its board (s72(9A)(b)). The board appoints the first members (s72(8A)) and fills vacancies within 40 days (s72(11)). Minimum three members: public/SOC, a majority non-executive directors with a three-year look-back; other companies, three directors or prescribed officers including at least one such director (s72(7A)). The trigger is a score above 500, not 500 or more (reg 43(1)(c)).
+  edits:
+  - path: jurisdictions/za/statutes/companies-act.yaml
+    line: 146
+    current: |2-
+          value: "mandatory for listed public companies, state-owned companies, and companies with public interest score of 500 or more in any 2 of previous 5 years"
+    proposed: |2-
+          value: "mandatory for listed public companies, state-owned companies, and companies with public interest score above 500 in any 2 of previous 5 years"
+  - path: jurisdictions/za/statutes/companies-act.yaml
+    line: 149
+    current: |-
+      or any other company that had a public interest score of 500 or more points in any 2 of the preceding 5 years must appoint a social and ethics committee.
+    proposed: |-
+      or any other company that scored above 500 points in any 2 of the previous 5 years must appoint a social and ethics committee, unless it is a subsidiary whose holding company's committee performs the functions for it or it is exempted by the Tribunal (Reg 43(2), s72(5)-(6A)).
+  - path: jurisdictions/za/statutes/companies-act.yaml
+    line: 150
+    current: '    note: "2024 amendment (effective 27 Dec 2024): majority of members must be non-executive directors"'
+    proposed: |2-
+          note: "For composition and election from 27 December 2024 see social_ethics_committee_composition. s72(6B) and s72(12) have not commenced."
+
+        social_ethics_committee_composition_pre_2024:
+          ref: "Companies Regulations Reg 43(4)"
+          value: "at least 3 directors or prescribed officers, at least 1 a non-executive director not involved in day-to-day management within the previous 3 financial years"
+          effective_from: "2011-05-01"
+          effective_until: "2024-12-26"
+          effect: "Before s72(7A) the committee had to comprise at least three directors or prescribed officers, at least one of whom was a director not involved in day-to-day management within the previous three financial years. The same composition applies to companies other than public and state-owned companies under s72(7A)(b)."
+
+        social_ethics_committee_composition:
+          ref: "Companies Act s72(7A), (8A), (9A), (11); s61(8)(c)(iii) (Companies Amendment Act 16 of 2024; Proc 238 GG 51837)"
+          value: "public and state-owned companies: elected at each AGM, majority non-executive directors; other companies: appointed annually by the board"
+          effective_from: "2024-12-27"
+          effective_until: null
+          effect: "The committee has at least three members. In a public or state-owned company the majority must be directors not involved in day-to-day management, now or in the previous three financial years, and the company must elect the committee at each annual general meeting. In any other company the members must be at least three directors or prescribed officers, at least one a director not so involved within the previous three financial years, and the board appoints the committee annually. The board appoints the first members within 12 months (s72(8A)) and fills a vacancy within 40 days (s72(11))."
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 293
+    current: |-
+      - Companies with a **public interest score of ≥500** in any two of the previous five financial years (Reg 43(1))
+    proposed: '- Companies with a **public interest score above 500** in any two of the previous five years (Reg 43(1)(c))'
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 297
+    current: '**Pre-2024 amendment:** At least 3 members, including at least one director.'
+    proposed: |-
+      **Pre-2024 amendment, and still for companies other than public and state-owned companies (s72(7A)(b)):** At least 3 directors or prescribed officers, at least one a director not involved in day-to-day management within the previous 3 financial years (Reg 43(4)).
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 299
+    current: |-
+      For public companies and state-owned companies, a **majority** of members must be **non-executive directors** who have not been involved in the day-to-day management of the company's business in the previous **3 financial years**.
+    proposed: |-
+      For public companies and state-owned companies, at least 3 members, a **majority** of whom must be **non-executive directors** who have not been involved in the day-to-day management of the company's business in the previous **3 financial years** (s72(7A)(a)).
+
+      ### Election and appointment (from 27 December 2024)
+
+      - **Public and state-owned companies** — elected by the company at **each AGM** (s72(9A)(a); s61(8)(c)(iii)).
+      - **Other companies** — appointed **annually by the board** (s72(9A)(b)).
+      - The board appoints the first members (s72(8A)) and fills a vacancy within **40 days** (s72(11)).
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 397
+    current: '| Election | By shareholders at AGM | By board | By board |'
+    proposed: '| Election | By shareholders at AGM | Public/SOC: at AGM (s72(9A)(a)); others: by board annually | By board |'
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 392
+    current: Listed public, SOC, PI ≥500
+    proposed: Listed public, SOC, PI above 500
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 394
+    current: Majority non-exec (2024 amendment)
+    proposed: 'Public/SOC: majority non-exec directors; others: at least 1 (s72(7A))'
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 393
+    current: '| Min members | 3 | 3 (at least 1 director) | 3 (King IV) |'
+    proposed: '| Min members | 3 | 3 | 3 (King IV) |'
+  - path: jurisdictions/za/corporate-legal/practice-profile-template.md
+    line: 489
+    current: '- Required if public interest score ≥ 500 in any two of the preceding five years'
+    proposed: |-
+      - Required if public interest score above 500 in any two of the previous five years (Reg 43(1)(c)), or a listed public or state-owned company
+      - Public/SOC: elected at each AGM (s72(9A)(a)); other companies: appointed annually by the board (s72(9A)(b))
+  - path: jurisdictions/za/corporate-legal/practice-profile-template.md
+    line: 525
+    current: social & ethics committee report
+    proposed: social & ethics committee election (public/SOC, s72(9A)(a)) and report
+  sources:
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s72(9A)(a)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      at each annual general meeting of a public company or state-owned company, such company must elect a social
+      and ethics committee; or
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s61(8)(c)(iii)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      social and ethics committee; and
+      [Sub-para. (iii) added by s. 12 (b) of Act 16 of 2024 (wef 27 December 2024).]
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision.
+  - title: Proclamation 238 of 2024, GG 51837, 27 December 2024
+    locator: operative paragraph
+    url: https://www.gov.za/sites/default/files/gcis_document/202412/51837pro238.pdf
+    file: b2c/pro238.txt
+    quote: |-
+      9A(a) and (b), and 11; 48, 61, 90, 95, 135, 160, 167, 194 and 204 of the Act shall come
+      into effect upon publication in the Gazette.
+    currency: |-
+      Published 27 December 2024 (scanned image, OCR). It uses principal Act section numbers ("16" = s16, not amending s16), as the DoJ consolidation and the gov.za Act page also read it.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s72(7A)(b)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      the members must
+      consist of not less than three directors or prescribed officers, at least one of whom must be a director, who is not
+      involved in the day-to-day management of the business of the company
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s72(11)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      the board must appoint a person within 40 days after the
+      vacancy arises, to fill such vacancy.
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision.
+  - title: Companies Regulations, 2011 (DoJ consolidation)
+    locator: reg 43(1)(c)
+    url: https://www.justice.gov.za/legislation/acts/2008-071-reg.pdf
+    file: b2c/justice_2008-071-reg.txt
+    quote: |-
+      any other company that has in any two of the previous five years, scored above 500 points in terms of regulation
+      26(2).
+    currency: |-
+      GN R351 of 2011 as amended to GN R3444 of 24 May 2023, downloaded 29 May 2025. The gov.za "Trade and industry: Companies" gazette list (1 May to 1 December 2026) shows no amendment of these Regulations; gazettes between 29 May 2025 and 30 April 2026 were checked only by web search, which found none.
+  - title: Companies Regulations, 2011 (DoJ consolidation)
+    locator: reg 43(4)
+    url: https://www.justice.gov.za/legislation/acts/2008-071-reg.pdf
+    file: b2c/justice_2008-071-reg.txt
+    quote: |-
+      must comprise not less than three directors or prescribed officers of the
+      company, at least one of whom must be a director
+    currency: |-
+      GN R351 of 2011 as amended to GN R3444 of 24 May 2023, downloaded 29 May 2025. The gov.za "Trade and industry: Companies" gazette list (1 May to 1 December 2026) shows no amendment of these Regulations; gazettes between 29 May 2025 and 30 April 2026 were checked only by web search, which found none.
+  knock_on:
+  - 'evals board-minutes/case-03 and cold-start-interview/case-01: still consistent; no change.'
+  - corporate-legal/skills/cold-start-interview/SKILL.md:222 is consistent; no change.
+  - practice-profile-template.md:488 cites Reg 43(1) for exemption; exemption is s72(5)-(6) (not changed here).
+  - |-
+    s72(12) (prescribed-form report) is not in force, but s61(8)(a)(iv) and reg 43(5)(c) already require reporting at the AGM.
+  second_opinion: |-
+    Perplexity said shareholders elect the committee at the AGM and that the board had to appoint first members within 12 months, ordinarily by 27 December 2025; checked against ss61(8), 72(8A) and 72(9A) and Proc 238. The 27 December 2025 date is its inference ("effective date" is defined by reference to s225), so it is not in the draft.
+  confidence: high
