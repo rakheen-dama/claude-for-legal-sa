@@ -108,7 +108,7 @@ The deliverable should read like a partner wrote it. The meta-commentary goes in
 **Framework status:** [PLACEHOLDER — developed / in progress / none]
 **Last review date:** [PLACEHOLDER]
 **Continuous improvement:** The April 2025 POPIA regulation amendments require responsible parties to continuously improve their compliance frameworks. Document review cycles and improvement actions.
-**PI impact assessment status:** [PLACEHOLDER — completed for all high-risk processing / in progress / not started]
+**PI impact assessment status:** [PLACEHOLDER — completed (Reg 4(1)(b) — mandatory) / in progress / not started]
 
 ---
 
@@ -174,7 +174,7 @@ The deliverable should read like a partner wrote it. The meta-commentary goes in
 **Handler:** [PLACEHOLDER]
 **Systems to check:** [PLACEHOLDER — list everywhere personal information lives]
 **Identity verification:** [PLACEHOLDER]
-**Fee:** [PLACEHOLDER — reasonable fee permitted under POPIA s23; must not be a barrier to exercising the right]
+**Fee:** [PLACEHOLDER — confirmation is free (POPIA s23(1)(a)); record only at a prescribed fee, if any (s23(1)(b)(ii)): none found, so do not charge for a pure s23 request; PAIA fees only where PAIA is expressly invoked (unsettled); prior written estimate of any fee (s23(3))]
 
 ### s24 — Correction and deletion
 
@@ -217,6 +217,7 @@ POPIA does not include an explicit data portability right. If a data subject req
 **s22 notification — Data subjects:** Notify affected data subjects "as soon as reasonably possible" after notifying the IR, unless the IR directs otherwise.
 **eServices portal:** As of 1 April 2025, breach notifications to the IR must be submitted via the eServices portal at https://eservices.inforegulator.org.za. Manual or email submissions are no longer accepted.
 **Cybercrimes Act s54 — SAPS reporting:** When s54 comes into force for ESPs and FIs, a parallel 72-hour reporting obligation to SAPS applies. This is separate from POPIA s22 notification. [PLACEHOLDER — ESP/FI status: Y/N]
+**Joint Notice 2 of 2026 — PA/FSCA reporting (listed financial institutions):** From 1 September 2026, 24 hours after classifying an IT or cyber incident as material, then 14 calendar days for the impact part. [PLACEHOLDER — listed financial institution: Y/N]
 **Internal response team:** [PLACEHOLDER — team members and roles]
 **Breach assessment criteria:** [PLACEHOLDER — thresholds for determining whether IR notification is required, internal triage process]
 
@@ -232,6 +233,7 @@ POPIA does not include an explicit data portability right. If a data subject req
 - **One-message consent rule.** A single initial message may be sent to obtain consent, but ongoing marketing without affirmative consent is unlawful.
 **Existing customer exception (s69(4)):** A responsible party may market to an existing customer for similar products/services where the customer's contact details were obtained in the context of a sale and the customer was given the opportunity to object.
 **IR December 2024 Guidance Note:** The Information Regulator issued a Guidance Note in December 2024 on direct marketing compliance. Key points: consent must be explicit and informed; pre-existing databases without consent must be re-consented; industry codes do not override POPIA.
+**CPA opt-out registry (effective 15 April 2026):** Direct marketers must register with the National Consumer Commission, renew annually, cleanse marketing lists monthly and not market to consumers with a pre-emptive block (CPA Regulations Reg 4(7); NCC phasing: registration to December 2026, consumer blocks from May 2027). This is additional to POPIA s69 consent. [PLACEHOLDER — registered: Y/N; cleansing process]
 **Current status:** [PLACEHOLDER — consent mechanisms in place / re-consent exercise needed / not applicable]
 
 ---

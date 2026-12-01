@@ -34,7 +34,7 @@ Regardless of sector, the following statutes apply to virtually all products sol
 |---|---|---|
 | **CPA** | All consumer-facing products (natural persons + juristic persons below R2m) | NCC, Consumer Tribunal |
 | **POPIA** | Any product collecting or processing personal information | Information Regulator |
-| **ECTA** | Any product sold via electronic transaction (website, app, online signup) | — (enforced via criminal law + CPA overlap) |
+| **ECTA** | Any product sold via electronic transaction (website, app, online signup) | NCC (consumer complaints, s49); consumer cancellation rights (s43(3), s44) |
 | **Competition Act** | Any product in a market — relevant when market power, mergers, or exclusionary conduct arise | Competition Commission |
 
 These cross-cutting statutes are assessed in every launch review. The sector overlay table adds sector-specific requirements on top of this baseline.
@@ -49,7 +49,7 @@ Enforces the Consumer Protection Act. Receives consumer complaints, investigates
 
 ### Information Regulator (IR)
 
-Enforces POPIA and PAIA. Issues enforcement notices, conducts investigations, and imposes administrative fines up to R10 million. Increasingly active since POPIA enforcement began in July 2021. High-profile actions against Blouberg Municipality (R500k), Lancet Laboratories (R100k), and investigations into WhatsApp/Meta data transfers. Product counsel engages through breach notification (POPIA s22), prior authorisation applications (s57), and formal responses to assessment notices.
+Enforces POPIA and PAIA. Issues enforcement notices, conducts investigations, and imposes administrative fines up to R10 million. Increasingly active since POPIA enforcement began in July 2021. High-profile actions against First National Bank (R1m, 2026), Blouberg Municipality (R500k, reduced to R250k), Lancet Laboratories (R100k), and WhatsApp (2021 privacy policy; settled, announced November 2025). Product counsel engages through breach notification (POPIA s22), prior authorisation applications (s57), and formal responses to assessment notices.
 
 ### Competition Commission (CC)
 
@@ -73,7 +73,7 @@ FSCA regulates market conduct of financial institutions, financial advice (FAIS)
 
 ### National Gambling Board (NGB) and Provincial Gambling Boards
 
-NGB oversees national gambling policy; provincial boards issue licences and regulate gambling within each province. Online gambling remains prohibited in South Africa (National Gambling Act). Relevant for gamification features, loot boxes, and prize mechanics that may constitute gambling. Product counsel engages through regulatory classification assessments and, if applicable, provincial licence applications.
+NGB oversees national gambling policy; provincial boards issue licences and regulate gambling within each province. Online casino-style gaming (interactive games) is prohibited (National Gambling Act s11); online sports betting with a provincially licensed bookmaker is treated as an exception. Relevant for gamification features, loot boxes, and prize mechanics that may constitute gambling. Product counsel engages through regulatory classification assessments and, if applicable, provincial licence applications.
 
 ### Film and Publication Board (FPB)
 
@@ -97,7 +97,7 @@ Current regulatory enforcement intensity varies by regulator. This table helps p
 | **ARB** | Responsive — complaint-driven | Stable | Pre-publication substantiation file; comparative claims review |
 | **FSCA** | Active — fintech licensing focus | Increasing | Licensing assessment for financial product features |
 | **SAHPRA** | Selective — registration-driven | Stable | Health claims review; medical device classification |
-| **NGB / provincial boards** | Low for digital — but online gambling prohibition strict | Stable | Gamification feature classification |
+| **NGB / provincial boards** | Active on online casino-style products; licensed online betting permitted | Increasing | Gamification feature classification |
 | **FPB** | Increasing — online content amendments taking effect | Increasing | Content classification; platform registration assessment |
 | **ICASA** | Selective — licence-driven | Stable | OTT/telecom licence assessment |
 | **NCR** | Active — micro-lender and BNPL focus | Increasing | Credit product classification; registration |
@@ -152,11 +152,11 @@ Penalties from different regulators are independent and cumulative:
 | Regulator | Maximum penalty | Basis |
 |---|---|---|
 | NCC / Consumer Tribunal | R1m or 10% annual turnover | CPA s112 |
-| Information Regulator | R10m or imprisonment up to 10 years | POPIA s107, s109 |
+| Information Regulator | Administrative fine up to R10m (s109); on conviction, fine (by ratio, currently up to R400 000) or imprisonment up to 10 years, or both (s107(a)) | POPIA s107, s109; Adjustment of Fines Act s1(1)(a) |
 | Competition Commission / Tribunal | Up to 10% of annual turnover | Competition Act s59 |
 | NCR | De-registration + agreement void | NCA s57, s89 |
 | FSCA | Unlimited administrative penalties | Financial Sector Regulation Act s167 |
-| Criminal prosecution | Fines + imprisonment | ECTA s43(5), Lotteries Act, Cybercrimes Act |
+| Criminal prosecution | Fines + imprisonment | Lotteries Act, Cybercrimes Act |
 
 A single product launch that violates multiple regulatory frameworks can face cumulative penalties from each applicable regulator.
 

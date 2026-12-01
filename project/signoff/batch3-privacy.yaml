@@ -1,4 +1,5 @@
 - id: P01
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: POPIA s17 is a documentation duty, not prior notification to the Regulator
   verdict: confirmed
   law: |-
@@ -68,6 +69,7 @@
       Consolidation downloaded 29 May 2025, s51(1) as substituted by POPIA s110 from 30 June 2021. Judicial Matters Amendment Bill B8-2025 (PAIA s78 only) not enacted on the lists checked.
   confidence: high
 - id: P02
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: Processing records are required by POPIA s17
   verdict: confirmed
   law: |-
@@ -90,6 +92,7 @@
       Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator's Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).
   confidence: high
 - id: P03
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: Personal information impact assessment is a Reg 4(1)(b) duty, not voluntary
   verdict: confirmed
   law: |-
@@ -249,6 +252,7 @@
   - kazi-legal-za mirror holds no popia.yaml
   confidence: high
 - id: P05
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: s35(2) is a Regulator authorisation; no mature-child or family-data exception
   verdict: confirmed
   law: |-
@@ -332,6 +336,7 @@
   fable: |-
     View: add the unsettled-status line with an all-under-18s default. The s1 definition was read (under 18 and not legally competent to take "any action or decision in respect of any matter"), and the Regulator's 2021 children's guidance note only repeats it. No ruling on a minor with statutory capacity was found, so the line is a caution, not a rule.
 - id: P06
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'ss32-33 (and ss30-31) exceptions: invented grounds replaced with the statutory ones'
   verdict: confirmed
   law: |-
@@ -425,6 +430,7 @@
   - Interacts with P29 (health regulations)
   confidence: high
 - id: P07
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: s25 is manner of access; no s12(1)(d) portability; s37(1) has only (a)-(b); fee must be prescribed
   verdict: confirmed
   law: |-
@@ -672,6 +678,7 @@
   fable: |-
     View: do not charge for a pure s23 request; PAIA fees only where PAIA is expressly invoked. Verified s1 "prescribed", s23(1)(b)(ii), s25 (imports only PAIA ss18 and 53) and s111(1)(a), and re-read both codes: BASA says "a prescribed fee, if any", while the CBA code (para 8.5) lets bureaus require "a reasonable fee, as may be prescribed" with no amount, so a credit-bureau caution was added. The default is drafted as unsettled.
 - id: P08
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: Codes of conduct are in force (CBA, BASA); s57(3) disapplies ss57-58
   verdict: confirmed
   law: |-
@@ -752,6 +759,7 @@
   fable: |-
     View: keep the conservative drafting (do not assume a non-member is exempt). s57(3) is worded by sector, but each code confines its exemption to its members, and no Regulator or court ruling on non-members was found; texts as listed in the sources were re-read, nothing changed.
 - id: P09
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: s107 fine is capped by ratio (Adjustment of Fines Act); R10m is the s109(2)(c) administrative-fine cap; offences and terms corrected
   verdict: confirmed
   law: |-
@@ -1026,6 +1034,7 @@
   fable: |-
     View: s107 is not uncapped; the Adjustment of Fines Act supplies R400 000 (s107(a)) and R40 000 (s107(b)). Verified s1(1)(a) (district ratio), s92(1)(a)-(b), GN 217 (R120 000; regional R600 000) and s108; no later determination was found in the DoJ notices indexes for 2014 to 2025 or the 2026 index (as on 29 November 2026), or in the May 2025 consolidation footnote. The regional ratio (R600 000 : 15 years) gives the same R40 000 a year; Cheng Jie Liang (WCC, 2016) paras 56-58 uses the same method under s1(2). No case applying it to POPIA s107 was found, and s4 (discretionary or continuing-offence fines) does not appear to apply.
 - id: P27
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'DBE matric results: notice and R5m fine set aside 12 Dec 2025; SCA has granted leave; appeal not decided'
   verdict: partly
   law: |-
@@ -1213,6 +1222,7 @@
   fable: |-
     View: add s95(3), keep the AfriForum attribution and tell the user to confirm with the SCA registry. Verified: s95(3) covers the responsible party's appeal against the notice (s97(1)); the DBE brought that appeal late, with condonation, and won; the SCA appeal is the Regulator's. The notice read shows no s95(4) urgency statement. No ruling says whether s95(3) runs on during the Regulator's appeal, so it is drafted as not to be assumed to help the DBE.
 - id: P28
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'CPA Amendment Regulations 2026: opt-out registry, marketer registration and monthly cleansing'
   verdict: confirmed
   law: |-
@@ -1312,6 +1322,7 @@
   - popia.yaml direct_marketing entries unaffected (POPIA rule unchanged)
   confidence: high
 - id: P29
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: Health-information Regulations 2026 in force, including for employers
   verdict: confirmed
   law: |-
@@ -1381,6 +1392,7 @@
   - P06 health row (s32) and this section sit side by side
   confidence: high
 - id: P30
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'Enforcement list: FNB, CJC, IEC, SABS added; Blouberg, DoJ&CD, Lancet, FT Rams, WhatsApp corrected'
   verdict: confirmed
   law: |-

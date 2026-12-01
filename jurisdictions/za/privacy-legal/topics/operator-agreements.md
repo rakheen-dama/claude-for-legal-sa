@@ -47,7 +47,7 @@ Understanding what POPIA omits is critical when reviewing operator agreements mo
 | Obligation to assist with data subject requests | Not explicitly required by s21 — but implied by the responsible party's s23–s25 obligations |
 | Right to audit | Not explicitly required by s21 — contractual matter |
 | Return or deletion of data on termination | Not explicitly required by s21 — contractual matter |
-| Records of processing activities | Not explicitly required by POPIA |
+| Records of processing activities | Required of the responsible party: s17 (documentation of all processing operations, read with PAIA s14 or s51). Not imposed on an operator by s17 or s21 — contractual matter |
 
 **Practical implication:** When reviewing an operator agreement modelled on GDPR Art 28, many of the Art 28 terms are good practice but not POPIA requirements. The s21 obligations are narrower — the core obligation is to ensure the operator maintains s19 security measures. However, prudent practice is to include terms addressing the GDPR Art 28 areas as contractual protections, even where POPIA does not mandate them.
 

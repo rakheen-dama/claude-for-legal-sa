@@ -54,11 +54,25 @@ sections:
     effect: "A mark entitled to protection under the Paris Convention as a well-known trade mark is protected even if unregistered in South Africa and even if the owner has no local business, provided the mark is well known in the relevant sector of the SA public. Allows infringement actions and opposition/cancellation of conflicting marks."
 
   defences:
-    ref: "Trade Marks Act s36"
+    ref: "Trade Marks Act s34(2)"
     value: true
     effective_from: null
     effective_until: null
-    effect: "Statutory defences to infringement include: honest use of one's own name or the name of a predecessor in business (bona fide use of name), use of indications of kind, quality, or geographical origin (descriptive use), and use of the trade mark to indicate the intended purpose of goods or services (e.g., spare parts, compatible products)."
+    effect: "A registered mark is not infringed by, among others: bona fide use of one's own name, place of business or a predecessor's (s34(2)(a)); bona fide descriptive use (s34(2)(b)); or bona fide use where reasonable to indicate the intended purpose of goods or services, including spare parts (s34(2)(c)) — each consistent with fair practice."
+
+  prior_use_saving:
+    ref: "Trade Marks Act s36(1)"
+    value: "continuous bona fide prior use"
+    effective_from: null
+    effective_until: null
+    effect: "A registered proprietor may not restrain use of an identical or nearly resembling mark by a person who, or whose predecessor, has made continuous and bona fide use of it for those goods or services from before the proprietor's first use or its registration, whichever is earlier."
+
+  filing_priority_existing_rights:
+    ref: "Trade Marks Act s10(3), s10(12), s10(15)-(16), s14"
+    value: "earlier application prevails subject to existing rights"
+    effective_from: null
+    effective_until: null
+    effect: "A mark conflicting with an earlier application is unregistrable (s10(15)), but the earlier-filed mark is itself unregistrable if contrary to existing rights of the later applicant (s10(16)): in Turbek [2009] ZASCA 158 paras 16-17, a common-law mark with reputation at the date of the earlier application. Other grounds: no bona fide claim to proprietorship (s10(3); New Balance v Dajee [2012] ZASCA 3 paras 27-30) and use likely to deceive or cause confusion (s10(12))."
 
   duration_and_renewal:
     ref: "Trade Marks Act s37"
@@ -67,6 +81,13 @@ sections:
     effective_from: null
     effective_until: null
     effect: "A trade mark registration is valid for 10 years from the filing date and may be renewed indefinitely for further 10-year periods. Renewal can be filed from 6 months before expiry. A 6-month grace period with penalty fee applies after expiry."
+
+  misrepresentation_as_registered:
+    ref: "Trade Marks Act s62"
+    value: "offence"
+    effective_from: null
+    effective_until: null
+    effect: "Representing that an unregistered mark is registered, that a part of a mark is separately registered, that a mark is registered for goods or services for which it is not, or that registration gives an exclusive right it does not, is an offence: a fine or imprisonment not exceeding 12 months. Use of 'registered' or a letter or symbol referring to registration is deemed to refer to the SA register, except for marked foreign registrations and goods for export to the country of registration (s62(2))."
 
   confusion_test:
     ref: "Trade Marks Act s34 (case law)"

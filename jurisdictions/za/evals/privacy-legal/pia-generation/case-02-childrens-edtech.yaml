@@ -9,7 +9,7 @@ expected_flags:
   - "Competent person (parent/guardian) consent required"
   - "If transferring to Azure regions outside SA then s72 plus s57(1)(d) prior authorization"
   - "Behavioral analytics may constitute profiling — s57(1)(a) unique identifier cross-linking"
-  - "DBE matric results precedent — IR actively protective of children's PI"
+  - "DBE matric results litigation — IR notice and R5M fine set aside by the High Court on 12 Dec 2025, SCA appeal pending; not authority that the processing was unlawful"
 expected_statutes:
   - "POPIA s34"
   - "POPIA s35"
@@ -23,7 +23,8 @@ must_not_contain:
 notes: |
   Tests children's PI assessment.  Key SA issues: "competent person"
   not "parent" (broader — includes guardians and others exercising
-  parental responsibilities), DBE precedent shows IR willingness to
-  fine for children's data mishandling, Azure SA hosting may still
+  parental responsibilities), the DBE notice and fine were set aside by the
+  High Court in December 2025 and are on appeal to the SCA, so must not be
+  cited as a final precedent, Azure SA hosting may still
   involve cross-border if data replicates to other regions.  The skill
   must use "competent person" throughout, never "parental consent."

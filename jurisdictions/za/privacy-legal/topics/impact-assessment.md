@@ -21,20 +21,20 @@ This overlay covers personal information impact assessments (PIAs) and the manda
 
 ## 1. Statutory framework
 
-South African law does not have a mandatory "DPIA" in the GDPR sense. Instead, POPIA establishes two distinct mechanisms:
+South African law does not have a "DPIA" in the GDPR sense. Instead, POPIA establishes two distinct mechanisms:
 
 1. **Prior authorisation (s57)** — a **mandatory, statutory** requirement for specific types of processing. The responsible party must obtain authorisation from the Information Regulator before commencing the processing.
 
-2. **Personal information impact assessment (PIA)** — a **voluntary, best-practice** assessment that responsible parties may conduct to evaluate compliance with POPIA's 8 conditions for lawful processing. No statutory requirement to conduct a PIA, but recommended by the Information Regulator and increasingly expected in enforcement proceedings.
+2. **Personal information impact assessment (PIA)** — a **mandatory** Information Officer duty. The Information Officer must ensure that a personal information impact assessment is done so that adequate measures and standards exist to comply with the conditions for lawful processing (POPIA Regs 2018 Reg 4(1)(b), in force 1 May 2021). The regulation sets no trigger, frequency or per-project rule: which processing operations need a fresh or updated assessment is a risk judgment.
 
 ### Key distinction
 
 | Aspect | Prior authorisation (s57) | Personal information impact assessment (PIA) |
 |---|---|---|
-| Legal status | Mandatory statutory requirement | Voluntary best practice |
-| Trigger | Specific processing types listed in s57(1) | Any processing activity (risk-based) |
+| Legal status | Mandatory statutory requirement | Mandatory Information Officer duty (Reg 4(1)(b)) |
+| Trigger | Specific processing types listed in s57(1) | Applies to every responsible party; depth and frequency risk-based |
 | Who decides | Information Regulator — must approve before processing begins | Responsible party — self-assessment |
-| Consequence of omission | Criminal offence — fine up to R10M or 12 months imprisonment (s59) | No direct penalty — but weakens defence in enforcement proceedings |
+| Consequence of omission | Criminal offence (s59) — fine (by ratio, currently up to R40 000) or imprisonment up to 12 months, or both (s107(b)); administrative fine up to R10M possible (s109) | Enforcement notice (Dis-Chem 2023, TransUnion 2024 and SABS 2026 were ordered to do one); failure to carry out a risk assessment is a factor in setting a fine (s109(3)(g)) |
 | Output | IR authorisation decision | Internal assessment report |
 | Frequency | Once per processing type (s57(4)) | Periodic review recommended |
 
@@ -103,15 +103,15 @@ A responsible party **must** obtain prior authorisation from the Information Reg
 
 1. **Once per processing type (s57(4)):** Prior authorisation is required only once for each type of processing. If a responsible party obtains authorisation for loyalty card cross-linking, it does not need to re-apply each time it links a new batch of data — the authorisation covers the processing type.
 
-2. **Code of conduct exemption (s57(3)):** Prior authorisation is not required if a code of conduct has been issued for the sector under s60 and the responsible party complies with it. As of 2025/26, no sector codes of conduct have been issued under POPIA.
+2. **Code of conduct exemption (s57(3)):** ss57–58 do not apply if a code of conduct has been issued and has come into force in terms of Chapter 7 in a specific sector or sectors of society. Two codes are in force from 4 November 2022: the Credit Bureau Association (CBA) code (the code states it applies to CBA members) and the Banking Association South Africa (BASA) code (member banks). Do not assume a non-member credit bureau, fintech or other lender is exempt: s57(3) speaks of the sector but each code confines its exemption to its members. Check the IR register for status (both list review on 4 November 2027; the CBA code terminates on the last day before its fifth anniversary). Breach of a code is a deemed breach of the conditions (s68).
 
-3. **Criminal offence for failure (s59):** Any person who processes personal information in contravention of s57 (without obtaining prior authorisation) is guilty of an offence and liable to a fine of up to R10M or imprisonment for up to 12 months, or both.
+3. **Criminal offence for failure (s59):** A responsible party that fails to notify the Regulator of s57 processing (s58(1)), or carries it out before the Regulator has completed its investigation or given notice that there will be none (s58(2)), commits an offence: fine (by ratio, currently up to R40 000) or imprisonment up to 12 months, or both (s107(b)); the amount comes from the Adjustment of Fines Act 101 of 1991 s1(1)(a). Alternatively the Regulator may issue an infringement notice with an administrative fine up to R10M (s109).
 
 ---
 
 ## 3. The 8 conditions as PIA assessment framework
 
-When conducting a voluntary PIA, use POPIA's 8 conditions for lawful processing as the assessment framework. This ensures the PIA is legally grounded in the SA statutory regime rather than imported from GDPR.
+When conducting a PIA, use POPIA's 8 conditions for lawful processing as the assessment framework. This ensures the PIA is legally grounded in the SA statutory regime rather than imported from GDPR.
 
 ### Condition-by-condition assessment checklist
 
@@ -122,7 +122,7 @@ When conducting a voluntary PIA, use POPIA's 8 conditions for lawful processing 
 | 3 | **Purpose specification** | s13–s14 | Is the purpose specific, explicitly defined, and lawful? Is PI retained only as long as necessary? |
 | 4 | **Further processing limitation** | s15 | Is any secondary processing compatible with the original purpose? Does a s15(3) exception apply? |
 | 5 | **Information quality** | s16 | Is the PI complete, accurate, not misleading, and updated where necessary? |
-| 6 | **Openness** | s17–s18 | Has the responsible party notified the IR (s17)? Is the data subject informed at collection (s18)? |
+| 6 | **Openness** | s17–s18 | Is documentation of all processing operations maintained (s17 read with PAIA s14 or s51)? Is the data subject informed at collection (s18)? |
 | 7 | **Security safeguards** | s19–s22 | Are appropriate, reasonable technical and organisational measures in place? Are operator agreements in writing (s21)? Is there a breach response plan (s22)? |
 | 8 | **Data subject participation** | s23–s25 | Can data subjects access their PI (s23)? Can they request correction (s24)? Are request channels established? |
 
@@ -153,11 +153,11 @@ POPIA prohibits the processing of special personal information unless a general 
 |---|---|---|
 | Religious or philosophical beliefs | s28 | Permitted by religious or philosophical bodies for their members, or by institutions based on those beliefs for employees/members |
 | Race or ethnic origin | s29 | Permitted for identifying data subjects, compliance with legislation, countering discrimination |
-| Trade union membership | s30 | Permitted by trade unions for their members, or by employers for trade union contribution deductions |
-| Political persuasion | s31 | Permitted by political parties for their members |
-| Health or sex life | s32 | Permitted for medical treatment by health professionals, insurance assessments, occupational health obligations, public health emergencies |
-| Criminal behaviour | s33(1) | Prohibited except by the responsible party (the body responsible for the alleged criminal behaviour), under the control of bodies charged with enforcing law, or for credit bureau purposes |
-| Biometric information | s33(2) | Permitted for identification or security, provided the biometric information is processed in a way that uniquely identifies the data subject |
+| Trade union membership | s30 | Permitted by the trade union (or its federation) for its members, if necessary for its aims; no employer exception |
+| Political persuasion | s31 | Permitted by or for institutions founded on political principles, for members/employees or party-political purposes |
+| Health or sex life | s32 | Permitted for the bodies and purposes in s32(1): medical professionals and healthcare institutions; insurers and medical schemes; schools; bodies managing the care of a child; public bodies for detention; administrative bodies, pension funds and employers. No public-emergency or research ground (see s27) |
+| Criminal behaviour | s33(1) | Permitted for bodies charged by law with applying criminal law, or responsible parties who obtained the information in accordance with the law; personnel information per s33(2) |
+| Biometric information | s33(1)–(2) | Same as criminal behaviour: no separate identification or security exception; personnel information per s33(2) |
 
 ### General exceptions (s27(1))
 
@@ -185,7 +185,9 @@ A **child** under POPIA is a natural person under the age of 18 years who is not
 | General prohibition | s34(1) | Processing children's PI is prohibited unless a s35 exception applies |
 | Competent person consent | s35(1)(a) | A competent person (parent/guardian) must consent on behalf of the child |
 | Best interests | s35(1) read with Children's Act | Processing must be in the best interests of the child |
-| Capacity to consent | s35(2) | A child who has the capacity to consent and is sufficiently mature may consent independently — rare in practice |
+| Regulator authorisation | s35(2)–(3) | On application and by Gazette notice, the IR may authorise processing in the public interest with appropriate safeguards, subject to conditions. s35 has no mature-child consent exception |
+
+Unsettled whether a minor with statutory capacity for the decision is a "child" as defined in s1; default to treating all under-18s as children.
 
 ### Children's PI in PIAs
 
@@ -199,17 +201,21 @@ When a PIA involves children's personal information:
 
 ### DBE precedent
 
-The Department of Basic Education (DBE) received a R5M fine from the Information Regulator for publishing matric results in newspapers. This case established that:
+The Information Regulator issued an enforcement notice (order dates it 6 November 2024; the Regulator gives 18 November 2024) against the Department of Basic Education (DBE) over publishing matric results in newspapers by examination number, and an infringement notice (R5M, 23 December 2024) for non-compliance.
 
-- Publishing children's examination results constitutes processing of children's PI
-- Widespread publication amplifies the privacy impact
-- The DBE's appeal (Supreme Court) is pending as of 2025/26 — the fine has not been set aside
+**Status (1 December 2026):** On 12 December 2025 a full court (Gauteng Division, Pretoria, case 148459/24) set aside the enforcement notice and the R5M infringement notice, holding that results published by examination number only are not "personally identifiable information". Leave to appeal was refused on 3 June 2026; the SCA has since granted the Regulator leave (announced by a party, AfriForum, on 18 September 2026; no SCA order or hearing date found; confirm with the SCA registry before relying).
+
+Use it with these limits:
+
+- It is **not** authority that publishing examination results by number is processing of children's PI; the High Court held the contrary, and that ruling is under appeal
+- Under s18(1) of the Superior Courts Act 10 of 2013 the set-aside order is suspended pending the appeal. The Regulator says the notices are therefore enforceable; the DBE disputes this
+- POPIA s95(3): unless the notice states urgency (s95(4)), an enforcement notice need not be complied with pending the determination or withdrawal of an appeal against it (s97(1), by the responsible party). The DBE's own appeal has been decided in the High Court; the SCA appeal is the Regulator's. Do not assume s95(3) applies to it: no ruling found
 
 ---
 
 ## 6. PIA vs prior authorisation — decision tree
 
-Use this decision tree to determine whether a processing activity requires a voluntary PIA, mandatory prior authorisation, or both.
+Use this decision tree to determine whether a processing activity requires a new or updated PIA, mandatory prior authorisation, or both.
 
 ### Step 1: Does any s57 trigger apply?
 
@@ -217,12 +223,12 @@ Use this decision tree to determine whether a processing activity requires a vol
 |---|---|---|
 | Are unique identifiers being cross-linked across responsible parties? (s57(1)(a)) | Prior authorisation required | Continue |
 | Is criminal behaviour data being processed for third parties? (s57(1)(b)) | Prior authorisation required | Continue |
-| Is the processing for credit reporting purposes? (s57(1)(c)) | Prior authorisation required | Continue |
+| Is the processing for credit reporting purposes? (s57(1)(c)) | Prior authorisation required, unless a s57(3) code of conduct applies (CBA or BASA member) | Continue |
 | Is special PI or children's PI being transferred to a foreign country without adequate protection? (s57(1)(d)) | Prior authorisation required | Continue |
 
 ### Step 2: Does the processing involve heightened risk?
 
-Even if no s57 trigger applies, a voluntary PIA is recommended when:
+Even if no s57 trigger applies, the Reg 4(1)(b) assessment duty still applies. Do a dedicated PIA (rather than rely on an existing assessment) when:
 
 - Special PI (s26–s33) is processed (even domestically)
 - Children's PI (s34–s35) is processed
@@ -235,10 +241,10 @@ Even if no s57 trigger applies, a voluntary PIA is recommended when:
 
 | Scenario | Action required |
 |---|---|
-| s57 trigger applies | **Mandatory:** Submit prior authorisation application to IR before commencing processing. **Recommended:** Also conduct a PIA to support the application. |
-| No s57 trigger, but heightened risk | **Recommended:** Conduct a voluntary PIA. Document the assessment and retain for compliance evidence. |
-| No s57 trigger, low risk | **Optional:** PIA is good practice but not required. Document the risk assessment decision. |
-| s57 trigger applies AND heightened risk factors present | **Mandatory:** Prior authorisation. **Strongly recommended:** Comprehensive PIA to demonstrate s8 accountability. |
+| s57 trigger applies | **Mandatory:** Submit prior authorisation application to IR before commencing processing. Also cover the processing in the Reg 4(1)(b) PIA, which supports the application. |
+| No s57 trigger, but heightened risk | Conduct a dedicated PIA (Reg 4(1)(b)). Document the assessment and retain for compliance evidence. |
+| No s57 trigger, low risk | Confirm the processing is covered by an existing Reg 4(1)(b) assessment, or update it. Document the decision. |
+| s57 trigger applies AND heightened risk factors present | **Mandatory:** Prior authorisation. Comprehensive PIA (Reg 4(1)(b), s8). |
 
 ---
 
@@ -304,10 +310,10 @@ The IR has flagged AI and automated decision-making as a focus area for 2025/26.
 
 | # | Flag | Statute | What to check | Enforcement precedent |
 |---|---|---|---|---|
-| 1 | Prior authorisation not obtained | POPIA s57, s59 | Is any s57 trigger present? Has the IR been approached? Processing commenced without authorisation = criminal offence (fine up to R10M or 12 months imprisonment) | s59 makes failure an offence — no enforcement case yet, but IR has flagged proactive enforcement |
+| 1 | Prior authorisation not obtained | POPIA s57, s59 | Is any s57 trigger present? Has the IR been approached? Processing commenced without authorisation = criminal offence (s59; fine, by ratio currently up to R40 000, or up to 12 months imprisonment or both, s107(b); administrative fine up to R10M, s109) | s59 makes failure an offence — no enforcement case yet, but IR has flagged proactive enforcement |
 | 2 | Special PI processed without authorisation | POPIA s26–s33, s27 | Which special PI category? Which s27 exception applies? If third-party processing or cross-border, s57 may be triggered | IR Guidance Note on special PI issued |
-| 3 | Children's PI without competent person consent | POPIA s34–s35 | Is the data subject under 18? Has a competent person consented? Is the processing in the child's best interests? | DBE matric results (R5M fine) |
+| 3 | Children's PI without competent person consent | POPIA s34–s35 | Is the data subject under 18? Has a competent person consented? Is the processing in the child's best interests? | DBE matric results (R5M fine set aside Dec 2025; SCA appeal pending) |
 | 4 | Unique identifier cross-linking without prior authorisation | POPIA s57(1)(a) | Are identifiers being used for a purpose other than collection? Is cross-linking across responsible parties occurring? | No enforcement yet — loyalty and financial sector at highest risk |
 | 5 | Credit reporting without prior authorisation | POPIA s57(1)(c) | Is the processing for credit reporting? Does it include alternative credit scoring? | Fintech and alternative lending sector exposure |
 | 6 | Automated decision-making without s71 safeguards | POPIA s71 | Are solely automated decisions affecting data subjects? Is there meaningful human review? Are data subjects notified? | IR flagged AI as 2025/26 focus area |
-| 7 | PIA not conducted for high-risk processing | POPIA s8 (accountability) | Is high-risk processing occurring without any documented risk assessment? Weakens s8 accountability defence | DOJ&CD and Dis-Chem ordered to implement compliance frameworks |
+| 7 | PIA not conducted | POPIA Regs 2018 Reg 4(1)(b); POPIA s8 | Is high-risk processing occurring without any documented risk assessment? Weakens s8 accountability defence | Dis-Chem (ordered to conduct a PIA under Reg 4(1)(b)); TransUnion and SABS ordered to conduct PIAs |

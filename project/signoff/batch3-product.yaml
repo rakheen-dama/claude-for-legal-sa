@@ -1,4 +1,5 @@
 - id: P12
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'ECTA s43: no criminal offence; consumer may cancel within 14 days'
   verdict: confirmed
   law: |-
@@ -168,6 +169,7 @@
   second_opinion: |-
     Perplexity agreed on s43(3), (5) and (6). Verified in the Gazette text.
 - id: P13
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: ECTA s45 (spam) repealed by POPIA from 30 June 2021
   verdict: confirmed
   law: |-
@@ -273,6 +275,7 @@
   second_opinion: |-
     Perplexity agreed and gave the same commencement. Verified against the POPIA Schedule and Proclamation R21.
 - id: P14
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: CPA s16 and ECTA s44 never apply to the same transaction
   verdict: confirmed
   law: |-
@@ -364,6 +367,7 @@
   fable: |-
     View: keep the rule that s44 displaces s16, and label the s42(2) revival as a textual reading. s16(1) and s42(2) were read in the gov.za texts; Perplexity, asked directly, found no decision on the point.
 - id: P15
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'Cybercrimes Act: s19 penalties; ss41-44 and s54 not in force; no CSIRT duty'
   verdict: confirmed
   law: |-
@@ -531,6 +535,7 @@
   second_opinion: |-
     Perplexity gave the same s19 tiers and the same list of excluded sections. I verified s19 and ss41, 54 in the Gazette, the exclusions in Proclamation R42, and checked the Justice notice lists myself.
 - id: P22
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'CPA s36: free entry not mandatory; purchase at the ordinary price is allowed'
   verdict: confirmed
   law: |-
@@ -699,6 +704,7 @@
   second_opinion: |-
     Perplexity agreed that a purchase at the ordinary price may be required and that neither a free route nor total prize value is prescribed, calling the purchase point its better reading. Verified in s36(3)-(5) and reg 11; no case was relied on.
 - id: P23
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'Online gambling: s11 prohibits interactive games; licensed online betting is different; 2008 regulations never in force'
   verdict: confirmed
   law: |-
@@ -871,6 +877,7 @@
   fable: |-
     View: check the further appeal. Found one: the Constitutional Court refused leave on 18 December 2025 (CCT 343/25) because its jurisdiction was not engaged and, in any event, there were no reasonable prospects. The scanned order was read on the Court's repository and the matter is listed in the Court's orders-issued register; the item had said no appeal was found.
 - id: P24
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'POPIA s57(1): children trigger prior authorisation only for inadequate-country transfers'
   verdict: confirmed
   law: |-
@@ -900,6 +907,7 @@
   second_opinion: |-
     Perplexity said domestic processing of children's data needs no s57 authorisation and that s57(1)(d) concerns inadequate-country transfers. Verified in the Act text.
 - id: P25
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'Reporting, blocking and moderation tools: not imposed by the Harassment or Cybercrimes Acts; FPA s24C does impose some'
   verdict: partly
   law: |-
@@ -1008,6 +1016,7 @@
   second_opinion: |-
     Perplexity agreed that neither Act requires user-facing reporting, blocking or moderation tools, listed s4 and the uncommenced ss20-22, 41-44 and 54, and (asked separately) confirmed s24C(2). I verified each in the Acts and notices; it listed ss20-22, but Part VI also contains s23 (penalties).
 - id: P26
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'FICA cash threshold in the fintech topic: duplicate of C04'
   verdict: confirmed
   law: |-
@@ -1027,6 +1036,7 @@
   - P32 inserts new text after line 149 of the same file, not at line 107
   confidence: high
 - id: P32
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'Joint Standard 2/2024 and Joint Notice 2/2026: 24-hour incident notification'
   verdict: confirmed
   law: |-

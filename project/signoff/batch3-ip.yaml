@@ -1,4 +1,5 @@
 - id: P16
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: Copyright s21(1)(c) commissioned works; author of a computer program
   verdict: confirmed
   law: |-
@@ -161,6 +162,7 @@
     Perplexity gave the same position on s21(1)(c), the control test, Haupt and Bergh; all four were checked in the dtic text and the two SCA judgments and were accurate. It also cited King v SA Weather Service [2008] ZASCA 143 and Emisha v Servsol [2024] ZAGPPHC 615, which were not opened and are not relied on.
   confidence: high
 - id: P17
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'Copyright term: computer programs, photographs and films (s3(2)(b))'
   verdict: confirmed
   law: |-
@@ -275,6 +277,7 @@
     Perplexity confirmed the 50-year rule and its "whichever is longer" and failing-which limbs; checked word for word against s3(2)(b) and Act 38 of 1997 s52. It did not raise the exclusion of programs from "literary work", which was found in s1(1).
   confidence: high
 - id: P18
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: Account of profits is not available; copyright additional damages (s24(3)) omitted
   verdict: confirmed
   law: |-
@@ -441,6 +444,7 @@
     Perplexity said an account of profits is unavailable for all four rights and for passing off, relying on Act 125 of 1992, the remedy lists and Montres Rolex. The deletion and the lists were checked in the Acts and are right. Its description of Montres Rolex came from secondary writing and could not be checked in the judgment.
   confidence: high
 - id: P19
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: Misuse of the registration symbol is an offence (Trade Marks Act s62)
   verdict: confirmed
   law: |-
@@ -496,6 +500,7 @@
     Perplexity gave the same offence, penalty and three exceptions, all checked in s62. It noted the Act says "R", not the encircled symbol, so applying it to ® is a reading of the text and no reported decision was found; the Gazette image confirms the plain "R". The circled symbol is also a sign that "might reasonably be construed as referring to registration", so the proposed wording holds.
   confidence: high
 - id: P20
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'Trade marks: filing priority, prior use and s36 vested rights'
   verdict: partly
   law: |-
@@ -734,6 +739,7 @@
   fable: |-
     View: develop s10(3) in a few lines, add s10(12) and present reputation as what Turbek required on its facts. Verified in New Balance v Dajee paras 27-32 (SCA site), Grupo Bimbo para 10, CIPC guideline 3.3.5 and the dtic text of s10(3) and s10(12). Victoria's Secret was not opened in an official copy; it is cited only as carried into s10(3) by New Balance.
 - id: P21
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: 'Designs: worldwide novelty, six-month release grace, duration (ss14, 22)'
   verdict: confirmed
   law: |-
@@ -920,6 +926,7 @@
   fable: |-
     View: use "formal examination; no substantive novelty search". Verified in reg 26(1), s16 and the CIPC IP reference guide, which says design applications are examined only for formal requirements with no assessment as to novelty; s15(1) still says the registrar registers if the application complies with the Act.
 - id: P31
+  decision: "approved 2026-12-01 (practitioner); applied"
   title: Copyright Amendment Bill after Ex parte President [2026] ZACC 26
   verdict: confirmed
   law: |-

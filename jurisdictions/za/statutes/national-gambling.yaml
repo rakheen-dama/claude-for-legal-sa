@@ -20,17 +20,17 @@ sections:
 
   online_gambling_prohibition:
     ref: "National Gambling Act s11"
-    value: "interactive gambling generally prohibited except licensed online sports betting"
-    effective_from: null
+    value: "interactive games prohibited except as authorised by national law; none is"
+    effective_from: "2004-11-01"
     effective_until: null
-    effect: "Interactive gambling conducted via the internet is generally prohibited except where specifically licensed for online sports betting under applicable provincial legislation."
+    effect: "A person must not engage in or make available an interactive game (a gambling game played over the internet) except as authorised by this Act or any other national law. The National Gambling Amendment Act 10 of 2008 and its interactive gambling regulations have never come into operation. Bets with a bookmaker are not gambling games (s5(2)(a)); online betting within a provincial bookmaker licence is treated as outside the prohibition."
 
   advertising_restrictions:
-    ref: "National Gambling Act s16"
-    value: "gambling advertising must not target minors or promote irresponsible gambling"
-    effective_from: null
+    ref: "National Gambling Act s15"
+    value: "gambling advertising must not be misleading, promote unlawful gambling or target minors"
+    effective_from: "2004-11-01"
     effective_until: null
-    effect: "Gambling advertising must not be directed at minors, must not promote irresponsible gambling behaviour, and must comply with prescribed codes of conduct for responsible gambling advertising."
+    effect: "A gambling activity must not be advertised or promoted in a false or misleading manner, if unlawful, or in a manner intended to target or attract minors; advertisements must include the prescribed warning against addictive and compulsive gambling. Read with regulation 3 of the National Gambling Regulations."
 
   loot_box_and_gamification_risk:
     ref: "National Gambling Act s1 read with s3, s11"

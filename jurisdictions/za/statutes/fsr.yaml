@@ -4,6 +4,14 @@ last_confirmed: "2026-05-20"
 source_url: "https://www.treasury.gov.za/legislation/acts/2017/FSR%20Act%209%20of%202017.pdf"
 
 sections:
+  cyber_incident_notification:
+    ref: "Joint Standard 2 of 2024 para 9.1; Joint Notice 2 of 2026 (FSR Act s107)"
+    value: 24
+    unit: "hours after classification as material"
+    effective_from: "2026-09-01"
+    effective_until: null
+    effect: "Financial institutions listed in Joint Standards 1 of 2023 and 2 of 2024 must submit the prescribed template within 24 hours of classifying an IT or cyber incident as material, the impact part within 14 calendar days of that notification, and the full report on timelines agreed with the responsible authority. The PA (Umoja Portal) or FSCA (Joint Standards Submission Portal) receives it, depending on the institution."
+    note: "Joint Standard 2 of 2024 in force 1 June 2025 (Joint Notice 1 of 2024); notification duty (para 9.1) existed from then, form and timing from 1 September 2026. Joint Standard 1 of 2023 in force 15 November 2024. Payment institutions: SARB NPS Directive 1 of 2024 (GN 4835, GG 50665). PA to start withdrawing Directive 2 of 2019 (banks)."
   pa_standards_making:
     ref: "FSR Act s105, s108"
     value: "Prudential Authority may make prudential standards for financial institutions it supervises"

@@ -83,7 +83,7 @@ This is a critical requirement that many vendor agreements fail to address: a cl
 | Sub-operator flow-down | Does the agreement require equivalent terms to flow down to sub-operators? |
 | Return/deletion clause | Does the agreement address what happens to personal information on termination? |
 
-**Why this matters:** The Information Regulator is actively enforcing POPIA operator agreement requirements. The absence of an operator agreement is itself a contravention of s21, irrespective of whether a breach has occurred. Enforcement actions in 2024/25 include fines of R5m (Department of Basic Education), R5m (Department of Justice and Constitutional Development), R500k (Blouberg Municipality), and R100k (Lancet Laboratories). The Information Regulator reported 2,374 breach notifications in 2024/25, a 40% increase over the prior year.
+**Why this matters:** The Information Regulator is actively enforcing POPIA operator agreement requirements. The absence of an operator agreement is itself a contravention of s21, irrespective of whether a breach has occurred. Enforcement actions include fines of R1m (First National Bank, 2026), R500k (Central Johannesburg TVET College, 2026), R250k (Blouberg Municipality, reduced by the court from R500k) and R100k (Lancet Laboratories), and contested R5m fines (Department of Basic Education, set aside and on appeal; Department of Justice and Constitutional Development, under challenge). The Information Regulator reported 2,374 breach notifications in 2024/25, a 40% increase over the prior year.
 
 ---
 
@@ -170,7 +170,7 @@ The Information Regulator has **not published an adequacy list** of countries de
 | Adapted for POPIA (not GDPR) | If using adapted SCCs, do they reference POPIA terminology (responsible party, operator, personal information) rather than GDPR terminology? |
 | Sub-operator location disclosed | If the operator uses sub-operators, are the sub-operators' locations and applicable data protection regimes disclosed? |
 
-**Why this matters:** Transferring personal information outside SA without adequate protection is a contravention of s72. The Information Regulator can issue enforcement notices, impose administrative fines up to R10 million, and refer matters for criminal prosecution. Given the absence of an adequacy list, the burden falls on the responsible party to demonstrate adequate protection through contractual or other mechanisms.
+**Why this matters:** Transferring personal information outside SA without adequate protection is a contravention of s72. The Information Regulator can issue enforcement notices (s95); failing to comply with one is an offence (s103(1)) for which it may impose an administrative fine up to R10 million (s109) or which may be prosecuted (s107). Given the absence of an adequacy list, the burden falls on the responsible party to demonstrate adequate protection through contractual or other mechanisms.
 
 ---
 
@@ -178,24 +178,28 @@ The Information Regulator has **not published an adequacy list** of countries de
 
 ### Administrative fines
 
-The Information Regulator may impose administrative fines of up to **R10 million** for contravention of POPIA provisions.
+The Information Regulator may impose administrative fines of up to **R10 million** where a responsible party is alleged to have committed a POPIA offence (s109(1), (2)(c)), for example failing to comply with an enforcement notice.
 
 ### Criminal penalties
 
-Certain POPIA contraventions constitute criminal offences, punishable by a fine or imprisonment of up to 10 years:
+Certain POPIA contraventions constitute criminal offences, punishable by a fine (by ratio, currently up to R400 000: Adjustment of Fines Act 101 of 1991 s1(1)(a)) or imprisonment of up to 10 years, or both (s107(a)):
 
 - Obstruction of the Information Regulator (s100)
-- Failure to comply with an enforcement notice (s101)
-- Offences by responsible parties or operators relating to account numbers (s104-s106)
+- Failure to comply with an enforcement notice (s103(1))
+- Offences by responsible parties or third parties relating to account numbers (s105-s106)
+
+Others carry a fine (by ratio, currently up to R40 000) or up to 12 months, or both (s107(b)): ss59, 101, 102, 103(2) and 104(1). The ratio does not affect the R10 million administrative-fine cap (s109(2)(c)).
 
 ### Enforcement track record
 
 | Entity | Fine | Date | Basis |
 |---|---|---|---|
-| Department of Basic Education | R5 million | 2024 | Breach of learner personal information |
-| Department of Justice and Constitutional Development | R5 million | 2024 | Failure to implement adequate security measures |
-| Blouberg Municipality | R500,000 | 2024 | Non-compliance with POPIA conditions |
-| Lancet Laboratories | R100,000 | 2024 | Breach notification handling |
+| Department of Basic Education | R5 million (public body; contested: set aside 12 Dec 2025, SCA appeal pending) | 2024 | Non-compliance with enforcement notice on publishing matric results by examination number |
+| Department of Justice and Constitutional Development | R5 million (public body; contested: challenged in court) | 2023 | Non-compliance with enforcement notice on security measures |
+| Blouberg Municipality | R500,000, reduced by court to R250,000 (April 2026) | 2025 | Non-compliance with enforcement notice |
+| Lancet Laboratories | R100,000 (paid) | 2025 | Non-compliance with enforcement notice (security-compromise notification) |
+| First National Bank | R1 million | 2026 | s105(1) account-number offence; security safeguards |
+| Central Johannesburg TVET College | R500,000 | 2026 | Non-compliance with enforcement notice |
 
 The trajectory indicates increasing enforcement activity and escalating fines. The Information Regulator has publicly stated its intention to pursue more enforcement actions against private sector entities.
 

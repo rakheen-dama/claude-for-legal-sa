@@ -12,18 +12,18 @@ sections:
     effect: "Defines a lottery as any scheme for the distribution of prizes by lot or chance where participants pay consideration to enter, establishing the statutory boundary between lawful and unlawful games of chance."
 
   unlawful_lottery:
-    ref: "Lotteries Act s54"
-    value: "any lottery not authorised under this Act is unlawful"
+    ref: "Lotteries Act s57(1) read with s56"
+    value: "any lottery not authorised by or under this Act or any other law is unlawful"
     effective_from: null
     effective_until: null
-    effect: "Any lottery that is not authorised under the Lotteries Act constitutes an unlawful lottery, and conducting, promoting, or participating in an unlawful lottery is a criminal offence."
+    effect: "Participating in, conducting, facilitating, promoting or deriving benefit from a lottery or sports pool that is not authorised by or under the Lotteries Act or any other law is a criminal offence (s57(1)). Section 56 prohibits certain lotteries and competitions conducted through media or in connection with trade."
 
   promotional_competition_boundary:
-    ref: "Lotteries Act s54 read with CPA s36"
-    value: "CPA promotional competitions exempt if entry does not require consideration beyond normal costs"
+    ref: "CPA s36; CPA Regulations 2011 reg 11 (Lotteries Act s54 repealed by CPA Sch 1)"
+    value: "no consideration beyond entry transmission cost or an ordinary-price purchase"
     effective_from: "2011-04-01"
     effective_until: null
-    effect: "Promotional competitions regulated under the Consumer Protection Act are exempt from the Lotteries Act prohibition provided entry does not require consideration beyond the normal cost of accessing the competition, including the cost of a phone call at normal rates or the price of the product."
+    effect: "A promotional competition under CPA s36 is authorised by another law for purposes of Lotteries Act s57(1). The promoter may not require consideration other than the reasonable cost of posting or transmitting an entry (electronic: at most R1.50); a required purchase counts as consideration only if its price is more than the price, excluding discounts, ordinarily charged without the competition (s36(3)(a), (4))."
 
   criminal_penalties:
     ref: "Lotteries Act s57"

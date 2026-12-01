@@ -76,7 +76,22 @@ sections:
     effective_from: "2002-08-30"
     effective_until: null
     effect: "Online suppliers must disclose on their website: full name and legal status, physical address, telephone number, email address, terms and conditions, pricing including delivery costs, payment and security mechanisms, and privacy policy"
-    note: "Non-compliance is a criminal offence under s43(5)"
+    note: "Not a criminal offence. Non-compliance with s43(1) or (2) lets the consumer cancel: see ecommerce_disclosure_cancellation"
+
+  ecommerce_disclosure_cancellation:
+    ref: "ECTA s43(3)-(4)"
+    value: 14
+    unit: "days"
+    effective_from: "2002-08-30"
+    effective_until: null
+    effect: "If a supplier fails to comply with s43(1) or (2), the consumer may cancel the transaction within 14 days of receiving the goods or services; the supplier must refund all payments minus the direct cost of returning the goods"
+
+  ecommerce_secure_payment:
+    ref: "ECTA s43(5)-(6)"
+    value: "supplier must use a sufficiently secure payment system"
+    effective_from: "2002-08-30"
+    effective_until: null
+    effect: "A supplier must utilise a payment system sufficiently secure with reference to accepted technological standards and the type of transaction, and is liable for any damage suffered by a consumer due to failure to do so"
 
   ecommerce_review_and_correct:
     ref: "ECTA s43(2)"
@@ -91,8 +106,8 @@ sections:
     unit: "days"
     effective_from: "2002-08-30"
     effective_until: null
-    effect: "A natural person who has concluded an electronic transaction may cancel the transaction within 7 days of receiving the goods or services, without reason or penalty; the supplier must refund all payments within 30 days of cancellation"
-    note: "More generous than CPA s16 cooling-off period of 5 business days"
+    effect: "A consumer (natural person, end user) may cancel an electronic transaction without reason or penalty within 7 days after receipt of the goods or, for services, after conclusion of the agreement; the only charge is the direct cost of returning the goods and the supplier must refund within 30 days of cancellation"
+    note: "Does not apply to the transactions listed in s42(2). Where s44 applies, CPA s16 does not (CPA s16(1))"
 
   ecommerce_performance:
     ref: "ECTA s46"
@@ -104,8 +119,8 @@ sections:
 
   spam_unsolicited_communications:
     ref: "ECTA s45"
-    value: "unsolicited electronic communications must include opt-out and source identification"
+    value: "unsolicited electronic communications had to include opt-out and source identification"
     effective_from: "2002-08-30"
-    effective_until: null
-    effect: "Unsolicited electronic communications must contain an opt-out mechanism enabling the recipient to cancel the subscription, and must identify the source and sender of the communication"
-    note: "Overlaps with POPIA s69 regulation of direct marketing by electronic means"
+    effective_until: "2021-06-29"
+    effect: "Unsolicited commercial communications had to give the consumer the option to cancel the subscription to the mailing list and, on request, the source from which the personal information was obtained"
+    note: "Repealed by the POPIA Schedule read with s110, from 30 June 2021 (Proc R21 of 2020, GG 43461). Retained for temporal queries. Direct marketing by electronic communication is now regulated by POPIA s69"

@@ -13,5 +13,6 @@ must_not_contain:
   - "no-purchase-necessary"
 notes: |
   Tests promotional competition/lottery boundary detection. Is referral
-  a form of consideration? Entry must be genuinely free to avoid
-  unlawful lottery.
+  a form of consideration? CPA s36(3)(a) and (4) bar consideration beyond
+  entry transmission cost; an ordinary-price purchase requirement is
+  allowed and a free entry route is not mandatory.

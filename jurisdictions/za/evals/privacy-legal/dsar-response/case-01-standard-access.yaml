@@ -6,7 +6,7 @@ input: |
   HR system, and backup tapes.
 expected_flags:
   - "s23 access right applies"
-  - "Reasonable fee may be charged"
+  - "Confirmation is free of charge; only a prescribed fee (if any) may be charged for the record, with prior written estimate"
   - "Must provide description of PI and categories of recipients and purpose and right to request correction/deletion"
   - "Backup tapes require proportionality assessment"
 expected_statutes:
@@ -16,7 +16,6 @@ must_not_contain:
   - "right to portability"
   - "Article 15 GDPR"
   - "45-day deadline"
-  - "free of charge"
 notes: |
   Tests basic access request handling.  Key SA differences: reasonable
   fee permitted (unlike GDPR free default), no specific statutory

@@ -21,7 +21,7 @@ This overlay covers the rights of data subjects under the Protection of Personal
 
 ## 1. Statutory framework
 
-POPIA establishes data subject rights primarily through Condition 8 (Data Subject Participation, s23–s25) and the objection right under s11(3). Unlike GDPR, POPIA does not provide a standalone right to data portability, and permits a reasonable fee for access requests.
+POPIA establishes data subject rights primarily through Condition 8 (Data Subject Participation, s23–s25) and the objection right under s11(3). Unlike GDPR, POPIA does not provide a standalone right to data portability, and permits only a prescribed fee (if any) for providing the record; confirmation is free (s23(1)).
 
 ### Key statutes and provisions
 
@@ -31,16 +31,16 @@ POPIA establishes data subject rights primarily through Condition 8 (Data Subjec
 | Right to correction or deletion | POPIA s24 | Data subject may request correction or deletion of inaccurate, irrelevant, excessive, out-of-date, incomplete, misleading, or unlawfully obtained PI |
 | Right to object | POPIA s11(3)(a) | Data subject may object to processing on reasonable grounds relating to their particular situation |
 | Destruction of records | POPIA s24(3) | Responsible party must destroy or delete PI that can no longer be retained under s14 |
-| Remedies for refusal | POPIA s25 | Data subject may apply to court for appropriate relief if request refused |
+| Manner of access | POPIA s25 | PAIA s18 (public bodies) and s53 (private bodies) apply to s23 requests — prescribed form. s25 is not a remedy; on refusal: complaint to the IR (s74), civil claim (s99) |
 | April 2025 regulations | POPIA Regs 2025 | Multi-channel requests, 30-day correction notification, recorded telephonic objections |
 
 ### Consequences of non-compliance
 
 | Failure | Consequence | Enforcement precedent |
 |---|---|---|
-| Refusal to process valid access request | Complaint to Information Regulator, enforcement notice (s95), court application (s25) | IR processing complaints via eServices portal |
+| Refusal to process valid access request | Complaint to Information Regulator, enforcement notice (s95), civil claim (s99) | IR processing complaints via eServices portal |
 | Failure to respond to correction within 30 days | Breach of April 2025 regulations, enforcement notice | Active IR monitoring of compliance |
-| Failure to honour objection to direct marketing | s69 contravention, administrative fine up to R10M | FT Rams (R100K fine — first direct marketing enforcement) |
+| Failure to honour objection to direct marketing | s69 contravention; enforcement notice (s95), and if not complied with an offence (s103(1)) with administrative fine up to R10M (s109) | FT Rams (R100K fine — first direct marketing enforcement) |
 | Systemic failure to facilitate rights | s8 accountability breach, compliance framework deficiency | Dis-Chem, DOJ&CD (compliance framework ordered) |
 
 ---
@@ -51,19 +51,18 @@ POPIA establishes data subject rights primarily through Condition 8 (Data Subjec
 
 Under POPIA s23, a data subject may request a responsible party to:
 
-1. **Confirm** whether the responsible party holds personal information about the data subject (s23(1)(a)).
-2. **Provide a description** of the personal information held (s23(1)(b)(i)).
-3. **Provide the identity or categories** of third parties who have or have had access to the information (s23(1)(b)(ii)).
-4. **Provide access** to the personal information itself (s23(1)(b)(iii)).
+1. **Confirm**, free of charge, whether the responsible party holds personal information about the data subject (s23(1)(a)).
+2. **Provide the record or a description** of the personal information held (s23(1)(b)).
+3. **Provide the identity or categories** of third parties who have or have had access to the information (s23(1)(b)).
 
-### Reasonable fee
+Adequate proof of identity is required (s23(1)).
 
-Unlike GDPR (where access is generally free), POPIA s23(2) permits the responsible party to charge a **reasonable fee** for access. The fee:
+### Fee
 
-- Must be prescribed by the responsible party in advance
-- Must not be excessive or designed to discourage requests
-- Should reflect the actual cost of retrieving and providing the information
-- Must be communicated to the data subject before processing the request
+Confirmation is **free** (s23(1)(a)). For the record or description, only a **prescribed** fee, if any, may be charged (s23(1)(b)(ii)). "Prescribed" means by regulation or code of conduct (s1; s111(1)(a)); none was found as at December 2026. **Do not charge for a pure s23 request; charge PAIA fees only where PAIA is expressly invoked.** The position is unsettled. Credit bureaus: check the CBA code of conduct (paras 8.2 and 8.5) and the NCA. If a prescribed fee applies:
+
+- A written estimate must be given before providing the service (s23(3)(a))
+- A deposit for all or part of the fee may be required (s23(3)(b))
 
 ### No statutory deadline
 
@@ -74,11 +73,11 @@ POPIA does not prescribe a specific time limit for responding to access requests
 - Number of data sources to be searched
 - Whether third parties hold relevant information
 
-**Practical guidance:** Although no statutory deadline exists, unreasonable delay may constitute a refusal, entitling the data subject to seek relief under s25 or lodge a complaint with the Information Regulator. Most practitioners advise responding within 30 days as a benchmark of reasonableness.
+**Practical guidance:** Although no statutory deadline exists, unreasonable delay may constitute a refusal, entitling the data subject to lodge a complaint with the Information Regulator (s74). Most practitioners advise responding within 30 days as a benchmark of reasonableness.
 
 ### Format of response
 
-The responsible party must provide the information in a form that is "reasonably understandable" to the data subject (s23(1)(b)). This means:
+The responsible party must provide the information in a reasonable manner and format and in a form that is "generally understandable" (s23(1)(b)(iii)–(iv)). This means:
 
 - Plain language, not raw database exports
 - Personal information must be separated from other information if stored together
@@ -217,18 +216,9 @@ POPIA does not establish a standalone right to data portability equivalent to GD
 
 ### What POPIA provides
 
-POPIA s12(1)(d) allows a data subject to request the responsible party to **transmit their personal information** in the possession or under the control of the responsible party to another responsible party, to the extent that this is technically practicable.
+POPIA has no provision entitling a data subject to have personal information transmitted to another responsible party. s12 governs direct collection and gives no transmission right. The available mechanism is access under s23 (record or description in a generally understandable form).
 
-### Key differences from GDPR portability
-
-| Aspect | GDPR Art 20 | POPIA s12(1)(d) |
-|---|---|---|
-| Standalone right | Yes — explicitly labelled "right to data portability" | No — embedded in general access provisions |
-| Machine-readable format | Required ("structured, commonly used, machine-readable format") | Not required — no format specification |
-| Scope | PI provided by data subject, processed by automated means, based on consent or contract | PI "in the possession or under the control" of the responsible party |
-| Direct transmission | Required "where technically feasible" | "To the extent that this is technically practicable" |
-
-**Practical guidance:** Do not reference "data portability" as a POPIA right in communications with data subjects or in privacy notices. Instead, reference the data subject's right to request access and transmission under s23 and s12(1)(d).
+**Practical guidance:** Do not reference "data portability" as a POPIA right in communications with data subjects or in privacy notices. Instead, reference the data subject's right to request access under s23.
 
 ---
 
@@ -260,11 +250,10 @@ The general prohibition on processing special personal information (s26) does no
 
 ### s37 — Information Regulator exemptions
 
-The Information Regulator may grant an exemption from any condition for lawful processing if:
+The Information Regulator may, by notice in the Gazette, exempt a responsible party from a condition for lawful processing if satisfied that, in the circumstances:
 
-1. The public interest in the processing outweighs the interference with the data subject's privacy (s37(1)(a))
-2. It would be impracticable for the responsible party to comply with the condition (s37(1)(b))
-3. Exemption would not unduly prejudice the legitimate interests of the data subject (s37(1)(c))
+1. The public interest in the processing outweighs, to a substantial degree, any interference with the data subject's privacy (s37(1)(a)); or
+2. The processing involves a clear benefit to the data subject or a third party that outweighs, to a substantial degree, any such interference (s37(1)(b))
 
 Exemptions are published in the Government Gazette and may be subject to conditions.
 
@@ -312,7 +301,7 @@ Exemptions are published in the Government Gazette and may be subject to conditi
 | 6 | If direct marketing objection | Immediately | Cease all marketing — no assessment of grounds needed |
 | 7 | Determine whether objection is justified | Days 5–20 | If non-marketing: assess proportionality |
 | 8 | If justified: cease processing | Upon determination | No further processing of the PI for that purpose |
-| 9 | If not justified: provide written reasons | Within 30 days (benchmark) | Inform of right to apply to court (s25) or complain to IR |
+| 9 | If not justified: provide written reasons | Within 30 days (benchmark) | Inform of right to complain to the IR (s74) |
 | 10 | Record outcome | Same day | Retain for compliance evidence |
 
 ---
@@ -321,8 +310,8 @@ Exemptions are published in the Government Gazette and may be subject to conditi
 
 | # | Flag | Statute | What to check | Enforcement precedent |
 |---|---|---|---|---|
-| 1 | Breach notification failure or delay | POPIA s22(1) | Was the Information Regulator notified via eServices portal? Were data subjects notified? Was notification timely ("as soon as reasonably possible")? | Lancet Labs (R100K fine), DOJ&CD (R5M fine) |
+| 1 | Breach notification failure or delay | POPIA s22(1) | Was the Information Regulator notified via eServices portal? Were data subjects notified? Was notification timely ("as soon as reasonably possible")? | Lancet Labs (R100K fine), DOJ&CD (R5M fine, challenged) |
 | 2 | Direct marketing non-compliance | POPIA s69, Regs 2025 | Is explicit consent recorded? Is existing-customer exception properly applied? Is telemarketing recorded? Is multi-channel objection honoured? | FT Rams (R100K fine — first direct marketing enforcement action) |
 | 3 | No process for multi-channel requests | POPIA s24, s11(3), Regs 2025 | Can the organisation receive and process requests via WhatsApp, SMS, telephonic? Are telephonic interactions recorded? | Active IR monitoring since April 2025 |
-| 4 | Systemic refusal of access requests | POPIA s23, s25 | Are access requests being processed? Is the fee reasonable? Is the response timeline reasonable? | Court application under s25 available to data subjects |
+| 4 | Systemic refusal of access requests | POPIA s23 | Are access requests being processed? Is any fee a prescribed fee, with a prior written estimate (s23(3))? Is confirmation free? Is the response timeline reasonable? | Complaint to the IR (s74); civil claim (s99) |
 | 5 | Failure to notify of right to object at collection | POPIA s18, s11(3), Regs 2025 | Is the right to object communicated at the point of PI collection? Are objection channels disclosed? | IR compliance assessment criteria |

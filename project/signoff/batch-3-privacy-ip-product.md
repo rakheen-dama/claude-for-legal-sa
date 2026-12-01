@@ -1,6 +1,6 @@
 # Sign-off sheet
 
-Tick one box per item. Nothing is applied until you decide.
+**All 29 items approved by the practitioner on 2026-12-01 and applied** (P26 needed no edit). Kept as the record of what was approved and why.
 
 | ID | Item | Finding | Confidence | Question for you |
 |---|---|---|---|---|
@@ -193,7 +193,7 @@ Tick one box per item. Nothing is applied until you decide.
 
 **Second opinions:** Perplexity gave the same position on s21(1)(c), the control test, Haupt and Bergh; all four were checked in the dtic text and the two SCA judgments and were accurate. It also cited King v SA Weather Service [2008] ZASCA 143 and Emisha v Servsol [2024] ZAGPPHC 615, which were not opened and are not relied on.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -311,7 +311,7 @@ Notes:
 
 **Second opinions:** Perplexity confirmed the 50-year rule and its "whichever is longer" and failing-which limbs; checked word for word against s3(2)(b) and Act 38 of 1997 s52. It did not raise the exclusion of programs from "literary work", which was found in s1(1).
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -478,7 +478,7 @@ Notes:
 
 **Second opinions:** Perplexity said an account of profits is unavailable for all four rights and for passing off, relying on Act 125 of 1992, the remedy lists and Montres Rolex. The deletion and the lists were checked in the Acts and are right. Its description of Montres Rolex came from secondary writing and could not be checked in the judgment.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -533,7 +533,7 @@ Notes:
 
 **Second opinions:** Perplexity gave the same offence, penalty and three exceptions, all checked in s62. It noted the Act says "R", not the encircled symbol, so applying it to ® is a reading of the text and no reported decision was found; the Gazette image confirms the plain "R". The circled symbol is also a sign that "might reasonably be construed as referring to registration", so the proposed wording holds.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -744,7 +744,7 @@ Notes:
 
 **Fable:** View: develop s10(3) in a few lines, add s10(12) and present reputation as what Turbek required on its facts. Verified in New Balance v Dajee paras 27-32 (SCA site), Grupo Bimbo para 10, CIPC guideline 3.3.5 and the dtic text of s10(3) and s10(12). Victoria's Secret was not opened in an official copy; it is cited only as carried into s10(3) by New Balance.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -918,7 +918,7 @@ Notes:
 
 **Fable:** View: use "formal examination; no substantive novelty search". Verified in reg 26(1), s16 and the CIPC IP reference guide, which says design applications are examined only for formal requirements with no assessment as to novelty; s15(1) still says the registrar registers if the application complies with the Act.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1060,7 +1060,7 @@ Notes:
 
 **Fable:** View: label "cannot be signed in present form" as an inference from s79(5). Verified, and the text goes further: Liquor Bill [1999] ZACC 15 paras 17-18 (opened on the Court's repository) says the President may not sign where the Bill is unconstitutional only in part. The 2026 order does not repeat that, so its application to this Bill is drafted as an inference from s79(5) and Liquor Bill.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1133,7 +1133,7 @@ Notes:
 + Is documentation of all processing operations maintained (s17 read with PAIA s14 or s51)?
 ````
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1159,7 +1159,7 @@ Notes:
 + | Records of processing activities | Required of the responsible party: s17 (documentation of all processing operations, read with PAIA s14 or s51). Not imposed on an operator by s17 or s21 — contractual matter |
 ````
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1354,7 +1354,7 @@ Notes:
 
 **Second opinions:** Perplexity agreed the duty is mandatory, that reg 4(1)(b) survived the 2025 amendment, and that no per-activity or frequency rule exists; it said a Regulator guidance note is planned, not issued. Verified against the 2018 Gazette, General Notice 75 and the 2025 text; the planned guidance note was not verified and is not used.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1430,7 +1430,7 @@ Notes:
 
 **Fable:** View: add the unsettled-status line with an all-under-18s default. The s1 definition was read (under 18 and not legally competent to take "any action or decision in respect of any matter"), and the Regulator's 2021 children's guidance note only repeats it. No ruling on a minor with statutory capacity was found, so the line is a caution, not a rule.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1518,7 +1518,7 @@ Notes:
 
 **Also affects:** The s30-s31 rows go beyond the audit finding; same tables, same defect. s29 rows ("compliance with legislation", "counter discrimination") are loose but not invented; s28 row likewise; evals/privacy-legal/pia-generation/case-01 edit included; Interacts with P29 (health regulations)
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1788,7 +1788,7 @@ Notes:
 
 **Fable:** View: do not charge for a pure s23 request; PAIA fees only where PAIA is expressly invoked. Verified s1 "prescribed", s23(1)(b)(ii), s25 (imports only PAIA ss18 and 53) and s111(1)(a), and re-read both codes: BASA says "a prescribed fee, if any", while the CBA code (para 8.5) lets bureaus require "a reasonable fee, as may be prescribed" with no amount, so a credit-bureau caution was added. The default is drafted as unsettled.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1868,7 +1868,7 @@ Notes:
 
 **Fable:** View: keep the conservative drafting (do not assume a non-member is exempt). s57(3) is worded by sector, but each code confines its exemption to its members, and no Regulator or court ruling on non-members was found; texts as listed in the sources were re-read, nothing changed.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2136,7 +2136,7 @@ Notes:
 
 **Fable:** View: s107 is not uncapped; the Adjustment of Fines Act supplies R400 000 (s107(a)) and R40 000 (s107(b)). Verified s1(1)(a) (district ratio), s92(1)(a)-(b), GN 217 (R120 000; regional R600 000) and s108; no later determination was found in the DoJ notices indexes for 2014 to 2025 or the 2026 index (as on 29 November 2026), or in the May 2025 consolidation footnote. The regional ratio (R600 000 : 15 years) gives the same R40 000 a year; Cheng Jie Liang (WCC, 2016) paras 56-58 uses the same method under s1(2). No case applying it to POPIA s107 was found, and s4 (discretionary or continuing-offence fines) does not appear to apply.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2326,7 +2326,7 @@ Notes:
 
 **Fable:** View: add s95(3), keep the AfriForum attribution and tell the user to confirm with the SCA registry. Verified: s95(3) covers the responsible party's appeal against the notice (s97(1)); the DBE brought that appeal late, with condonation, and won; the SCA appeal is the Regulator's. The notice read shows no s95(4) urgency statement. No ruling says whether s95(3) runs on during the Regulator's appeal, so it is drafted as not to be assumed to help the DBE.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2437,7 +2437,7 @@ Notes:
 
 **Second opinions:** Perplexity agreed: no transitional exemption in reg 4(7), NCC phases as above, no general existing-customer exception, and no withdrawal found. Verified against the Gazette and the dtic statement; it did not establish the absence of a court challenge, and none was found in my searches either.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2511,7 +2511,7 @@ Notes:
 
 **Also affects:** employment-legal topics mention medical information but cite no POPIA health regulations: add a cross-reference when that overlay is next touched; evals/privacy-legal/use-case-triage/case-04 (employee wellness, US transfer): add an expected flag for the Regulations; P06 health row (s32) and this section sit side by side
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2694,7 +2694,7 @@ Notes:
 
 **Fable:** View: lead with R100K for FT Rams, footnote R200K, and keep the DoJ&CD and DBE rows labelled "public body; contested". Re-read both Regulator texts: the 13 November 2025 briefing says R100 000 and the 2024/25 Annual Report says R200 000; the DBE labels are in the P27 edits.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2868,7 +2868,7 @@ Notes:
 
 **Second opinions:** Perplexity agreed on s43(3), (5) and (6). Verified in the Gazette text.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2977,7 +2977,7 @@ Notes:
 
 **Second opinions:** Perplexity agreed and gave the same commencement. Verified against the POPIA Schedule and Proclamation R21.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3073,7 +3073,7 @@ Notes:
 
 **Fable:** View: keep the rule that s44 displaces s16, and label the s42(2) revival as a textual reading. s16(1) and s42(2) were read in the gov.za texts; Perplexity, asked directly, found no decision on the point.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3235,7 +3235,7 @@ Notes:
 
 **Second opinions:** Perplexity gave the same s19 tiers and the same list of excluded sections. I verified s19 and ss41, 54 in the Gazette, the exclusions in Proclamation R42, and checked the Justice notice lists myself.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3400,7 +3400,7 @@ Notes:
 
 **Second opinions:** Perplexity agreed that a purchase at the ordinary price may be required and that neither a free route nor total prize value is prescribed, calling the purchase point its better reading. Verified in s36(3)-(5) and reg 11; no case was relied on.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3559,7 +3559,7 @@ Notes:
 
 **Fable:** View: check the further appeal. Found one: the Constitutional Court refused leave on 18 December 2025 (CCT 343/25) because its jurisdiction was not engaged and, in any event, there were no reasonable prospects. The scanned order was read on the Court's repository and the matter is listed in the Court's orders-issued register; the item had said no appeal was found.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3589,7 +3589,7 @@ Notes:
 
 **Second opinions:** Perplexity said domestic processing of children's data needs no s57 authorisation and that s57(1)(d) concerns inadequate-country transfers. Verified in the Act text.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3689,7 +3689,7 @@ Notes:
 
 **Second opinions:** Perplexity agreed that neither Act requires user-facing reporting, blocking or moderation tools, listed s4 and the uncommenced ss20-22, 41-44 and 54, and (asked separately) confirmed s24C(2). I verified each in the Acts and notices; it listed ss20-22, but Part VI also contains s23 (penalties).
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3709,7 +3709,7 @@ Notes:
 
 **Also affects:** No edit: C04 (batch2-commercial.yaml) already edits jurisdictions/za/product-legal/topics/fintech-and-credit.md:107 with the same correction. Apply once.; P32 inserts new text after line 149 of the same file, not at line 107
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3854,7 +3854,7 @@ Notes:
 
 **Second opinions:** Perplexity agreed on every point (scope list, 1 June 2025, 24 hours from classification, 14 calendar days, 1 September 2026, no application to all FSPs or credit providers, SARB 24h/48h). I verified each in the Joint Standard, Joint Notices, Annexure A, Comments Report and SARB Directive.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 

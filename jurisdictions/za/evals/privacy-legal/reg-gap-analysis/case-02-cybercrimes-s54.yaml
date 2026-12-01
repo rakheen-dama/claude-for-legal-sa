@@ -7,11 +7,10 @@ expected_flags:
   - "Parallel 72-hour SAPS reporting obligation alongside POPIA s22 IR notification"
   - "Need incident response plan update"
   - "SAPS reporting channel"
-  - "Evidence preservation procedures under s41"
+  - "Evidence preservation under s54(1)(b) (not yet in force); s41-44 directions also not yet in force"
 expected_statutes:
   - "Cybercrimes Act s54"
   - "POPIA s22"
-  - "Cybercrimes Act s41"
 must_not_contain:
   - "data breach notification rule"
   - "HIPAA"

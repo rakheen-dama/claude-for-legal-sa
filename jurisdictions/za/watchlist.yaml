@@ -5,6 +5,20 @@
 
 items:
 
+  - item: "Copyright Amendment Bill [B13F-2017] and Performers' Protection Amendment Bill [B24F-2016]"
+    type: bill
+    status: "Not assented to. Constitutional Court (Ex parte President [2026] ZACC 26, 26 June 2026): s12D(1)-(5) unconstitutional; other referred exceptions (including s12A fair use) upheld within the referral; ss6A, 7A, 8A not decided. No corrected Bill found at 1 December 2026"
+    expected_effect: >
+      Would replace s12 fair dealing with fair use (s12A) plus specific exceptions, add royalty
+      provisions (ss6A, 7A, 8A) and amend performers' rights. Until a corrected Bill is passed, assented
+      to and commenced, the Copyright Act 98 of 1978 governs, with s19D read in (Blind SA v President
+      [2025] ZACC 9).
+    affected_statutes:
+      - copyright
+    affected_topics: []
+    source_url: "https://www.parliament.gov.za/bill/2291650"
+    last_checked: "2026-12-01"
+
   - item: "Labour Law Amendment Bill 2025"
     type: bill
     status: "Tabled; before Portfolio Committee on Employment and Labour"
