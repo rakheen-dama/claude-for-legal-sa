@@ -21,16 +21,30 @@ sections:
   urgent_application:
     ref: "DVA s4(5)"
     value: "Application may be brought outside ordinary court hours or on non-court days if undue hardship would result from delay"
-    effective_from: null
+    effective_from: "1999-12-15"
+    effective_until: "2023-04-13"
+    effect: "Closed historical entry. Application could be brought after hours or on weekends/holidays if the court was satisfied that the complainant might suffer undue hardship if it was not dealt with immediately."
+
+  urgent_application_2023:
+    ref: "DVA s4(5), s4(1)(b)(ii), as substituted by Act 14 of 2021 s7"
+    value: "Application may be considered outside ordinary court hours or on non-court days if there is a reasonable belief that the complainant is suffering or may suffer harm if it is not dealt with immediately"
+    effective_from: "2023-04-14"
     effective_until: null
-    effect: "Urgent DVA applications can be filed after hours or on weekends/holidays. The court must deal with the application immediately if satisfied the complainant may suffer undue hardship from delay."
+    effect: "The court may consider an application after hours or on a non-court day if satisfied, from information in the application, that a reasonable belief exists that the complainant is suffering or may suffer harm if it is not dealt with immediately. Such an urgent application may be submitted directly to the court, subject to its directions."
 
   interim_protection_order:
     ref: "DVA s5(2)"
     value: "Court must issue interim order if prima facie evidence of DV and undue hardship without immediate order"
-    effective_from: null
+    effective_from: "1999-12-15"
+    effective_until: "2023-04-13"
+    effect: "Closed historical entry. The court had to issue an interim order without notice to the respondent on prima facie evidence of domestic violence and that the complainant might suffer undue hardship as a result if an order was not issued immediately."
+
+  interim_protection_order_2023:
+    ref: "DVA s5(2), as substituted by Act 14 of 2021 s9"
+    value: "Court must issue interim order if prima facie evidence of DV and that the complainant is suffering or may suffer harm as a result, and an order is immediately necessary to protect the complainant against that harm"
+    effective_from: "2023-04-14"
     effective_until: null
-    effect: "If the court is satisfied there is prima facie evidence of domestic violence and the complainant may suffer undue hardship without immediate protection, it must issue an interim protection order without notice to the respondent."
+    effect: "If the court is satisfied that there is prima facie evidence that the respondent is committing or has committed domestic violence and that the complainant is suffering or may suffer harm as a result, and that a protection order is immediately necessary to protect the complainant against that harm, the court must issue an interim protection order without notice to the respondent. It takes effect once its existence and content have been served on the respondent (s5(6))."
 
   return_date_minimum:
     ref: "DVA s5(5)"
@@ -67,7 +81,8 @@ sections:
     value: "Court must issue suspended warrant of arrest when issuing protection order"
     effective_from: null
     effective_until: null
-    effect: "A suspended warrant of arrest is issued simultaneously with the protection order. Breach of the order requires SAPS to arrest the respondent immediately."
+    effect: "Whenever it issues an interim (s5(2)) or final (s6) protection order, the court must authorise a warrant for the respondent's arrest and suspend its execution subject to compliance (s8(1)). On breach, the complainant may hand the warrant and an affidavit to SAPS, which must immediately arrest if there are reasonable grounds to suspect that the complainant is suffering or may suffer harm as a result (s8(4)(b)); if there are insufficient grounds, SAPS must hand the respondent a written notice to appear in court (s8(4)(c))."
+    note: "Until 2023-04-13 the test for arrest was imminent harm. Contravening the order is an offence (s17(1)(a))."
 
   jurisdiction:
     ref: "DVA s12"

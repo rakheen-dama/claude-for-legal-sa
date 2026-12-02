@@ -198,7 +198,7 @@ If the primary jurisdiction is NOT South Africa, continue with the US interview 
 
 **Statutory baseline:**
 
-> 1. **Do you have employees earning above AND below the BCEA earnings threshold?** (For the current figure read `${CLAUDE_PLUGIN_ROOT}/jurisdictions/za/statutes/bcea.yaml` → `earnings_threshold`. Employees below the threshold have full BCEA working-time and overtime protections. Employees above are excluded from some of those provisions but still covered by the LRA for dismissal, discrimination, etc.)
+> 1. **Do you have employees earning above AND below the BCEA earnings threshold?** (For the current figure read `${CLAUDE_PLUGIN_ROOT}/jurisdictions/za/statutes/bcea.yaml` → the `earnings_threshold*` entry whose `effective_from`–`effective_until` dates span today (`null` = open-ended). Employees below the threshold have full BCEA working-time and overtime protections. Employees above are excluded from some of those provisions but still covered by the LRA for dismissal, discrimination, etc.)
 >    - All above threshold
 >    - All below threshold
 >    - Both — approximately what split?
@@ -250,9 +250,9 @@ If the primary jurisdiction is NOT South Africa, continue with the US interview 
 
 **Retrenchment posture:**
 
-> 10. **With your employee count, are you typically above the s189A large-scale retrenchment thresholds?** (50+ employees means the more onerous consultation and facilitation requirements apply to large retrenchments.)
+> 10. **With your employee count, are you typically above the s189A large-scale retrenchment thresholds?** (With more than 50 employees, minimum periods before notice of termination apply to large retrenchments; a facilitator is appointed only on request or by agreement.)
 >     - Yes — we assume large-scale process for any significant retrenchment
->     - No — below 50 employees
+>     - No — 50 or fewer employees
 >     - Borderline — we're around 50
 
 #### SA Part 2: Seed documents

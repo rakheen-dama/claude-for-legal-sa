@@ -98,9 +98,9 @@ Within **1 business day** of crossing the 35% threshold, the acquiring party mus
 - The cash consideration must be at or above the **highest price paid** by the offeror (or concert parties) for securities of the same class during the **previous 6 months**.
 - A **bank guarantee or escrow** is required to demonstrate the offeror's ability to pay (Reg 111(4)).
 
-### Creeping threshold (35–50%)
+### No creeping threshold above 35%
 
-If the offeror already holds between 35% and 50% of the voting rights, acquiring an additional **more than 5%** in any **12-month period** triggers a new mandatory offer obligation.
+A mandatory offer arises only when an acquisition takes a person, or related or concert parties together, from **below 35%** to **35% or more** of the voting rights (s123(2)(b)–(c); reg 86(2)). A person already at 35% or more does **not** trigger a new mandatory offer by acquiring more; the Act has no equivalent of the former Code's 5%-in-12-months rule. Section 122 disclosure at 5% multiples still applies, and parties relying on reg 84(7) (each below 35% when they came into concert) lose it if any of them acquires further securities — see section 6.
 
 ### Exceptions
 
@@ -109,7 +109,7 @@ If the offeror already holds between 35% and 50% of the voting rights, acquiring
 | Shareholder waiver | >50% of independent shareholders approve a waiver (for share issues, cash subscriptions, or rights offers only) |
 | TRP exemption | TRP grants exemption under s119(6) |
 | Non-voting preference shares | Excluded from the calculation of voting rights |
-| Involuntary acquisition | Threshold crossed due to actions of others (e.g., share buy-back by the company) — no obligation if offeror did not initiate |
+| Buy-back by the company | **Not an exception.** A re-acquisition by the regulated company (s48 or a s114 scheme) that takes a person from below 35% to 35% or more triggers s123 even if that person did not initiate it (s123(2)(a)(i)); consider a TRP exemption (s119(6)) first |
 
 ---
 

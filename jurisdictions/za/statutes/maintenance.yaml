@@ -33,8 +33,15 @@ sections:
     effect: "The court considers the needs of the dependant, the means and obligations of both parties, the standard of living, and earning capacity in making a maintenance order."
 
   enforcement:
-    ref: "Maintenance Act s31"
-    value: "Failure to comply with maintenance order is a criminal offence — fine or imprisonment up to 1 year"
-    effective_from: null
+    ref: "Maintenance Act s31(1)"
+    value: "Failure to make a payment under a maintenance order is a criminal offence — fine or imprisonment up to 1 year"
+    effective_from: "1999-11-26"
+    effective_until: "2015-09-08"
+    effect: "Closed historical entry. Failure to make a particular payment in accordance with a maintenance order was an offence punishable by a fine or imprisonment up to one year, or such imprisonment without the option of a fine."
+
+  enforcement_2015:
+    ref: "Maintenance Act s31(1), as amended by Maintenance Amendment Act 9 of 2015 s13(a)"
+    value: "Failure to make a payment under a maintenance order is a criminal offence — fine or imprisonment up to 3 years"
+    effective_from: "2015-09-09"
     effective_until: null
-    effect: "Non-compliance with a maintenance order is a criminal offence. The defaulter may be fined or imprisoned for up to one year, or both."
+    effect: "Failure to make a particular payment in accordance with a maintenance order is a criminal offence. The defaulter may be fined or imprisoned for up to three years, or imprisoned without the option of a fine. Lack of means is not a defence if it was due to unwillingness to work or misconduct (s31(2))."

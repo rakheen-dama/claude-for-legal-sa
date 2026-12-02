@@ -17,8 +17,8 @@ sections:
     value: true
     effective_from: null
     effective_until: null
-    effect: "A creditor shall not recover both the penalty and damages for the same act or omission, unless the contract expressly provides otherwise. A creditor may not recover damages in lieu of the penalty unless the contract expressly so provides."
-    note: "This is the most common trap in US-drafted agreements used in SA. A contract must expressly permit claiming both penalty and damages, or claiming damages instead of the penalty."
+    effect: "A creditor may not recover both the penalty and damages for an act or omission that is the subject of a penalty stipulation, whatever the contract says. A creditor may recover damages in lieu of the penalty only where the contract expressly so provides; otherwise the creditor is limited to the penalty."
+    note: "This is the most common trap in US-drafted agreements used in SA. The exception covers damages instead of the penalty, never both. An obiter remark in a non-reportable judgment, Beukes v Ten Four Consulting [2021] ZASCA 83 para 3 that both can be claimed if the contract expressly provides is not what s2(1) says; the appeal was decided on other grounds. Contrast National Sorghum Breweries v International Liquor Distributors (SCA 72/99, 28 November 2000) para 6."
 
   no_penalty_for_defective_performance_accepted:
     ref: "Conventional Penalties Act s2(2)"

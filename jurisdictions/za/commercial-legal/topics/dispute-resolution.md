@@ -43,7 +43,7 @@ The Arbitration Act governs domestic arbitration (both parties SA, SA seat). Key
 
 - **Binding** — an arbitration agreement is enforceable. A party that commences court proceedings in breach of an arbitration agreement can be stayed (s6).
 - **Arbitrator powers** — the arbitrator has the power to determine any dispute arising from or in connection with the agreement, including the existence or validity of the agreement itself.
-- **Limited court review** — an arbitral award can be set aside only on narrow grounds: misconduct by the arbitrator, gross irregularity in proceedings, or the award being obtained improperly (s33).
+- **Limited court review** — an arbitral award can be set aside only on narrow grounds: misconduct by the arbitrator, gross irregularity in proceedings, the arbitrator exceeding powers, or the award being obtained improperly (s33(1)). The application must be made within **six weeks** after publication of the award (s33(2)); the court may extend this on good cause (s38).
 - **No appeal** — unless the arbitration agreement provides for an appeal, there is no right of appeal from an arbitral award.
 
 ### AFSA (Arbitration Foundation of Southern Africa)
@@ -168,7 +168,9 @@ Prescription extinguishes the right to institute legal proceedings after the app
 |---|---|
 | Debt (contractual claim for payment of money) | 3 years |
 | Delictual (tort) claims for damages | 3 years |
-| Other claims (specific performance, interdict, declaratory order) | 6 years |
+| Other contractual debts (including a claim to deliver goods, render services or transfer property) | 3 years (s11(d)) |
+| Debt arising from a bill of exchange, other negotiable instrument or notarial contract | 6 years (s11(c)) |
+| Interdict, declaratory order or other claim | Not exempt by form. Prescribes as a debt only if the claim, read by the legal provision it rests on, enforces an obligation to pay money, deliver goods or render services; otherwise s11 does not apply (*Makate v Vodacom* [2016] ZACC 13 paras 92–93; *Off-Beat Holiday Club* [2017] ZACC 15 paras 32–34, 53) |
 | Claims against the state | 3 years |
 | Mortgage bond or judgment debt | 30 years |
 
@@ -185,11 +187,10 @@ If the creditor is unaware of the identity of the debtor or the facts giving ris
 
 Prescription is interrupted by:
 
-- Service of process (summons, application) on the debtor
-- Filing of a claim in insolvency or liquidation proceedings
-- An acknowledgment of liability by the debtor
+- Service on the debtor of process (summons, notice of motion) claiming payment of the debt (s15(1)). Unless the debtor acknowledges liability, the interruption lapses as if it never occurred if the claim is not prosecuted to final judgment, or the judgment is abandoned or set aside (s15(2)). If it is so prosecuted, prescription runs afresh from the day the judgment becomes executable (s15(4))
+- An express or tacit acknowledgment of liability by the debtor, from which prescription runs afresh (s14)
 
-Once interrupted, prescription starts running afresh from the date of interruption.
+A claim filed against an insolvent or deceased estate, or against a company in liquidation, is a ground on which completion of prescription is delayed (s13(1)(g)).
 
 ### Contractual limitation periods
 
@@ -205,7 +206,7 @@ Parties may agree to contractual limitation periods that are shorter than the Pr
 | Check | What to look for |
 |---|---|
 | Contractual limitation period specified | Does the contract impose a time limit for bringing claims that is shorter than the Prescription Act period? |
-| Comparison to statutory period | How does the contractual period compare to the applicable Prescription Act period (3 years for debt, 6 years for other)? |
+| Comparison to statutory period | How does the contractual period compare to the applicable Prescription Act period (3 years for most debts; 6 years only for negotiable instruments and notarial contracts)? |
 | Barkhuizen v Napier assessment | Is the shorter period objectively reasonable? Would it be fair to enforce against this party in these circumstances? |
 | Discovery trigger | Does the limitation period run from the date of the breach (potentially unfair) or from the date of discovery (more reasonable)? |
 | Notice requirements | Are there separate notice-of-claim requirements that could effectively shorten the limitation period further? |

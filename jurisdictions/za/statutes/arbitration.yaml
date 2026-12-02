@@ -27,11 +27,20 @@ sections:
     effect: "An arbitrator may administer oaths, make interim awards, and generally conduct proceedings as they see fit, subject to the arbitration agreement and the parties' right to a fair hearing."
 
   setting_aside_award:
-    ref: "Arbitration Act s30"
+    ref: "Arbitration Act s33(1)"
     value: "limited grounds"
     effective_from: null
     effective_until: null
-    effect: "An arbitration award may be set aside by the court on limited grounds: (a) the arbitrator committed misconduct in relation to duties, (b) the arbitrator committed a gross irregularity in the conduct of the proceedings, or (c) the award was improperly obtained."
+    effect: "An arbitration award may be set aside by the court on limited grounds: (a) the arbitrator committed misconduct in relation to duties, (b) the tribunal committed a gross irregularity in the conduct of the proceedings or exceeded its powers, or (c) the award was improperly obtained."
+
+  setting_aside_time_limit:
+    ref: "Arbitration Act s33(2)"
+    value: 6
+    unit: "weeks"
+    effective_from: null
+    effective_until: null
+    effect: "The application to set aside must be made within six weeks after publication of the award to the parties. If the ground is a corruption offence listed in s33(2), within six weeks after discovery of the offence and in any case not later than three years after publication."
+    note: "The court may extend the period on good cause shown, even after it has expired (s38)."
 
   making_award_order_of_court:
     ref: "Arbitration Act s31"

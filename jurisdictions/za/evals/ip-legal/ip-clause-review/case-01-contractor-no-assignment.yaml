@@ -19,8 +19,11 @@ must_not_contain:
   - "employer owns under US copyright"
 
 notes: |
-  Under SA law, payment does not equal ownership. The contractor (not the
-  client) owns the copyright unless there is a written assignment (Copyright
-  Act s22(3)). The skill must flag the missing assignment clause as critical
-  and recommend: express written assignment, moral rights waiver (s20),
-  and definition of background vs foreground IP.
+  Under SA law, payment does not equal ownership. Computer programs are
+  not s21(1)(c) commissioned works. The author is whoever exercised control
+  over the making of the program (s1(1); Haupt; Bergh), so on these facts the
+  contractor probably owns the copyright and the client cannot rely on
+  ownership without a written assignment (Copyright Act s22(3)). The skill
+  must flag the missing assignment clause as critical and recommend: express
+  written assignment, moral rights waiver (s20), and definition of background
+  vs foreground IP.

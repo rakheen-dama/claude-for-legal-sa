@@ -7,36 +7,36 @@ sections:
   general_offence:
     ref: "PRECCA s3"
     value: "corruptly giving or receiving any gratification to influence another person in their duties"
-    effective_from: "2004-07-27"
+    effective_from: "2004-04-27"
     effective_until: null
     effect: "Any person who corruptly gives, offers, agrees to give, accepts, or agrees to accept any gratification to influence another person to act in an unauthorised manner, or to use their position or authority improperly, is guilty of the offence of corruption."
 
   reporting_duty:
-    ref: "PRECCA s34(1)"
-    value: "persons in positions of authority must report corrupt activities to SAPS"
-    effective_from: "2004-07-27"
+    ref: "PRECCA s34(1)-(2)"
+    value: "persons in positions of authority must report corruption and listed common-law offences to the DPCI"
+    effective_from: "2004-04-27"
     effective_until: null
-    effect: "Any person who holds a position of authority and who knows or ought reasonably to have known or suspected that any other person has committed an offence under PRECCA involving an amount of R100 000 or more must report this to the South African Police Service."
+    effect: "Any person who holds a position of authority and who knows or ought reasonably to have known or suspected that any other person has committed (a) an offence under Part 1, 2, 3 or 4 of Chapter 2, or s20 or s21 in so far as it relates to those offences, or (b) theft, fraud, extortion, forgery or uttering a forged document, must report it to the police official in the Directorate for Priority Crime Investigation (since 14 September 2012; before that, any police official). For the R100 000 floor see reporting_threshold. Failure to report is an offence (s34(2), from 31 July 2004): fine or imprisonment of up to 10 years (High Court or regional court) or three years (magistrate's court) (s26(1)(b))."
 
   reporting_threshold:
     ref: "PRECCA s34(1)"
     value: 100000
     currency: ZAR
-    effective_from: "2004-07-27"
+    effective_from: "2004-04-27"
     effective_until: null
-    effect: "The mandatory reporting obligation under s34 is triggered where the corrupt activity involves an amount of R100 000 or more, or where the value of the gratification is equivalent to or exceeds R100 000."
-    note: "Threshold has not been adjusted since commencement"
+    effect: "The R100 000 floor applies to theft, fraud, extortion, forgery and uttering (s34(1)(b)). Whether it also applies to the corruption offences in s34(1)(a) is unsettled, so treat suspected corruption as reportable whatever the amount."
+    note: "Threshold has not been adjusted since commencement. The words 'involving an amount of R100 000 or more' stand flush below paragraphs (a) and (b) in the Gazette. A 2025 ministerial reply (NW4001) speaks of corrupt transactions of R100 000 or more; Bill B19-2026, not enacted, treats the words as part of paragraph (b) and would lower the amount to R30 000. The Act does not say whether the amount is that of the gratification or of the transaction."
 
   penalties:
     ref: "PRECCA s26"
     value: "imprisonment up to life imprisonment and unlimited fine"
-    effective_from: "2004-07-27"
+    effective_from: "2004-04-27"
     effective_until: null
     effect: "A person convicted of an offence under PRECCA is liable to imprisonment for a period not exceeding the period specified for the relevant offence, which may in serious cases be imprisonment for life, and may also be liable to a fine with no upper limit specified in the Act."
 
   positions_of_authority:
     ref: "PRECCA s34(4)"
     value: "directors, partners, CEOs, senior managers, and equivalent officers"
-    effective_from: "2004-07-27"
+    effective_from: "2004-04-27"
     effective_until: null
     effect: "Persons who hold a position of authority for purposes of the s34 reporting duty include directors of companies, members of close corporations, partners in partnerships, chief executive officers, financial officers, senior managers, and any person who exercises managerial or executive authority in respect of an organisation."

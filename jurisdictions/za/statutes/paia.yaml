@@ -36,19 +36,28 @@ sections:
     note: "Compliance is extremely low: 33% of public bodies and less than 2% of private bodies submitted reports in 2023/24. The IR is increasing monitoring and enforcement."
 
   internal_appeal_timeline:
-    ref: "PAIA s74(1)"
+    ref: "PAIA s75(1)(a)(i), read with s74"
     value: 60
     unit: "days"
     effective_from: "2001-03-09"
     effective_until: null
-    effect: "Third party or requester who is aggrieved by a decision of the information officer of a public body may lodge an internal appeal within 60 days of notification of the decision"
+    effect: "A requester (s74(1)) or third party (s74(2)) may lodge an internal appeal against a decision of the information officer of a national or provincial department or administration, or a municipality (paragraph (a) of the definition of public body), within 60 days after notice of the decision is given or, if notice is not required, after the decision was taken. Where notice to a third party is required by s49(1)(b), the period is 30 days: see internal_appeal_timeline_third_party."
+    note: "The relevant authority must allow late lodging on good cause shown (s75(2))."
+
+  internal_appeal_timeline_third_party:
+    ref: "PAIA s75(1)(a)(ii)"
+    value: 30
+    unit: "days"
+    effective_from: "2001-03-09"
+    effective_until: null
+    effect: "Where notice to a third party is required by s49(1)(b), the internal appeal must be lodged within 30 days after notice of the decision is given to the appellant or, if notice to the appellant is not required, after the decision was taken."
 
   information_regulator_complaint:
     ref: "PAIA s77A"
     value: "complaint to Information Regulator within 180 days"
     effective_from: "2021-06-30"
     effective_until: null
-    effect: "A requester or third party may submit a complaint to the Information Regulator within 180 days of the decision, if dissatisfied with the information officer's decision or outcome of internal appeal"
+    effect: "Where an internal appeal lies (national, provincial or municipal bodies, s74), a requester or third party may complain to the Information Regulator only after exhausting it (s77A(1)). Decisions of other public bodies and of private bodies may be taken to the Regulator directly (s77A(2)(c)-(d), (3)(b)-(c)). The complaint must be submitted within 180 days of the decision."
     note: "Information Regulator took over complaint jurisdiction from SAHRC"
 
   deemed_refusal:

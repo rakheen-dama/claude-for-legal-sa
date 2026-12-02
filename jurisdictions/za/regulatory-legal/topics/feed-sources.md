@@ -94,8 +94,8 @@ Gold standard for historical research and comprehensive Gazette archive searchin
 | 1 | SARS | sars.gov.za | No | Yes — mailing list | Binding rulings, interpretation notes via website; tax law amendments via National Treasury Gazette |
 | 2 | CIPC | cipc.co.za | No | Yes — newsletter | Practice notes and compliance notices via website; regulations via Gazette |
 | 3 | DEL | labour.gov.za | No | No | Sectoral determinations and regulations via Gazette; codes of good practice via Gazette |
-| 4 | FSCA | fsca.co.za | No | Yes — regulatory updates | Conduct standards, joint standards, board notices via Gazette; guidance via website |
-| 5 | PA/SARB | resbank.co.za | No | Yes — subscription service | Prudential standards and directives via Gazette; exchange control circulars via website |
+| 4 | FSCA | fsca.co.za | No | Yes — regulatory updates | Conduct and joint standards via the FSCA website (FSR Act s102(2); GN R405 of 2018 reg 5) — do not rely on the Gazette alone; board notices via Gazette; guidance via website |
+| 5 | PA/SARB | resbank.co.za | No | Yes — subscription service | Prudential standards via the SARB website (FSR Act s102(2); GN R405 of 2018 reg 5) — do not rely on the Gazette alone; exchange control circulars via website |
 | 6 | National Treasury | treasury.gov.za | No | Yes — mailing list | Draft tax bills, policy papers via website and Gazette; budget documents via website |
 | 7 | NCR | ncr.org.za | No | No | Regulations and guidelines via Gazette; compliance notices via website |
 | 8 | B-BBEE Commission | bbbeecommission.co.za | No | No | Codes of good practice via Gazette; sector codes via Gazette; reports via website |

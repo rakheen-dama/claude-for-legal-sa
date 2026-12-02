@@ -105,14 +105,16 @@ SA has two categories of design registration under the Designs Act 195 of 1993:
 
 | Category | Maximum term | Renewal |
 |---|---|---|
-| Aesthetic design | 15 years from filing date | Periodic renewals during the 15-year period |
-| Functional design | 10 years from filing date | Periodic renewals during the 10-year period |
+| Aesthetic design | 15 years from the registration date (which is the filing date, s15(2)) or the release date, whichever is earlier (s22(1)) | Before the end of year 3 from that date, then annually (Reg 34) |
+| Functional design | 10 years from the registration date or the release date, whichever is earlier (s22(1)) | Before the end of year 3 from that date, then annually (Reg 34) |
+
+**Novelty and release grace:** Both kinds of design must be new against the **worldwide** state of the art (s14(2)–(3)). Disclosure anywhere with the proprietor's consent is the **release date**; the application must be lodged within **six months** of it (two years for integrated circuit topographies and mask works) or novelty is lost (s14(2)). This differs from patents, which have no general grace period. Diarise the six months from first disclosure, and calculate the term from the release date if earlier than filing.
 
 **Dual filing recommendation:** Where an article has both aesthetic appeal (distinctive appearance) and functional features, consider filing separate applications for both Part A (aesthetic) and Part F (functional) protection. This maximises coverage.
 
 ### Examination
 
-CIPC examines design applications for formalities. Substantive assessment for novelty/originality is also conducted, but enforcement of validity remains a matter for the courts.
+CIPC conducts a formal examination; no substantive novelty search (form and classification: Reg 26; s16; CIPC IP Reference Guide). Do not treat registration as confirming novelty or originality: validity is tested in court, on revocation (s31) or as a defence to infringement (s35(5)).
 
 ---
 
@@ -122,8 +124,8 @@ CIPC examines design applications for formalities. Substantive assessment for no
 |---|---|---|---|---|
 | Trademark | All marks | 10 years from filing | 6 months before expiry | 6 months after expiry (with penalty) |
 | Patent | All patents | 20 years from filing | Year 3 annuity (3rd filing anniversary) | Short grace with surcharge |
-| Design | Aesthetic | 15 years from filing | Periodic during term | Confirm with CIPC |
-| Design | Functional | 10 years from filing | Periodic during term | Confirm with CIPC |
+| Design | Aesthetic | 15 years from the earlier of registration (filing) and release | Before end of year 3, then annually | Extension up to 6 months on application, with additional fee (s22(2)) |
+| Design | Functional | 10 years from the earlier of registration (filing) and release | Before end of year 3, then annually | Extension up to 6 months on application, with additional fee (s22(2)) |
 | Copyright | All categories | Life+50 (or 50 years from publication) | No renewal required | N/A — no registration |
 
 ---

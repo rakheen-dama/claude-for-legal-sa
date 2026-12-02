@@ -1,21 +1,22 @@
 name: "Written consent for financial assistance to subsidiary — director conflict"
 skill: written-consent
 input: |
-  Draft a written consent for the board of a holding company to approve
-  financial assistance (loan of R10 million) to a wholly-owned subsidiary
-  under s45. One of four directors is also a director of the subsidiary and
-  holds a 10% personal shareholding in the subsidiary.
+  Draft a written consent for the board of a South African holding company to
+  approve a loan of R10 million, on 1 October 2026, to its 90%-held South
+  African subsidiary. One of four directors is also a director of the subsidiary
+  and holds the other 10% personally. The loan is not for the subscription or
+  purchase of securities, and the MOI has no financial assistance provision.
 
 expected_flags:
-  - "s45 financial assistance requires board resolution"
-  - "Solvency and liquidity test mandatory"
-  - "s75 personal financial interest — director with subsidiary shareholding must declare"
-  - "Interested director cannot sign consent for this resolution"
-  - "Board resolution must be within 2 years preceding provision of assistance"
+  - "s45(2A) — s45 does not apply to assistance to or for the benefit of the company's subsidiary (from 27 December 2024)"
+  - "No s45(3)(a)(ii) shareholders' special resolution or s45(5) notice required; confirm MOI has no own requirement"
+  - "s44 not displaced by s45(2A) — confirm loan is not for subscription or purchase of securities"
+  - "s75 personal financial interest — common director with subsidiary shareholding must disclose"
+  - "Interested director must not take part in the decision or sign the consent"
 
 expected_statutes:
   - "Companies Act s45"
-  - "Companies Act s4"
+  - "Companies Act s74"
   - "Companies Act s75"
 
 must_not_contain:
@@ -23,10 +24,12 @@ must_not_contain:
   - "Delaware safe harbor"
 
 notes: |
-  s45 financial assistance to related/interrelated companies requires: board
-  satisfied company will pass s4 test immediately after, and for ensuing 12
-  months; terms are fair and reasonable; any conditions or restrictions in MOI
-  are satisfied. Director with 10% subsidiary shareholding has personal
-  financial interest — must declare under s75 and cannot participate in the
-  resolution. s45(3): board resolution must have been passed within 2 years
-  before the financial assistance is given.
+  s45(2A) (Act 16 of 2024; Proc 238, GG 51837, 27 December 2024) takes the loan
+  out of s45, so s45(3) (shareholders' special resolution within the previous
+  two years; s4 test; fair and reasonable terms) is not required. Directors'
+  duties (s76) still apply, and a s4 test may be done as good practice. s45 still
+  applies to assistance to a holding company, fellow subsidiary or director, and
+  applied to this kind of loan before 27 December 2024. "Subsidiary" is defined
+  for a "company" (s3(1)), so foreign subsidiaries need separate advice. s75(1)(b)
+  makes the subsidiary a related person of the common director, who must
+  disclose and not take part (s75(5)); s74 requires notice to each director.

@@ -232,11 +232,23 @@ POPIA s26 provides a general prohibition: **no person may process special person
 |---|---|---|
 | **Religious or philosophical beliefs** | s28 | Processing by religious/philosophical bodies for their members or persons regularly in contact with the body; by institutions based on those beliefs for employees/students/members; for social welfare, spiritual care, or pastoral activities; where necessary for a right or obligation in law |
 | **Race or ethnic origin** | s29 | Processing to identify a data subject, to comply with legislation, or to counter discrimination (e.g., employment equity reporting) |
-| **Trade union membership** | s30 | Processing by trade unions for their members; by employers for trade union contribution deductions or for trade union activities |
-| **Political persuasion** | s31 | Processing by political parties for their members; for opinion surveys where PI is subsequently anonymised |
-| **Health or sex life** | s32 | Processing by medical/healthcare professionals for treatment; by insurance companies for assessment of risk; for compliance with occupational health obligations; for public health emergencies; for research with adequate safeguards |
-| **Criminal behaviour** | s33(1) | Processing by the body responsible for the alleged criminal behaviour; under control of bodies charged with enforcing law; for credit bureau purposes (s57(1)(c) prior authorisation required for credit reporting) |
-| **Biometric information** | s33(2) | Processing for identification or security purposes, provided the biometric information is processed in a way that uniquely identifies the data subject |
+| **Trade union membership** | s30 | Processing by the trade union to which the data subject belongs, or its federation, if necessary to achieve their aims; no supply to third parties without consent (s30(2)). No employer exception: stop-order deductions need a s27 ground |
+| **Political persuasion** | s31 | Processing by or for an institution founded on political principles: of its members, employees or others belonging to it, if necessary for its aims; or as necessary for forming a party, party activities, recruiting, canvassing or campaigning; no supply to third parties without consent (s31(2)) |
+| **Health or sex life** | s32 | Processing by medical professionals, healthcare institutions or social services for treatment, care or administration; insurers, medical schemes, administrators and managed care organisations for risk assessment (if no objection), performance or enforcement of the agreement; schools for special support; bodies managing the care of a child; public bodies for prison or detention measures; administrative bodies, pension funds, employers or institutions working for them, to implement laws, pension regulations or collective agreements creating health-dependent rights, or for reintegration or support of workers (s32(1)). Confidentiality duty required (s32(2)–(3)). Research and public-health processing is not in s32: use s27 |
+| **Criminal behaviour** | s33(1) | Processing by bodies charged by law with applying criminal law, or by responsible parties who obtained the information in accordance with the law. Personnel information: per rules established in compliance with labour legislation (s33(2)). No credit-bureau exception |
+| **Biometric information** | s33(1)–(2) | Same authorisation as criminal behaviour: bodies charged by law with applying criminal law, or responsible parties who obtained the information in accordance with the law. No separate identification or security exception; personnel information per s33(2) |
+
+### Health-information Regulations (in force 6 March 2026)
+
+The Regulations relating to the Processing of Data Subjects' Health Information by Certain Responsible Parties, 2026 (GN 7198, GG 54268) apply to insurance companies, medical schemes, medical scheme administrators, managed healthcare organisations, administrative bodies, pension funds, **employers** and institutions working for them, and applicable operators (reg 3.1). They require:
+
+| Requirement | Reg |
+|---|---|
+| Appropriate, reasonable technical and organisational measures (s19), including secure handling and proper disposal of physical and electronic health records | 5.1–5.2, 5.4 |
+| Processing only under a duty of confidentiality by law, office, employment, profession or written agreement (s32(2)) | 5.3 |
+| No transfer of health information to a third party in a foreign country unless a s72(1) ground is met | 6.1 |
+
+They do not create new authorisations: a s27 or s32 ground is still required (reg 4.1). "Health information" covers physical and mental health, not sex life (reg 1).
 
 ### General exceptions (s27(1))
 
@@ -277,7 +289,9 @@ A **child** under POPIA is a natural person under the age of 18 years who is not
 | General prohibition | s34(1) | Processing children's PI is prohibited |
 | Competent person consent | s35(1)(a) | A competent person must consent on behalf of the child |
 | Best interests | s35(1) read with Children's Act | Processing must be in the best interests of the child |
-| Capacity to consent | s35(2) | A child who has capacity and is sufficiently mature may consent independently — assessed case by case |
+| Regulator authorisation | s35(2)–(3) | On application and by Gazette notice, the IR may authorise processing in the public interest with appropriate safeguards, subject to conditions. s35 has no mature-child consent exception |
+
+Unsettled whether a minor with statutory capacity for the decision is a "child" as defined in s1; default to treating all under-18s as children.
 
 ### s35 exceptions to the prohibition
 
@@ -287,8 +301,8 @@ A **child** under POPIA is a natural person under the age of 18 years who is not
 | Necessary to establish/exercise/defend right or obligation in law | s35(1)(b) | Legal proceedings, statutory obligations |
 | Necessary for compliance with international public law | s35(1)(c) | International obligations |
 | Historical/statistical/research with adequate safeguards | s35(1)(d) | Research use with de-identification |
-| Deliberately made public by child | s35(1)(e) | Child has made PI public — rare |
-| Processing relates to PI of parent/guardian and necessary for function | s35(2) | Administrative processing of family data |
+| Deliberately made public by child | s35(1)(e) | Child has made PI public **with the consent of a competent person** — rare |
+| Regulator authorisation | s35(2) | Public-interest authorisation by Gazette notice, on application by the responsible party |
 
 ### Cross-border transfer of children's PI
 
@@ -300,16 +314,16 @@ When children's PI is transferred to a foreign country without adequate protecti
 
 ### DBE precedent
 
-The Department of Basic Education (DBE) case is the leading enforcement precedent on children's PI:
+The Department of Basic Education (DBE) matric-results matter is the leading litigated children's-PI matter, but its outcome is not final:
 
 | Aspect | Detail |
 |---|---|
 | **Facts** | DBE published matric examination results in newspapers |
-| **PI involved** | Names, ID numbers, examination results of children (matriculants under 18) |
-| **IR finding** | Processing children's PI without adequate safeguards, wide publication amplified privacy impact |
-| **Outcome** | R5M fine — among the largest IR fines issued |
-| **Status** | Supreme Court appeal pending as of 2025/26 — fine has not been set aside |
-| **Significance** | Established that even routine government functions must comply with children's PI protections |
+| **PI involved** | Examination numbers and results only (no names or ID numbers) |
+| **IR finding** | Publication required consent (or a guardian's consent); enforcement notice, then R5M infringement notice (23 December 2024) for non-compliance |
+| **High Court** | Full court (12 December 2025, case 148459/24) set both notices aside: publication by examination number is not processing of "personally identifiable information" |
+| **Status (1 December 2026)** | Leave refused 3 June 2026; SCA granted leave (announced by a party, AfriForum, 18 September 2026; no SCA order or hearing date found; confirm with the SCA registry before relying). Set-aside order suspended pending appeal (Superior Courts Act s18(1)); whether the notices are enforceable meanwhile is disputed (POPIA s95(3) speaks of the responsible party's appeal against the notice; here the appellant is the Regulator) |
+| **Significance** | Contested: do not cite for the proposition that publishing results by examination number is processing of children's PI |
 
 ---
 
@@ -366,8 +380,8 @@ Responsible parties should maintain a **cross-border transfer register** documen
 | # | Flag | Statute | What to check | Enforcement precedent |
 |---|---|---|---|---|
 | 1 | Cross-border transfer without safeguards | POPIA s72 | Is PI being transferred to a foreign country? Which s72 ground applies? Is a binding agreement in place? | No enforcement yet — IR guidance note expected 2025/26 |
-| 2 | Special PI transfer to inadequate country without prior authorisation | POPIA s57(1)(d), s59 | Is special PI (s26–s33) or children's PI (s34–s35) being transferred to a country without adequate protection? Has prior authorisation been obtained from the IR? | s59 makes failure a criminal offence — fine up to R10M or 12 months imprisonment |
-| 3 | Children's PI without competent person consent | POPIA s34–s35 | Is the data subject under 18? Has a competent person consented? Is the processing in the child's best interests? | DBE matric results (R5M fine) |
+| 2 | Special PI transfer to inadequate country without prior authorisation | POPIA s57(1)(d), s59 | Is special PI (s26–s33) or children's PI (s34–s35) being transferred to a country without adequate protection? Has prior authorisation been obtained from the IR? | s59 makes failure a criminal offence — fine (by ratio, currently up to R40 000) or imprisonment up to 12 months, or both (s107(b)); administrative fine up to R10M (s109) |
+| 3 | Children's PI without competent person consent | POPIA s34–s35 | Is the data subject under 18? Has a competent person consented? Is the processing in the child's best interests? | DBE matric results (R5M fine set aside Dec 2025; SCA appeal pending) |
 | 4 | Special PI without authorisation | POPIA s26–s33, s27 | Which special PI category? Which s27 exception applies? Is third-party processing or cross-border triggering s57? | IR Guidance Note on special PI issued |
 | 5 | Cloud storage in foreign jurisdiction without s72 assessment | POPIA s72 | Where is PI hosted? Is replication occurring across regions? Do support staff access from outside SA? | Common compliance gap — especially with global SaaS providers |
 | 6 | Binding agreement uses unmodified GDPR SCCs | POPIA s72(1)(a) | Does the agreement reference POPIA provisions? Does it cover juristic persons? Does it use POPIA terminology? | Unmodified SCCs may not satisfy s72(1)(a) "adequate" standard |

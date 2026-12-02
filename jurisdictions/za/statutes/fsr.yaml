@@ -4,38 +4,46 @@ last_confirmed: "2026-05-20"
 source_url: "https://www.treasury.gov.za/legislation/acts/2017/FSR%20Act%209%20of%202017.pdf"
 
 sections:
+  cyber_incident_notification:
+    ref: "Joint Standard 2 of 2024 para 9.1; Joint Notice 2 of 2026 (FSR Act s107)"
+    value: 24
+    unit: "hours after classification as material"
+    effective_from: "2026-09-01"
+    effective_until: null
+    effect: "Financial institutions listed in Joint Standards 1 of 2023 and 2 of 2024 must submit the prescribed template within 24 hours of classifying an IT or cyber incident as material, the impact part within 14 calendar days of that notification, and the full report on timelines agreed with the responsible authority. The PA (Umoja Portal) or FSCA (Joint Standards Submission Portal) receives it, depending on the institution."
+    note: "Joint Standard 2 of 2024 in force 1 June 2025 (Joint Notice 1 of 2024); notification duty (para 9.1) existed from then, form and timing from 1 September 2026. Joint Standard 1 of 2023 in force 15 November 2024. Payment institutions: SARB NPS Directive 1 of 2024 (GN 4835, GG 50665). PA to start withdrawing Directive 2 of 2019 (banks)."
   pa_standards_making:
-    ref: "FSR Act s98-106"
+    ref: "FSR Act s105, s108"
     value: "Prudential Authority may make prudential standards for financial institutions it supervises"
-    effective_from: "2018-04-01"
+    effective_from: "2018-03-29"
     effective_until: null
     effect: "The Prudential Authority has power to make, amend, and revoke prudential standards applicable to financial institutions under its supervision. Standards may prescribe requirements relating to capital adequacy, liquidity, governance, risk management, and other prudential matters."
 
   fsca_conduct_standards:
-    ref: "FSR Act s107-115"
-    value: "Financial Sector Conduct Authority may make conduct standards for financial institutions and financial products"
-    effective_from: "2018-04-01"
+    ref: "FSR Act s106, s108"
+    value: "Financial Sector Conduct Authority may make conduct standards for financial institutions, their representatives and key persons, and contractors"
+    effective_from: "2018-03-29"
     effective_until: null
     effect: "The Financial Sector Conduct Authority has power to make, amend, and revoke conduct standards governing how financial institutions conduct business, treat customers, and market financial products and services."
 
   joint_standards:
-    ref: "FSR Act s126"
-    value: "PA and FSCA may make joint standards on matters within both regulators' mandates"
-    effective_from: "2018-04-01"
+    ref: "FSR Act s107"
+    value: "PA and FSCA may make joint standards on any matter on which either may make a standard"
+    effective_from: "2018-03-29"
     effective_until: null
-    effect: "The Prudential Authority and the Financial Sector Conduct Authority may jointly make standards on matters that fall within both their regulatory mandates. Joint standards are binding on the relevant financial institutions."
+    effect: "The Prudential Authority and the Financial Sector Conduct Authority may make joint standards on any matter in respect of which either of them has the power to make a standard. Joint standards are binding on the relevant financial institutions."
 
   consultation_procedure:
-    ref: "FSR Act s131-136"
-    value: "publish draft standard and invite comment; 30-60 days typical comment period"
-    effective_from: "2018-04-01"
+    ref: "FSR Act s98-104"
+    value: "publish draft standard and invite submissions; at least six weeks"
+    effective_from: "2018-03-29"
     effective_until: null
-    effect: "Before making a standard, the relevant regulator must publish a draft and invite interested persons to submit comments within a specified period. The regulator must consider submissions received and may hold public hearings. Final standards must be published in the Gazette."
-    note: "The Act does not fix a minimum comment period; 30-60 days is the regulators' standard practice"
+    effect: "Before making a standard, the regulator must publish the draft, a statement of need and intended operation, a statement of expected impact and a notice inviting submissions, and allow at least six weeks (s98(1)-(2)). A materially different version must go through the process again (s99). The regulator must consider submissions and submit the standard to Parliament for at least 30 days while in session (s103(1)), publish a consultation report (s104), and publish the standard in the Register after making it (s102(2))."
+    note: "Urgent instruments: at least seven days, where the s98 process is likely to prejudice financial customers, harm the financial system or defeat the object (s100). The Register is the Financial Sector Information Register; until Part 2 of Chapter 17 commences, publication on the maker's website is enough (GN R405 GG 41550 reg 5). A standard takes effect on publication or the later date it states (s102(3))."
 
   regulatory_strategy:
-    ref: "FSR Act s144"
-    value: "annual regulatory strategy must be published by each regulator"
+    ref: "FSR Act s47, s70"
+    value: "regulatory strategy must be published by each regulator and reviewed at least annually"
     effective_from: "2018-04-01"
     effective_until: null
-    effect: "The Prudential Authority and the Financial Sector Conduct Authority must each publish an annual regulatory strategy setting out their regulatory priorities, planned standards, and supervisory focus areas for the coming year."
+    effect: "The Prudential Authority and the Financial Sector Conduct Authority must each adopt and publish a regulatory strategy stating regulatory and supervisory priorities and key outcomes for the next three years, and review it at least annually."

@@ -32,7 +32,7 @@ POPIA establishes **8 conditions for the lawful processing** of personal informa
 | 3 | Purpose specification | s13–s14 | PI must be collected for a specific, explicitly defined, and lawful purpose, and not retained beyond necessity |
 | 4 | Further processing limitation | s15 | Secondary processing must be compatible with the original purpose, unless an exception applies |
 | 5 | Information quality | s16 | PI must be complete, accurate, not misleading, and updated where necessary |
-| 6 | Openness | s17–s18 | The responsible party must notify the IR and inform data subjects at collection |
+| 6 | Openness | s17–s18 | The responsible party must maintain documentation of its processing operations (s17) and inform data subjects at collection (s18) |
 | 7 | Security safeguards | s19–s22 | Appropriate, reasonable technical and organisational measures must be in place |
 | 8 | Data subject participation | s23–s25 | Data subjects must be able to access, correct, and delete their PI |
 
@@ -52,7 +52,7 @@ The responsible party must ensure that the conditions set out in Chapter 3, and 
 | Information Officer | Designate and register an IO with the IR (s55–s56) |
 | Compliance framework | Develop, implement, and maintain a POPIA compliance framework |
 | Continuous improvement | April 2025 amended regulations require the compliance framework to be "continuously improved" |
-| PI impact assessment | Conduct assessments for high-risk processing (recommended, not mandatory) |
+| PI impact assessment | The Information Officer must ensure one is done (Regs 2018 Reg 4(1)(b)) |
 | Training | Ensure all persons processing PI on behalf of the responsible party understand their obligations |
 
 ### April 2025 regulation amendments — continuous improvement
@@ -192,16 +192,17 @@ The responsible party must take reasonably practicable steps to ensure that pers
 
 ### Condition 6 — Openness (s17–s18)
 
-#### s17 — Notification to Information Regulator
+#### s17 — Documentation of processing operations
 
-Before commencing processing, the responsible party must notify the Information Regulator of:
+The responsible party must maintain the documentation of all processing operations under its responsibility, as referred to in PAIA s14 (public bodies) or s51 (private bodies). For a private body the POPIA content of the PAIA manual is (PAIA s51(1)(c)):
 
-- The categories of data subjects and PI processed
-- The purpose of processing
-- A description of the security measures in place
-- Any planned cross-border or third-party transfers
+- The purpose of the processing
+- The categories of data subjects and of the information relating to them
+- The recipients or categories of recipients
+- Planned transborder flows
+- A general description of the information security measures
 
-**Practical note:** Notification is done through the IO registration process via the eServices portal. The IO's registration effectively serves as the s17 notification.
+**Practical note:** s17 does not require notice to the Information Regulator before processing starts, and IO registration (s55(2)) does not discharge s17. Prior notification to the Regulator applies only to s57(1) processing (s58(1)).
 
 #### s18 — Notification to data subject at collection
 
@@ -246,7 +247,7 @@ The responsible party must:
 When PI is processed by an operator:
 
 1. The responsible party must ensure the operator establishes and maintains security measures (s21(1))
-2. The contract must require the operator to notify the responsible party of any security compromise (s22 read with s21)
+2. The operator must notify the responsible party immediately where there are reasonable grounds to believe that PI has been accessed or acquired by an unauthorised person (s21(2))
 3. The operator must treat the PI with the same level of security as if it were the responsible party
 
 #### s22 — Breach notification
@@ -271,9 +272,9 @@ The notification must include:
 
 See the data-subject-rights topic overlay for detailed coverage of:
 
-- s23 right of access (reasonable fee permitted)
+- s23 right of access (confirmation free; record at a prescribed fee, if any)
 - s24 right to correction or deletion (30-day notification per April 2025 regulations)
-- s25 remedies for refusal
+- s25 manner of access (PAIA s18 or s53 form)
 
 ---
 
@@ -290,10 +291,10 @@ The amended POPIA regulations (effective 17 April 2025) significantly strengthen
 | Amendment | Regulation | Effect |
 |---|---|---|
 | Opt-out does NOT constitute consent | Regs 2025 Reg 6 | The mere absence of an opt-out does not mean the data subject has consented to direct marketing |
-| One-message consent rule | s69(3) | A responsible party may send **one** communication to request consent, provided the data subject has not previously objected |
+| One-message consent rule | s69(2) | A responsible party may send **one** communication to request consent, provided the data subject has not previously objected |
 | Recorded telemarketing | Regs 2025 Reg 6 | Telephonic or automated consent requests must be electronically recorded and made available to the data subject free of charge on request |
 | Multi-channel consent | Regs 2025 Reg 6 | Consent forms must be available free of charge through multiple channels: email, telephone, SMS, WhatsApp, fax, or automated calling machine |
-| Existing customer exception | s69(4) | A responsible party may market **similar** products or services to an existing customer who has not objected, provided the customer was given the opportunity to object at time of collection and at each subsequent communication |
+| Existing customer exception | s69(3) | A responsible party may market **similar** products or services to an existing customer who has not objected, provided the customer was given the opportunity to object at time of collection and at each subsequent communication |
 
 ### Direct marketing compliance checklist
 
@@ -301,19 +302,30 @@ The amended POPIA regulations (effective 17 April 2025) significantly strengthen
 |---|---|---|---|
 | 1 | Determine if the communication is "direct marketing" | s1 definition | Any approach to a data subject for the purpose of promoting or offering goods/services or requesting donations |
 | 2 | Check if consent exists | s69(1)(a) | Explicit consent required — opt-out ≠ consent per April 2025 regulations |
-| 3 | Check existing customer exception | s69(4) | Applies only to similar products/services, customer was informed of right to object, and has not objected |
-| 4 | If no consent and no exception: one-message rule | s69(3) | May send one communication to request consent, if data subject has not previously objected |
+| 3 | Check existing customer exception | s69(3) | Applies only to similar products/services, customer was informed of right to object, and has not objected |
+| 4 | If no consent and no exception: one-message rule | s69(2) | May send one communication to request consent, if data subject has not previously objected |
 | 5 | Provide opt-out mechanism | s69(1)(b) | Every direct marketing communication must include an opt-out mechanism |
 | 6 | Process objections immediately | s11(3), Regs 2025 | Multi-channel objection must be honoured (email, WhatsApp, SMS, telephonic) |
 | 7 | Record telephonic consent/marketing | Regs 2025 Reg 6 | Telephonic consent requests must be recorded, recording available free of charge |
 | 8 | Maintain consent records | s8 accountability | Records of consent, opt-outs, and objections must be maintained as compliance evidence |
 
+### CPA opt-out registry (Consumer Protection Act s11 and Regulation 4, as amended 15 April 2026)
+
+In addition to POPIA s69, the CPA Amendment Regulations, 2026 (GN R7380, GG 54521, effective 15 April 2026) apply to direct marketers. Regulation 4(7) requires a direct marketer to:
+
+- Register on the opt-out registry of the National Consumer Commission (NCC), and renew annually (2026 fees: R2,574.00 registration; R1,930.50 renewal; R0.12 per data entry for cleansing)
+- Cleanse its database **monthly** against the registry, and not market to a consumer who has registered a relevant pre-emptive block
+- Not contact any consumer for direct marketing unless registered
+- Be identifiable in every electronic communication
+
+**NCC phasing:** registration 15 September to December 2026; cleansing (no charge) December 2026 to April 2027; consumer blocks from May 2027. The regulations themselves contain no transition period. The NCC's compliance guidelines are in draft (GG 55465, 2 October 2026); the draft says earlier or fresh consent does not override a registered block. Registration does not displace POPIA s69 consent (Information Regulator, April and August 2026).
+
 ### FT Rams precedent
 
-In 2024, FT Rams received the Information Regulator's first enforcement action specifically targeting direct marketing non-compliance:
+In February 2024, FT Rams received the Information Regulator's first enforcement notice specifically targeting direct marketing non-compliance:
 
 - **Facts:** FT Rams continued marketing to individuals who had objected, failed to honour opt-out requests
-- **Outcome:** Enforcement notice and R100K fine
+- **Outcome:** Enforcement notice; later an infringement notice of R100K for not complying with it (the Regulator's November 2025 briefing; its 2024/25 Annual Report says R200K). Unpaid as at November 2025; recovery proceedings instituted
 - **Significance:** Established that the IR will enforce s69 violations as standalone contraventions, not merely as adjuncts to broader privacy complaints
 
 ---

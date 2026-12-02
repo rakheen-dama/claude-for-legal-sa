@@ -69,7 +69,7 @@ There is no separate claim construction hearing. Claim interpretation is done by
 | Interdict (injunction) | Yes |
 | Damages (actual loss) | Yes |
 | Reasonable royalty | Yes |
-| Account of profits | Yes (in some circumstances) |
+| Account of profits | **No** (Patents Act s65(3), (6): interdict, delivery up, damages or a reasonable royalty in lieu) |
 | Enhanced / treble damages | **No** |
 | Attorneys' fees | Only via costs order (party-and-party or attorney-and-client scale) |
 

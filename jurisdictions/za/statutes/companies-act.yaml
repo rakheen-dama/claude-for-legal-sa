@@ -101,10 +101,11 @@ sections:
 
   shareholders_acting_without_meeting:
     ref: "Companies Act s60"
-    value: "requires sufficient holders to constitute quorum AND meet resolution threshold; MOI may restrict"
+    value: "vote in writing within 20 business days of submission; adopted if supported by sufficient voting rights for an ordinary or special resolution; results statement within 10 business days; no AGM business"
     effective_from: "2011-05-01"
     effective_until: null
-    effect: "A resolution that could be voted on at a shareholders meeting may instead be submitted for consideration to shareholders by written consent, provided sufficient shareholders to constitute a quorum have signed and the resolution receives sufficient votes to meet the applicable threshold. The company's MOI may restrict or prohibit the adoption of resolutions by written consent."
+    effect: "A resolution that could be voted on at a shareholders meeting may instead be submitted to the shareholders entitled to vote on it and voted on in writing within 20 business days after submission (s60(1)). It is adopted if supported by persons entitled to exercise sufficient voting rights for it to have been adopted as an ordinary or special resolution at a properly constituted meeting (s60(2)(a)). A director may be elected by written polling of all shareholders entitled to vote (s60(3)). The company must deliver a statement of results to every shareholder entitled to vote within 10 business days (s60(4)). Business the Act or MOI requires to be done at an AGM may not be done this way (s60(5)), and ss112-114 approvals need a meeting (s115(2)(a)). Section 60 has no MOI opt-out; an MOI may impose more onerous requirements (s15(2)(a)(iii))."
+    note: "Whether s60(2)(a) support is measured against all voting rights entitled to be exercised or only those exercised is not settled; use all voting rights entitled to be exercised unless advised otherwise."
 
   personal_financial_interest_declaration:
     ref: "Companies Act s75"
@@ -136,18 +137,32 @@ sections:
 
   audit_committee:
     ref: "Companies Act s94"
-    value: "mandatory for public companies, state-owned companies, and companies with public interest score above prescribed threshold; minimum 3 members, all non-executive, majority independent"
+    value: "mandatory for public companies, state-owned companies, and companies whose MOI requires one (not by public interest score); minimum 3 members, every member a director who meets s94(4)"
     effective_from: "2011-05-01"
     effective_until: null
-    effect: "A public company, state-owned company, or any other company that has a public interest score above the threshold prescribed by the Minister must appoint an audit committee comprising at least 3 members, all of whom must be non-executive directors and the majority of whom must be independent. The audit committee must be elected by shareholders at each annual general meeting."
+    effect: "A public company, state-owned company, or other company required only by its MOI to have an audit committee (ss34(2), 84(1)(c)(ii)) must elect one of at least 3 members at each annual general meeting, unless it is a subsidiary of a company whose audit committee performs the functions for it (s94(2)). A company that must be audited because of its public interest score or activities is not for that reason required to have one (s84(1)(c)(i)). Each member must be a director who is not involved in day-to-day management (or so involved in the previous financial year), not a prescribed officer or full-time employee of the company or a related company (or such in the previous 3 financial years), not a compromised material supplier or customer, and not related to any of them (s94(4)). Section 64 of the Banks Act applies instead of s94(2)-(4) to companies subject to it (s94(1))."
 
   social_ethics_committee:
     ref: "Companies Act s72(4), Reg 43"
-    value: "mandatory for listed public companies, state-owned companies, and companies with public interest score of 500 or more in any 2 of previous 5 years"
+    value: "mandatory for listed public companies, state-owned companies, and companies with public interest score above 500 in any 2 of previous 5 years"
     effective_from: "2011-05-01"
     effective_until: null
-    effect: "A listed public company, state-owned company, or any other company that had a public interest score of 500 or more points in any 2 of the preceding 5 years must appoint a social and ethics committee. The committee monitors the company's activities relating to social and economic development, good corporate citizenship, the environment, health and safety, consumer relationships, and labour and employment."
-    note: "2024 amendment (effective 27 Dec 2024): majority of members must be non-executive directors"
+    effect: "A listed public company, state-owned company, or any other company that scored above 500 points in any 2 of the previous 5 years must appoint a social and ethics committee, unless it is a subsidiary whose holding company's committee performs the functions for it or it is exempted by the Tribunal (Reg 43(2), s72(5)-(6A)). The committee monitors the company's activities relating to social and economic development, good corporate citizenship, the environment, health and safety, consumer relationships, and labour and employment."
+    note: "For composition and election from 27 December 2024 see social_ethics_committee_composition. s72(6B) and s72(12) have not commenced."
+
+  social_ethics_committee_composition_pre_2024:
+    ref: "Companies Regulations Reg 43(4)"
+    value: "at least 3 directors or prescribed officers, at least 1 a non-executive director not involved in day-to-day management within the previous 3 financial years"
+    effective_from: "2011-05-01"
+    effective_until: "2024-12-26"
+    effect: "Before s72(7A) the committee had to comprise at least three directors or prescribed officers, at least one of whom was a director not involved in day-to-day management within the previous three financial years. The same composition applies to companies other than public and state-owned companies under s72(7A)(b)."
+
+  social_ethics_committee_composition:
+    ref: "Companies Act s72(7A), (8A), (9A), (11); s61(8)(c)(iii) (Companies Amendment Act 16 of 2024; Proc 238 GG 51837)"
+    value: "public and state-owned companies: elected at each AGM, majority non-executive directors; other companies: appointed annually by the board"
+    effective_from: "2024-12-27"
+    effective_until: null
+    effect: "The committee has at least three members. In a public or state-owned company the majority must be directors not involved in day-to-day management, now or in the previous three financial years, and the company must elect the committee at each annual general meeting. In any other company the members must be at least three directors or prescribed officers, at least one a director not so involved within the previous three financial years, and the board appoints the committee annually. The board appoints the first members within 12 months (s72(8A)) and fills a vacancy within 40 days (s72(11))."
 
   disposal_of_assets_threshold:
     ref: "Companies Act s112"
@@ -190,7 +205,7 @@ sections:
     unit: "percent of voting securities"
     effective_from: "2011-05-01"
     effective_until: null
-    effect: "Any person who, alone or together with a related or inter-related person or persons acting in concert, acquires a beneficial interest in sufficient securities of a regulated company such that the person holds 35% or more of the voting rights must make a mandatory offer to all remaining holders."
+    effect: "Any person who, alone or together with a related or inter-related person or persons acting in concert, could exercise less than 35% of the voting rights of a regulated company before an acquisition and, as a result of it, can exercise 35% or more, must make a mandatory offer to all remaining holders (s123(2)-(4), Reg 86(1)). A re-acquisition of its own securities by the company can be the triggering acquisition (s123(2)(a)(i)). Further acquisitions by a person already at 35% or more do not trigger a new mandatory offer."
     note: "Concert party holdings aggregated; notice to remaining shareholders within 1 business day of crossing threshold"
 
   squeeze_out_threshold:
@@ -211,10 +226,10 @@ sections:
 
   appraisal_rights:
     ref: "Companies Act s164"
-    value: "dissenting shareholders who voted against fundamental transaction may demand payment of fair value for shares; court determines fair value if parties disagree"
+    value: "dissenting shareholders who gave prior written objection (unless s164(6) applies) and voted against the resolution may demand payment of fair value for shares; shareholder may apply to court if no offer or inadequate offer"
     effective_from: "2011-05-01"
     effective_until: null
-    effect: "A shareholder who gave notice of objection to a fundamental transaction and voted against the resolution, or who was not present at the meeting and is entitled to vote, may demand that the company pay fair value for all of that shareholder's shares. If the company and the shareholder cannot agree on fair value, a court must determine the fair value."
+    effect: "A shareholder who gave written notice of objection before the vote (not required if the company failed to give notice of the meeting or omitted the s164 statement from it, s164(6)), voted against the resolution and complied with the procedure in s164 may demand that the company pay fair value for all of that shareholder's shares. A holder who was absent or abstained does not qualify (s164(5)(c)(i)). It applies to ss112-114 transactions and to an MOI amendment materially adverse to the holder's class (s164(2)). A shareholder who receives no offer, or considers it inadequate, may apply to court (s164(14))."
 
   regulated_company_private:
     ref: "Companies Act s118(1)(c)(i)"

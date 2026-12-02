@@ -106,17 +106,22 @@ Section 60 permits shareholders to adopt resolutions without holding a meeting, 
 
 ### Requirements
 
-1. **Quorum** — the shareholders who consent must collectively hold sufficient voting rights to constitute a quorum for a meeting at which the resolution could have been voted on.
-2. **Resolution threshold** — the written consents received must meet the threshold for the type of resolution:
-   - **Ordinary resolution**: >50% of the voting rights exercised (s65(7)).
-   - **Special resolution**: ≥75% of the voting rights exercised (s65(9)).
-3. **MOI restrictions** — the MOI may restrict or prohibit the use of written consent resolutions.
+1. **Submission** — the resolution is submitted to the shareholders entitled to vote on it (s60(1)(a)).
+2. **Voting window** — they vote in writing within **20 business days** after submission (s60(1)(b)).
+3. **Resolution threshold** — the resolution must be supported by persons entitled to exercise sufficient voting rights to adopt it at a properly constituted meeting (s60(2)(a)):
+   - **Ordinary resolution**: >50% (s65(7)), or the higher MOI percentage (s65(8)).
+   - **Special resolution**: ≥75% (s65(9)), or the different MOI percentage (s65(10)).
+   - Whether that is measured against **all** voting rights or only those exercised is not settled; the safe course is all voting rights entitled to be exercised.
+4. **Director elections** — by written polling of all shareholders entitled to vote (s60(3)).
+5. **Results statement** — delivered to every shareholder entitled to vote within **10 business days** after adoption or election (s60(4)).
+6. **Not available** for business the Act or MOI requires at an AGM (s60(5)), or for ss112–114 approvals, which need a meeting (s115(2)(a)).
+7. **MOI** — s60 has no MOI opt-out, but an MOI may impose more onerous requirements (s15(2)(a)(iii)); check it.
 
 ### Practical use
 
 - The most practical application is **unanimous written consent** by all shareholders, which avoids any quorum or threshold calculation issues.
-- For companies with a single shareholder, written consent is the standard method for passing resolutions.
-- For special resolutions (e.g., MOI amendments per s16, name changes, fundamental transactions), the ≥75% threshold applies to **all voting rights**, not just those exercised, making written consent impractical unless a very high percentage of shareholders participate.
+- A profit company (other than a state-owned company) with a single shareholder is not bound by ss59–65; that shareholder may act without formalities unless the MOI provides otherwise (s57(2)).
+- For special resolutions (e.g., MOI amendments per s16, name changes), getting 75% of **all** voting rights may be impractical unless a very high percentage of shareholders participate.
 
 ### Effective date
 
@@ -250,16 +255,18 @@ An audit committee is mandatory for:
 
 - **Public companies** (Ltd)
 - **State-owned companies** (SOC Ltd)
-- Companies with a **public interest score** above the prescribed threshold (Reg 28)
+- Companies whose **MOI** requires one (ss34(2), 84(1)(c)(ii), 94(2))
+
+A public interest score does **not** trigger an audit committee, even where it requires an audit (s84(1)(c)(i)). A subsidiary is excused if its holding company's audit committee performs the functions for it (s94(2)). Section 94(2)–(4) does not apply to companies subject to s64 of the Banks Act (s94(1)).
 
 ### Composition
 
 | Requirement | Standard |
 |---|---|
 | Minimum members | 3 |
-| Director status | All members must be **non-executive** directors |
-| Independence | A **majority** of members must be independent |
-| Qualifications | At least one member must have relevant qualifications or experience in finance, accounting, or auditing |
+| Director status | **Every** member must be a director not involved in day-to-day management now or in the previous financial year (s94(4)(a), (b)(i)) |
+| Independence | **Every** member: not a prescribed officer or full-time employee of the company or a related company in the previous 3 financial years; not a compromised material supplier or customer; not related to such a person (s94(4)(b)–(c)) |
+| Qualifications | At least **one-third** of members must have qualifications or experience in economics, law, corporate governance, finance, accounting, commerce, industry, public affairs or human resource management (Reg 42) |
 
 ### Election
 
@@ -276,9 +283,9 @@ Section 94(7) prescribes the following functions:
 5. **Receive and deal with** any concerns or complaints relating to accounting practices, internal audit, the content or auditing of financial statements, internal financial controls, or any related matter (including reportable irregularities under the Auditing Profession Act).
 6. **Make submissions** to the board on any matter concerning the company's accounting policies, financial controls, records, and reporting.
 
-### Overlap restriction
+### Overlap with the social and ethics committee
 
-Members of the audit committee may **not** simultaneously serve on the social and ethics committee.
+Neither s94, s72 nor Reg 43 bars a member from serving on both committees; each must still meet the requirements of both. Check the MOI and committee charters.
 
 ---
 
@@ -290,13 +297,19 @@ A social and ethics committee is mandatory for:
 
 - **Listed public companies**
 - **State-owned companies** (SOC Ltd)
-- Companies with a **public interest score of ≥500** in any two of the previous five financial years (Reg 43(1))
+- Companies with a **public interest score above 500** in any two of the previous five years (Reg 43(1)(c))
 
 ### Composition
 
-**Pre-2024 amendment:** At least 3 members, including at least one director.
+**Pre-2024 amendment, and still for companies other than public and state-owned companies (s72(7A)(b)):** At least 3 directors or prescribed officers, at least one a director not involved in day-to-day management within the previous 3 financial years (Reg 43(4)).
 
-**2024 amendment (effective 27 December 2024):** For public companies and state-owned companies, a **majority** of members must be **non-executive directors** who have not been involved in the day-to-day management of the company's business in the previous **3 financial years**.
+**2024 amendment (effective 27 December 2024):** For public companies and state-owned companies, at least 3 members, a **majority** of whom must be **non-executive directors** who have not been involved in the day-to-day management of the company's business in the previous **3 financial years** (s72(7A)(a)).
+
+### Election and appointment (from 27 December 2024)
+
+- **Public and state-owned companies** — elected by the company at **each AGM** (s72(9A)(a); s61(8)(c)(iii)).
+- **Other companies** — appointed **annually by the board** (s72(9A)(b)).
+- The board appoints the first members (s72(8A)) and fills a vacancy within **40 days** (s72(11)).
 
 ### Prescribed monitoring functions (Reg 43(5))
 
@@ -389,12 +402,12 @@ The King IV Report on Corporate Governance for South Africa (2016) replaces King
 
 | Feature | Audit Committee (s94) | Social & Ethics Committee (s72(4)) | Remuneration Committee (King IV) |
 |---|---|---|---|
-| Mandatory for | Public, SOC, high-PI-score | Listed public, SOC, PI ≥500 | JSE-listed (King IV / JSE LR) |
-| Min members | 3 | 3 (at least 1 director) | 3 (King IV) |
-| Composition | All non-exec, majority independent | Majority non-exec (2024 amendment) | Majority non-exec, majority independent |
+| Mandatory for | Public, SOC, MOI-required | Listed public, SOC, PI above 500 | JSE-listed (King IV / JSE LR) |
+| Min members | 3 | 3 | 3 (King IV) |
+| Composition | All directors meeting s94(4) | Public/SOC: majority non-exec directors; others: at least 1 (s72(7A)) | Majority non-exec, majority independent |
 | Chair | Independent non-exec | Director or prescribed officer | Independent non-exec |
 | Key function | Auditor nomination, financial oversight | Social/economic/environmental monitoring | Remuneration policy, director pay |
-| Election | By shareholders at AGM | By board | By board |
+| Election | By shareholders at AGM | Public/SOC: at AGM (s72(9A)(a)); others: by board annually | By board |
 | Statutory basis | Companies Act s94 | Companies Act s72(4), Reg 43 | King IV (no statutory basis) |
 | Reporting | To shareholders at AGM | To shareholders at AGM | Remuneration policy & report now statutory for public/SOC (ss30A/30B) |
 

@@ -1,6 +1,6 @@
 # IP Enforcement — South African Framework
 
-This overlay covers SA enforcement mechanisms: interdicts, damages, account of profits, Anton Piller orders, Counterfeit Goods Act criminal enforcement, forum, and costs. Loaded by cease-desist, infringement-triage, and fto-triage when jurisdiction = ZA.
+This overlay covers SA enforcement mechanisms: interdicts, damages (no account of profits), Anton Piller orders, Counterfeit Goods Act criminal enforcement, forum, and costs. Loaded by cease-desist, infringement-triage, and fto-triage when jurisdiction = ZA.
 
 ---
 
@@ -28,9 +28,9 @@ In SA, the equivalent of a US injunction is an **interdict** (not an "injunction
 
 ---
 
-## 2. Damages — compensatory only
+## 2. Damages — compensatory, with one copyright exception
 
-SA damages for IP infringement are **compensatory only**. There are no treble or punitive damages available in ordinary civil IP proceedings.
+SA damages for IP infringement are **compensatory**. There are no treble or punitive damages available in ordinary civil IP proceedings. The exception is copyright: a court may award **additional damages** under Copyright Act s24(3).
 
 ### Calculation methods
 
@@ -39,9 +39,9 @@ SA damages for IP infringement are **compensatory only**. There are no treble or
 | **Lost profits** | The profits the plaintiff would have earned but for the infringement. Requires evidence of actual sales diverted. | Where the plaintiff and infringer compete directly in the same market |
 | **Price erosion** | Reduction in the plaintiff's prices caused by the infringer's lower-priced competing goods. | Where market price was depressed by the infringement |
 | **Reasonable royalty** | The licence fee that a willing licensor and willing licensee would have agreed in a hypothetical arm's-length negotiation at the date infringement began. | Where lost profits are difficult to establish; useful as a floor |
-| **Account of profits** | Disgorgement of the infringer's profits attributable to the infringement. An alternative to damages — plaintiff must elect between damages and account of profits. | Where the infringer made substantial profits; useful when plaintiff's provable loss is low but infringer's gain is high |
+| **Additional damages (copyright only)** | Discretionary addition to damages, having regard to the flagrancy of the infringement and any benefit to the infringer (Copyright Act s24(3)). | Flagrant copyright infringement where effective relief would not otherwise be available |
 
-**No double recovery:** The plaintiff elects between damages and account of profits — they cannot obtain both.
+**No account of profits:** Disgorgement of the infringer's profits is not available in South Africa (*Montres Rolex SA v Kleynhans* 1985 (1) SA 55 (C)); the statutory remedies are interdict, removal or delivery up, damages, or a reasonable royalty **in lieu of** damages (Trade Marks Act s34(3), Designs Act s35(3), Patents Act s65(3) and (6), Copyright Act s24(1)–(1A)). Claim damages or the royalty, not both.
 
 **Wasted costs:** In addition to the substantive remedy, the successful plaintiff recovers costs on the party-and-party scale (see costs section below).
 
@@ -161,11 +161,11 @@ SA follows the **loser-pays** costs principle. The unsuccessful party in civil I
 
 | US concept | Why it does not apply in SA |
 |---|---|
-| **Treble/enhanced damages** | SA damages are compensatory only. Courts may not award treble or enhanced damages in civil IP proceedings. 35 USC §284 (patent) and 15 USC §1117 (trademark) enhancements are US statutory — no SA equivalent. |
+| **Treble/enhanced damages** | SA damages are compensatory. Courts may not award treble damages in civil IP proceedings. The only enhancement is Copyright Act s24(3) additional damages. 35 USC §284 (patent) and 15 USC §1117 (trademark) enhancements are US statutory — no SA equivalent. |
 | **Punitive damages** | Not available in SA private-law IP proceedings. SA delict is compensatory. |
 | **ITC Section 337 exclusion orders** | US International Trade Commission exclusion orders preventing import of infringing goods. SA has no equivalent. Border enforcement relies on SARS customs and the Counterfeit Goods Act. |
 | **TRO under DTSA (18 USC §1836)** | US ex parte seizure order specific to trade secrets under the federal statute. SA uses Anton Piller orders from the High Court — common law, broader scope. |
 | **19 USC customs seizure** | US Customs and Border Protection seizure of counterfeit goods based on recorded trademark/copyright registrations. SA uses SARS customs combined with Counterfeit Goods Act enforcement. |
-| **Willfulness requirement for enhanced damages** | US patent/copyright law requires finding of willful infringement to unlock enhanced remedies. SA has no equivalent gateway — damages are always compensatory regardless of willfulness. |
+| **Willfulness requirement for enhanced damages** | US patent/copyright law requires finding of willful infringement to unlock enhanced remedies. SA has no equivalent gateway for patents, trade marks or designs. In copyright, flagrancy is relevant to additional damages under s24(3). |
 | **Permanent injunction (eBay v MercExchange standard)** | US four-factor test for permanent injunctions in patent cases. SA uses the SA interdict standard — different requirements, no eBay analysis. |
 | **Jury trial in IP matters** | SA has no jury system. IP cases are heard by a judge sitting alone (or in some cases by the Commissioner of Patents). |

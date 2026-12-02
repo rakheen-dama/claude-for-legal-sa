@@ -15,11 +15,14 @@ Under SA law, where an employee creates a work **in the course of their employme
 | Employee creates work in ordinary course of employment | Employer |
 | Employee creates work outside working hours and outside employment scope | Employee |
 | Independent contractor creates a work for a client | **Contractor** (not the client — see s21(1)(c) for specific exceptions) |
-| Computer program or article commissioned from a contractor | **Contractor**, unless a written assignment is executed |
+| Computer program commissioned from a contractor | **The person who exercised control over the making of the program** is its author and first owner (s1(1) "author" para (i); s21(1)(a)). Often the contractor, but it can be the client — see below. Get a written assignment in either case |
+| Article, report or other literary or artistic work commissioned from a contractor (not listed in s21(1)(c)) | **Contractor**, unless a written assignment is executed |
 
-**Section 21(1)(c) exception:** Where copyright subsists in a cinematograph film, a sound recording, a computer program, or a work made in the pursuance of a commission, the person who commissioned the work owns copyright — but only if the work falls within these specific categories and is commissioned as such. Outside these categories, the contractor owns.
+**Section 21(1)(c) exception:** Where a person commissions the taking of a photograph, the painting or drawing of a portrait, or the making of a gravure, a cinematograph film or a sound recording, pays or agrees to pay for it, and the work is made in pursuance of that commission, that person owns the copyright, subject to s21(1)(b) and to any agreement to the contrary (s21(1)(e)). The list is closed: it does not cover computer programs or commissioned works generally. Outside it, the author (normally the contractor) owns.
 
-**Practice rule:** Do not assume the client owns copyright in commissioned work. Check the category and whether a written assignment is in place. A professional services contract without an IP assignment clause leaves IP ownership with the contractor.
+**Computer programs — control test:** The author is "the person who exercised control over the making of the computer program" (s1(1)). Control is wider than in the employment relationship, so a commissioning client can be the author even where an independent contractor wrote the code: *Haupt t/a Softcopy v Brewers Marketing Intelligence* 2006 (4) SA 458 (SCA) para 41 (detailed instructions, work submitted for checking and approval, authority over the programmer). Giving functional requirements, reviewing progress periodically and testing the result do not, without more, amount to control: *Bergh v Agricultural Research Council* [2020] ZASCA 30 para 63. The party claiming control must prove it (para 59).
+
+**Practice rule:** Do not assume the client owns copyright in commissioned work. Check the category and whether a written assignment is in place. A professional services contract without an IP assignment clause usually leaves IP ownership with the contractor (subject to s21(1)(c) and, for computer programs, the control test).
 
 ---
 
@@ -28,7 +31,7 @@ Under SA law, where an employee creates a work **in the course of their employme
 | Feature | SA Copyright Act s21 | US 17 USC §101 (work made for hire) |
 |---|---|---|
 | Employment works | Employer owns where work is made in course of employment | Employer owns where work is prepared by an employee within the scope of employment |
-| Commissioned works | Contractor owns (except specific s21(1)(c) categories) | Client owns ONLY if: (a) falls in 9 statutory categories AND (b) parties signed a written WMFH agreement |
+| Commissioned works | Contractor owns (except s21(1)(c) works; for computer programs, whoever exercised control over the making) | Client owns ONLY if: (a) falls in 9 statutory categories AND (b) parties signed a written WMFH agreement |
 | US §101 categories | Not applicable | Contribution to collective work, part of motion picture, translation, supplementary work, compilation, instructional text, test, answer material, atlas |
 | Written requirement | Assignment must be in writing (s22(3)); no statutory list of qualifying categories | WMFH designation must be in a written agreement |
 
@@ -179,7 +182,7 @@ Because there is no statutory registration or presumption of protection, **opera
 
 | US concept | Why it does not apply in SA |
 |---|---|
-| **Work made for hire (17 USC §101)** | A distinct US doctrine with a closed list of 9 qualifying categories for commissioned works. SA uses different rules — contractor owns copyright unless a written assignment is executed (s22(3)). Do not use US WMFH analysis for SA agreements. |
+| **Work made for hire (17 USC §101)** | A distinct US doctrine with a closed list of 9 qualifying categories for commissioned works. SA uses different rules — the contractor usually owns copyright unless a written assignment is executed (s22(3)), subject to s21(1)(c) and the control test for computer programs. Do not use US WMFH analysis for SA agreements. |
 | **Defend Trade Secrets Act (DTSA) / 18 USC §1836** | SA has no federal trade secrets statute. Protection is via contract, common law, and delict. DTSA procedures (ex parte seizure, exemplary damages, attorney fees) are not available in SA. |
 | **Inevitable disclosure doctrine** | US doctrine (adopted in some states) allowing employers to restrict former employees from new jobs where disclosure of trade secrets would be "inevitable." SA has not adopted this doctrine. Courts assess actual or threatened breach of confidence, not inevitability. |
 | **Shop rights** | US patent doctrine giving employers a non-exclusive licence to use employee inventions made using company resources. SA law addresses this differently — generally employer owns any patent for an invention made in the scope of employment, subject to the employment contract. |

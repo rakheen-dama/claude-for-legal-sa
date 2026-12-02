@@ -14,13 +14,14 @@ Status: Phase 0 done on branch `fix/za-overlay-delivery` except the open items b
 - [ ] Open the PR.
 
 ## Phase 1: Correct the law (67 HIGH error rows first)
-- [ ] Deadlines and forums: LRA s191, s189A, PAJA s7, prescription ss11/13/15, RAF, asylum, CPA s309B, PAIA s75, Arbitration s33, MCR summary judgment.
-- [ ] Wrong or invented rules: POPIA ss17/35(2)/12(1)(d)/107, CPA 1962 s2, copyright s21, ECTA ss43/45, Companies Act ss60/94/164, takeover creep.
-- [ ] Changed since July: Small Claims R30 000, prescribed rate, VAT R2.3m, Public Procurement Act invalid, Expropriation, EE litigation, FICA, King V, CPA opt-out, Copyright Bill, DBE fine.
-- [ ] `earnings_threshold` pointers resolve to the superseded value. Fix by resolving "open entry" instead of a literal key.
-- [ ] Evals that pin wrong law (written-consent/case-02).
-- [ ] Re-sync `kazi-legal-za/data` (fica, lpa, lpc-rules, magistrates, prescription, superior-courts, contingency-fees are bundled copies with the same errors).
-- [ ] Practitioner sign-off on each HIGH item.
+
+- [x] Batch 1: deadlines and forums (26 items), signed off and applied 2026-12-01.
+- [x] Batch 2: wrong or invented rules (21 items), signed off and applied 2026-12-01.
+- [x] Batch 3: privacy, e-commerce, IP, product (29 items), signed off and applied 2026-12-01.
+- [x] `earnings_threshold` pointers, written-consent eval, Kazi mirrors re-synced.
+- [x] Batch 4: consistency follow-ups (18 items), signed off and applied 2026-12-02.
+- [ ] Changes not rated HIGH in the audit: VAT R2.3m, King V, EE litigation, watchlist statuses, Gauteng mediation.
+- [ ] 63 MED rows and the knock-on notes in the sign-off sheets.
 
 ## Phase 2: Evidence-based verification
 - [ ] Schema: each section needs `verified_against: {source, locator, quote, date, kind}`; `[Gazette — confirmed]` only with a quote.

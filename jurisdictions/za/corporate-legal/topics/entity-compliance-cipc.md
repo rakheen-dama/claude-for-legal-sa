@@ -144,13 +144,12 @@ The PI score is calculated as:
 
 For entities below the audit threshold, the alternative to audited AFS is the **FAS** (Form CoR30.2). The FAS is a self-assessment form completed by the entity confirming basic financial information. It does not require independent verification.
 
-### 2024 Amendment — access restrictions
+### 2024 Amendment — access to company records (NOT YET IN FORCE)
 
-The Companies Amendment Act 16 of 2024 introduced restrictions on third-party access to the AFS of private companies, personal liability companies, and NPCs with a PI score below the prescribed threshold:
+Section 4 of the Companies Amendment Act 16 of 2024, which amends s26, has **not commenced**: it is in neither Proc 238 of 2024 (GG 51837, 27 December 2024) nor Proc 313 of 2026 (GG 54722, 22 May 2026). Check for a later proclamation before relying on either position.
 
-- PI score below **100** (internally prepared AFS): third parties cannot access.
-- PI score below **350** (independently prepared AFS): third parties cannot access.
-- This change was motivated by concerns that small private companies were being unfairly exposed to public scrutiny of their financial information.
+- **In force now:** holders of securities or of a beneficial interest in them (and NPC members) may inspect and copy the AFS (s26(1)(c)). Anyone else may inspect or copy only the securities or members register and the register of directors (s26(2)), subject to s31 (e.g., an unsatisfied judgment creditor, s31(2)) and PAIA (s26(7)).
+- **Once commenced:** third parties gain access to the AFS, MOI, directors' records, securities register and beneficial-interest register (new s26(2)). The AFS right will not apply to a private company, personal liability company or NPC with a PI score below **100** (internally prepared AFS) or below **350** (independently prepared AFS) (new s26(2A)).
 
 ### Board approval
 

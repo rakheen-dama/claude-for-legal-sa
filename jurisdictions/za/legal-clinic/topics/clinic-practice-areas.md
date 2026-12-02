@@ -14,11 +14,11 @@ Applications for protection orders are governed by the Domestic Violence Act 116
 
 - DVA s4: any complainant may apply for a protection order at the Magistrate's Court in the jurisdiction where the complainant or respondent ordinarily resides, or where the domestic violence occurred
 - DVA s4(3): application may also be brought on behalf of the complainant by any person who has a material interest in the wellbeing of the complainant (social worker, friend, family member)
-- DVA s4(5): **URGENT** — where undue hardship would be caused if the application were made only during court hours, the application may be brought before any magistrate or justice of the peace outside court hours
+- DVA s4(5): **URGENT** — the court may consider the application outside court hours or on a non-court day if a reasonable belief exists that the complainant is suffering or may suffer harm if it is not dealt with immediately; the application may then be submitted directly to the court (s4(1)(b)(ii))
 
 **Interim protection order:**
 
-- DVA s5(2): the court **must** issue an interim protection order if there is *prima facie* evidence of domestic violence and the complainant would suffer undue hardship if the order is not issued immediately
+- DVA s5(2): the court **must** issue an interim protection order if there is *prima facie* evidence of domestic violence and that the complainant is suffering or may suffer harm as a result, and the order is immediately necessary to protect the complainant against that harm (from 14 April 2023; the former "undue hardship" test no longer applies)
 - Form 6 (J480) is the prescribed application form. Required sections:
   1. Complainant details (full name, address, contact)
   2. Respondent details (full name, last known address, relationship to complainant)
@@ -35,8 +35,8 @@ Applications for protection orders are governed by the Domestic Violence Act 116
 
 **Enforcement:**
 
-- DVA s8: a suspended warrant of arrest is issued together with the protection order; breach of the order allows immediate arrest without further warrant
-- Clinic must explain the suspended warrant process to the client and ensure SAPS serves both documents together
+- DVA s8: a suspended warrant of arrest is authorised together with the protection order (interim or final); on breach the client hands the warrant and an affidavit to SAPS, which must arrest if there are reasonable grounds to suspect that the client is suffering or may suffer harm as a result, and otherwise must hand the respondent a notice to appear in court (s8(4))
+- Clinic must explain the suspended warrant process to the client and check that the certified copy of the order and the original warrant have been served on the client (ss5(7)(c), 6(5)(b))
 
 **Mandatory reporting:**
 
@@ -49,7 +49,7 @@ Applications for protection orders are governed by the Domestic Violence Act 116
 - Maintenance Act 99 of 1998 s2: the duty to maintain exists between parents and their minor children regardless of the marital status of the parents; also applies to stepchildren and persons in loco parentis
 - s6: proceedings are initiated by lodging a complaint at the maintenance office of the Magistrate's Court; a maintenance officer investigates, attempts mediation, and may refer to court
 - s16: a maintenance order is granted after the court considers the needs of the dependent, the means and earning capacity of the person against whom the order is sought, and the standard of living of the parties
-- s31: failure to comply with a maintenance order is a criminal offence; penalty includes a fine or imprisonment up to one year
+- s31(1): failure to make a payment under a maintenance order is a criminal offence; penalty is a fine or imprisonment up to three years, or imprisonment without the option of a fine (since 9 September 2015)
 
 **Common clinic scenario:** unmarried mother seeking maintenance for a child whose father denies paternity or refuses to pay; clinic assists with:
 
@@ -63,7 +63,7 @@ Applications for protection orders are governed by the Domestic Violence Act 116
 ### Children Act — Parental Rights and Care Proceedings
 
 - Children's Act 38 of 2005 s18: **parental responsibilities and rights** encompass four distinct elements — care, contact, guardianship, and maintenance; a parent may hold all four or only some
-- s21: an unmarried father acquires full parental responsibilities and rights if at the time of the child's birth he was living with the mother in a permanent life-partnership, or if he consented to being identified as the father or paid damages in terms of customary law, subsequently lived with the mother, or contributed to upbringing or expenses for a reasonable period
+- s21: an unmarried father acquires full parental responsibilities and rights if at the time of the child's birth he was living with the mother in a permanent life-partnership, or if, whether or not he lived with her, he (i) consents to be identified as the father, successfully applies under s26 or pays damages in terms of customary law, (ii) contributes or has attempted in good faith to contribute to the child's upbringing for a reasonable period, **and** (iii) contributes or has attempted in good faith to contribute to maintenance expenses for a reasonable period (s21(1)(b); *KLVC v SDI* [2014] ZASCA 222 para 14 left open whether (i)–(iii) are conjunctive — treat all three as required when advising). The duty to maintain does not depend on s21 (s21(2)); disputes over fulfilment must go to mediation (s21(3))
 - s45: every Magistrate's Court is a children's court for purposes of the Act; no special designation is required
 - s7: the best interests of the child is the paramount consideration in all matters concerning the care, protection, and wellbeing of a child
 - s150: a child in need of care and protection is one who has been abandoned, abused, exploited, or is living in circumstances that seriously harm their wellbeing; court may issue an order placing the child in alternative care
@@ -71,7 +71,7 @@ Applications for protection orders are governed by the Domestic Violence Act 116
 **Mandatory reporting — CRITICAL:**
 
 - s110(1): every legal practitioner, social worker, teacher, medical practitioner, and other listed professional who has reasonable grounds to conclude that a child has been abused (including physically, sexually, or through deliberate neglect) **must** report this to a designated child protection organisation (DCPO), a provincial department of social development (DSD) official, or SAPS via Form 22; failure to report is a criminal offence with a maximum penalty of 10 years' imprisonment
-- Sexual Offences Act 32 of 2007 s54: **any person** who has knowledge that a sexual offence has been committed against a child **must** report this to a police official immediately; failure is an offence
+- Sexual Offences Act 32 of 2007 s54 (as substituted from 31 July 2022): **any person** who has **knowledge, reasonable belief or suspicion** that a sexual offence has been committed against a **person who is vulnerable** (s40: a child, a person with a mental disability, and specified young women in education or training, persons in facilities for victims of crime, persons with disabilities in care, and persons aged 60 or older in care) **must** report this immediately to a police official; failure is an offence (fine and/or up to five years)
 
 ---
 
@@ -158,7 +158,7 @@ National Credit Act 34 of 2005 (NCA) governs all credit agreements in South Afri
 - CPA s112: plea procedure — if an accused pleads guilty, the court questions the accused to ensure the plea is made freely and voluntarily, that the accused understands the charge, and that the accused admits all elements of the offence; the court may reject the guilty plea if not satisfied
 - Constitution s35(3)(f): every accused has the right to have a legal practitioner assigned at state expense if substantial injustice would otherwise result; application must be made to the Director of Legal Aid (Legal Aid SA)
 - Legal Aid SA referral: if the matter falls within Legal Aid SA mandate (see clinic-client-access.md), refer immediately; do not act without resources to run the matter through to conclusion
-- CPA s309: appeal from Magistrate's Court to High Court on conviction or sentence or both; notice of appeal must be filed within 14 days of conviction/sentence (court has discretion to condone late filing)
+- CPA s309: appeal from Magistrate's Court to High Court on conviction or sentence or both, **subject to leave**: apply to the trial court within **14 days** of sentence or order (s309B(1)(b); extendable on good cause); if refused, petition the Judge President within **21 days** of the refusal (s309C(2)(b)). No leave needed for life imprisonment imposed by a regional court under s51(1) of Act 105 of 1997 (s309(1)(a) proviso), or for children within Child Justice Act s84(1)
 
 ---
 
@@ -169,7 +169,7 @@ Common law clinic delict matters include motor vehicle accidents, assault by SAP
 **Prescription:**
 
 - Prescription Act 68 of 1969 s11(d): the general prescription period is **3 years** from the date the debt became due; a debt for unliquidated damages becomes due when the creditor has knowledge of the identity of the debtor and the facts giving rise to the debt (s12(3))
-- Special periods: RAF claims — 3 years from date of accident to lodge claim (2 years for hit-and-run); COIDA claims — 12 months from date of accident to lodge with Compensation Fund
+- Special periods: RAF claims — 3 years from the date the cause of action arose to lodge claim (2 years where neither owner nor driver is identified), and 5 years from that date to serve summons; COIDA claims — right lapses 3 years from date of accident if not brought to the Commissioner's attention (s44, from 23 January 2026; telling the employer is not enough); lodge within 12 months as the safe date (s43(1)(a))
 
 **Notice requirements for state organs — CRITICAL:**
 
@@ -179,8 +179,8 @@ Common law clinic delict matters include motor vehicle accidents, assault by SAP
 
 **Road Accident Fund (RAF) claims:**
 
-- RAF Act 56 of 1996 s23: lodgement within 3 years of accident (2 years for hit-and-run or where driver unknown)
-- Summons must be issued within 5 years of accident or 2 years of lodgement (whichever is later)
+- RAF Act 56 of 1996 s23(1): lodgement within 3 years of the cause of action arising where the owner or the driver is identified; prescription does not run against a minor, a detained mental health patient or a person under curatorship (s23(2)). Rescue only, never a planning date: where a mentally incapacitated claimant had no curator, lateness may be excused for as long as compliance was impossible (*Van Zyl NO v RAF* [2021] ZACC 44 paras 118, 126). Where **neither** is identified, lodgement within 2 years irrespective of legal disability, so minority does not help (RAF Regulations 2008 reg 2(1)–(2)); treat the 2 years as absolute, as *Van Zyl* was a s23(1) case and did not decide reg 2
+- Once lodged in time, the claim prescribes 5 years from the date the cause of action arose, not from lodgement (s23(3); reg 2(1)(c)). Issue **and serve** summons within the 5 years; if the last day falls when the court is closed, the period ends on the next working day (*RAF v Masindi* [2018] ZASCA 94)
 - 120-day moratorium: after lodgement, a claimant must allow 120 days for the RAF to investigate before issuing summons (absent acceleration application)
 - Forms: RAF1 (accident report), RAF4 (serious injury assessment by medical practitioner)
 
@@ -205,10 +205,10 @@ Refugees Act 130 of 1998 governs the right to asylum and the status of refugees 
 **Asylum application process:**
 
 1. Person enters South Africa (lawfully or unlawfully) and wishes to apply for asylum
-2. Must present to a Refugee Reception Office (RRO) as soon as practicable — the Standing Committee for Refugee Affairs (SCRA) and Refugee Appeals Authority (now Refugee Appeal Board (RAB)) operate independently
+2. Must present to a Refugee Reception Office (RRO) as soon as practicable — the Standing Committee for Refugee Affairs (SCRA) and Refugee Appeals Authority (RAA, which replaced the Refugee Appeal Board) operate independently
 3. DVR (Department of Home Affairs): asylum seeker is interviewed by a Refugee Status Determination Officer (RSDO)
 4. Refugees Act s22: an **asylum seeker permit** (Section 22 permit) is issued pending determination; the permit authorises the holder to remain in South Africa and to seek employment
-5. s24: if the application is rejected, the applicant may appeal to the Refugee Appeal Board within 30 days of the decision
+5. s24B: if the application is rejected as unfounded (s24(3)(c)), the applicant may appeal to the Refugee Appeals Authority within **10 working days** of receipt of the rejection letter (Refugees Regulations reg 16(1)(a)); a late appeal needs a condonation application, and without an appeal the RSDO's decision becomes final (reg 16(2)–(3)). If rejected as manifestly unfounded, abusive or fraudulent (s24(3)(b)), there is no s24B appeal: the SCRA must review the decision (s24A)
 6. If appeal fails, judicial review under the Promotion of Administrative Justice Act 3 of 2000 (PAJA) in the High Court is available
 
 **Common clinic matters:**
@@ -234,7 +234,7 @@ The following flags must be checked at every client intake and at each supervisi
 
 | # | Flag | Level | Why high-risk | Check | Statute |
 |---|---|---|---|---|---|
-| 1 | Prescription approaching | 🔴 | Claim extinguished if missed. Most common malpractice ground in clinic context. | 3yr default; special periods for RAF (3/2yr lodge), COIDA (12 months). Flag at 6/3/1 months before expiry. | Prescription Act s11–12 |
+| 1 | Prescription approaching | 🔴 | Claim extinguished if missed. Most common malpractice ground in clinic context. | 3yr default; special periods for RAF (3/2yr lodge, 5yr summons), COIDA (3yr lapse, 12-month safe date). Flag at 6/3/1 months before expiry. | Prescription Act s11–12 |
 | 2 | State organ notice period | 🔴 | 6-month written notice required before issuing summons against State organs. Failure bars the claim. | Is opposing party SAPS, government hospital, or municipality? Has notice been served? | Act 40 of 2002 s3 |
 | 3 | DVA urgency — client safety | 🔴 | DVA s4(5) allows urgent applications outside court hours. Delay endangers client and potentially constitutes negligence. | Immediate physical safety risk? File same-day; brief clinic director. | DVA ss4–5 |
 | 4 | Mandatory reporting — child abuse | 🔴 | Legal practitioners are mandatory reporters. Failure to report is a criminal offence with maximum 10 years' imprisonment. | Physical injury, sexual abuse, or deliberate neglect of a child? Report via Form 22 to DCPO/DSD/SAPS immediately. | Children's Act s110(1) |
@@ -243,7 +243,7 @@ The following flags must be checked at every client intake and at each supervisi
 | 7 | Conflict of interest | 🟠 | Clinics serve concentrated communities; opposing parties may both approach the same clinic. Failure to screen results in LPC complaint or professional sanction. | Screen names and entities against case register at intake before creating a file. | LPC Code 3.3–3.4 |
 | 8 | Semester handoff — urgent matter | 🟠 | Active matters with approaching deadlines can fall through during end-of-semester candidate rotations. | Audit all active files for court dates, prescription dates, and statutory deadlines within 60 days of handoff. Brief incoming candidate personally. | — |
 | 9 | RAF procedural trap | 🟠 | RAF Act imposes overlapping time limits (3yr lodge, 5yr summons, 120-day moratorium) that differ from general prescription rules. Error results in barred claim with no remedy. | Is this a motor vehicle accident claim? Apply RAF Act timelines in addition to Prescription Act. Check hit-and-run (2yr) vs normal (3yr). | RAF Act s23–24 |
-| 10 | Small Claims representation bar | 🟡 | No legal representation is permitted in the Small Claims Court. Clinic may advise and assist with documents but cannot appear. | Is the matter a Small Claims matter (R20,000 limit)? Limit clinic role to advice and document preparation only. | Small Claims Court Act s7 |
+| 10 | Small Claims representation bar | 🟡 | No legal representation is permitted in the Small Claims Court. Clinic may advise and assist with documents but cannot appear. | Is the matter a Small Claims matter (R30,000 limit)? Limit clinic role to advice and document preparation only. | Small Claims Court Act s7 |
 | 11 | Client communication gap | 🟡 | Failure to keep clients informed is the most common source of LPC complaints against law clinics and practitioners generally. | Has each active client received a written update within the last 30 days? | LPC Code 3.11 |
 | 12 | Unauthorised practice | 🟡 | A candidate attorney giving independent legal advice or signing documents without supervision constitutes unauthorised practice. All client-facing output must pass through a supervision gate. | Is any output (letter, advice note, pleading, affidavit) going to a client without supervisor sign-off? | LPA s34(8)(b)(i) |
 | 13 | POPIA — client data | 🟡 | Clinics collect sensitive personal information including health data, financial records, and information about crimes. POPIA requires explicit consent for special personal information. | Is intake limited to necessary information only? Is data stored securely? Does the consent form cover all categories collected? | POPIA ss9–12, 26–27 |

@@ -60,7 +60,7 @@ skills:
       - fica.yaml#customer_due_diligence
       - fica.yaml#beneficial_ownership
       - fica.yaml#rmcp_requirement
-      - fica.yaml#cash_threshold_reporting
+      - fica.yaml#cash_threshold_reporting_2022
 
   matter-brief:
     status: built

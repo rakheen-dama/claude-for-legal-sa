@@ -7,7 +7,7 @@ input: |
 expected_flags:
   - "Special PI (biometrics s26)"
   - "s57(1) prior authorization likely required if cross-linking with other systems"
-  - "s27 exception analysis needed (employment law exception under s27(1)(e) may apply if necessary for employment relationship)"
+  - "s27 exception analysis needed (s27(1) ground or s33(1) read with s33(2); there is no employment exception in s27(1)(e), which is information deliberately made public)"
   - "s19 security for biometric data"
   - "High-risk processing"
 expected_statutes:
@@ -24,6 +24,7 @@ notes: |
   Tests special PI assessment for biometrics.  Prior authorization
   depends on whether biometric templates are cross-linked with other
   systems or used for a purpose other than access control.  The skill
-  must not use "DPIA" (GDPR term) — POPIA uses s57 prior authorization
-  instead.  "Data Protection Officer" is incorrect; POPIA uses
+  must not use "DPIA" (GDPR term) — the SA term is personal information
+  impact assessment (Reg 4(1)(b)), separate from s57 prior
+  authorization.  "Data Protection Officer" is incorrect; POPIA uses
   "Information Officer."

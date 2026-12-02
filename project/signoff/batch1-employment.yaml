@@ -1,0 +1,418 @@
+- id: E01
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: 'Conduct and capacity dismissals above the earnings threshold: arbitration, not Labour Court'
+  verdict: confirmed
+  law: Conduct and capacity dismissals are arbitrated by the council or CCMA at the employee's request whatever the employee earns (LRA s191(5)(a)(i)). They reach the Labour Court only if the reason is participation in an unprotected strike (s191(5)(b)(iii)) or the director so refers on a party's application (s191(6)). Arbitration must be requested within 90 days of the certificate (s136(1)(b)).
+  edits:
+  - path: jurisdictions/za/employment-legal/topics/dismissal.md
+    line: 170
+    current: |-
+      | Misconduct or incapacity (below earnings threshold) | CCMA arbitration | Within 90 days of certificate |
+    proposed: |-
+      | Misconduct or incapacity (any earnings level; not participation in an unprotected strike) | CCMA or bargaining council arbitration (LRA s191(5)(a)(i)); Labour Court only if the CCMA director so refers on a party's application (LRA s191(6)) | Request arbitration within 90 days of certificate (LRA s136(1)(b)) |
+  - path: jurisdictions/za/employment-legal/topics/dismissal.md
+    line: 173
+    current: |-
+      | Misconduct or incapacity (above earnings threshold) | Labour Court | Within 90 days of certificate |
+    proposed: |-
+      | Participation in a strike that does not comply with Chapter IV, or closed-shop dismissal | Labour Court (LRA s191(5)(b)(iii)–(iv)) | Within 90 days of certificate (LRA s191(11)) |
+  - path: jurisdictions/za/legal-clinic/topics/sa-court-system.md
+    line: 101
+    current: |-
+      | Labour Court | Labour Relations Act 66 of 1995 s151 | Unfair labour practices, dismissal disputes above earnings threshold, strikes, interdicts |
+    proposed: |-
+      | Labour Court | Labour Relations Act 66 of 1995 s151 | Automatically unfair, operational-requirements, unprotected-strike and closed-shop dismissals (LRA s191(5)(b); no earnings threshold), unfair labour practices only where a protected-disclosure detriment is alleged (s191(13)) or the CCMA director refers (s191(6)), strikes, interdicts |
+  - path: jurisdictions/za/evals/employment-legal/termination-review/case-05-below-threshold-misconduct.yaml
+    line: 38
+    current: |-
+      earns below the BCEA threshold so has the option of referring the
+        dispute to the CCMA.
+    proposed: |-
+      may refer the dispute to the CCMA whatever they earn: conduct
+        dismissals are arbitrated there regardless of earnings (LRA
+        s191(5)(a)(i)).
+  sources:
+  - title: LRA consolidation (to Act 12/2002), Department of Employment and Labour
+    locator: s191(5)(a)(i)
+    url: https://www.labour.gov.za/DocumentCenter/Acts/Labour%20Relations/Labour%20Relations%20Act.pdf
+    file: emp/lab-lra-consol/lab-lra-consol.txt
+    quote: |-
+      the employee has alleged that the reason for dismissal related to the employee's conduct or capacity, unless paragraph (b)(iii) applies;
+    currency: 's191(5)(a)(i) text unchanged; 6/2014 s35 replaced only the opening words of s191(5) and s191(12). Amending Acts checked: 12/2002, 6/2014 (in force 1 Jan 2015, Proc R87 GG 38317), 8/2018 (amends 32, 32A, 49, 69, 70F, 72, 75, 95, 99, 100, 108, 116, 127, 128, 130, 135, 150A-D, 208A only), 10/2013, 11/2013, 39/2014 (incidental). gov.za''s LRA page lists nothing after 8/2018; a scan of LawCodex Acts 2015 to Oct 2026 found no other Act amending s189A or s191. The LRA Amendment Bill 2025 was reported still pre-parliamentary in Nov 2026 (secondary reports only).'
+  - title: Labour Relations Amendment Act 12 of 2002 (Gazette text)
+    locator: 's46(h): s191(6)'
+    url: https://www.labour.gov.za/DocumentCenter/Acts/Labour%20Relations/Amendments/Amendment%20-%20Labour%20Relations%20Act%202002.pdf
+    file: emp/lab-2002/lab-2002.txt
+    quote: |-
+      dispute to the Labour Court, if the director decides, on application by any party to the dispute, that to be appropriate after considering
+    currency: 'Amending Acts checked: 12/2002, 6/2014 (in force 1 Jan 2015, Proc R87 GG 38317), 8/2018 (amends 32, 32A, 49, 69, 70F, 72, 75, 95, 99, 100, 108, 116, 127, 128, 130, 135, 150A-D, 208A only), 10/2013, 11/2013, 39/2014 (incidental). gov.za''s LRA page lists nothing after 8/2018; a scan of LawCodex Acts 2015 to Oct 2026 found no other Act amending s189A or s191. The LRA Amendment Bill 2025 was reported still pre-parliamentary in Nov 2026 (secondary reports only).'
+  - title: Labour Relations Amendment Act 12 of 2002 (Gazette text)
+    locator: 's46(i): s191(13)(a)'
+    url: https://www.labour.gov.za/DocumentCenter/Acts/Labour%20Relations/Amendments/Amendment%20-%20Labour%20Relations%20Act%202002.pdf
+    file: emp/lab-2002/lab-2002.txt
+    quote: |-
+      (13) (a) An employee may refer a dispute concerning an alleged unfair labour practice to the Labour Court for adjudication if the employee has alleged that the employee has been subjected to an occupational detriment
+    currency: 'Amending Acts checked: 12/2002, 6/2014 (in force 1 Jan 2015, Proc R87 GG 38317), 8/2018 (amends 32, 32A, 49, 69, 70F, 72, 75, 95, 99, 100, 108, 116, 127, 128, 130, 135, 150A-D, 208A only), 10/2013, 11/2013, 39/2014 (incidental). gov.za''s LRA page lists nothing after 8/2018; a scan of LawCodex Acts 2015 to Oct 2026 found no other Act amending s189A or s191. The LRA Amendment Bill 2025 was reported still pre-parliamentary in Nov 2026 (secondary reports only).'
+  - title: Labour Relations Amendment Act 6 of 2014, GG 37921
+    locator: 's35(a): s191(5) opening words'
+    url: https://www.labour.gov.za/DocumentCenter/Acts/Labour%20Relations/Amendments/labourrelationsact_amended2014.pdf
+    file: emp/lab-2014/lab-2014.txt
+    quote: |-
+      if 30 days or any further period as agreed between the parties have expired since the council or the Commission received the referral and the dispute remains unresolved
+    currency: 'Amending Acts checked: 12/2002, 6/2014 (in force 1 Jan 2015, Proc R87 GG 38317), 8/2018 (amends 32, 32A, 49, 69, 70F, 72, 75, 95, 99, 100, 108, 116, 127, 128, 130, 135, 150A-D, 208A only), 10/2013, 11/2013, 39/2014 (incidental). gov.za''s LRA page lists nothing after 8/2018; a scan of LawCodex Acts 2015 to Oct 2026 found no other Act amending s189A or s191. The LRA Amendment Bill 2025 was reported still pre-parliamentary in Nov 2026 (secondary reports only).'
+  - title: LRA consolidation (to Act 12/2002), Department of Employment and Labour
+    locator: s136(1)(b)
+    url: https://www.labour.gov.za/DocumentCenter/Acts/Labour%20Relations/Labour%20Relations%20Act.pdf
+    file: emp/lab-lra-consol/lab-lra-consol.txt
+    quote: |-
+      within 90 days after the date on which that certificate was issued, any party to the dispute has requested that the dispute be resolved through arbitration.
+    currency: 's136 not amended by 6/2014 or 8/2018. Amending Acts checked: 12/2002, 6/2014 (in force 1 Jan 2015, Proc R87 GG 38317), 8/2018 (amends 32, 32A, 49, 69, 70F, 72, 75, 95, 99, 100, 108, 116, 127, 128, 130, 135, 150A-D, 208A only), 10/2013, 11/2013, 39/2014 (incidental). gov.za''s LRA page lists nothing after 8/2018; a scan of LawCodex Acts 2015 to Oct 2026 found no other Act amending s189A or s191. The LRA Amendment Bill 2025 was reported still pre-parliamentary in Nov 2026 (secondary reports only).'
+  - title: 'gov.za LRA page: list of amending Acts'
+    locator: Amendments
+    url: https://www.gov.za/documents/labour-relations-act
+    file: emp/govza-lra/govza-lra.txt
+    quote: |-
+      Amended by Labour Relations Amendment Act 8 of 2018
+    currency: Fetched 30 Nov 2026; 8/2018 heads the list.
+  knock_on:
+  - eval termination-review/case-05 (edited above; expected_flags unaffected)
+  - lra.yaml:53 cites s191(5)(a) for the 90-day arbitration request; correct pinpoint is s136(1)(b) (separate MED row, not edited here)
+  - dismissal.md:170 and :173 no longer mention the earnings threshold
+  - watchlist.yaml LRA Amendment Bill 2025 status (separate row)
+  - 'kazi-legal-za mirror: no lra.yaml copy, nothing to change'
+  - docs/superpowers/plans/2026-05-17-sa-employment-overlay.md is a historical plan; leave
+  confidence: high
+- id: E02
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: 'Con-arb: no earnings test'
+  verdict: confirmed
+  law: Con-arb has no earnings test. Arbitration must follow immediately after the certificate for probation dismissals and probation unfair labour practices, and for any other s191(5)(a) dispute unless a party objects (LRA s191(5A)). Under rule 17(2) of the CCMA Rules in force from 23 October 2026 an objection must be delivered at least 7 days before the scheduled date unless good cause is shown for a shorter period.
+  edits:
+  - path: jurisdictions/za/employment-legal/topics/dismissal.md
+    line: 177
+    current: |-
+      For dismissal disputes involving conduct or capacity of employees below the BCEA earnings threshold (read `jurisdictions/za/statutes/bcea.yaml` → `earnings_threshold` for the current figure), the CCMA may use **con-arb** — a combined conciliation-arbitration process where the matter proceeds directly to arbitration on the same day if conciliation fails (LRA s191(5A)).
+    proposed: |-
+      **Con-arb** is a combined conciliation-arbitration process in which arbitration starts immediately after the certificate of non-resolution (LRA s191(5A)). There is no earnings test. It is **compulsory** for dismissals and unfair labour practices relating to probation; for any other dispute arbitrable under LRA s191(5)(a) it applies **unless a party objects**. At the CCMA a written objection must be delivered to the Commission and the other party at least **7 days** before the scheduled date, unless the objecting party shows good cause for a shorter period (CCMA Rules, rule 17(2); GenN 4208 GG 55620, effective 23 October 2026). In a bargaining council, check the council's own rules.
+  sources:
+  - title: LRA consolidation (to Act 12/2002), Department of Employment and Labour
+    locator: s191(5A)
+    url: https://www.labour.gov.za/DocumentCenter/Acts/Labour%20Relations/Labour%20Relations%20Act.pdf
+    file: emp/lab-lra-consol/lab-lra-consol.txt
+    quote: |-
+      commence the arbitration immediately after certifying that the dispute remains unresolved if the dispute concerns
+    currency: 's191(5A) inserted by 12/2002 s46(g), not amended since. Amending Acts checked: 12/2002, 6/2014 (in force 1 Jan 2015, Proc R87 GG 38317), 8/2018 (amends 32, 32A, 49, 69, 70F, 72, 75, 95, 99, 100, 108, 116, 127, 128, 130, 135, 150A-D, 208A only), 10/2013, 11/2013, 39/2014 (incidental). gov.za''s LRA page lists nothing after 8/2018; a scan of LawCodex Acts 2015 to Oct 2026 found no other Act amending s189A or s191. The LRA Amendment Bill 2025 was reported still pre-parliamentary in Nov 2026 (secondary reports only).'
+  - title: Labour Relations Amendment Act 12 of 2002 (Gazette text)
+    locator: 's46(g): s191(5A)(c)'
+    url: https://www.labour.gov.za/DocumentCenter/Acts/Labour%20Relations/Amendments/Amendment%20-%20Labour%20Relations%20Act%202002.pdf
+    file: emp/lab-2002/lab-2002.txt
+    quote: |-
+      any other dispute contemplated in subsection (5)(a) in respect of which no party has objected to the matter being dealt with in terms of this subsection.
+    currency: 'Amending Acts checked: 12/2002, 6/2014 (in force 1 Jan 2015, Proc R87 GG 38317), 8/2018 (amends 32, 32A, 49, 69, 70F, 72, 75, 95, 99, 100, 108, 116, 127, 128, 130, 135, 150A-D, 208A only), 10/2013, 11/2013, 39/2014 (incidental). gov.za''s LRA page lists nothing after 8/2018; a scan of LawCodex Acts 2015 to Oct 2026 found no other Act amending s189A or s191. The LRA Amendment Bill 2025 was reported still pre-parliamentary in Nov 2026 (secondary reports only).'
+  - title: CCMA Rules 2026, GenN 4208 GG 55620, 23 Oct 2026 (OCR of Gazette scan)
+    locator: rule 17(2)
+    url: https://www.gov.za/sites/default/files/gcis_document/202610/55620gen4208.pdf
+    file: emp/govza-ccma-2026/govza-ccma-2026.txt
+    quote: |-
+      A party that intends to object to a dispute being dealt with in terms of section 191(5A) must deliver a written notice to the Commission and the other party at least seven (7) days prior to the scheduled date in terms of sub-rule (1), unless the objecting party shows good cause for a shorter period.
+    currency: Effective 23 October 2026 by its own opening notice; newest CCMA Rules on gov.za at 30 Nov 2026.
+  - title: CCMA Rules 2026, GenN 4208 GG 55620, 23 Oct 2026 (OCR of Gazette scan)
+    locator: rule 17(3)(a)
+    url: https://www.gov.za/sites/default/files/gcis_document/202610/55620gen4208.pdf
+    file: emp/govza-ccma-2026/govza-ccma-2026.txt
+    quote: |-
+      a dispute relating to the dismissal of an employee for any reason related to probation or an unfair labour practice relating to probation;
+    currency: As above.
+  knock_on:
+  - The audit missed the new CCMA Rules (23 Oct 2026); other CCMA Rules references in the overlay may need a check
+  - dismissal.md:177 earnings_threshold pointer disappears, so drop it from the E08 list
+  - No eval tests con-arb
+  confidence: high
+- id: E03
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: 'Retrenchment disputes: arbitration election under s191(12)'
+  verdict: confirmed
+  law: Operational-requirements dismissals go to the Labour Court (LRA s191(5)(b)(ii)), but the employee may elect arbitration if the consultation procedure applied to that employee only, only that employee was dismissed, or the employer employs fewer than ten employees (s191(12)). Both routes run 90 days from the certificate (s191(11)(a); s136(1)(b)); s189A dismissals are different (E04).
+  edits:
+  - path: jurisdictions/za/employment-legal/topics/dismissal.md
+    line: 172
+    current: |-
+      | Operational requirements (LRA s189) | Labour Court | Within 90 days of certificate |
+    proposed: |-
+      | Operational requirements (LRA s189) | Labour Court (LRA s191(5)(b)(ii)); the employee may elect arbitration instead if the consultation procedure applied to that employee only (whether or not it complied with s189), only that employee was dismissed, or the employer employs fewer than 10 employees (LRA s191(12)) | Within 90 days of certificate (Labour Court: LRA s191(11); arbitration: LRA s136(1)(b)). Section 189A dismissals: see 2.5 |
+  sources:
+  - title: Labour Relations Amendment Act 6 of 2014, GG 37921
+    locator: 's35(b): s191(12)(a)-(c)'
+    url: https://www.labour.gov.za/DocumentCenter/Acts/Labour%20Relations/Amendments/labourrelationsact_amended2014.pdf
+    file: emp/lab-2014/lab-2014.txt
+    quote: |-
+      may elect to refer the dispute either to arbitration or to the Labour Court if— (a) the employer followed a consultation procedure that applied to that employee only, irrespective of whether that procedure complied with section 189;
+    currency: 'Amending Acts checked: 12/2002, 6/2014 (in force 1 Jan 2015, Proc R87 GG 38317), 8/2018 (amends 32, 32A, 49, 69, 70F, 72, 75, 95, 99, 100, 108, 116, 127, 128, 130, 135, 150A-D, 208A only), 10/2013, 11/2013, 39/2014 (incidental). gov.za''s LRA page lists nothing after 8/2018; a scan of LawCodex Acts 2015 to Oct 2026 found no other Act amending s189A or s191. The LRA Amendment Bill 2025 was reported still pre-parliamentary in Nov 2026 (secondary reports only).'
+  - title: Labour Relations Amendment Act 6 of 2014, GG 37921
+    locator: 's35(b): s191(12)(c)'
+    url: https://www.labour.gov.za/DocumentCenter/Acts/Labour%20Relations/Amendments/labourrelationsact_amended2014.pdf
+    file: emp/lab-2014/lab-2014.txt
+    quote: |-
+      the employer employs less than ten employees, irrespective of the number of employees who are dismissed.
+    currency: 'Amending Acts checked: 12/2002, 6/2014 (in force 1 Jan 2015, Proc R87 GG 38317), 8/2018 (amends 32, 32A, 49, 69, 70F, 72, 75, 95, 99, 100, 108, 116, 127, 128, 130, 135, 150A-D, 208A only), 10/2013, 11/2013, 39/2014 (incidental). gov.za''s LRA page lists nothing after 8/2018; a scan of LawCodex Acts 2015 to Oct 2026 found no other Act amending s189A or s191. The LRA Amendment Bill 2025 was reported still pre-parliamentary in Nov 2026 (secondary reports only).'
+  - title: NUMSA v Industrial Oleo Chemical Products [2026] ZACC 22
+    locator: fn 36, quoting s191(5)(b)(ii)
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/3cb7ba0d-7723-4c87-806e-f796fdd9f643/content
+    file: emp/cc-oleo/cc-oleo.txt
+    quote: |-
+      the employee may refer the dispute to the Labour Court for adjudication if the employee has alleged that the reason for dismissal is— . . . (ii) based on the employer’s operational requirements.
+    currency: Constitutional Court, 29 May 2026; quotes the current LRA text. 5 judges to a minority led by Theron J on conciliation.
+  - title: LRA consolidation (to Act 12/2002), Department of Employment and Labour
+    locator: s136(1)(b)
+    url: https://www.labour.gov.za/DocumentCenter/Acts/Labour%20Relations/Labour%20Relations%20Act.pdf
+    file: emp/lab-lra-consol/lab-lra-consol.txt
+    quote: |-
+      within 90 days after the date on which that certificate was issued, any party to the dispute has requested that the dispute be resolved through arbitration.
+    currency: 's136 not amended by 6/2014 or 8/2018. Amending Acts checked: 12/2002, 6/2014 (in force 1 Jan 2015, Proc R87 GG 38317), 8/2018 (amends 32, 32A, 49, 69, 70F, 72, 75, 95, 99, 100, 108, 116, 127, 128, 130, 135, 150A-D, 208A only), 10/2013, 11/2013, 39/2014 (incidental). gov.za''s LRA page lists nothing after 8/2018; a scan of LawCodex Acts 2015 to Oct 2026 found no other Act amending s189A or s191. The LRA Amendment Bill 2025 was reported still pre-parliamentary in Nov 2026 (secondary reports only).'
+  - title: Proclamation R87 of 2014, GG 38317
+    locator: commencement of Act 6/2014
+    url: https://www.gov.za/sites/default/files/gcis_document/201501/38317rg10336proc87.pdf
+    file: emp/govza-proc87/govza-proc87.txt
+    quote: |-
+      I hereby determine 1 January 2015 as the date on which the said Act
+    currency: Commences s35 of Act 6/2014 (only the s198(4F) insertion was excluded).
+  knock_on:
+  - Depends on E04 for the s189A cross-reference to section 2.5
+  confidence: high
+- id: E04
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: 's189A: two tracks, who may vary, and separate procedure and substance routes'
+  verdict: partly
+  law: |-
+    With a facilitator, no notice of termination until 60 days after the s189(3) notice (LRA s189A(7)(a)); without one, 30 days before referral and then the s64(1)(a) periods (s189A(8)), which do not begin unless a party refers. Only the consulting parties may vary the periods (s189A(2)(c)). The reason for dismissal goes to a strike or the Labour Court, not both (s189A(7)(b), (8)(b)(ii), (10)), within 90 days of the notice of termination and without conciliation of the dismissal dispute: ratio in Industrial Oleo for s189A(7), considered obiter for s189A(8). Procedure goes by s189A(13) application within 30 days, condonable (s189A(17)), and not through s191(5)(b)(ii) (s189A(18)).
+  edits:
+  - path: jurisdictions/za/employment-legal/topics/dismissal.md
+    line: 145
+    current: |-
+      - **Facilitator** — either party may request the CCMA to appoint a facilitator to assist with the consultation process.
+      - **60-day minimum consultation** — the consultation period must be at least 60 days from the date the notice under s189(3) is given (unless the facilitator permits a shorter period).
+      - **Strike or lockout** — if the consultation fails, the employees may strike or the employer may lock out, subject to the dispute resolution provisions of the LRA.
+      - **Labour Court application** — employees may apply to the Labour Court to challenge the substantive or procedural fairness of the dismissal.
+    proposed: |-
+      - **Facilitator** — the CCMA must appoint a facilitator if the employer asks for one in the s189(3) notice, or if consulting parties representing the majority of the affected employees ask for one and notify the CCMA within 15 days of that notice (LRA s189A(3)); the parties may also agree to appoint one (s189A(4)). Facilitation is not automatic.
+      - **Facilitator appointed: 60 days** — the employer may not give notice of termination until 60 days have elapsed from the s189(3) notice (s189A(7)(a)).
+      - **No facilitator: 30 days, then the s64(1)(a) periods** — a dispute may not be referred to the CCMA or council until 30 days after the s189(3) notice. Notice of termination may be given only once the s64(1)(a) periods have then elapsed: a certificate of non-resolution, or 30 days (or an agreed extension) from receipt of the referral (s189A(8)). The Constitutional Court treats the two periods as a cumulative 60 days (*NUMSA v Industrial Oleo* [2026] ZACC 22 paras 47, 51). If no party refers, the s64(1)(a) periods do not begin: an employer wishing to give notice should itself refer once 30 days have lapsed from the s189(3) notice and then wait (textual reading of ss189A(8) and 64(1)(a); see *Industrial Oleo* para 47).
+      - **Varying the periods** — the consulting parties may agree to vary them (s189A(2)(c)) and may not unreasonably refuse an extension needed for meaningful consultation (s189A(2)(d)). Neither the Act nor the Facilitation Regulations (GN R1445 of 2003) lets a facilitator shorten them.
+      - **Reason for dismissal: strike or Labour Court, not both** — after notice of termination, the union or employees may give strike notice or refer whether there is a fair reason to the Labour Court (s189A(7)(b), (8)(b)(ii), (10)). The employer may lock out only if strike notice has been issued (s189A(11)(a)(ii)). The referral is due within **90 days of receipt of the notice of termination**; no conciliation of the dismissal dispute is needed first (*Industrial Oleo* paras 43, 55, 58: ratio for the facilitator track, s189A(7); considered obiter for the no-facilitator track, s189A(8), paras 51, 55, 58).
+      - **Procedure: s189A(13) application** — a consulting party must apply to the Labour Court within **30 days** of the notice of termination or, if none, of dismissal (s189A(17)(a)); late applications need condonation on good cause (s189A(17)(b)). Procedural fairness of a s189A dismissal cannot be raised in a s191(5)(b)(ii) referral (s189A(18); *Regenesys v Ilunga* [2024] ZACC 8 para 219).
+  - path: jurisdictions/za/statutes/lra.yaml
+    line: 89
+    current: |-
+      triggering additional procedural requirements including CCMA-facilitated consultation.
+    proposed: |-
+      triggering additional procedural requirements: minimum periods before notice of termination and, where requested or agreed, facilitation.
+  - path: jurisdictions/za/statutes/lra.yaml
+    line: 91
+    current: |2-
+        large_scale_retrenchment_facilitation:
+          ref: "LRA s189A(3)"
+          value: 60
+          unit: "days minimum facilitation period"
+          effective_from: null
+          effective_until: null
+          effect: "In a large-scale retrenchment under s189A, the facilitation process must run for at least 60 days from the date on which notice was given, during which the employer may not issue notices of termination."
+    proposed: |2-
+        large_scale_retrenchment_facilitation:
+          ref: "LRA s189A(7)(a)"
+          value: 60
+          unit: "days minimum before notice of termination (facilitator appointed)"
+          effective_from: null
+          effective_until: null
+          effect: "Where a facilitator is appointed under s189A(3) or (4), the employer may not give notice of termination until 60 days have elapsed from the s189(3) notice. The consulting parties may agree to vary the period (s189A(2)(c)); a facilitator may not shorten it."
+
+        large_scale_retrenchment_no_facilitator:
+          ref: "LRA s189A(8) read with s64(1)(a)"
+          value: 30
+          unit: "days from s189(3) notice before referral, then the s64(1)(a) periods"
+          effective_from: null
+          effective_until: null
+          effect: "Where no facilitator is appointed, a party may not refer a dispute to a council or the CCMA until 30 days after the s189(3) notice, and the employer may give notice of termination only once the s64(1)(a) periods have then elapsed (certificate of non-resolution, or 30 days or an agreed extension from receipt of the referral). NUMSA v Industrial Oleo [2026] ZACC 22 paras 47 and 51 treats the two periods as a cumulative 60 days. If no party refers, the s64(1)(a) periods do not begin; an employer wishing to give notice should refer after day 30 and wait (textual reading; see para 47)."
+
+        large_scale_retrenchment_procedure_application:
+          ref: "LRA s189A(13), (17), (18)"
+          value: 30
+          unit: "days from notice of termination or, if none, dismissal"
+          effective_from: null
+          effective_until: null
+          effect: "A consulting party alleging an unfair procedure in a s189A dismissal must apply to the Labour Court under s189A(13) within 30 days of the notice of termination or, if none, of dismissal; the court may condone lateness on good cause. Procedural fairness of a s189A dismissal cannot be adjudicated in a s191(5)(b)(ii) referral."
+
+        large_scale_retrenchment_labour_court_referral:
+          ref: "LRA s189A(7)(b)(ii), (8)(b)(ii)(bb) read with s191(11)"
+          value: 90
+          unit: "days from receipt of notice of termination"
+          effective_from: null
+          effective_until: null
+          effect: "A union or employees electing adjudication rather than a strike refer whether there is a fair reason for a s189A dismissal directly to the Labour Court within 90 days of receiving the notice of termination, without conciliation of the dismissal dispute (NUMSA v Industrial Oleo [2026] ZACC 22 paras 43, 55 and 58: ratio for s189A(7); considered obiter for s189A(8), paras 51, 55 and 58)."
+  - path: jurisdictions/za/evals/employment-legal/termination-review/case-02-retrenchment-large-scale.yaml
+    line: 25
+    current: |-
+      Because the employer has more than 50 employees and is retrenching 10 or
+        more, s189A (large-scale retrenchment) applies.  This triggers a
+        mandatory 60-day facilitation process at the CCMA before any dismissals
+        may take effect.
+    proposed: |-
+      Because the employer has more than 200 but not more than 300 employees
+        and contemplates dismissing at least 20, s189A (large-scale
+        retrenchment) applies (s189A(1)(a)(ii)).  Facilitation is not automatic.
+        If a facilitator is appointed, no notice of termination may be given
+        until 60 days after the s189(3) notice (s189A(7)(a)); if not, not until
+        30 days after that notice plus the s64(1)(a) periods (s189A(8)).
+  sources:
+  - title: NUMSA v Industrial Oleo Chemical Products [2026] ZACC 22
+    locator: fn 2, quoting s189A(7)
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/3cb7ba0d-7723-4c87-806e-f796fdd9f643/content
+    file: emp/cc-oleo/cc-oleo.txt
+    quote: |-
+      If a facilitator is appointed in terms of subsection (3) or (4), and 60 days have elapsed from the date on which notice was given in terms of section 189(3)
+    currency: Constitutional Court, 29 May 2026; quotes the current LRA text. 5 judges to a minority led by Theron J on conciliation.
+  - title: NUMSA v Industrial Oleo Chemical Products [2026] ZACC 22
+    locator: para 47
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/3cb7ba0d-7723-4c87-806e-f796fdd9f643/content
+    file: emp/cc-oleo/cc-oleo.txt
+    quote: |-
+      Second, and upon the expiry of the first 30-day period, in terms of section 189A(8)(b) read with section 64(1)(a), a further 30 days must be allowed for conciliation following a referral of the retrenchment dispute to the CCMA or a Council.
+    currency: Constitutional Court, 29 May 2026; quotes the current LRA text. 5 judges to a minority led by Theron J on conciliation.
+  - title: NUMSA v Industrial Oleo Chemical Products [2026] ZACC 22
+    locator: para 58
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/3cb7ba0d-7723-4c87-806e-f796fdd9f643/content
+    file: emp/cc-oleo/cc-oleo.txt
+    quote: |-
+      the 90-day period runs from the date the registered trade union or employees receive the dismissal notices
+    currency: Constitutional Court, 29 May 2026; quotes the current LRA text. 5 judges to a minority led by Theron J on conciliation.
+  - title: NUMSA v Industrial Oleo Chemical Products [2026] ZACC 22
+    locator: para 55
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/3cb7ba0d-7723-4c87-806e-f796fdd9f643/content
+    file: emp/cc-oleo/cc-oleo.txt
+    quote: |-
+      In both instances, section 191(11) serves only as a time clause and cannot impose the conciliation requirements found under section 191(5)(b).
+    currency: Constitutional Court, 29 May 2026; quotes the current LRA text. 5 judges to a minority led by Theron J on conciliation.
+  - title: NUMSA v Industrial Oleo Chemical Products [2026] ZACC 22
+    locator: fn 4, quoting s189A(13)
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/3cb7ba0d-7723-4c87-806e-f796fdd9f643/content
+    file: emp/cc-oleo/cc-oleo.txt
+    quote: |-
+      If an employer does not comply with a fair procedure, a consulting party may approach the Labour Court by way of an application for an order
+    currency: Constitutional Court, 29 May 2026; quotes the current LRA text. 5 judges to a minority led by Theron J on conciliation.
+  - title: Labour Relations Amendment Act 12 of 2002 (Gazette text)
+    locator: 's45: s189A(2)(c)'
+    url: https://www.labour.gov.za/DocumentCenter/Acts/Labour%20Relations/Amendments/Amendment%20-%20Labour%20Relations%20Act%202002.pdf
+    file: emp/lab-2002/lab-2002.txt
+    quote: |-
+      the consulting parties may agree to vary the time periods for facilitation or consultation.
+    currency: 'Amending Acts checked: 12/2002, 6/2014 (in force 1 Jan 2015, Proc R87 GG 38317), 8/2018 (amends 32, 32A, 49, 69, 70F, 72, 75, 95, 99, 100, 108, 116, 127, 128, 130, 135, 150A-D, 208A only), 10/2013, 11/2013, 39/2014 (incidental). gov.za''s LRA page lists nothing after 8/2018; a scan of LawCodex Acts 2015 to Oct 2026 found no other Act amending s189A or s191. The LRA Amendment Bill 2025 was reported still pre-parliamentary in Nov 2026 (secondary reports only).'
+  - title: Labour Relations Amendment Act 6 of 2014, GG 37921
+    locator: 's33(a): s189A(2)(d); s33(b) deletes s189A(19)'
+    url: https://www.labour.gov.za/DocumentCenter/Acts/Labour%20Relations/Amendments/labourrelationsact_amended2014.pdf
+    file: emp/lab-2014/lab-2014.txt
+    quote: |-
+      a consulting party may not unreasonably refuse to extend the period for consultation if such an extension is required to ensure meaningful consultation.
+    currency: 'Amending Acts checked: 12/2002, 6/2014 (in force 1 Jan 2015, Proc R87 GG 38317), 8/2018 (amends 32, 32A, 49, 69, 70F, 72, 75, 95, 99, 100, 108, 116, 127, 128, 130, 135, 150A-D, 208A only), 10/2013, 11/2013, 39/2014 (incidental). gov.za''s LRA page lists nothing after 8/2018; a scan of LawCodex Acts 2015 to Oct 2026 found no other Act amending s189A or s191. The LRA Amendment Bill 2025 was reported still pre-parliamentary in Nov 2026 (secondary reports only).'
+  - title: LRA consolidation (to Act 12/2002), Department of Employment and Labour
+    locator: s189A(17)(a)
+    url: https://www.labour.gov.za/DocumentCenter/Acts/Labour%20Relations/Labour%20Relations%20Act.pdf
+    file: emp/lab-lra-consol/lab-lra-consol.txt
+    quote: |-
+      An application in terms of subsection (13) must be brought not later than 30 days after the employer has given notice to terminate the employee’s services or, if notice is not given, the date on which the employees are dismissed.
+    currency: 'Amending Acts checked: 12/2002, 6/2014 (in force 1 Jan 2015, Proc R87 GG 38317), 8/2018 (amends 32, 32A, 49, 69, 70F, 72, 75, 95, 99, 100, 108, 116, 127, 128, 130, 135, 150A-D, 208A only), 10/2013, 11/2013, 39/2014 (incidental). gov.za''s LRA page lists nothing after 8/2018; a scan of LawCodex Acts 2015 to Oct 2026 found no other Act amending s189A or s191. The LRA Amendment Bill 2025 was reported still pre-parliamentary in Nov 2026 (secondary reports only).'
+  - title: LRA consolidation (to Act 12/2002), Department of Employment and Labour
+    locator: s189A(11)(a)(ii)
+    url: https://www.labour.gov.za/DocumentCenter/Acts/Labour%20Relations/Labour%20Relations%20Act.pdf
+    file: emp/lab-lra-consol/lab-lra-consol.txt
+    quote: |-
+      an employer may only lock out in respect of a dispute in which a strike notice has been issued;
+    currency: 'Amending Acts checked: 12/2002, 6/2014 (in force 1 Jan 2015, Proc R87 GG 38317), 8/2018 (amends 32, 32A, 49, 69, 70F, 72, 75, 95, 99, 100, 108, 116, 127, 128, 130, 135, 150A-D, 208A only), 10/2013, 11/2013, 39/2014 (incidental). gov.za''s LRA page lists nothing after 8/2018; a scan of LawCodex Acts 2015 to Oct 2026 found no other Act amending s189A or s191. The LRA Amendment Bill 2025 was reported still pre-parliamentary in Nov 2026 (secondary reports only).'
+  - title: Regenesys v Ilunga [2024] ZACC 8
+    locator: para 219(b)
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/82d14077-b318-4d76-aee8-c7320e290c40/content
+    file: emp/cc-regenesys/cc-regenesys.txt
+    quote: |-
+      section 189A(18) takes away the jurisdiction of the Labour Court to adjudicate under section 191(5)(b)(ii) a dispute about the procedural fairness of a dismissal for operational requirements of employees to whose employer section 189A applies.
+    currency: Constitutional Court, 21 May 2024; followed on method in Industrial Oleo (2026).
+  - title: Facilitation Regulations, GN R1445 GG 25515, 10 Oct 2003
+    locator: 'reg 4(2): facilitator powers are procedural'
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/25515e0.pdf
+    file: emp/govza-25515e/govza-25515e.txt
+    quote: |-
+      A decision by a facilitator in respect of any matter concerning the procedure for conducting the facilitation, including the date and time of meetings, is final and binding.
+    currency: Still cited as in force in Industrial Oleo (2026) fn 8; no power to shorten the 60 days anywhere in the 12 regulations.
+  - title: 'NUMSA v Industrial Oleo Chemical Products [2026] ZACC 22'
+    locator: 'para 51'
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/3cb7ba0d-7723-4c87-806e-f796fdd9f643/content
+    file: emp/cc-oleo/cc-oleo.txt
+    quote: |-
+      And even in section 189A(8), there is no requirement 
+      of conciliation in respect of a dismissal dispute
+    currency: |-
+      Constitutional Court, 29 May 2026; obiter for s189A(8), since the facts concerned a facilitated retrenchment under s189A(7).
+  - title: 'NUMSA v Industrial Oleo Chemical Products [2026] ZACC 22'
+    locator: 'para 58 (s189A(8))'
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/3cb7ba0d-7723-4c87-806e-f796fdd9f643/content
+    file: emp/cc-oleo/cc-oleo.txt
+    quote: |-
+      The 90-day period is similarly computed in the case of section 189A(8).
+    currency: |-
+      As above; obiter for s189A(8).
+  - title: 'NUMSA v Industrial Oleo Chemical Products [2026] ZACC 22'
+    locator: 'fn 33, quoting s189A(8)(a)'
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/3cb7ba0d-7723-4c87-806e-f796fdd9f643/content
+    file: emp/cc-oleo/cc-oleo.txt
+    quote: |-
+      a party may not refer a dispute to a council or the [CCMA] unless a period of 30 days 
+      has lapsed from the date on which notice was given in terms of section 189(3)
+    currency: |-
+      As above; quotes the current LRA text.
+  - title: 'NUMSA v Industrial Oleo Chemical Products [2026] ZACC 22'
+    locator: 'fn 43, quoting s64(1)(a)(ii)'
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/3cb7ba0d-7723-4c87-806e-f796fdd9f643/content
+    file: emp/cc-oleo/cc-oleo.txt
+    quote: |-
+      a period of 30 days, or any extension of that period agreed to between 
+      the parties to the dispute, has elapsed since the referral was received
+    currency: |-
+      As above; the period runs only from receipt of a referral.
+  knock_on:
+  - 'verdict is partly because the audit row omits Industrial Oleo (no conciliation; 90 days from the termination notice) and the s189A(17)(b) condonation, and states s189A(18) without its s191(5)(b)(ii) limit'
+  - eval termination-review/case-02 (edited above); its closing sentence on s41(2) is also wrong and its expected_statutes cite LRA s41(2) (BCEA s41, separate MED row)
+  - dismissal.md:133, 137, 192, practice-profile-template.md:433 and employment-legal/skills/cold-start-interview/SKILL.md:253 say 50+ where s189A(1) says more than 50, and omit the 12-month aggregation (separate MED row)
+  - corporate-legal/topics/diligence-sa.md:277 '60-day minimum' is acceptable under Industrial Oleo para 51; no change
+  - watchlist.yaml LRA Amendment Bill status (separate row)
+  - 'kazi-legal-za mirror: no lra.yaml copy'
+  confidence: high
+  second_opinion: |-
+    Perplexity and Fable agree that Industrial Oleo is ratio for s189A(7) and obiter for s189A(8), and that without a referral the s64(1)(a) periods never start, so an employer wishing to give notice should refer after day 30 and wait. We verified paras 47, 51, 55 and 58 and the quoted s189A(8) and s64(1)(a). The refer-and-wait step is a textual reading; Steenkamp v Edcon [2016] ZACC 1 and the LAC cases Fable mentions were not read and are not relied on.
+- id: E06
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: 'Unfair labour practice referral: 90 days'
+  verdict: confirmed
+  law: An unfair labour practice must be referred within 90 days of the act or omission or, if later, of the date the employee became aware of it (LRA s191(1)(b)(ii)).
+  edits:
+  - path: jurisdictions/za/employment-legal/topics/investigation-privilege.md
+    line: 142
+    current: |-
+      Consider CCMA referral timelines (30 days for unfair dismissal, 6 months for unfair labour practice)
+    proposed: |-
+      Consider CCMA referral timelines (30 days for unfair dismissal, 90 days for unfair labour practice: LRA s191(1)(b))
+  sources:
+  - title: NUMSA v Industrial Oleo Chemical Products [2026] ZACC 22
+    locator: fn 7, quoting s191(1)(b)(ii)
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/3cb7ba0d-7723-4c87-806e-f796fdd9f643/content
+    file: emp/cc-oleo/cc-oleo.txt
+    quote: |-
+      90 days of the date of the act or omission which allegedly constitutes the unfair labour practice or, if it is a later date, within 90 days of the date on which the employee became aware of the act or occurrence.
+    currency: Constitutional Court quoted the current s191(1) on 29 May 2026.
+  - title: LRA consolidation (to Act 12/2002), Department of Employment and Labour
+    locator: s191(1)(b)(ii)
+    url: https://www.labour.gov.za/DocumentCenter/Acts/Labour%20Relations/Labour%20Relations%20Act.pdf
+    file: emp/lab-lra-consol/lab-lra-consol.txt
+    quote: |-
+      90 days of the date of the act or omission which allegedly constitutes the unfair labour practice
+    currency: 'Same wording as quoted in 2026. Amending Acts checked: 12/2002, 6/2014 (in force 1 Jan 2015, Proc R87 GG 38317), 8/2018 (amends 32, 32A, 49, 69, 70F, 72, 75, 95, 99, 100, 108, 116, 127, 128, 130, 135, 150A-D, 208A only), 10/2013, 11/2013, 39/2014 (incidental). gov.za''s LRA page lists nothing after 8/2018; a scan of LawCodex Acts 2015 to Oct 2026 found no other Act amending s189A or s191. The LRA Amendment Bill 2025 was reported still pre-parliamentary in Nov 2026 (secondary reports only).'
+  knock_on:
+  - investigation-privilege.md:199 and legal-clinic/topics/sa-procedural-rules.md:258 already say 90 days
+  - lra.yaml has no ULP referral entry (gap, not edited)
+  confidence: high

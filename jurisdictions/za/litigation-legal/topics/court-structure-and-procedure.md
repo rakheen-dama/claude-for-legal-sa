@@ -21,7 +21,7 @@ SA courts are structured hierarchically. Decisions of higher courts bind lower c
 - **Equality Court** — unfair discrimination (PEPUDA s16)
 - **Land Claims Court** — land restitution (Restitution of Land Rights Act)
 - **Tax Court** — tax disputes (Tax Administration Act s116)
-- **Small Claims Court** — claims up to R20,000 (Small Claims Courts Act 61 of 1984)
+- **Small Claims Court** — claims up to R30,000 (Small Claims Courts Act 61 of 1984)
 
 ---
 
@@ -133,8 +133,8 @@ Leave may only be granted where:
 
 ### Process
 
-1. Apply to the court that gave the judgment — within **15 court days**
-2. If refused → petition the SCA (or full bench, depending on the court level)
+1. Apply to the court that gave the judgment — within **15 court days** of the order, or of later full reasons (Uniform Rule 49(1)(b)); only weekends and public holidays are excluded, recess days count
+2. If refused → apply to the SCA within **one month** of the refusal (s17(2)(b)); special leave against a Division's appeal decision, within one month of that decision (s17(3))
 3. If SCA refuses → may petition ConCourt if a constitutional issue arises
 
 ### Suspension of execution
@@ -151,9 +151,9 @@ Leave may only be granted where:
 1. Identify the **exact cause of action** and the applicable period under Prescription Act s11:
    - 3 years — most contractual and delictual debts (s11(d))
    - 6 years — bills of exchange, notarial contracts (s11(c))
-   - 15 years — tax debts (s11(b))
-   - 30 years — judgment debts (s11(a))
+   - 15 years — State loans and advances, State sales or leases of land (s11(b))
+   - 30 years — judgment debts, debts secured by mortgage bond, taxation (s11(a)); SARS debts under a tax Act (not customs and excise): no recovery proceedings after 15 years from the assessment becoming final (TAA s171)
 2. Determine **when prescription began running** — s12(3): not until the creditor has knowledge of the debtor's identity and the facts giving rise to the debt (or could have acquired such knowledge with reasonable care)
-3. Check for **interruption** — s15: service of process interrupts prescription (issuing summons is not enough — service must occur)
+3. Check for **interruption** — s15: service of process interrupts prescription (issuing summons is not enough — service must occur). The interruption lapses retroactively unless the claim is prosecuted to final judgment (s15(2)): do not treat a withdrawn, dismissed or absolved action as having stopped the clock
 4. Check for **acknowledgement** — s14: any acknowledgement of liability (express or by conduct) restarts the clock
 5. If close to the line: **issue and serve urgently**. Diarise conservative dates.

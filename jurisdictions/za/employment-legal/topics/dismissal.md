@@ -130,11 +130,11 @@ The employer must engage in a meaningful joint consensus-seeking process:
 
 #### s189A large-scale retrenchments
 
-Section 189A applies when the employer employs 50 or more employees **and** the number of employees to be dismissed meets the applicable threshold:
+Section 189A applies when the employer employs more than 50 employees **and** the number of employees to be dismissed (including operational-requirements dismissals in the 12 months before the s189(3) notice: s189A(1)(b)) meets the applicable threshold:
 
 | Employer size (total employees) | Dismissal threshold |
 |---|---|
-| 50–200 | 10 or more employees |
+| 51–200 | 10 or more employees |
 | 201–300 | 20 or more employees |
 | 301–400 | 30 or more employees |
 | 401–500 | 40 or more employees |
@@ -142,10 +142,12 @@ Section 189A applies when the employer employs 50 or more employees **and** the 
 
 Additional requirements under s189A:
 
-- **Facilitator** — either party may request the CCMA to appoint a facilitator to assist with the consultation process.
-- **60-day minimum consultation** — the consultation period must be at least 60 days from the date the notice under s189(3) is given (unless the facilitator permits a shorter period).
-- **Strike or lockout** — if the consultation fails, the employees may strike or the employer may lock out, subject to the dispute resolution provisions of the LRA.
-- **Labour Court application** — employees may apply to the Labour Court to challenge the substantive or procedural fairness of the dismissal.
+- **Facilitator** — the CCMA must appoint a facilitator if the employer asks for one in the s189(3) notice, or if consulting parties representing the majority of the affected employees ask for one and notify the CCMA within 15 days of that notice (LRA s189A(3)); the parties may also agree to appoint one (s189A(4)). Facilitation is not automatic.
+- **Facilitator appointed: 60 days** — the employer may not give notice of termination until 60 days have elapsed from the s189(3) notice (s189A(7)(a)).
+- **No facilitator: 30 days, then the s64(1)(a) periods** — a dispute may not be referred to the CCMA or council until 30 days after the s189(3) notice. Notice of termination may be given only once the s64(1)(a) periods have then elapsed: a certificate of non-resolution, or 30 days (or an agreed extension) from receipt of the referral (s189A(8)). The Constitutional Court treats the two periods as a cumulative 60 days (*NUMSA v Industrial Oleo* [2026] ZACC 22 paras 47, 51). If no party refers, the s64(1)(a) periods do not begin: an employer wishing to give notice should itself refer once 30 days have lapsed from the s189(3) notice and then wait (textual reading of ss189A(8) and 64(1)(a); see *Industrial Oleo* para 47).
+- **Varying the periods** — the consulting parties may agree to vary them (s189A(2)(c)) and may not unreasonably refuse an extension needed for meaningful consultation (s189A(2)(d)). Neither the Act nor the Facilitation Regulations (GN R1445 of 2003) lets a facilitator shorten them.
+- **Reason for dismissal: strike or Labour Court, not both** — after notice of termination, the union or employees may give strike notice or refer whether there is a fair reason to the Labour Court (s189A(7)(b), (8)(b)(ii), (10)). The employer may lock out only if strike notice has been issued (s189A(11)(a)(ii)). The referral is due within **90 days of receipt of the notice of termination**; no conciliation of the dismissal dispute is needed first (*Industrial Oleo* paras 43, 55, 58: ratio for the facilitator track, s189A(7); considered obiter for the no-facilitator track, s189A(8), paras 51, 55, 58).
+- **Procedure: s189A(13) application** — a consulting party must apply to the Labour Court within **30 days** of the notice of termination or, if none, of dismissal (s189A(17)(a)); late applications need condonation on good cause (s189A(17)(b)). Procedural fairness of a s189A dismissal cannot be raised in a s191(5)(b)(ii) referral (s189A(18); *Regenesys v Ilunga* [2024] ZACC 8 para 219).
 
 ---
 
@@ -167,14 +169,14 @@ If conciliation fails, the next step depends on the type of dispute:
 
 | Dispute type | Forum | Timeframe |
 |---|---|---|
-| Misconduct or incapacity (below earnings threshold) | CCMA arbitration | Within 90 days of certificate |
+| Misconduct or incapacity (any earnings level; not participation in an unprotected strike) | CCMA or bargaining council arbitration (LRA s191(5)(a)(i)); Labour Court only if the CCMA director so refers on a party's application (LRA s191(6)) | Request arbitration within 90 days of certificate (LRA s136(1)(b)) |
 | Automatically unfair dismissal (LRA s187) | Labour Court | Within 90 days of certificate |
-| Operational requirements (LRA s189) | Labour Court | Within 90 days of certificate |
-| Misconduct or incapacity (above earnings threshold) | Labour Court | Within 90 days of certificate |
+| Operational requirements (LRA s189) | Labour Court (LRA s191(5)(b)(ii)); the employee may elect arbitration instead if the consultation procedure applied to that employee only (whether or not it complied with s189), only that employee was dismissed, or the employer employs fewer than 10 employees (LRA s191(12)) | Within 90 days of certificate (Labour Court: LRA s191(11); arbitration: LRA s136(1)(b)). Section 189A dismissals: see 2.5 |
+| Participation in a strike that does not comply with Chapter IV, or closed-shop dismissal | Labour Court (LRA s191(5)(b)(iii)–(iv)) | Within 90 days of certificate (LRA s191(11)) |
 
 ### Con-arb
 
-For dismissal disputes involving conduct or capacity of employees below the BCEA earnings threshold (read `jurisdictions/za/statutes/bcea.yaml` → `earnings_threshold` for the current figure), the CCMA may use **con-arb** — a combined conciliation-arbitration process where the matter proceeds directly to arbitration on the same day if conciliation fails (LRA s191(5A)).
+**Con-arb** is a combined conciliation-arbitration process in which arbitration starts immediately after the certificate of non-resolution (LRA s191(5A)). There is no earnings test. It is **compulsory** for dismissals and unfair labour practices relating to probation; for any other dispute arbitrable under LRA s191(5)(a) it applies **unless a party objects**. At the CCMA a written objection must be delivered to the Commission and the other party at least **7 days** before the scheduled date, unless the objecting party shows good cause for a shorter period (CCMA Rules, rule 17(2); GenN 4208 GG 55620, effective 23 October 2026). In a bargaining council, check the council's own rules.
 
 ---
 
@@ -189,10 +191,10 @@ The following table identifies 11 high-risk indicators that should be assessed i
 | 3 | Discrimination / EEA-protected ground | LRA s187(1)(f) read with EEA — dismissal that constitutes unfair discrimination is automatically unfair | Is the dismissal connected to race, gender, sex, pregnancy, marital status, family responsibility, ethnic or social origin, colour, sexual orientation, age, disability, religion, HIV status, conscience, belief, political opinion, culture, language, birth, or any other EEA-listed ground? |
 | 4 | Protected disclosure | Protected Disclosures Act 26 of 2000 — dismissal of an employee who made a protected disclosure is automatically unfair (LRA s187(1)(h)) | Has the employee made a protected disclosure to the employer, a legal adviser, a regulatory body, or the media in accordance with the Act? |
 | 5 | Recent CCMA/union activity | LRA s187(1)(d) — dismissal for participating in lawful union activities or exercising rights under the LRA is automatically unfair | Has the employee recently referred a dispute to the CCMA, participated in union activity, acted as a shop steward, or participated in a lawful strike? |
-| 6 | Operational requirements without s189 process | LRA s189 imposes mandatory consultation procedures; failure to follow them renders the dismissal procedurally unfair | Has the full s189 consultation process been followed? **Sub-check:** does the employer fall into s189A territory (50+ employees and above the applicable threshold)? |
+| 6 | Operational requirements without s189 process | LRA s189 imposes mandatory consultation procedures; failure to follow them renders the dismissal procedurally unfair | Has the full s189 consultation process been followed? **Sub-check:** does the employer fall into s189A territory (more than 50 employees and at or above the applicable threshold)? |
 | 7 | Probation without Code compliance | 2025 Code of Good Practice: Dismissal (probation item; formerly Schedule 8 Item 8) — probation does not remove the requirement for fair process | Is the employee on probation? Was evaluation, guidance, and counselling provided? Was extension of probation considered before dismissal? |
 | 8 | Fixed-term — reasonable expectation | LRA s186(1)(b) — failure to renew a fixed-term contract where the employee had a reasonable expectation of renewal is treated as a dismissal | Is the employee on a fixed-term contract? Do prior renewals, employer conduct, or representations create a reasonable expectation of renewal? |
-| 9 | Earnings below BCEA threshold | Employees below the BCEA earnings threshold (read `jurisdictions/za/statutes/bcea.yaml` → `earnings_threshold` for the current figure) receive full BCEA protections; adverse employment actions attract higher scrutiny | Does the employee earn below the threshold? Are full working-time protections (ordinary hours, overtime, meal intervals) being observed? |
+| 9 | Earnings below BCEA threshold | Employees below the BCEA earnings threshold (read `jurisdictions/za/statutes/bcea.yaml` → the `earnings_threshold*` entry whose `effective_from`–`effective_until` dates span the relevant date (`null` = open-ended)) receive full BCEA protections; adverse employment actions attract higher scrutiny | Does the employee earn below the threshold? Are full working-time protections (ordinary hours, overtime, meal intervals) being observed? |
 | 10 | Thin documentation | The "why now?" problem — absence of a progressive discipline trail makes the employer's case difficult to sustain at the CCMA | Is there a progressive discipline record? Written warnings? Performance improvement plan? Was the employee given an opportunity to improve before dismissal? |
 | 11 | Comparator problem / inconsistent discipline | Inconsistent application of disciplinary standards undermines the employer's substantive fairness case at the CCMA | Has another employee committed the same or similar misconduct and not been dismissed? Has the disciplinary code been applied consistently across the workforce? |
 

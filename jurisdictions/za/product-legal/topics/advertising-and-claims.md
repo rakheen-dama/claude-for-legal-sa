@@ -110,26 +110,24 @@ For companies in a dominant market position, the Competition Act s8(1)(d) adds a
 
 This is the most legally significant distinction in SA promotional law. Getting it wrong creates criminal risk under the Lotteries Act 57 of 1997.
 
-**Lawful promotional competition (CPA s36):** A competition conducted in the ordinary course of business to promote goods or services, provided:
+**Lawful promotional competition (CPA s36, regulation 11 of GN R293 of 2011):** A competition conducted in the ordinary course of business to promote goods or services, with any prize above R1 (reg 11(4)), provided:
 
-1. **Free entry must be available** — there must be a genuine free alternative method of entry. No purchase necessary to enter.
-2. **Written rules** — complete official rules must be available to all participants before or at the time of entry.
-3. **Prize disclosure** — total prize value and allocation method must be disclosed.
-4. **Winner determination** — by lot, skill, or a combination. Random draws are permitted if free entry is available.
-5. **Independent oversight** — draws must be conducted or audited independently.
-6. **No misleading representation** — the competition and its terms must comply with CPA s29.
+1. **No consideration to enter** (s36(3)(a), (4)) — other than the reasonable cost of posting or transmitting an entry (electronic entry: at most R1.50 in total, reg 11(1)-(2)). A required purchase is allowed if the price is not more than the price, excluding discounts, ordinarily charged for those or similar goods or services without the competition (s36(4)(b)). A free alternative method of entry is not required.
+2. **Written rules** — prepared before the competition begins, available to the NCC and any participant on request and without cost, and kept (with the reg 11(6) records) for at least three years (s36(3)(c)).
+3. **Offer contents (s36(5))** — the benefit or competition, steps to participate, basis on which results are determined, closing date, medium for announcing results, and where and when to obtain the rules and any prize. Total prize value is not prescribed.
+4. **Winner determination** — by lot or chance, whether or not skill is also required (s36(1)(d)). No prize to the promoter's directors, members, partners, employees, agents or consultants, or to suppliers to the competition (s36(3)(b)(ii)).
+5. **Independent oversight** — an independent accountant, registered auditor, attorney or advocate must oversee and certify the competition (reg 11(5)).
+6. **No misleading representation and no late conditions** — the competition and its terms must comply with CPA s29; no further consideration may be required for a prize once results are announced (s36(2), (9)).
 
-**Unlawful lottery (Lotteries Act):** A scheme where entry requires consideration (payment, purchase, or other value), prizes are distributed by lot, and the outcome depends on chance. Operating an unlawful lottery is a criminal offence.
+**Unlawful lottery (Lotteries Act):** A lottery is any scheme for distributing prizes by lot or chance. Taking part in, conducting, facilitating or promoting one is an offence unless authorised by the Lotteries Act or any other law (s57(1); see also s56). CPA s36 is that other law for promotional competitions; Lotteries Act s54 was repealed by CPA Schedule 1.
 
 ### The boundary
 
-The critical question is whether a "purchase" is genuinely required to enter. If the free entry method is:
+The critical question is whether the entrant pays for the opportunity to take part. A competition falls outside s36, and may be an unlawful lottery, if:
 
-- Buried in terms and conditions that participants are unlikely to read, or
-- Practically more difficult than the paid entry, or
-- Not genuinely accessible (e.g., "send a hand-written letter to PO Box..."),
-
-the competition may be re-characterised as an unlawful lottery despite the nominal free entry option.
+- A participant pays directly or indirectly for the opportunity to participate, for access, or for a device to participate (s36(4)(a)), or
+- The price of the goods or services that must be bought is above the price ordinarily charged without the competition (s36(4)(b)), or
+- Entry costs exceed the reasonable posting or transmission cost (e.g., premium-rated SMS or calls above R1.50).
 
 ### POPIA for entrant data
 
@@ -191,5 +189,5 @@ The ARB Code reinforces these statutory requirements. ARB rulings have specifica
 | Flag | Why high-risk | What to check |
 |---|---|---|
 | **Misleading marketing (CPA s29-41 + ARB)** | Low evidentiary bar. ARB forces ad withdrawal. NCC penalties up to R1m or 10% turnover. | Overstated performance? "Free" with hidden charges? Dark patterns? Inflated discounts? Unsubstantiated comparative claims? |
-| **Promotional competition non-compliance (CPA s36 + Lotteries Act)** | Criminal offence risk. Public-facing = fast escalation to NCC + social media. | Complete official rules? Entry genuinely free (not unlawful lottery)? POPIA-compliant data collection? Prizes honoured? |
+| **Promotional competition non-compliance (CPA s36 + Lotteries Act)** | Criminal offence risk. Public-facing = fast escalation to NCC + social media. | Complete official rules? No consideration beyond ordinary-price purchase or R1.50 electronic entry cost (not unlawful lottery)? Independent oversight (reg 11(5))? POPIA-compliant data collection? Prizes honoured? |
 | **"POPIA compliant" / "FSCA approved" claims** | Asserting regulatory compliance without substantiation is both misleading (CPA s29) and advertising violation (ARB). | Claim matches registration/approval status? Specific compliance substantiated? Current status or one-time certification? |

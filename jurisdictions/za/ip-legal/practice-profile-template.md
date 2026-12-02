@@ -285,8 +285,8 @@ The log is per-plugin, not per-matter, so a cite verified for one matter doesn't
 |---|---|---|---|---|
 | Trademark (CIPC) | 10 years from filing | 6 months before expiry | 6 months after expiry (with penalty) | Indefinitely renewable. Non-use cancellation possible after 5 years. |
 | Patent (CIPC) | 20 years from filing | Annual annuities from year 3 | Grace period with surcharge | Lapse on non-payment. No restoration after lapse. |
-| Design — aesthetic (CIPC, Part A) | Up to 15 years from filing | Periodic renewal | Per CIPC schedule | Appearance judged by the eye. |
-| Design — functional (CIPC, Part F) | Up to 10 years from filing | Periodic renewal | Per CIPC schedule | Features necessitated by function. |
+| Design — aesthetic (CIPC, Part A) | 15 years from the earlier of registration (filing) and release date | End of year 3, then annually | Up to 6 months on application (s22(2)) | Appearance judged by the eye. File within 6 months of first release anywhere (s14(2)). |
+| Design — functional (CIPC, Part F) | 10 years from the earlier of registration (filing) and release date | End of year 3, then annually | Up to 6 months on application (s22(2)) | Features necessitated by function. File within 6 months of first release anywhere (s14(2)). |
 
 *SA note: There are no maintenance affidavits or declarations of use/excusable nonuse equivalent to US trademark maintenance filings. SA trademark renewal is an administrative process — form plus fee, per class, at CIPC.*
 
@@ -348,9 +348,9 @@ The log is per-plugin, not per-matter, so a cite verified for one matter doesn't
 
 **CIPC (Companies and Intellectual Property Commission)** is the registrar for trademarks, patents, and designs in South Africa.
 
-- **Trademarks:** Examined on absolute and relative grounds. Nice classification. Examination timeline approximately 10-12 months (significant backlog). First-to-file system.
+- **Trademarks:** Examined on absolute and relative grounds. Nice classification. Examination timeline approximately 10-12 months (significant backlog). Earlier filing blocks a later conflicting application, subject to existing rights from prior use (s10(15)–(16)).
 - **Patents:** Depository system — formal examination only (completeness, formalities, classification). No substantive examination for novelty, inventive step, or industrial applicability. A granted SA patent may therefore be invalid. Validity is tested in litigation or revocation proceedings before the Commissioner of Patents.
-- **Designs (Designs Act 195 of 1993):** Registered under Part A (aesthetic) or Part F (functional). Substantive examination for novelty and originality/not-commonplace.
+- **Designs (Designs Act 195 of 1993):** Registered under Part A (aesthetic) or Part F (functional). Formal examination; no substantive novelty search. Novelty and originality/not-commonplace are tested in litigation.
 - **Copyright:** No general registration system. Copyright arises automatically on creation and fixation, provided the work is original and the author is a qualified person (SA citizen/resident, or first publication in SA or a Berne Convention country). Some specific registers exist (e.g., cinematograph films).
 
 **Standing instruction:** When a skill encounters a granted SA patent, flag that registration does not equal validity. Prior-art screening before relying on a patent is essential. In transactions, check the prosecution file and assess validity risk.
@@ -379,13 +379,13 @@ The log is per-plugin, not per-matter, so a cite verified for one matter doesn't
 
 **Confusion test — global appreciation (Trade Marks Act s34):** SA courts apply a global appreciation test for likelihood of confusion: visual, aural, and conceptual similarity of marks as wholes; comparison of goods/services; the average consumer with imperfect recollection; distinctiveness and strength of the earlier mark; and overall impression. This is not a codified multi-factor test — it is global and impressionistic.
 
-**First-to-file:** SA is a first-to-file jurisdiction. Prior use does not automatically defeat a registered mark (unlike the US, where prior use confers rights).
+**Filing priority and prior use:** An earlier application blocks a later one (Trade Marks Act s10(15)), but it can be opposed or expunged if contrary to the later applicant's existing SA rights (s10(16); in *Turbek* [2009] ZASCA 158, a common-law mark with reputation at the earlier filing date), or attacked under s10(3) (bona fide claim to proprietorship) or s10(12) (use likely to deceive or confuse). Continuous bona fide use begun before the earlier of the proprietor's first use and its registration cannot be restrained (s36(1)). Use abroad alone gives no priority.
 
 **Well-known marks (Trade Marks Act s35):** Foreign marks not registered in SA can be protected under s35 (Paris Convention). A mark that is well known in the relevant sector of the SA public is entitled to protection against identical or similar marks, even if the owner has no local business or registration. Register-only clearance is insufficient — always search beyond the CIPC register.
 
 **Passing off (common law):** Unregistered common-law rights can block use even without registration. Passing off is a common-law delict (not statutory) requiring: (1) reputation/goodwill in SA, (2) misrepresentation by the defendant (confusingly similar name, get-up, or trade dress), (3) damage or likelihood of damage. Remedies: interdict and damages.
 
-**Defences (Trade Marks Act s36):** Honest use of one's own name (bona fide use), descriptive use (kind, quality, geographical origin), and use to indicate intended purpose (spare parts, compatible products).
+**Defences (Trade Marks Act s34(2) and s36):** Bona fide use of one's own name, descriptive use (kind, quality, geographical origin), and use to indicate intended purpose (spare parts, compatible products) — s34(2)(a)–(c), consistent with fair practice; and vested rights from prior continuous bona fide use (s36(1)).
 
 ---
 
@@ -393,15 +393,15 @@ The log is per-plugin, not per-matter, so a cite verified for one matter doesn't
 
 *SA-specific. Key differences from US copyright law.*
 
-**Fair dealing (Copyright Act s12) — CLOSED LIST:** SA fair dealing permits use for specific enumerated purposes only: research or private study, personal or private use, criticism or review, reporting current events. This is a CLOSED LIST — not the open-ended US fair use test. There is no "transformative use" doctrine. A use that might be defensible as fair use in the US may be infringing in SA. Skills must apply the s12 enumerated purposes only — do NOT apply the US four-factor test.
+**Fair dealing (Copyright Act s12) — CLOSED LIST:** SA fair dealing permits use for specific enumerated purposes only: research or private study, personal or private use, criticism or review, reporting current events. This is a CLOSED LIST — not the open-ended US fair use test. There is no "transformative use" doctrine. A use that might be defensible as fair use in the US may be infringing in SA. Skills must apply the s12 enumerated purposes only — do NOT apply the US four-factor test. The Copyright Amendment Bill's fair use clause (s12A) is not law: although the Constitutional Court upheld it within the scope of the President's referral ([2026] ZACC 26, 26 June 2026), it found s12D(1)–(5) of the same Bill unconstitutional, and the Bill has not been assented to. s19D (accessible format copies) is read into the 1978 Act (*Blind SA v President* [2025] ZACC 9).
 
 **ECTA s77 takedowns (not US notice-and-takedown):** SA uses ECTA Chapter XI s77 for online infringement takedowns. The notice must include: full contact details, precise URL/location of infringing material, description of the infringed right, statement of ownership or authority, and signature. Service providers that comply benefit from safe harbour (limitation on liability). There is NO statutory counter-notice procedure — unlike the US framework, there is no mandatory "put back" mechanism. In practice, ISPs tend to over-comply with removal.
 
-**Duration:** Life of author plus 50 years for literary, musical, and artistic works (not life+70). Some work categories have different terms (films and sound recordings: 50 years from first publication or making).
+**Duration:** Life of author plus 50 years for literary, musical, and artistic works other than photographs (not life+70). Films, photographs and computer programs: 50 years from being made available to the public with consent or first published, whichever is longer, failing which from making (s3(2)(b)). Sound recordings: 50 years from first publication (s3(2)(c)).
 
 **Moral rights (Copyright Act s20):** Right of paternity (claim authorship) and integrity (object to distortion/mutilation). Moral rights cannot be assigned, only waived by consent. Include moral rights consent in IP contracts.
 
-**Ownership:** Employer owns copyright in works made in the course of employment (Copyright Act s21(1)(d)), subject to contrary agreement. Independent contractors: NO automatic vesting in the commissioner — written assignment required (s22(3)). Payment does not equal ownership.
+**Ownership:** Employer owns copyright in works made in the course of employment (Copyright Act s21(1)(d)), subject to contrary agreement. Independent contractors: no automatic vesting in the commissioner — written assignment required (s22(3)) — except the works listed in s21(1)(c) (photographs, painted or drawn portraits, gravures, films, sound recordings) and computer programs whose making the commissioner controlled (s1(1) "author" para (i)). Payment does not by itself give ownership of other works.
 
 ---
 
@@ -411,7 +411,7 @@ The log is per-plugin, not per-matter, so a cite verified for one matter doesn't
 
 **Interdicts (not injunctions):** The primary enforcement tool in SA IP disputes. Requirements for an interim interdict: clear right (or prima facie for urgent), apprehension of irreparable harm, balance of convenience in applicant's favour, no adequate alternative remedy. SA uses "interdict" not "injunction."
 
-**Damages — compensatory only:** SA does not award treble or punitive damages in IP cases. Remedies are compensatory: lost profits, price erosion, reasonable royalty (hypothetical licence fee), account of profits (disgorgement), delivery up or destruction of infringing goods.
+**Damages — compensatory:** SA does not award treble or punitive damages in IP cases. Remedies are compensatory: lost profits, price erosion, reasonable royalty in lieu of damages (hypothetical licence fee), delivery up or destruction of infringing goods. An account of profits is not available. In copyright only, the court may award additional damages for flagrant infringement (Copyright Act s24(3)).
 
 **Anton Piller orders:** Ex parte search and seizure orders for evidence preservation. Requirements: strong prima facie case, serious potential damage, clear evidence that the respondent has relevant material, real risk of destruction. A supervising attorney is required for execution. Obtained from the High Court.
 

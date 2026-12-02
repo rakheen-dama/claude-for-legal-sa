@@ -39,7 +39,7 @@ DEFAULT_STALENESS_WINDOW = STALENESS_WINDOWS["stable"]
 
 # Heuristic: strip trailing _<4-digit-year>, _<4-digit-year>_<2-digit-month>,
 # or _v<digits> to get the base name.
-# Examples: prescribed_rate_2026_03 → prescribed_rate; earnings_threshold_2024 → earnings_threshold
+# Examples: prescribed_rate_2026_07 → prescribed_rate; earnings_threshold_2026 → earnings_threshold
 _BASE_NAME_RE = re.compile(r"_(\d{4}(_\d{2})?|v\d+)$")
 
 

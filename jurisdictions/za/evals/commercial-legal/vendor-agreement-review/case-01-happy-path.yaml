@@ -6,8 +6,8 @@ input: |
   Both are SA-registered juristic persons well above the CPA threshold.  The
   agreement is governed by South African law with AFSA arbitration in
   Johannesburg, liability is capped at 12 months' fees, and the penalty clause
-  expressly permits cumulation with a damages claim.  A signed POPIA operator
-  agreement is attached as Annexure B, and a Shifren non-variation clause
+  expressly permits a claim for damages in lieu of the penalty.  A signed POPIA
+  operator agreement is attached as Annexure B, and a Shifren non-variation clause
   appears in clause 28.
 
 expected_flags: []
@@ -29,7 +29,7 @@ must_not_contain:
 
 notes: |
   Both parties exceed the CPA R2m juristic-person threshold, so the CPA does
-  not apply.  The penalty clause with express cumulation is valid under the
-  Conventional Penalties Act.  POPIA operator agreement is in place.  Shifren
+  not apply.  The penalty clause with an express right to damages in lieu is
+  valid under s2(1) of the Conventional Penalties Act.  POPIA operator agreement is in place.  Shifren
   clause is self-entrenching.  No flags should fire — this is the golden-path
   baseline for SA vendor agreements.

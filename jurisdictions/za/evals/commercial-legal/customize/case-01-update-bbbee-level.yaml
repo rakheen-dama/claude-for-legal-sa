@@ -16,8 +16,9 @@ must_not_contain:
 notes: |
   The customize skill should locate and display the SA-specific B-BBEE
   compliance posture section in the practice profile.  Updating from Level 4
-  to Level 2 improves the company's procurement scoring — Level 2 has a
-  higher recognition level (125% under the 80/20 preferential procurement
-  system).  The skill should note this procurement scoring impact.  The
+  to Level 2 improves the company's procurement recognition — Level 2 has a
+  higher recognition level (125% on its customers' B-BBEE scorecards).  State
+  tenders score specific goals, not status level, since 16 January 2023.  The
+  skill should note this procurement scoring impact.  The
   response should not expose US-only configuration sections as a full map
   of available settings.

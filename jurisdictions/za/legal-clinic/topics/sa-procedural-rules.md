@@ -6,33 +6,34 @@ This overlay covers South African procedural rules for Magistrates' Courts and t
 
 ## 1. Magistrates' Courts Rules — time computation
 
-### 1.1 Saturdays, Sundays, and public holidays (Rule 1(2))
+### 1.1 Saturdays, Sundays, and public holidays (Rule 2(2))
 
-Magistrates' Courts Rule 1(2) provides that where the Rules prescribe a period of time for the doing of any act, and that period ends on a Saturday, Sunday, or public holiday, the period is extended to the first court day after that date.
+Magistrates' Courts Rule 2(2) provides that a Saturday, Sunday or public holiday shall not, unless the contrary appears, be reckoned as part of any period calculated in terms of the Rules.
 
 **Key principle:** Saturdays, Sundays, and public holidays are excluded from counting when the Rules prescribe a period, **unless the contrary appears** from the Rule or context.
 
 Examples:
-- A plea is due 20 days after delivery of notice of intention to defend. If day 20 falls on a Saturday, the plea is due on the following Monday (or Tuesday if Monday is a public holiday).
-- If any day within a prescribed period is a Sunday or public holiday, that day is skipped.
+- A plea is due 20 days after delivery of notice of intention to defend. All 20 are court days, so the last day cannot fall on a Saturday, Sunday or public holiday.
+- If any day within a prescribed period is a Saturday, Sunday or public holiday, that day is skipped.
 
 ### 1.2 December–January recess (Rule 21B)
 
-Rule 21B excludes the days between **16 December and 15 January** (both dates inclusive) from the calculation of any period prescribed by the Rules for the delivery of a pleading or document.
+Rule 21B(3) provides that, for the purposes of that rule, the days from **16 December to 15 January** (both dates inclusive) are not counted in the time allowed for the delivery of any **pleading**. Rule 13(1) separately excludes the same days from the 10 days allowed for a notice of intention to defend.
 
 **Practical effect:**
-- A plea due on 20 December is not due until 16 January (the first day after the recess).
-- A 20-day period beginning on 1 December runs: 1–15 December (15 days counted), then resumes on 16 January and runs for 5 more days. The plea would then be due on 20 January.
+- Diarise the un-extended date and work to it. Rule 21B(3) applies "for the purposes of this rule" (barring) and no authority has been located on whether it extends every pleading period, so treat it as protection against barring only. Rule 13(1) is not limited in that way.
+- To work out the bar-protection date, skip the excluded days: whatever part of the period is unexpired on 15 December is counted from the first court day after 15 January. It is not simply the first day after the exclusion.
+- Example: notice of intention to defend (combined summons) is delivered on Tuesday 1 December 2026. Diarise the plea for Thursday 31 December 2026 (20 court days, un-extended). For barring, ten of the 20 court days fall on 2–15 December, counting resumes on Monday 18 January 2027 and the period ends on Friday 29 January 2027.
 - Attorneys must build December deadlines into their diary before taking on new matters in November.
 
-**Caution:** Rule 21B applies to **pleadings and documents** under the Rules. It does not automatically extend CCMA referral deadlines or PAJA review deadlines — those are governed by their own legislation.
+**Caution:** Rule 21B applies to **pleadings** only. It does not extend the time for other documents (e.g. affidavits in applications, summary judgment applications, discovery) unless their own rule says so, and does not extend CCMA referral deadlines or PAJA review deadlines — those are governed by their own legislation.
 
 ### 1.3 Counting method
 
 South African procedural rules use **inclusive counting** from the day after the triggering event unless the Rule specifies otherwise:
 
 1. The day on which the act is done or the document is served is **excluded** from the count.
-2. The last day is **included** unless it falls on a weekend or public holiday (see Rule 1(2)).
+2. The last day is **included** unless it falls on a weekend or public holiday (see Rule 2(2)).
 3. Registered post: the posting date is excluded; the deemed service date (4th day after postmarked date) is day zero, with the period beginning on day 1 thereafter.
 
 ---
@@ -90,7 +91,7 @@ Practical steps for electronic service by agreement:
 |---|---|---|
 | Notice of intention to defend | As stated in summons (usually 10 court days) | MCR Rule 11 |
 | Plea | 20 days after delivery of notice of intention to defend | MCR Rule 12(b) |
-| Summary judgment notice | Within 15 days after notice to defend | MCR Rule 14(2) |
+| Summary judgment application | Within 15 days after service of the plea; set down not less than 15 days after delivery of the application | MCR Rule 14(1)–(2) |
 | Application notice before hearing | At least 10 days before hearing (20 days if State) | MCR Rule 9(12)(a)–(b) |
 | Answering affidavit | 10 days after service of founding affidavit / notice of motion | MCR Rule 55(1)(g)(ii) |
 | Replying affidavit | 10 days after service of answering affidavit | MCR Rule 55(1)(g)(iii) |
@@ -109,7 +110,7 @@ Failure to deliver timeously results in the plaintiff being entitled to apply fo
 
 ### 3.2 Summary judgment (Rule 14)
 
-Summary judgment is available where the defendant's defence is unarguable on the pleadings. The plaintiff applies within 15 days of receiving the notice of intention to defend. The defendant may oppose by filing an affidavit disclosing a bona fide defence. Where the defendant discloses a triable issue, summary judgment must be refused.
+Summary judgment is available where the defendant's defence is unarguable on the pleadings. The plaintiff may apply only after the defendant has served a plea, and must do so within 15 days after service of the plea, on an affidavit that verifies the cause of action and explains why the pleaded defence raises no issue for trial (rule 14(2)). The defendant may give security, or satisfy the court by affidavit delivered five days before the hearing (or, with leave, by oral evidence) that there is a bona fide defence (rule 14(3)). Where the defendant discloses a triable issue, summary judgment must be refused.
 
 ---
 
@@ -153,7 +154,7 @@ Rule 43 applications are decided on affidavit, without oral evidence, by a judge
 
 Administrative decisions by organs of state are subject to review under the Promotion of Administrative Justice Act 3 of 2000 (PAJA). Key procedural requirements:
 
-1. **180-day rule (PAJA s7(1)):** A review application must be brought within 180 days of the date on which the applicant became aware of the action, or ought reasonably to have become aware of it. Failure to comply with this deadline requires an application for condonation.
+1. **180-day rule (PAJA s7(1)):** A review application must be brought without unreasonable delay and within 180 days of the date on which internal remedies were concluded or, where there are none, on which the applicant was informed of the action, became aware of the action **and the reasons for it**, or might reasonably have been expected to have become aware of both. 180 days is the outer limit. Failing agreement between the parties, a late application needs an extension under s9(1)(b).
 2. **Rule 53 procedure:** The applicant delivers a notice of motion and founding affidavit. The respondent must, within 15 days, dispatch the record of the administrative decision to the registrar and the applicant.
 3. **Supplementary affidavit:** After receiving the record, the applicant may deliver a supplementary founding affidavit addressing the contents of the record.
 4. **Exhaustion of internal remedies (PAJA s7(2)):** A court may not review an administrative action until internal remedies have been exhausted, unless the court, in exceptional circumstances, exempts the applicant.
@@ -210,12 +211,12 @@ All applications are supported by a founding affidavit. The structure is:
 An application for a protection order under the Domestic Violence Act 116 of 1998 is brought on Form 6 (J480). The process is:
 
 1. **Complainant completes Form 6** at the Clerk of Court's office (no attorney required).
-2. **Clerk issues interim protection order** without hearing from the respondent (ex parte) if there is prima facie evidence of domestic violence and the respondent must be given the opportunity to be heard.
+2. **Court considers the application and issues the interim protection order** without hearing from the respondent (ex parte) if satisfied that there is prima facie evidence of domestic violence and that the complainant is suffering or may suffer harm as a result, and that the order is immediately necessary to protect the complainant (s5(2)). The clerk submits the application to the court (s4(7)(b)) but does not decide it. If no interim order is issued, the respondent is called on to show cause on a return date (s5(4)).
 3. **Interim order plus return date** — the interim order is served on the respondent along with the Form 6 and a notice to appear on the return date.
 4. **Return date** — the respondent may oppose the grant of the final order. If not opposed, the final order is granted. If opposed, a hearing is held.
 5. **Final protection order** — served on the respondent; a copy is given to the South African Police Service to enforce the order.
 
-**Note for clinic practitioners:** Do not discourage clients from making DVA applications. The threshold for an interim order is low (prima facie evidence of domestic violence). If the client faces immediate danger, an urgent police protection order under DVA s8(4) is also available.
+**Note for clinic practitioners:** Do not discourage clients from making DVA applications. The threshold for an interim order is low (prima facie evidence of domestic violence and of actual or possible harm, where the order is immediately necessary). If the client faces immediate danger, the court may consider the application after hours (DVA s4(5)) and a peace officer at the scene may, and for an offence containing an element of violence must, arrest without a warrant (DVA s3(1)–(2)). Police do not issue protection orders: DVA s8(4) applies once an order exists, and lets the client hand the warrant and an affidavit of breach to SAPS.
 
 ### 5.5 Letter of demand — standard structure
 
@@ -238,7 +239,9 @@ South African prescription is governed primarily by the Prescription Act 68 of 1
 
 **Extinctive prescription** (s10): A debt is extinguished by prescription — the creditor loses the right to sue. This is a substantive defence (not merely procedural) and may be raised at any stage of proceedings, including for the first time on appeal.
 
-**Delay in service:** In terms of s13(1)(f), prescription is interrupted when a debt is the subject of a claim lodged with a court — but only from the date of service, not the date of filing. Filing a summons that is never served does not interrupt prescription.
+**Service, not issue, interrupts (s15):** Prescription is interrupted by service on the debtor of process claiming payment — from the date of service, not the date of issue or filing. Filing a summons that is never served does not interrupt prescription. Unless the debtor acknowledges liability, the interruption lapses retroactively if the claim is not prosecuted to final judgment (s15(2)).
+
+**Delay (s13(1)):** An impediment (e.g. the creditor is a minor or under curatorship, the debtor is outside the Republic, the parties are married, or the debt is the object of a dispute subjected to arbitration) does not stop prescription running. If prescription would be completed before, on, or within one year after the day the impediment ceases, it is not completed until one year after that day.
 
 ### 6.1 Prescription and limitation table
 
@@ -246,16 +249,16 @@ South African prescription is governed primarily by the Prescription Act 68 of 1
 |---|---|---|---|
 | Delict / contract (general) | 3 years | — | Prescription Act s11(d) |
 | State organ claim (delict or contract) | 3 years | 6-month written notice required before institution of proceedings (Act 40 of 2002 s3) | Act 40 of 2002; Prescription Act s11(d) |
-| RAF — owner/driver identified | 3 years to lodge claim; 5 years to issue summons | 120-day moratorium after lodging before summons may be issued | RAF Act 56 of 1996 s23–24 |
-| RAF — hit-and-run (owner/driver unidentified) | 2 years to lodge claim; 5 years to issue summons | 120-day moratorium; accident must be reported to police within 2 years | RAF Act s23–24 |
+| RAF — owner or driver identified | 3 years to lodge claim; if lodged, 5 years from cause of action to serve summons | 120-day moratorium after lodging before summons may be served | RAF Act 56 of 1996 ss23(1), (3), 24(6) |
+| RAF — hit-and-run (neither owner nor driver identified) | 2 years to lodge claim, even for minors and others under disability; if lodged, 5 years from cause of action to serve summons | 120-day moratorium after lodging before summons may be served | RAF Act ss17(1)(b), 24(6); RAF Regulations 2008 reg 2 |
 | Negotiable instrument (cheque, promissory note) | 6 years | — | Prescription Act s11(c) |
 | Mortgage bond debt | 30 years | — | Prescription Act s11(a) |
 | Judgment debt | 30 years | — | Prescription Act s11(a) |
 | Joint wrongdoer contribution claim | 12 months from date of judgment | — | Apportionment of Damages Act 34 of 1956 s2(6)(b) |
-| COIDA workplace injury compensation | 12 months from date of accident | Accident must be reported to employer within 12 months | COIDA 130 of 1993 s39 |
+| COIDA workplace injury compensation | Right to benefits lapses if the accident is not brought to the Commissioner's attention within 3 years (s44, from 23 January 2026; previously 12 months) | Diarise 12 months as the safe date: s43(1)(a) still requires the claim to be lodged within 12 months of the accident (or death) unless the accident was reported under s39 (s43(1)(b)). Employee notifies employer as soon as possible (s38), but notice to the employer alone no longer stops the lapse: s44 names only the Commissioner. Domestic employees: accidents before 23 January 2026 may be claimed within 3 years from that date (Act 10 of 2022 s63(1)) | COIDA 130 of 1993 ss38–39, 43–44; Act 10 of 2022 s63; GN R7205 of 6 March 2026 reg 2 |
 | Fidelity Fund — attorney theft | 3 months from awareness of theft | Notice of claim to Legal Practice Council required | Legal Practice Act 28 of 2014; LPC Rules |
 | CCMA referral — unfair dismissal | 30 days from date of dismissal | Condonation required for late referral | LRA s191(1)(b) |
-| CCMA referral — unfair labour practice | 90 days from the act or omission | Condonation required for late referral | LRA s191(1)(b) |
+| CCMA referral — unfair labour practice | 90 days from the act or omission or, if later, from the date the employee became aware of it | Condonation required for late referral | LRA s191(1)(b)(ii) |
 
 ### 6.2 Special notice requirements — common pitfalls
 
@@ -296,10 +299,10 @@ A return of service creates a rebuttable presumption that service was effected a
 
 | Flag | Risk | Action |
 |---|---|---|
-| December deadline approaching | Rule 21B recess may extend deadline into January — or attorney may miss it | Calculate actual deadline with recess; calendar diarised under both actual and recess-extended date |
+| December deadline approaching | Rule 21B skips 16 December–15 January for pleadings only (rule 13(1) does so for the notice of intention to defend); other deadlines keep running | Diarise the un-extended date as the deadline; record the extended date only as protection against barring |
 | State organ as defendant | 6-month notice under Act 40 of 2002 is a prerequisite | Check whether notice was given; calculate gap between notice and institution date |
-| RAF claim | Separate lodgment/summons deadlines; moratorium periods | Lodge with RAF first; diarise 120-day moratorium and 3/2-year prescription dates |
+| RAF claim | Separate lodgment/summons deadlines; moratorium periods | Lodge with RAF first; diarise 120-day moratorium, 3/2-year lodgement date and 5-year summons service date |
 | Prescription nearing | Prescription extinguishes the debt — not merely a limitation period | Issue and serve summons before prescription expires; filing without service does not interrupt |
 | Emergency protection order | DVA interim order can be obtained ex parte on same day | Client should attend Clerk of Court with Form 6; no attorney required |
-| Administrative decision | PAJA 180-day review period; exhaustion of internal remedies | Check decision date; calculate 180 days; confirm internal remedies exhausted |
+| Administrative decision | PAJA 180-day review period; exhaustion of internal remedies | Check whether internal remedies exist and when they were concluded, otherwise when the client knew of the decision and the reasons; calculate 180 days from that date |
 | CCMA referral | 30-day referral window from dismissal | Check dismissal date immediately at intake; condonation is not guaranteed |

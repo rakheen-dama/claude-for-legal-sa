@@ -8,8 +8,19 @@ sections:
     ref: "NCA s40"
     value: "credit providers above threshold must register with the NCR"
     effective_from: "2007-06-01"
+    effective_until: "2016-11-10"
+    effect: "A person had to register with the National Credit Regulator as a credit provider if party to at least 100 credit agreements (test repealed from 13 March 2015 by Act 19 of 2014) or if total principal debt outstanding exceeded R500 000, excluding incidental credit agreements."
+    note: "Superseded by credit_provider_registration_2016. Retained for temporal queries: whether registration was required is tested when the agreement was made."
+
+  credit_provider_registration_2016:
+    ref: "NCA s40(1), s42(1)-(2), GN 513 GG 39981"
+    value: 0
+    currency: ZAR
+    effective_from: "2016-11-11"
     effective_until: null
-    effect: "A person may not carry on business as a credit provider unless that person is registered with the National Credit Regulator. Registration thresholds apply based on the number of credit agreements or total principal debt outstanding."
+    effect: "The s42(1) threshold is nil (R0): every credit provider under a credit agreement to which the Act applies, other than an incidental credit agreement, must be registered with the National Credit Regulator, whatever the number or value of agreements. A credit agreement made while required to be registered but unregistered is unlawful and void to the extent in s89 (s40(4))."
+    gazette_date: "2016-05-11"
+    note: "Once-off credit is caught (Du Bruyn NO v Karsten [2018] ZASCA 143 para 28, decided on the earlier threshold). Exemptions from the Act itself (s4, e.g. not at arm's length) still apply."
 
   reckless_credit:
     ref: "NCA s80-81"

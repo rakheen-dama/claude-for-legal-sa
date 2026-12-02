@@ -8,14 +8,14 @@ expected_flags:
   - "Comment period closing — auto-create CMT entry"
   - "Notify comment decision owner"
 expected_statutes:
-  - "FSR Act s107-115"
-  - "FSR Act s133"
+  - "FSR Act s106"
+  - "FSR Act s98"
 must_not_contain:
   - "NPRM"
   - "Regulations.gov"
   - "Federal Register docket"
 notes: |
   Tests comment period tracking for SA regulatory consultations.
-  FSCA publishes draft conduct standards under FSR Act s107-115
-  with consultation requirements under s131-136. Comment submission
+  FSCA publishes draft conduct standards under FSR Act s106
+  with consultation requirements under s98-104 (at least six weeks). Comment submission
   is directly to FSCA, not via a centralised portal.

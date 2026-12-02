@@ -44,10 +44,10 @@ The Information Regulator is an independent constitutional body established unde
 | Power | POPIA reference | Description |
 |---|---|---|
 | Conduct assessments | s89 | Own-initiative or complaint-based assessments of compliance |
-| Request information | s99 | Require any person to produce documents or information relevant to an investigation |
-| Enter and search premises | s82 read with s99 | Enter premises to inspect compliance (with authorisation) |
+| Request information | s90; s81(a) | Serve an information notice on a responsible party (s90); for a complaint investigation, summon persons to give evidence and produce records (s81(a)) |
+| Enter and search premises | s82 | Enter and search premises under a warrant from a High Court judge, regional magistrate or magistrate |
 | Issue enforcement notices | s95 | Direct a responsible party to take specified steps within a specified period |
-| Issue infringement notices | s109 | Administrative fine for non-compliance with enforcement notice |
+| Issue infringement notices | s109 | Administrative fine up to R10M where a responsible party is alleged to have committed a POPIA offence, e.g. failing to comply with an enforcement notice (s103(1)) |
 | Refer for prosecution | s107 | Criminal prosecution for offences under POPIA |
 | Grant exemptions | s37 | Exempt responsible parties from conditions where public interest outweighs privacy |
 | Issue codes of conduct | s60 | Sector-specific codes providing additional guidance |
@@ -63,12 +63,12 @@ The IR's enforcement process follows a structured pipeline from complaint or own
 | Stage | POPIA reference | Description | Timeline |
 |---|---|---|---|
 | 1. Initiation | s74 (complaint), s89 (assessment) | Complaint received or IR initiates own-initiative investigation | Complaint: 14-day acknowledgment (April 2025 regulations) |
-| 2. Investigation | s89–s91 | Gather evidence, request information (s99), interview relevant persons | Variable — weeks to months |
+| 2. Investigation | s76–s90 | Gather evidence, request information (s90 notice; s81(a) summons), interview relevant persons | Variable — weeks to months |
 | 3. Assessment | s89 | Evaluate compliance against POPIA conditions | At conclusion of investigation |
 | 4. Enforcement notice | s95 | Direct the responsible party to take specified corrective steps within a specified period | If non-compliance found |
-| 5. Non-compliance with enforcement notice | s95(2) | Failure to comply with enforcement notice is an offence | After enforcement notice deadline |
-| 6. Infringement notice | s109 | Administrative fine for non-compliance | Administrative fine up to R10M |
-| 7. Criminal prosecution | s107 | Referral to the NPA for prosecution | Fine up to R10M or imprisonment up to 10 years, or both |
+| 5. Non-compliance with enforcement notice | s103(1) | Failure to comply with enforcement notice is an offence | After enforcement notice deadline |
+| 6. Infringement notice | s109 | Administrative fine where an offence is alleged | Administrative fine up to R10M (s109(2)(c)); 30 days to pay, arrange instalments or elect trial (s109(2)(d)) |
+| 7. Criminal prosecution | s107 | Referral to the NPA for prosecution | By offence: fine (by ratio, currently up to R400 000) or imprisonment up to 10 years or both (s107(a)); or fine (by ratio, currently up to R40 000) or up to 12 months or both (s107(b)) |
 
 ### Complaint process — April 2025 regulation amendments
 
@@ -98,25 +98,30 @@ The expansion of standing to include **public interest complaints** is significa
 
 | Contravention | Maximum penalty | POPIA reference |
 |---|---|---|
-| Non-compliance with enforcement notice | Administrative fine up to R10M | s109 |
-| Failure to comply with s95 enforcement notice | Criminal prosecution possible | s95(2) |
+| Any alleged POPIA offence by a responsible party, including non-compliance with an enforcement notice | Administrative fine up to R10M | s109(1), (2)(c) |
+| Failure to comply with s95 enforcement notice | On conviction: fine (R400 000 by ratio, currently) or imprisonment up to 10 years, or both | s103(1), s107(a) |
 
-### Criminal offences (s107)
+### Criminal offences (ss100–106, penalties in s107)
+
+s107 states no rand amount. The maximum fine follows by ratio from the Adjustment of Fines Act 101 of 1991 s1(1)(a): R120 000 to 3 years' imprisonment for district courts (Magistrates' Courts Act s92(1); GN 217, GG 37477 of 27 March 2014), i.e. R40 000 per year — currently R400 000 (s107(a), 10 years) and R40 000 (s107(b), 12 months). Any magistrates' court may impose the penalty (s108). This does not affect the separate R10M administrative-fine cap (s109(2)(c)). Check for a later s92(1)(b) determination.
 
 | Offence | POPIA reference | Maximum penalty |
 |---|---|---|
-| Obstruction of IR or failure to comply with information request | s107(1)(a) | Fine up to R10M or imprisonment up to 10 years, or both |
-| Breach of confidentiality | s107(1)(b) | Fine up to R10M or imprisonment up to 10 years, or both |
-| Failure to comply with enforcement notice | s107(1)(c) | Fine up to R10M or imprisonment up to 10 years, or both |
-| Hindering, obstructing, or unlawfully influencing the IR | s107(1)(d) | Fine up to R10M or imprisonment up to 10 years, or both |
+| Hindering, obstructing, or unlawfully influencing the IR | s100 | Fine (R400 000 by ratio) or imprisonment up to 10 years, or both (s107(a)) |
+| Failure to comply with enforcement notice | s103(1) | Fine (R400 000 by ratio) or imprisonment up to 10 years, or both (s107(a)) |
+| False evidence before the IR under oath or affirmation | s104(2) | Fine (R400 000 by ratio) or imprisonment up to 10 years, or both (s107(a)) |
+| Account number offences (responsible party; third party) | s105(1); s106(1), (3), (4) | Fine (R400 000 by ratio) or imprisonment up to 10 years, or both (s107(a)) |
+| Breach of confidentiality (s54) | s101 | Fine (R40 000 by ratio) or imprisonment up to 12 months, or both (s107(b)) |
+| Obstruction of execution of a s82 warrant | s102 | Fine (R40 000 by ratio) or imprisonment up to 12 months, or both (s107(b)) |
+| False statement in purported compliance with an information notice | s103(2) | Fine (R40 000 by ratio) or imprisonment up to 12 months, or both (s107(b)) |
+| Failure by a summoned witness to attend, testify or produce documents | s104(1) | Fine (R40 000 by ratio) or imprisonment up to 12 months, or both (s107(b)) |
 
 ### Prior authorisation offence (s59)
 
-Processing personal information without obtaining prior authorisation under s57 is a separate offence:
+Failing to notify the Regulator of s57 processing (s58(1)), or carrying it out before the Regulator is done (s58(2)), is a separate offence:
 
-- **Fine:** up to R10M
-- **Imprisonment:** up to 12 months
-- **Or both**
+- **Fine** (by ratio, currently up to R40 000) **or imprisonment** up to 12 months, **or both** (s107(b))
+- **Or** an infringement notice with an administrative fine up to R10M (s109)
 
 ### Civil remedies
 
@@ -126,7 +131,8 @@ Data subjects may also pursue civil remedies:
 |---|---|---|
 | Damages claim | s99(3) read with common law | High Court |
 | Interdict | Common law | High Court |
-| Court order to correct, destroy, or delete PI | s25 | Court having jurisdiction |
+| Correction, destruction or deletion of PI | s24 (request); s95 (enforcement notice) | Responsible party; Information Regulator |
+| Appeal by complainant against the result of an investigation | s97(2), within 180 days | High Court |
 | Complaint to IR | s74 | Information Regulator |
 
 ---
@@ -135,23 +141,29 @@ Data subjects may also pursue civil remedies:
 
 | Entity | Year | Issue | Outcome |
 |---|---|---|---|
-| DOJ&CD | 2023 | Failed to renew security software licenses, 1,204 files lost in ransomware attack | Enforcement notice + R5M fine |
+| DOJ&CD | 2023 | Failed to renew security software licenses, 1,204 files lost in ransomware attack | Enforcement notice; R5M fine (3 Jul 2023) for not complying with it; **public body; contested** (challenged in court, not finally decided) |
 | Dis-Chem | 2023 | Weak password policies, insufficient access controls, no written operator agreement with Grapevine, 3.6 million customer records breached | Enforcement notice, Dis-Chem complied |
 | TransUnion | 2024 | Multiple security failures identified following N4ughtySec breach affecting 54 million records | Enforcement notice |
-| FT Rams | 2024 | Direct marketing non-compliance, ignored opt-out requests, continued marketing after objection | Enforcement notice + R100K fine |
-| Lancet Laboratories | 2025 | Failed to notify IR and data subjects of security compromises "as soon as reasonably possible" | Enforcement notice + R100K fine |
-| Blouberg Municipality | 2025 | Employee personal information (ID numbers, bank details) published on municipality website | R500K fine, court recovery proceedings |
-| Department of Basic Education | 2024–25 | Publishing matric examination results in newspapers — children's PI without adequate safeguards | R5M fine, Supreme Court appeal pending |
-| WhatsApp | 2024 | Privacy policy afforded SA users lesser protections than EU users | Settlement, court order requiring policy alignment |
+| FT Rams | 2024–25 | Direct marketing non-compliance, ignored opt-out requests, continued marketing after objection | Enforcement notice (Feb 2024); R100K fine for not complying¹; unpaid, recovery proceedings |
+| Lancet Laboratories | 2024–25 | Failed to notify IR and data subjects of security compromises | Enforcement notice (Sep 2024); R100K fine for not complying with it, paid |
+| Blouberg Municipality | 2024–26 | Former employee's personal information exposed on the internet | Enforcement notice; R500K fine for not complying; High Court order (s109(5)) reduced it to R250K, April 2026 |
+| Department of Basic Education | 2024–26 | Publishing matric examination results in newspapers by examination number; R5M fine was for not complying with the enforcement notice | Notice and R5M fine **set aside** by full court, 12 Dec 2025 (case 148459/24); leave refused 3 Jun 2026; SCA granted leave, reported by a party 18 Sep 2026 (confirm with the SCA registry before relying); appeal pending — public body; contested, do not cite as a final fine |
+| WhatsApp | 2024–25 | 2021 privacy policy update found to breach POPIA | Enforcement notice (10 Sep 2024); settled: enhanced transparency information to SA users, announced Nov 2025 as to be made a court order (order not found) |
+| Independent Electoral Commission | 2024–25 | Security compromise | Enforcement notice (Sep 2024); R100K fine for not complying with it, paid |
+| SABS | 2026 | 2024 ransomware attack; multiple conditions breached (excessive information, weak safeguards, no incident response plans) | Enforcement notice (Aug 2026), 90 days to comply; no fine |
+| Central Johannesburg TVET College (CJC) | 2026 | Personal information of three people shared without justification; enforcement notice (22 May 2026) not complied with | R500K fine (announced 26 Oct 2026) |
+| First National Bank (FNB) | 2026 | Account numbers exposed via digital home-loan platform; s19 failures; s105(1) account-number offence found | Enforcement notice and R1M fine (announced 26 Oct 2026) |
+
+¹ R100K per the Regulator's 13 November 2025 briefing; its 2024/25 Annual Report says R200K.
 
 ### Key enforcement patterns
 
-1. **Security failures are the most common trigger** — DOJ&CD, Dis-Chem, TransUnion, Lancet all involved inadequate security safeguards
-2. **Breach notification delays attract separate liability** — Lancet was fined specifically for the delay, not the breach itself
+1. **Security failures are the most common trigger** — DOJ&CD, Dis-Chem, TransUnion, SABS and FNB all involved inadequate security safeguards
+2. **Fines usually follow non-compliance with an enforcement notice** — DOJ&CD, Lancet, FT Rams, Blouberg, IEC and CJC; FNB's R1M fine was instead for a s105(1) account-number offence
 3. **Direct marketing is an active enforcement area** — FT Rams established this as a standalone enforcement category
-4. **Children's PI receives heightened enforcement** — DBE fine was among the largest issued
+4. **Children's PI receives heightened enforcement** — the DBE notice and R5M fine were set aside in December 2025 (SCA appeal pending)
 5. **Operator failures are attributed to the responsible party** — Dis-Chem bore responsibility for Grapevine's security failures
-6. **Fines are escalating** — from R100K (FT Rams, Lancet) to R500K (Blouberg) to R5M (DOJ&CD, DBE)
+6. **Do not treat R5M as the settled top of the range** — the DBE fine was set aside (SCA appeal pending) and DOJ&CD's is under challenge; Blouberg was halved by the court; other announced fines run from R100K to R1M (FNB; payment or challenge not found)
 
 ---
 
@@ -184,6 +196,7 @@ Data subjects may also pursue civil remedies:
 | Deal with requests | s55(1)(b) | Handle data subject requests under s23, s24, s11(3) |
 | Work with IR | s55(1)(c) | Cooperate with IR on investigations, assessments, complaints |
 | Compliance framework | s55(1)(d) | Ensure a compliance framework is developed, implemented, monitored, and maintained |
+| Impact assessment | Reg 4(1)(b) | Ensure a personal information impact assessment is done so that adequate measures and standards exist to comply with the conditions |
 | Dual mandate | s55(1) read with PAIA s17 | IO also has duties under PAIA — information access requests, PAIA manual maintenance |
 
 ### April 2025 regulation amendments — IO duties
@@ -299,7 +312,7 @@ The notification to the IR and data subjects must include:
 | 4 | Determine if notification required | Same day | "Reasonable grounds to believe" — low threshold |
 | 5 | Notify IR via eServices portal | **As soon as reasonably possible** | Complete the portal form with all available information |
 | 6 | Notify data subjects | **As soon as reasonably possible** after IR notification | Written notice — clear, plain language |
-| 7 | Consider SAPS notification | If applicable | Cybercrimes Act s54 (when in force) — 72 hours for ESPs/FIs |
+| 7 | Consider SAPS notification | If applicable | Cybercrimes Act s54 (when in force) — 72 hours for ESPs/FIs. Financial institutions listed in Joint Standard 2 of 2024: notify the PA or FSCA within 24 hours of classifying the incident as material (section 8A) |
 | 8 | Document and review | Post-incident | Record the incident, response, lessons learned; update breach response plan |
 | 9 | Report to IO | Post-incident | IO must include in compliance monitoring and report to head of organisation |
 
@@ -314,11 +327,11 @@ POPIA is not the only statute creating breach reporting obligations. The Cybercr
 | Aspect | Detail |
 |---|---|
 | Who must report | Electronic communications service providers (ESPs) and financial institutions (FIs) |
-| What must be reported | Any offence identified under the Cybercrimes Act (unlawful access, interception, data interference) |
-| Timeline | **72 hours** from becoming aware of the offence |
-| Reporting to | SAPS — designated cybercrime unit |
-| Status | **Not yet in force** — commencement date not yet proclaimed. Minister must designate the categories of ESPs and FIs |
-| Penalty for failure | Fine or imprisonment (penalty provisions in s18 of the Cybercrimes Act — up to 15 years for certain offences) |
+| What must be reported | Offences in the categories or classes (from Part I of Chapter 2) prescribed by the Minister of Police by Gazette notice (s54(2)) |
+| Timeline | Without undue delay and, where feasible, not later than **72 hours** after becoming aware of the offence |
+| Reporting to | SAPS, in the prescribed form and manner. There is no CSIRT reporting duty in the Act |
+| Status | **Not yet in force** — excluded from commencement by Proclamation R42 of 2021 (GG 45562); no later proclamation. The Minister of Police must also prescribe the offence categories and the reporting form |
+| Penalty for failure | Fine not exceeding R50 000 (s54(3)). The s19 sentences (up to 15 years, for s11(1) only) are for the cybercrimes themselves |
 
 ### Practical implications
 
@@ -327,7 +340,21 @@ When s54 commences:
 1. ESPs and FIs will face **dual reporting obligations** — POPIA s22 (IR notification, "as soon as reasonably possible") and Cybercrimes Act s54 (SAPS notification, 72 hours)
 2. The timelines may conflict — POPIA's "as soon as reasonably possible" and the Cybercrimes Act's 72 hours have different starting points and standards
 3. Breach response plans must be updated to include SAPS notification procedures
-4. Evidence preservation obligations under s41 may apply, requiring the responsible party to preserve data that could be relevant to a criminal investigation
+4. s54(1)(b) will require the ESP or FI to preserve information that may assist SAPS. The preservation and disclosure directions in ss41–44 (s41: designated police official, 21 days; s42: magistrate or judge, up to 90 days) are also not yet in force
+
+---
+
+## 8A. Financial-sector incident notification
+
+This is a further obligation, separate from POPIA s22 and Cybercrimes Act s54.
+
+Financial institutions named in **Joint Standard 1 of 2023** (IT governance, in force 15 November 2024) and **Joint Standard 2 of 2024** (cybersecurity and cyber resilience, in force 1 June 2025) must notify the responsible authority of an incident once they classify it as material (JS 2 of 2024 para 9.1). **Joint Notice 2 of 2026**, effective 1 September 2026, sets the form and timing:
+
+- **Within 24 hours** (ordinary hours) after the incident is classified as material — not after detection. A material incident is one with a severe and widespread impact on the institution's operations, its services to customers or the broader financial system and economy.
+- **Within 14 calendar days** of that notification — the impact part of the template.
+- **Full report and final investigation report** — on timelines agreed with the authority.
+
+Portal: banks (including branches and controlling companies), mutual banks, insurers and controlling companies use the PA's Umoja Portal; collective investment scheme managers, market infrastructures, discretionary and administrative FSPs, Category I FSPs providing investment fund administration services, pension funds, OTC derivative providers, section 13B administrators and credit rating agencies use the FSCA Joint Standards Submission Portal. Being an FSP, credit provider or accountable institution is not enough by itself: check the list. Payment institutions and operators have a separate duty to the SARB: 24 hours, with a report within 48 hours (NPS Directive 1 of 2024). These are separate from POPIA s22.
 
 ---
 
@@ -367,11 +394,11 @@ The IO has duties under both POPIA and PAIA. PAIA manual compliance is relevant 
 
 | # | Flag | Statute | What to check | Enforcement precedent |
 |---|---|---|---|---|
-| 1 | Breach notification failure or delay | POPIA s22(1) | Was the IR notified via eServices portal? Were data subjects notified? Was notification "as soon as reasonably possible"? | Lancet Labs (R100K fine), DOJ&CD (R5M fine) |
+| 1 | Breach notification failure or delay | POPIA s22(1) | Was the IR notified via eServices portal? Were data subjects notified? Was notification "as soon as reasonably possible"? | Lancet Labs (R100K fine), DOJ&CD (R5M fine, challenged) |
 | 2 | Inadequate security safeguards | POPIA s19(1) | Are technical measures current (patching, encryption, access controls)? Are organisational measures documented? Has a PI impact assessment been conducted? | DOJ&CD (expired security licenses), Dis-Chem (3.6M records, weak passwords), TransUnion (multiple security failures) |
 | 3 | IO not registered | POPIA s55(2), s56 | Is the IO registered on the eServices portal? Is a deputy IO designated and registered? Is the IO based in SA? | ~2% private body compliance — IR enforcement focus area |
 | 4 | Compliance framework absent or stale | POPIA s8, Regs 2025 | Does a documented compliance framework exist? When was it last reviewed? Does it cover all 8 conditions? Is it "continuously improved" per April 2025 regulations? | DOJ&CD and Dis-Chem ordered to implement compliance frameworks |
 | 5 | PAIA manual missing | PAIA s14 (public), s51 (private) | Does a PAIA manual exist? Is it publicly available? Does it include IO contact details? Has an annual PAIA report been submitted? | OUTA assessment, SSA assessment, 17 law firms assessed by IR |
 | 6 | eServices portal not registered | IR operational directive | Has the responsible party registered on the eServices portal? Can breach notifications be submitted immediately if needed? | Mandatory since 1 April 2025 — pre-registration recommended |
-| 7 | No breach response plan | POPIA s22 | Does a documented breach response plan exist? Does it include IR notification procedures, data subject notification, SAPS notification (for when Cybercrimes Act s54 commences)? | Lancet Labs (fined for delayed notification — suggests no plan in place) |
+| 7 | No breach response plan | POPIA s22 | Does a documented breach response plan exist? Does it include IR notification procedures, data subject notification, SAPS notification (for when Cybercrimes Act s54 commences)? | Lancet Labs (R100K fine for not complying with a notice issued over missed notification) |
 | 8 | Cybercrimes Act readiness (ESPs/FIs) | Cybercrimes Act s54 | If the entity is an ESP or FI: is a parallel SAPS reporting process documented? Can the 72-hour timeline be met when s54 commences? | Not yet in force — but readiness expected |

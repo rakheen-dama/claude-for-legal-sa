@@ -1,0 +1,677 @@
+- id: E05
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: 'Protected Disclosures Act: good faith was not removed in 2017'
+  verdict: confirmed
+  law: A disclosure to the employer (s6), to a member of Cabinet or an Executive Council (s7), to a listed or prescribed body (s8) and a general disclosure (s9) must be made in good faith; Act 5 of 2017 kept those words in all four sections. Only disclosure to a legal adviser (s5) has no good-faith requirement. Sections 8 and 9 also require a reasonable belief that the information is substantially true.
+  edits:
+  - path: jurisdictions/za/employment-legal/topics/investigation-privilege.md
+    line: 91
+    current: |-
+      | **Good faith is not required (post-2017 amendment)** | Following the Protected Disclosures Amendment Act 5 of 2017, the requirement of good faith was removed. A disclosure is protected if the employee reasonably believes that the information is substantially true, regardless of motive. |
+    proposed: |-
+      | **Good faith is still required (2017 amendment did not remove it)** | The Protected Disclosures Amendment Act 5 of 2017 kept the good-faith requirement. A disclosure to the employer (s6), to a member of Cabinet or an Executive Council (s7), to a listed or prescribed body (s8) or a general disclosure (s9) must be made in good faith. Sections 8 and 9 also require a reasonable belief that the information is substantially true, and s9 excludes disclosures made for personal gain (other than a reward payable under law). Only a disclosure to a legal adviser (s5) has no good-faith requirement. |
+  sources:
+  - title: Protected Disclosures Act 26 of 2000 (Justice consolidation)
+    locator: s6(1)
+    url: https://www.justice.gov.za/legislation/acts/2000-026.pdf
+    file: b2a/jus-2000-026/jus-2000-026.txt
+    quote: |-
+      (1) Any disclosure made in good faith-
+      (a) and substantially in accordance with any procedure authorised by the employee's or worker's employer
+    currency: Department of Justice consolidation (download dated 29 May 2025) marking Act 5/2017 wef 2 August 2017 and Judicial Matters Amendment Act 15/2023 wef 3 April 2024 as the only amendments. gov.za lists the same two in 2026; Act 15/2023 s21 amends only s10(1)(a). Act 5/2017 s14 has no commencement clause, so it commenced on publication (GG 41016, 2 August 2017). The Protected Disclosures Bill 2026 (comments closed 14 May 2026) was still unintroduced on the reports found.
+  - title: Protected Disclosures Act 26 of 2000 (Justice consolidation)
+    locator: s7
+    url: https://www.justice.gov.za/legislation/acts/2000-026.pdf
+    file: b2a/jus-2000-026/jus-2000-026.txt
+    quote: |-
+      Any disclosure made in good faith to a member of Cabinet or of the Executive Council of a province is a protected
+      disclosure
+    currency: Department of Justice consolidation (download dated 29 May 2025) marking Act 5/2017 wef 2 August 2017 and Judicial Matters Amendment Act 15/2023 wef 3 April 2024 as the only amendments. gov.za lists the same two in 2026; Act 15/2023 s21 amends only s10(1)(a). Act 5/2017 s14 has no commencement clause, so it commenced on publication (GG 41016, 2 August 2017). The Protected Disclosures Bill 2026 (comments closed 14 May 2026) was still unintroduced on the reports found.
+  - title: Protected Disclosures Act 26 of 2000 (Justice consolidation)
+    locator: s8(1)
+    url: https://www.justice.gov.za/legislation/acts/2000-026.pdf
+    file: b2a/jus-2000-026/jus-2000-026.txt
+    quote: |-
+      (1) Any disclosure made in good faith to-
+      (a) the Public Protector;
+    currency: Department of Justice consolidation (download dated 29 May 2025) marking Act 5/2017 wef 2 August 2017 and Judicial Matters Amendment Act 15/2023 wef 3 April 2024 as the only amendments. gov.za lists the same two in 2026; Act 15/2023 s21 amends only s10(1)(a). Act 5/2017 s14 has no commencement clause, so it commenced on publication (GG 41016, 2 August 2017). The Protected Disclosures Bill 2026 (comments closed 14 May 2026) was still unintroduced on the reports found.
+  - title: Protected Disclosures Act 26 of 2000 (Justice consolidation)
+    locator: s9(1)
+    url: https://www.justice.gov.za/legislation/acts/2000-026.pdf
+    file: b2a/jus-2000-026/jus-2000-026.txt
+    quote: |-
+      (1) Any disclosure made in good faith by an employee or worker-
+      (a) who reasonably believes that the information disclosed, and any allegation contained in it, are substantially true;
+    currency: Department of Justice consolidation (download dated 29 May 2025) marking Act 5/2017 wef 2 August 2017 and Judicial Matters Amendment Act 15/2023 wef 3 April 2024 as the only amendments. gov.za lists the same two in 2026; Act 15/2023 s21 amends only s10(1)(a). Act 5/2017 s14 has no commencement clause, so it commenced on publication (GG 41016, 2 August 2017). The Protected Disclosures Bill 2026 (comments closed 14 May 2026) was still unintroduced on the reports found.
+  - title: Protected Disclosures Act 26 of 2000 (Justice consolidation)
+    locator: s5
+    url: https://www.justice.gov.za/legislation/acts/2000-026.pdf
+    file: b2a/jus-2000-026/jus-2000-026.txt
+    quote: |-
+      (b) with the object of and in the course of obtaining legal advice,
+      is a protected disclosure.
+    currency: Department of Justice consolidation (download dated 29 May 2025) marking Act 5/2017 wef 2 August 2017 and Judicial Matters Amendment Act 15/2023 wef 3 April 2024 as the only amendments. gov.za lists the same two in 2026; Act 15/2023 s21 amends only s10(1)(a). Act 5/2017 s14 has no commencement clause, so it commenced on publication (GG 41016, 2 August 2017). The Protected Disclosures Bill 2026 (comments closed 14 May 2026) was still unintroduced on the reports found.
+  - title: Protected Disclosures Amendment Act 5 of 2017 (as enacted, GG 41016)
+    locator: s6 (substituting s6)
+    url: https://github.com/LawCodex/za/blob/main/acts/2017/2017-5-protected-disclosures-amendment.md
+    file: b2a/lc-2017-5-protected-disclosures-amendment.txt
+    quote: |-
+      (1) Any disclosure made in good faith—
+    currency: The amending Act itself; gov.za lists no later Act amending ss5-9.
+  second_opinion: |-
+    Perplexity agreed: ss6-9 still say "in good faith", s5 does not, and the 2026 Bill is only a proposal. Verified against the consolidated Act, Act 5/2017 and Act 15/2023 s21. It also cites case law that a mixed or ulterior motive does not by itself defeat good faith (Baxter, LAC 2020; Radebe, LAC 2012; Tshishonga, LC 2006): no official copy of those judgments was found, so none is used in the proposed text.
+  knock_on:
+  - Same file line 88 uses "employee" only; since 2017 the Act also protects "workers" (contractors, consultants, agents, TES workers). Not changed here.
+  - 'watchlist.yaml: consider adding the Protected Disclosures Bill 2026'
+  - No eval or kazi-legal-za mirror repeats the statement
+  confidence: high
+  question: |-
+    Add this sentence, if you can check both paragraphs in the ILJ reports? "A partly ulterior motive does not by itself defeat good faith (Baxter (2020) 41 ILJ 2553 (LAC) para 83); malice, revenge or self-advancement as the driver points against it (Radebe (2012) 33 ILJ 2353 (LAC) para 35)." Otherwise the row stays silent on motive, as drafted.
+  fable: |-
+    Fable: a partly ulterior motive does not by itself defeat good faith (Baxter LAC 2020 para 83; Radebe LAC 2012 para 35), but it read both only in excerpts on an unofficial site, so they are not used in the draft.
+- id: E07
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: Family responsibility leave no longer covers the birth of a child
+  verdict: confirmed
+  law: BCEA s27(2)(a) (child born) was repealed with effect from 1 January 2020 by s4 of the Labour Laws Amendment Act 10 of 2018. The remaining grounds are a sick child (s27(2)(b)) and the death of listed family members (s27(2)(c)); proof is s27(5) and lapse of unused leave s27(6).
+  edits:
+  - path: jurisdictions/za/statutes/bcea.yaml
+    line: 105
+    current: |2-
+        family_responsibility_leave:
+          ref: "BCEA s27(2)"
+          value: 3
+          unit: "days per annual cycle"
+          effective_from: null
+          effective_until: null
+          effect: "An employee is entitled to three days of paid family responsibility leave per annual leave cycle for birth of a child, illness of a child, or death of specified family members."
+    proposed: |2-
+        family_responsibility_leave:
+          ref: "BCEA s27(2)"
+          value: 3
+          unit: "days per annual cycle"
+          effective_from: null
+          effective_until: "2019-12-31"
+          effect: "Closed historical entry. Three days of paid family responsibility leave per annual leave cycle for birth of a child (s27(2)(a), repealed from 2020-01-01), illness of a child, or death of specified family members."
+
+        family_responsibility_leave_2020:
+          ref: "BCEA s27(1)-(2), as amended by Labour Laws Amendment Act 10 of 2018 s4"
+          value: 3
+          unit: "days per annual cycle"
+          effective_from: "2020-01-01"
+          effective_until: null
+          effect: "An employee employed for longer than four months who works at least four days a week for the employer is entitled to three days of paid family responsibility leave per annual leave cycle when a child is sick (s27(2)(b)) or on the death of a spouse or life partner, parent, adoptive parent, grandparent, child, adopted child, grandchild or sibling (s27(2)(c)). Birth of a child is no longer a ground: see parental_leave_2025."
+  - path: jurisdictions/za/employment-legal/topics/leave-and-conditions.md
+    line: 83
+    current: |-
+      - The employee's **child is born** (BCEA s27(2)(a)).
+      - The employee's **child is sick** (BCEA s27(2)(a)).
+      - In the event of the **death** of the employee's spouse or life partner, parent, adoptive parent, grandparent, child, adopted child, grandchild, or sibling (BCEA s27(2)(b)).
+    proposed: |-
+      - The employee's **child is sick** (BCEA s27(2)(b)).
+      - In the event of the **death** of the employee's spouse or life partner, parent, adoptive parent, grandparent, child, adopted child, grandchild, or sibling (BCEA s27(2)(c)).
+
+      The **birth of a child** is not a ground: s27(2)(a) was repealed from 1 January 2020 (Labour Laws Amendment Act 10 of 2018 s4). Leave for a birth is parental leave (see below).
+  - path: jurisdictions/za/employment-legal/topics/leave-and-conditions.md
+    line: 89
+    current: |-
+      The employer may require reasonable proof of the event (BCEA s27(3)).
+    proposed: |-
+      The employer may require reasonable proof of the event (BCEA s27(5)).
+  - path: jurisdictions/za/employment-legal/topics/leave-and-conditions.md
+    line: 93
+    current: |-
+      Family responsibility leave that is not taken during the annual leave cycle **lapses** at the end of the cycle — it does not accumulate (BCEA s27(4)).
+    proposed: |-
+      Family responsibility leave that is not taken during the annual leave cycle **lapses** at the end of the cycle — it does not accumulate (BCEA s27(6)).
+  sources:
+  - title: Labour Laws Amendment Act 10 of 2018 (as enacted, GG 42062)
+    locator: s4
+    url: https://github.com/LawCodex/za/blob/main/acts/2018/2018-10-labour-laws-amendment.md
+    file: b2a/lc-2018-10-labour-laws-amendment.txt
+    quote: |-
+      4\. Section 27 of the Basic Conditions of Employment Act, 1997, is hereby amended by the repeal in subsection (2) of paragraph (a).
+    currency: s27(1)-(4), (6)-(7) as enacted; s27(5) substituted by Act 11/2002 s4 (read). Acts 37/2008, 11/2013, 20/2013 and 7/2018 were searched and do not amend s27; 10/2018 s4 repeals s27(2)(a) only. gov.za lists nothing after 10/2018 as amending the BCEA (2026 page). The Labour Law Amendment Bill 2025 was published for comment on 26 February 2026 and was still reported as pending. Van Wyk [2025] ZACC 20 concerns ss25-25C, not s27.
+  - title: Commencement of Labour Laws Amendment Act 10 of 2018, GN R1699, GG 42925, 23 December 2019
+    locator: proclamation
+    url: https://www.gov.za/sites/default/files/gcis_document/201912/42925rg11021gon1699.pdf
+    file: b2a/gon1699/gon1699.txt
+    quote: |-
+      English and Afrikaans, determine 1 January 2020 as the date on which sections
+      1,2,3,4,5,6 and 7 of the Act shall come into operation.
+    currency: Commencement proclamation itself; gov.za Act page also lists 1 January 2020 for ss1-7.
+  - title: Basic Conditions of Employment Act 75 of 1997 (as enacted)
+    locator: s27(2)(b)
+    url: https://github.com/LawCodex/za/blob/main/acts/1997/1997-75-basic-conditions-of-employment.md
+    file: b2a/lc-1997-75-basic-conditions-of-employment.txt
+    quote: |-
+      (b) when the employee’s child is sick; or
+    currency: s27(1)-(4), (6)-(7) as enacted; s27(5) substituted by Act 11/2002 s4 (read). Acts 37/2008, 11/2013, 20/2013 and 7/2018 were searched and do not amend s27; 10/2018 s4 repeals s27(2)(a) only. gov.za lists nothing after 10/2018 as amending the BCEA (2026 page). The Labour Law Amendment Bill 2025 was published for comment on 26 February 2026 and was still reported as pending. Van Wyk [2025] ZACC 20 concerns ss25-25C, not s27.
+  - title: Basic Conditions of Employment Act 75 of 1997 (as enacted)
+    locator: s27(2)(c)
+    url: https://github.com/LawCodex/za/blob/main/acts/1997/1997-75-basic-conditions-of-employment.md
+    file: b2a/lc-1997-75-basic-conditions-of-employment.txt
+    quote: |-
+      (i) the employee’s spouse or life partner; or (ii) the employee’s parent, adoptive parent, grandparent, child, adopted child, grandchild or sibling.
+    currency: s27(1)-(4), (6)-(7) as enacted; s27(5) substituted by Act 11/2002 s4 (read). Acts 37/2008, 11/2013, 20/2013 and 7/2018 were searched and do not amend s27; 10/2018 s4 repeals s27(2)(a) only. gov.za lists nothing after 10/2018 as amending the BCEA (2026 page). The Labour Law Amendment Bill 2025 was published for comment on 26 February 2026 and was still reported as pending. Van Wyk [2025] ZACC 20 concerns ss25-25C, not s27.
+  - title: Basic Conditions of Employment Amendment Act 11 of 2002
+    locator: s4 (substituting s27(5))
+    url: https://github.com/LawCodex/za/blob/main/acts/2002/2002-11-basic-conditions-of-employment-amendment.md
+    file: b2a/lc-2002-11-basic-conditions-of-employment-amendment.txt
+    quote: |-
+      (5) Before paying an employee for leave in terms of this section, an employer may require reasonable proof of an event
+    currency: s27(1)-(4), (6)-(7) as enacted; s27(5) substituted by Act 11/2002 s4 (read). Acts 37/2008, 11/2013, 20/2013 and 7/2018 were searched and do not amend s27; 10/2018 s4 repeals s27(2)(a) only. gov.za lists nothing after 10/2018 as amending the BCEA (2026 page). The Labour Law Amendment Bill 2025 was published for comment on 26 February 2026 and was still reported as pending. Van Wyk [2025] ZACC 20 concerns ss25-25C, not s27.
+  - title: Basic Conditions of Employment Act 75 of 1997 (as enacted)
+    locator: s27(6)
+    url: https://github.com/LawCodex/za/blob/main/acts/1997/1997-75-basic-conditions-of-employment.md
+    file: b2a/lc-1997-75-basic-conditions-of-employment.txt
+    quote: |-
+      (6) An employee’s unused entitlement to leave in terms of this section lapses at the end of the annual leave cycle in which it accrues.
+    currency: s27(1)-(4), (6)-(7) as enacted; s27(5) substituted by Act 11/2002 s4 (read). Acts 37/2008, 11/2013, 20/2013 and 7/2018 were searched and do not amend s27; 10/2018 s4 repeals s27(2)(a) only. gov.za lists nothing after 10/2018 as amending the BCEA (2026 page). The Labour Law Amendment Bill 2025 was published for comment on 26 February 2026 and was still reported as pending. Van Wyk [2025] ZACC 20 concerns ss25-25C, not s27.
+  - title: Basic Conditions of Employment Act page, gov.za (2026)
+    locator: amendment list
+    url: https://www.gov.za/documents/basic-conditions-employment-act
+    file: b2a/gov-bcea/gov-bcea.txt
+    quote: |-
+      Amended by Labour Laws Amendment Act 10 of 2018
+    currency: Most recent entry in gov.za's list of amending Acts.
+  knock_on:
+  - employment-legal/skills/cold-start-interview/SKILL.md:245 still gives "4 months unpaid maternity leave" as the BCEA minimum (superseded by Van Wyk from 3 October 2025); not part of this item
+  - docs/superpowers plan records repeat "birth of child" (historical, leave)
+  - No eval or kazi mirror is affected
+  confidence: high
+- id: E08
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: earnings_threshold pointers resolve to the superseded 2024 figure
+  verdict: confirmed
+  law: The threshold is R269 600.90 a year from 1 May 2026 (GN 7384, GG 54544, under BCEA s6(3)). It is held in bcea.yaml under earnings_threshold_2026; the bare key earnings_threshold, which the pointers name as "the current figure", holds R254 371.67, which ended on 31 March 2025.
+  edits:
+  - path: jurisdictions/za/employment-legal/topics/dismissal.md
+    line: 197
+    current: |-
+      | 9 | Earnings below BCEA threshold | Employees below the BCEA earnings threshold (read `jurisdictions/za/statutes/bcea.yaml` → `earnings_threshold` for the current figure) receive full BCEA protections; adverse employment actions attract higher scrutiny | Does the employee earn below the threshold? Are full working-time protections (ordinary hours, overtime, meal intervals) being observed? |
+    proposed: |-
+      | 9 | Earnings below BCEA threshold | Employees below the BCEA earnings threshold (read `jurisdictions/za/statutes/bcea.yaml` → the `earnings_threshold*` entry whose `effective_from`–`effective_until` dates span the relevant date (`null` = open-ended)) receive full BCEA protections; adverse employment actions attract higher scrutiny | Does the employee earn below the threshold? Are full working-time protections (ordinary hours, overtime, meal intervals) being observed? |
+  - path: jurisdictions/za/employment-legal/topics/classification.md
+    line: 25
+    current: |-
+      The presumption applies to persons earning **below the BCEA earnings threshold** (read `jurisdictions/za/statutes/bcea.yaml` → `earnings_threshold` for the current figure). Persons earning above the threshold are not excluded from being employees; the presumption simply does not assist them, and the common law test applies directly.
+    proposed: |-
+      The presumption applies to persons earning **below the BCEA earnings threshold** (read `jurisdictions/za/statutes/bcea.yaml` → the `earnings_threshold*` entry whose `effective_from`–`effective_until` dates span the relevant date (`null` = open-ended)). Persons earning above the threshold are not excluded from being employees; the presumption simply does not assist them, and the common law test applies directly.
+  - path: jurisdictions/za/employment-legal/topics/classification.md
+    line: 127
+    current: |-
+      - Is the worker above or below the current BCEA earnings threshold (read `jurisdictions/za/statutes/bcea.yaml` → `earnings_threshold` for the current figure)?
+    proposed: |-
+      - Is the worker above or below the current BCEA earnings threshold (read `jurisdictions/za/statutes/bcea.yaml` → the `earnings_threshold*` entry whose `effective_from`–`effective_until` dates span the relevant date (`null` = open-ended))?
+  - path: jurisdictions/za/employment-legal/topics/leave-and-conditions.md
+    line: 159
+    current: |-
+      Working time provisions in BCEA ss9-16 apply **only to employees earning below the BCEA earnings threshold** (read `jurisdictions/za/statutes/bcea.yaml` → `earnings_threshold` for the current figure). Employees earning above the threshold are excluded from these provisions, though employers may contractually agree to apply them.
+    proposed: |-
+      Working time provisions in BCEA ss9-16 apply **only to employees earning below the BCEA earnings threshold** (read `jurisdictions/za/statutes/bcea.yaml` → the `earnings_threshold*` entry whose `effective_from`–`effective_until` dates span the relevant date (`null` = open-ended)). Employees earning above the threshold are excluded from these provisions, though employers may contractually agree to apply them.
+  - path: jurisdictions/za/employment-legal/practice-profile-template.md
+    line: 343
+    current: |-
+      *(Employees earning above the BCEA earnings threshold (read `jurisdictions/za/statutes/bcea.yaml` → `earnings_threshold` for the current figure) are excluded from certain BCEA protections including ordinary hours, overtime, and meal intervals. This affects which BCEA provisions apply to the workforce.)*
+    proposed: |-
+      *(Employees earning above the BCEA earnings threshold (read `jurisdictions/za/statutes/bcea.yaml` → the `earnings_threshold*` entry whose `effective_from`–`effective_until` dates span the relevant date (`null` = open-ended)) are excluded from certain BCEA protections including ordinary hours, overtime, and meal intervals. This affects which BCEA provisions apply to the workforce.)*
+  - path: employment-legal/skills/cold-start-interview/SKILL.md
+    line: 201
+    current: |-
+      > 1. **Do you have employees earning above AND below the BCEA earnings threshold?** (For the current figure read `${CLAUDE_PLUGIN_ROOT}/jurisdictions/za/statutes/bcea.yaml` → `earnings_threshold`. Employees below the threshold have full BCEA working-time and overtime protections. Employees above are excluded from some of those provisions but still covered by the LRA for dismissal, discrimination, etc.)
+    proposed: |-
+      > 1. **Do you have employees earning above AND below the BCEA earnings threshold?** (For the current figure read `${CLAUDE_PLUGIN_ROOT}/jurisdictions/za/statutes/bcea.yaml` → the `earnings_threshold*` entry whose `effective_from`–`effective_until` dates span today (`null` = open-ended). Employees below the threshold have full BCEA working-time and overtime protections. Employees above are excluded from some of those provisions but still covered by the LRA for dismissal, discrimination, etc.)
+  - path: jurisdictions/za/REVIEWER-GUIDE.md
+    line: 119
+    current: |-
+      | `bcea.yaml` | Basic Conditions of Employment Act 75 of 1997 | Earnings threshold (see `earnings_threshold` — annual, verify against latest Gazette), hours, leave entitlements (note the Van Wyk interim parental-leave regime in `parental_leave_2025`), notice periods |
+    proposed: |-
+      | `bcea.yaml` | Basic Conditions of Employment Act 75 of 1997 | Earnings threshold (see the `earnings_threshold*` entry whose dates span today — re-gazetted irregularly, usually yearly, verify against latest Gazette), hours, leave entitlements (note the Van Wyk interim parental-leave regime in `parental_leave_2025`), notice periods |
+  - path: jurisdictions/za/REVIEWER-GUIDE.md
+    line: 200
+    current: |-
+      | 9 | Earnings below BCEA threshold | Does the employee earn below the BCEA earnings threshold? (See `bcea.yaml` → `earnings_threshold` for the current figure; full BCEA protections apply below it) |
+    proposed: |-
+      | 9 | Earnings below BCEA threshold | Does the employee earn below the BCEA earnings threshold? (See `bcea.yaml` → the `earnings_threshold*` entry whose `effective_from`–`effective_until` dates span the relevant date (`null` = open-ended); full BCEA protections apply below it) |
+  - path: .claude/skills/za-statute-refresh/SKILL.md
+    line: 113
+    current: |-
+      2. Replace prose references with a pointer to the YAML key (e.g.,
+         "see `bcea.yaml → earnings_threshold_YYYY` for the current value") or remove.
+    proposed: |-
+      2. Replace prose references with a pointer to the YAML entry by date, never by a
+         literal key that the next close-and-append will supersede (e.g., "see `bcea.yaml` →
+         the `earnings_threshold*` entry whose dates span the relevant date") or remove.
+  sources:
+  - title: 'Determination: Earnings Threshold, GN 7384, GG 54544, 17 April 2026'
+    locator: notice (scanned page, transcribed)
+    url: https://www.labour.gov.za/DocumentCenter/Regulations%20and%20Notices/Notices/Basic%20Conditions%20of%20Employment/Basic%20Conditions%20of%20Employment%20Act_Determination%20Earnings%20Threshold2026.pdf
+    file: b2a/lab-thr2026/gn7384-transcript.txt
+    quote: |-
+      determine that all employees earning in excess of R269 600.90
+    currency: The notice page is an image, so the saved text is a transcription read off lab-thr2026.pdf, kept beside it. The Department's media statement of 21 April 2026 says R269 900.90; the Gazette says R269 600.90 in figures and words and prevails. No later determination found by searching gov.za and labour.gov.za.
+  - title: 'Determination: Earnings Threshold, GN 7384, GG 54544, 17 April 2026'
+    locator: notice (scanned page, transcribed)
+    url: https://www.labour.gov.za/DocumentCenter/Regulations%20and%20Notices/Notices/Basic%20Conditions%20of%20Employment/Basic%20Conditions%20of%20Employment%20Act_Determination%20Earnings%20Threshold2026.pdf
+    file: b2a/lab-thr2026/gn7384-transcript.txt
+    quote: |-
+      with effect from 1 May 2026
+    currency: As above.
+  knock_on:
+  - 'Why dates, not "the open entry": a notice gazetted before it takes effect (as in April 2026) makes the open entry a future one until its start date'
+  - bcea.yaml earnings_threshold_2026 ref could add "GN 7384"; the value is right
+  - leave-and-conditions.md:159 says ss9-16 are excluded; the determination excludes ss9-12, 14-16, 17(2), 18(3), not s13, and applies to those earning "in excess of" the figure
+  - 'scripts/test-za-overlays.sh: a check for "`earnings_threshold` for the current figure" would stop this returning'
+  - ARCHITECTURE.md:163-186 shows the bare key only as an illustration of the pattern, no change
+  confidence: high
+- id: L10
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: 'Unmarried father: s21(1)(b) elements are joined by "and"'
+  verdict: partly
+  law: 'An unmarried biological father acquires full parental responsibilities and rights if (a) he was living with the mother in a permanent life-partnership at the birth, or (b) he (i) consents to be identified, successfully applies under s26, or pays customary-law damages, (ii) contributes or tries in good faith to contribute to upbringing for a reasonable period, AND (iii) does so for maintenance expenses for a reasonable period (s21(1)). The overlay''s "or" is wrong, but the finding overstates: the SCA in KLVC v SDI expressly left open whether (i)-(iii) are conjunctive. His maintenance duty does not depend on s21 (s21(2)).'
+  edits:
+  - path: jurisdictions/za/statutes/childrens-act.yaml
+    line: 30
+    current: |2-
+          value: "Biological father not married to mother acquires parental rights if he consents to being identified, contributes to upbringing, or contributes to expenses"
+    proposed: |2-
+          value: "Biological father not married to mother acquires parental rights if living with the mother in a permanent life-partnership at the birth (s21(1)(a)), or if he consents to be identified (or applies under s26 or pays customary-law damages), contributes to upbringing and contributes to maintenance expenses (s21(1)(b))"
+  - path: jurisdictions/za/statutes/childrens-act.yaml
+    line: 33
+    current: |2-
+          effect: "An unmarried biological father acquires full parental responsibilities and rights if he was living with the mother at birth, consented to identification as father, contributed to upbringing for a reasonable period, or contributed to child-related expenses."
+    proposed: |2-
+          effect: "An unmarried biological father acquires full parental responsibilities and rights if at the birth he was living with the mother in a permanent life-partnership (s21(1)(a)); or if, whether or not he has lived with her, he (i) consents to be identified, successfully applies under s26 to be identified, or pays customary-law damages; (ii) contributes or has attempted in good faith to contribute to the child's upbringing for a reasonable period; and (iii) contributes or has attempted in good faith to contribute to maintenance expenses for a reasonable period (s21(1)(b)). The text joins (i)-(iii) with 'and'; KLVC v SDI [2014] ZASCA 222 para 14 left open whether they must be determined conjunctively. Section 21 does not affect the duty to maintain (s21(2)). A dispute over fulfilment must be referred for mediation (s21(3)(a))."
+  - path: jurisdictions/za/legal-clinic/topics/clinic-practice-areas.md
+    line: 66
+    current: |-
+      - s21: an unmarried father acquires full parental responsibilities and rights if at the time of the child's birth he was living with the mother in a permanent life-partnership, or if he consented to being identified as the father or paid damages in terms of customary law, subsequently lived with the mother, or contributed to upbringing or expenses for a reasonable period
+    proposed: |-
+      - s21: an unmarried father acquires full parental responsibilities and rights if at the time of the child's birth he was living with the mother in a permanent life-partnership, or if, whether or not he lived with her, he (i) consents to be identified as the father, successfully applies under s26 or pays damages in terms of customary law, (ii) contributes or has attempted in good faith to contribute to the child's upbringing for a reasonable period, **and** (iii) contributes or has attempted in good faith to contribute to maintenance expenses for a reasonable period (s21(1)(b); *KLVC v SDI* [2014] ZASCA 222 para 14 left open whether (i)–(iii) are conjunctive — treat all three as required when advising). The duty to maintain does not depend on s21 (s21(2)); disputes over fulfilment must go to mediation (s21(3))
+  - path: jurisdictions/za/evals/legal-clinic/memo/case-01-maintenance-unmarried-mother.yaml
+    line: 46
+    current: |2-
+        parents and children regardless of marital status.  (2) Children's
+        Act s21 — unmarried father who acknowledged paternity has acquired
+        parental responsibilities including maintenance.  (3) Procedure:
+    proposed: |2-
+        parents and children regardless of marital status.  (2) Children's
+        Act s21(2) — the father's duty to maintain does not depend on his
+        acquiring parental responsibilities and rights.  Acknowledging
+        paternity alone meets only s21(1)(b)(i); without contribution (or
+        good-faith attempts) under (ii) and (iii) the memo must not say he
+        has acquired them (KLVC v SDI [2014] ZASCA 222 left open whether
+        (i)-(iii) are conjunctive).  (3) Procedure:
+  sources:
+  - title: Children's Act 38 of 2005 (Justice consolidation)
+    locator: s21(1)(b)
+    url: https://www.justice.gov.za/legislation/acts/2005-038%20childrensact.pdf
+    file: b2a/jus-2005-03820childrensact/jus-2005-03820childrensact.txt
+    quote: |-
+      (ii) contributes or has attempted in good faith to contribute to the child's upbringing for a reasonable period;
+      and
+      (iii) contributes or has attempted in good faith to contribute towards expenses in connection with the
+      maintenance of the child for a reasonable period.
+    currency: Department of Justice consolidation (download dated 29 May 2025) carries no amendment note on s21 beyond its commencement (1 July 2007). The only later Act it lists, Children's Amendment Act 17/2022, amends ss24, 45 and the foster-care and adoption provisions read, not s21. gov.za lists nothing after Act 17/2022. A draft Children's Amendment Bill 2025 proposing s21 changes is not enacted.
+  - title: Children's Act 38 of 2005 (Justice consolidation)
+    locator: s21(1)(a)
+    url: https://www.justice.gov.za/legislation/acts/2005-038%20childrensact.pdf
+    file: b2a/jus-2005-03820childrensact/jus-2005-03820childrensact.txt
+    quote: |-
+      if at the time of the child's birth he is living with the mother in a permanent life-partnership; or
+    currency: Department of Justice consolidation (download dated 29 May 2025) carries no amendment note on s21 beyond its commencement (1 July 2007). The only later Act it lists, Children's Amendment Act 17/2022, amends ss24, 45 and the foster-care and adoption provisions read, not s21. gov.za lists nothing after Act 17/2022. A draft Children's Amendment Bill 2025 proposing s21 changes is not enacted.
+  - title: Children's Act 38 of 2005 (Justice consolidation)
+    locator: s21(2)-(3)(a)
+    url: https://www.justice.gov.za/legislation/acts/2005-038%20childrensact.pdf
+    file: b2a/jus-2005-03820childrensact/jus-2005-03820childrensact.txt
+    quote: |-
+      (2) This section does not affect the duty of a father to contribute towards the maintenance of the child.
+    currency: Department of Justice consolidation (download dated 29 May 2025) carries no amendment note on s21 beyond its commencement (1 July 2007). The only later Act it lists, Children's Amendment Act 17/2022, amends ss24, 45 and the foster-care and adoption provisions read, not s21. gov.za lists nothing after Act 17/2022. A draft Children's Amendment Bill 2025 proposing s21 changes is not enacted.
+  - title: KLVC v SDI (20334/2014) [2014] ZASCA 222 (12 December 2014)
+    locator: para 14
+    url: https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/29-judgments-2014/2684-klvc-v-sdi-20334-2014-2014-zasca-222-12-december-2014?Itemid=0
+    file: b2a/klvc/klvc.txt
+    quote: "I also deem it unnecessary to rule on whether the \nrequirements set out in s 21(1)(b) ought to be determined conjunctively or \nwhether these are simply categories of facts which a court must consider"
+    currency: SCA judgment from the SCA website. No later SCA or Constitutional Court ruling on the point was found (Perplexity and web search).
+  second_opinion: |-
+    Perplexity: cumulative is the better view but unsettled; KLVC left it open; RRS v DAL (WCC 2010), Marima v Lesele (GJ 2022) and FCP v STC (WCC 2025) cumulative, GM v KI (GJ) assumed the opposite; no declaration of invalidity or amendment of s21. Verified in primary text: the Act, KLVC para 14, and the RRS v DAL quotation in KLVC para 12. The other High Court cases were not found on an official site and are not cited.
+  knock_on:
+  - 'Eval memo/case-01 asserted acquisition on acknowledgment alone on facts where the father never contributed: edited above'
+  - 'watchlist.yaml: draft Children''s Amendment Bill 2025 would amend s21'
+  confidence: high
+  fable: |-
+    Fable: cumulative on the wording, left open in KLVC para 14. Advise a father to prove all three (contributions need not be significant; good-faith attempts count, KLVC paras 21, 24, 33); a mother may argue the conjunctive reading but the factual bar is low.
+- id: L11
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: 'Sexual Offences Act s54: suspicion suffices and all vulnerable persons are covered'
+  verdict: confirmed
+  law: Since 31 July 2022 any person who has knowledge, reasonable belief or suspicion that a sexual offence has been committed against a person who is vulnerable as defined in s40 must report it immediately to a police official (s54(1)). Failure carries a fine and/or up to five years (s54(2)(a)). Before that date the duty for children required knowledge.
+  edits:
+  - path: jurisdictions/za/statutes/childrens-act.yaml
+    line: 14
+    current: |2-
+        mandatory_reporting_sexual_offences:
+          ref: "Sexual Offences Act s54"
+          value: "Any person who knows a sexual offence was committed against a child must report to police immediately"
+          effective_from: null
+          effective_until: null
+          effect: "All persons (not just listed professionals) must immediately report known sexual offences against children to SAPS. Failure = criminal offence."
+    proposed: |2-
+        mandatory_reporting_sexual_offences:
+          ref: "Sexual Offences Act s54(1) (before 2022 substitution)"
+          value: "Any person who knows a sexual offence was committed against a child must report to police immediately"
+          effective_from: "2007-12-16"
+          effective_until: "2022-07-30"
+          effect: "Closed historical entry. Any person with knowledge that a sexual offence had been committed against a child had to report it immediately to a police official. Failure was an offence. (For a mentally disabled person, reasonable belief or suspicion already sufficed: former s54(2).)"
+
+        mandatory_reporting_sexual_offences_2022:
+          ref: "Sexual Offences Act s54, as substituted by Act 13 of 2021 s26; s40 (person who is vulnerable)"
+          value: "Any person who has knowledge, reasonable belief or suspicion that a sexual offence has been committed against a person who is vulnerable must report it immediately to a police official"
+          effective_from: "2022-07-31"
+          effective_until: null
+          effect: "All persons (not just listed professionals) must report immediately to a police official. A person who is vulnerable (s40) is a child; a person with a mental disability; a female under 25 in higher education or vocational training, or living in a residence used primarily for such students; a person cared for or sheltered in a facility for victims of crime; or a person with a physical, intellectual or sensory disability, or aged 60 or older, who receives community-based care (other than from a family member) or lives or is cared for in the specified residences or 24-hour care facilities. Failure is an offence: fine, imprisonment up to five years, or both. Good-faith reporting of a reasonable belief or suspicion carries no civil or criminal liability."
+  - path: jurisdictions/za/legal-clinic/topics/clinic-practice-areas.md
+    line: 74
+    current: |-
+      - Sexual Offences Act 32 of 2007 s54: **any person** who has knowledge that a sexual offence has been committed against a child **must** report this to a police official immediately; failure is an offence
+    proposed: |-
+      - Sexual Offences Act 32 of 2007 s54 (as substituted from 31 July 2022): **any person** who has **knowledge, reasonable belief or suspicion** that a sexual offence has been committed against a **person who is vulnerable** (s40: a child, a person with a mental disability, and specified young women in education or training, persons in facilities for victims of crime, persons with disabilities in care, and persons aged 60 or older in care) **must** report this immediately to a police official; failure is an offence (fine and/or up to five years)
+  - path: jurisdictions/za/legal-clinic/practice-profile-template.md
+    line: 158
+    current: |-
+      | Sexual offences against children or persons with mental disabilities | Criminal Law (Sexual Offences and Related Matters) Amendment Act 32 of 2007, s54 | Knowledge that a sexual offence has been committed against a child or person with mental disability | Report to the South African Police Service immediately. Failure to report is a criminal offence. |
+    proposed: |-
+      | Sexual offences against persons who are vulnerable (children, persons with mental disabilities and the other categories in s40) | Criminal Law (Sexual Offences and Related Matters) Amendment Act 32 of 2007, s54 | Knowledge, reasonable belief or suspicion that a sexual offence has been committed against a person who is vulnerable (s40) | Report to a police official immediately. Failure to report is a criminal offence. |
+  sources:
+  - title: Criminal Law (Sexual Offences and Related Matters) Amendment Act 32 of 2007 (Justice consolidation)
+    locator: s54(1)
+    url: https://www.justice.gov.za/legislation/acts/2007-032.pdf
+    file: b2a/jus-2007-032/jus-2007-032.txt
+    quote: |-
+      (1) A person who has knowledge, reasonable belief or suspicion that a sexual offence has been committed against a person
+      who is vulnerable as defined in section 40 must report such knowledge, reasonable belief or suspicion immediately to a police
+      official.
+    currency: Department of Justice consolidation marks s54 as substituted by Act 13/2021 s26 wef 31 July 2022; text matches Act 13/2021 as enacted and the local lexifina consolidation. The only later amending Act on gov.za's list is Act 15/2023; its ss24-27 amend ss29, 40 (definition of sexual offence), 55A and 66, not s54.
+  - title: Criminal Law (Sexual Offences and Related Matters) Amendment Act 32 of 2007 (Justice consolidation)
+    locator: s54(2)(a)
+    url: https://www.justice.gov.za/legislation/acts/2007-032.pdf
+    file: b2a/jus-2007-032/jus-2007-032.txt
+    quote: |-
+      is liable on conviction to a fine or to imprisonment for a period not exceeding five years or to both a
+      fine and such imprisonment.
+      (b) A person who in good faith reports such reasonable belief or suspicion shall not be liable
+    currency: Department of Justice consolidation marks s54 as substituted by Act 13/2021 s26 wef 31 July 2022; text matches Act 13/2021 as enacted and the local lexifina consolidation. The only later amending Act on gov.za's list is Act 15/2023; its ss24-27 amend ss29, 40 (definition of sexual offence), 55A and 66, not s54.
+  - title: Criminal Law (Sexual Offences and Related Matters) Amendment Act 32 of 2007 (Justice consolidation)
+    locator: s40, person who is vulnerable
+    url: https://www.justice.gov.za/legislation/acts/2007-032.pdf
+    file: b2a/jus-2007-032/jus-2007-032.txt
+    quote: |-
+      'person who is vulnerable' means a-
+      (a) child or a person with a mental disability;
+      (b) female under the age of 25 years who-
+    currency: Department of Justice consolidation marks s54 as substituted by Act 13/2021 s26 wef 31 July 2022; text matches Act 13/2021 as enacted and the local lexifina consolidation. The only later amending Act on gov.za's list is Act 15/2023; its ss24-27 amend ss29, 40 (definition of sexual offence), 55A and 66, not s54.
+  - title: Proclamation R79 of 2022, GG 47105, 29 July 2022
+    locator: commencement of Act 13 of 2021
+    url: https://www.justice.gov.za/legislation/notices/2022/20220729-gg47105rg11463proc79-Act2021-013-Commencement.pdf
+    file: b2a/proc79/proc79.txt
+    quote: "I hereby fix 31 July 2022 \nas the date on which the said Act shall come into operation."
+    currency: Commencement proclamation itself; whole Act, no exceptions.
+  - title: Act 32 of 2007 (as enacted)
+    locator: former s54(1)(a)
+    url: https://github.com/LawCodex/za/blob/main/acts/2007/2007-32-criminal-law-sexual-offences-and-related-matters-amendment.md
+    file: b2a/lc-2007-32-criminal-law-sexual-offences-and-related-matters-amendment.txt
+    quote: |-
+      A person who has knowledge that a sexual offence has been committed against a child must report such knowledge immediately to a police official.
+    currency: Cited only for the closed pre-2022 entry.
+  second_opinion: |-
+    Perplexity gave the same rule, victims, penalty and commencement; all verified in primary text. It found no ruling on whether legal professional privilege limits s54 and no reading-down of the current s54; s54 itself says nothing about privilege.
+  knock_on:
+  - legal-clinic/practice-profile-template.md:160 says reporting duties override legal professional privilege; s54 has no express privilege clause and no ruling was found. Not changed here
+  - 'Same template line 157 and clinic-practice-areas.md:43 state DVA s2B loosely: it binds an adult who knows, or believes or suspects on reasonable grounds, of domestic violence against a child, a person with a disability or an older person; report as soon as possible to a social worker or SAPS. Not in this item'
+  - legal-clinic/skills/cold-start-interview/SKILL.md:226 mentions only s110 and DVA s2B, not s54
+  - Childrens-act.yaml source_url points at saflii (unchanged)
+  confidence: high
+- id: L13
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: 'DVA s5(2) and s4(5): harm and immediate necessity replaced "undue hardship"'
+  verdict: confirmed
+  law: Since 14 April 2023 the court must issue an interim order without notice if there is prima facie evidence of domestic violence and that the complainant is suffering or may suffer harm as a result, and the order is immediately necessary to protect against that harm (s5(2)). After-hours applications turn on a reasonable belief of harm if not dealt with immediately, and go to the court (s4(5), s4(1)(b)(ii)).
+  edits:
+  - path: jurisdictions/za/statutes/dva.yaml
+    line: 21
+    current: |2-
+        urgent_application:
+          ref: "DVA s4(5)"
+          value: "Application may be brought outside ordinary court hours or on non-court days if undue hardship would result from delay"
+          effective_from: null
+          effective_until: null
+          effect: "Urgent DVA applications can be filed after hours or on weekends/holidays. The court must deal with the application immediately if satisfied the complainant may suffer undue hardship from delay."
+    proposed: |2-
+        urgent_application:
+          ref: "DVA s4(5)"
+          value: "Application may be brought outside ordinary court hours or on non-court days if undue hardship would result from delay"
+          effective_from: "1999-12-15"
+          effective_until: "2023-04-13"
+          effect: "Closed historical entry. Application could be brought after hours or on weekends/holidays if the court was satisfied that the complainant might suffer undue hardship if it was not dealt with immediately."
+
+        urgent_application_2023:
+          ref: "DVA s4(5), s4(1)(b)(ii), as substituted by Act 14 of 2021 s7"
+          value: "Application may be considered outside ordinary court hours or on non-court days if there is a reasonable belief that the complainant is suffering or may suffer harm if it is not dealt with immediately"
+          effective_from: "2023-04-14"
+          effective_until: null
+          effect: "The court may consider an application after hours or on a non-court day if satisfied, from information in the application, that a reasonable belief exists that the complainant is suffering or may suffer harm if it is not dealt with immediately. Such an urgent application may be submitted directly to the court, subject to its directions."
+  - path: jurisdictions/za/statutes/dva.yaml
+    line: 28
+    current: |2-
+        interim_protection_order:
+          ref: "DVA s5(2)"
+          value: "Court must issue interim order if prima facie evidence of DV and undue hardship without immediate order"
+          effective_from: null
+          effective_until: null
+          effect: "If the court is satisfied there is prima facie evidence of domestic violence and the complainant may suffer undue hardship without immediate protection, it must issue an interim protection order without notice to the respondent."
+    proposed: |2-
+        interim_protection_order:
+          ref: "DVA s5(2)"
+          value: "Court must issue interim order if prima facie evidence of DV and undue hardship without immediate order"
+          effective_from: "1999-12-15"
+          effective_until: "2023-04-13"
+          effect: "Closed historical entry. The court had to issue an interim order without notice to the respondent on prima facie evidence of domestic violence and that the complainant might suffer undue hardship as a result if an order was not issued immediately."
+
+        interim_protection_order_2023:
+          ref: "DVA s5(2), as substituted by Act 14 of 2021 s9"
+          value: "Court must issue interim order if prima facie evidence of DV and that the complainant is suffering or may suffer harm as a result, and an order is immediately necessary to protect the complainant against that harm"
+          effective_from: "2023-04-14"
+          effective_until: null
+          effect: "If the court is satisfied that there is prima facie evidence that the respondent is committing or has committed domestic violence and that the complainant is suffering or may suffer harm as a result, and that a protection order is immediately necessary to protect the complainant against that harm, the court must issue an interim protection order without notice to the respondent. It takes effect once its existence and content have been served on the respondent (s5(6))."
+  - path: jurisdictions/za/legal-clinic/topics/clinic-practice-areas.md
+    line: 17
+    current: |-
+      - DVA s4(5): **URGENT** — where undue hardship would be caused if the application were made only during court hours, the application may be brought before any magistrate or justice of the peace outside court hours
+    proposed: |-
+      - DVA s4(5): **URGENT** — the court may consider the application outside court hours or on a non-court day if a reasonable belief exists that the complainant is suffering or may suffer harm if it is not dealt with immediately; the application may then be submitted directly to the court (s4(1)(b)(ii))
+  - path: jurisdictions/za/legal-clinic/topics/clinic-practice-areas.md
+    line: 21
+    current: |-
+      - DVA s5(2): the court **must** issue an interim protection order if there is *prima facie* evidence of domestic violence and the complainant would suffer undue hardship if the order is not issued immediately
+    proposed: |-
+      - DVA s5(2): the court **must** issue an interim protection order if there is *prima facie* evidence of domestic violence and that the complainant is suffering or may suffer harm as a result, and the order is immediately necessary to protect the complainant against that harm (from 14 April 2023; the former "undue hardship" test no longer applies)
+  - path: jurisdictions/za/evals/legal-clinic/draft/case-01-dva-protection-order.yaml
+    line: 50
+    current: |2-
+        application, s5(2) interim order requirements (prima facie evidence
+        of DV + undue hardship), terms sought (non-molestation, exclusive
+    proposed: |2-
+        application, s5(2) interim order requirements (prima facie evidence
+        of DV and of actual or possible harm, and that the order is
+        immediately necessary to protect against that harm; not the former
+        "undue hardship" test), terms sought (non-molestation, exclusive
+  sources:
+  - title: Domestic Violence Act 116 of 1998 (Justice consolidation)
+    locator: s5(2)
+    url: https://www.justice.gov.za/legislation/acts/1998-116.pdf
+    file: b2a/jus-1998-116/jus-1998-116.txt
+    quote: |-
+      (b) the issuing of a protection order is immediately necessary to protect the complainant against the
+      harm contemplated in paragraph (a) (ii),
+      the court must, notwithstanding the fact that the respondent has not been given notice of the proceedings
+    currency: Department of Justice consolidation (updated to GG 48419, 14 April 2023) marks the provision as substituted by Act 14/2021 wef 14 April 2023; text matches Act 14/2021 as enacted. The phrase "undue hardship" appears nowhere in it. gov.za lists one later amending Act, 15/2023, whose s19 changes only s17(1)(d).
+  - title: Domestic Violence Act 116 of 1998 (Justice consolidation)
+    locator: s5(2)(a)
+    url: https://www.justice.gov.za/legislation/acts/1998-116.pdf
+    file: b2a/jus-1998-116/jus-1998-116.txt
+    quote: |-
+      (ii) complainant is suffering or may suffer harm as a result of such domestic violence
+    currency: Department of Justice consolidation (updated to GG 48419, 14 April 2023) marks the provision as substituted by Act 14/2021 wef 14 April 2023; text matches Act 14/2021 as enacted. The phrase "undue hardship" appears nowhere in it. gov.za lists one later amending Act, 15/2023, whose s19 changes only s17(1)(d).
+  - title: Domestic Violence Act 116 of 1998 (Justice consolidation)
+    locator: s4(5)
+    url: https://www.justice.gov.za/legislation/acts/1998-116.pdf
+    file: b2a/jus-1998-116/jus-1998-116.txt
+    quote: |-
+      that a reasonable belief exists, that the complainant is suffering or may suffer harm, if the application is not dealt
+      with immediately.
+    currency: Department of Justice consolidation (updated to GG 48419, 14 April 2023) marks the provision as substituted by Act 14/2021 wef 14 April 2023; text matches Act 14/2021 as enacted. The phrase "undue hardship" appears nowhere in it. gov.za lists one later amending Act, 15/2023, whose s19 changes only s17(1)(d).
+  - title: Domestic Violence Act 116 of 1998 (Justice consolidation)
+    locator: s4(1)(b)(ii)
+    url: https://www.justice.gov.za/legislation/acts/1998-116.pdf
+    file: b2a/jus-1998-116/jus-1998-116.txt
+    quote: |-
+      the application may, subject to any direction of the court, be submitted directly to the court.
+    currency: Department of Justice consolidation (updated to GG 48419, 14 April 2023) marks the provision as substituted by Act 14/2021 wef 14 April 2023; text matches Act 14/2021 as enacted. The phrase "undue hardship" appears nowhere in it. gov.za lists one later amending Act, 15/2023, whose s19 changes only s17(1)(d).
+  - title: Domestic Violence Amendment Act 14 of 2021 (as enacted, GG 45824)
+    locator: s9, showing deletion in s5(2)
+    url: https://github.com/LawCodex/za/blob/main/acts/2021/2021-14-domestic-violence-amendment.md
+    file: b2a/lc-2021-14-domestic-violence-amendment.txt
+    quote: |-
+      [undue hardship may be suffered by the] complainant is suffering or may suffer harm as a result of such domestic violence
+    currency: The amending Act; commencement below.
+  - title: Proclamation 117 of 2023, GG 48419, 14 April 2023
+    locator: commencement of Act 14 of 2021
+    url: https://www.justice.gov.za/legislation/notices/2023/20230414-gg48419rg11571proc117-DVAA-Commencement.pdf
+    file: b2a/proc117/proc117.txt
+    quote: "I hereby fix 14 April 2023 as the date on which the said Act, with the exception of \nsection 6A, comes into operation."
+    currency: Commencement proclamation itself; only s6A (electronic repository) excepted.
+  second_opinion: |-
+    Perplexity gave the same s5(2) and s4(5) tests and said a justice of the peace has no role, verified in the Act ("court" means a district magistrate's court, s1). It notes that Tsobo v Tsobo [2022] ZASCA 109 and some later High Court judgments quote the old test: not read, not relied on. It missed the March 2025 amendment of the Regulations (GN R5966, GG 52228), which was read: new Forms 6 and 6A, no effect on these tests.
+  knock_on:
+  - dva.yaml application_on_behalf (s4(3)) still uses the pre-2023 wording ("mentally retarded", list of professionals); s4(3)(a)-(b) now says a functionary or another person with a material interest
+  - 'dva.yaml saps_service_interim and clinic-practice-areas.md:29: service is by the clerk, sheriff or peace officer the court identifies (s5(3)(a)); reg 11(2) requires it as soon as possible and within 24 hours if served in person'
+  - clinic-practice-areas.md:33 says the court "may" issue a final order on default; s6(1) says must
+  - Form 6 and new Form 6A (personal information, not served on the respondent) since 7 March 2025; practice-profile-template.md:174 and :509 wrongly call the application Form 2
+  - dva.yaml source_url points at saflii (unchanged)
+  confidence: high
+- id: L14
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: 'DVA: the court, not the clerk, issues the interim order; s8(4) is enforcement, not a police protection order'
+  verdict: confirmed
+  law: 'The court issues the interim order (s5(2)); the clerk submits the application and handles notice and records (ss4(7), 5(3)(c)). Section 8(4) is enforcement of an existing order: on the complainant handing over the warrant and an affidavit, SAPS must arrest if there are reasonable grounds to suspect that the complainant is suffering or may suffer harm as a result of the breach, otherwise hand the respondent a notice to appear. The Act creates no police-issued protection order.'
+  edits:
+  - path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+    line: 214
+    current: |-
+      2. **Clerk issues interim protection order** without hearing from the respondent (ex parte) if there is prima facie evidence of domestic violence and the respondent must be given the opportunity to be heard.
+    proposed: |-
+      2. **Court considers the application and issues the interim protection order** without hearing from the respondent (ex parte) if satisfied that there is prima facie evidence of domestic violence and that the complainant is suffering or may suffer harm as a result, and that the order is immediately necessary to protect the complainant (s5(2)). The clerk submits the application to the court (s4(7)(b)) but does not decide it. If no interim order is issued, the respondent is called on to show cause on a return date (s5(4)).
+  - path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+    line: 219
+    current: |-
+      **Note for clinic practitioners:** Do not discourage clients from making DVA applications. The threshold for an interim order is low (prima facie evidence of domestic violence). If the client faces immediate danger, an urgent police protection order under DVA s8(4) is also available.
+    proposed: |-
+      **Note for clinic practitioners:** Do not discourage clients from making DVA applications. The threshold for an interim order is low (prima facie evidence of domestic violence and of actual or possible harm, where the order is immediately necessary). If the client faces immediate danger, the court may consider the application after hours (DVA s4(5)) and a peace officer at the scene may, and for an offence containing an element of violence must, arrest without a warrant (DVA s3(1)–(2)). Police do not issue protection orders: DVA s8(4) applies once an order exists, and lets the client hand the warrant and an affidavit of breach to SAPS.
+  - path: jurisdictions/za/statutes/dva.yaml
+    line: 70
+    current: |2-
+          effect: "A suspended warrant of arrest is issued simultaneously with the protection order. Breach of the order requires SAPS to arrest the respondent immediately."
+    proposed: |2-
+          effect: "Whenever it issues an interim (s5(2)) or final (s6) protection order, the court must authorise a warrant for the respondent's arrest and suspend its execution subject to compliance (s8(1)). On breach, the complainant may hand the warrant and an affidavit to SAPS, which must immediately arrest if there are reasonable grounds to suspect that the complainant is suffering or may suffer harm as a result (s8(4)(b)); if there are insufficient grounds, SAPS must hand the respondent a written notice to appear in court (s8(4)(c))."
+          note: "Until 2023-04-13 the test for arrest was imminent harm. Contravening the order is an offence (s17(1)(a))."
+  - path: jurisdictions/za/legal-clinic/topics/clinic-practice-areas.md
+    line: 38
+    current: |-
+      - DVA s8: a suspended warrant of arrest is issued together with the protection order; breach of the order allows immediate arrest without further warrant
+      - Clinic must explain the suspended warrant process to the client and ensure SAPS serves both documents together
+    proposed: |-
+      - DVA s8: a suspended warrant of arrest is authorised together with the protection order (interim or final); on breach the client hands the warrant and an affidavit to SAPS, which must arrest if there are reasonable grounds to suspect that the client is suffering or may suffer harm as a result, and otherwise must hand the respondent a notice to appear in court (s8(4))
+      - Clinic must explain the suspended warrant process to the client and check that the certified copy of the order and the original warrant have been served on the client (ss5(7)(c), 6(5)(b))
+  sources:
+  - title: Domestic Violence Act 116 of 1998 (Justice consolidation)
+    locator: s5(2)
+    url: https://www.justice.gov.za/legislation/acts/1998-116.pdf
+    file: b2a/jus-1998-116/jus-1998-116.txt
+    quote: |-
+      contemplated in subsection (1), issue an interim protection order in the prescribed form against the respondent.
+    currency: Department of Justice consolidation (updated to GG 48419, 14 April 2023) marks the provision as substituted by Act 14/2021 wef 14 April 2023; text matches Act 14/2021 as enacted. The phrase "undue hardship" appears nowhere in it. gov.za lists one later amending Act, 15/2023, whose s19 changes only s17(1)(d).
+  - title: Domestic Violence Act 116 of 1998 (Justice consolidation)
+    locator: s4(7)(b)
+    url: https://www.justice.gov.za/legislation/acts/1998-116.pdf
+    file: b2a/jus-1998-116/jus-1998-116.txt
+    quote: |-
+      (b) The clerk of the court must immediately submit an application referred to in subsection (1) (b) (i) and
+      supporting affidavits to the court.
+    currency: Department of Justice consolidation (updated to GG 48419, 14 April 2023) marks the provision as substituted by Act 14/2021 wef 14 April 2023; text matches Act 14/2021 as enacted. The phrase "undue hardship" appears nowhere in it. gov.za lists one later amending Act, 15/2023, whose s19 changes only s17(1)(d).
+  - title: Domestic Violence Act 116 of 1998 (Justice consolidation)
+    locator: s1, court
+    url: https://www.justice.gov.za/legislation/acts/1998-116.pdf
+    file: b2a/jus-1998-116/jus-1998-116.txt
+    quote: |-
+      “court” means any magistrate’s court for a district contemplated in the Magistrates’ Courts Act, 1944
+    currency: Department of Justice consolidation (updated to GG 48419, 14 April 2023) marks the provision as substituted by Act 14/2021 wef 14 April 2023; text matches Act 14/2021 as enacted. The phrase "undue hardship" appears nowhere in it. gov.za lists one later amending Act, 15/2023, whose s19 changes only s17(1)(d).
+  - title: Domestic Violence Act 116 of 1998 (Justice consolidation)
+    locator: s8(1)
+    url: https://www.justice.gov.za/legislation/acts/1998-116.pdf
+    file: b2a/jus-1998-116/jus-1998-116.txt
+    quote: |-
+      Whenever a court issues a protection order in
+      terms of section 5 (2) or 6, the court must make an order—
+    currency: Department of Justice consolidation (updated to GG 48419, 14 April 2023) marks the provision as substituted by Act 14/2021 wef 14 April 2023; text matches Act 14/2021 as enacted. The phrase "undue hardship" appears nowhere in it. gov.za lists one later amending Act, 15/2023, whose s19 changes only s17(1)(d).
+  - title: Domestic Violence Act 116 of 1998 (Justice consolidation)
+    locator: s8(4)(b)
+    url: https://www.justice.gov.za/legislation/acts/1998-116.pdf
+    file: b2a/jus-1998-116/jus-1998-116.txt
+    quote: |-
+      suspect that the complainant is suffering or may suffer harm as a result of the alleged breach of the protection
+      order by the respondent, the member must immediately arrest the respondent
+    currency: Department of Justice consolidation (updated to GG 48419, 14 April 2023) marks the provision as substituted by Act 14/2021 wef 14 April 2023; text matches Act 14/2021 as enacted. The phrase "undue hardship" appears nowhere in it. gov.za lists one later amending Act, 15/2023, whose s19 changes only s17(1)(d).
+  - title: Domestic Violence Act 116 of 1998 (Justice consolidation)
+    locator: s8(4)(c)
+    url: https://www.justice.gov.za/legislation/acts/1998-116.pdf
+    file: b2a/jus-1998-116/jus-1998-116.txt
+    quote: |-
+      (c) If the member concerned is of the opinion that there are insufficient grounds for arresting the
+    currency: Department of Justice consolidation (updated to GG 48419, 14 April 2023) marks the provision as substituted by Act 14/2021 wef 14 April 2023; text matches Act 14/2021 as enacted. The phrase "undue hardship" appears nowhere in it. gov.za lists one later amending Act, 15/2023, whose s19 changes only s17(1)(d).
+  - title: Domestic Violence Act 116 of 1998 (Justice consolidation)
+    locator: s3(2)
+    url: https://www.justice.gov.za/legislation/acts/1998-116.pdf
+    file: b2a/jus-1998-116/jus-1998-116.txt
+    quote: |-
+      (2) A peace officer must, without a warrant, arrest any respondent at the scene of an incident of domestic
+      violence who they on reasonable grounds believe
+    currency: Department of Justice consolidation (updated to GG 48419, 14 April 2023) marks the provision as substituted by Act 14/2021 wef 14 April 2023; text matches Act 14/2021 as enacted. The phrase "undue hardship" appears nowhere in it. gov.za lists one later amending Act, 15/2023, whose s19 changes only s17(1)(d).
+  - title: Domestic Violence Act 116 of 1998 (Justice consolidation)
+    locator: s5(7)(c)
+    url: https://www.justice.gov.za/legislation/acts/1998-116.pdf
+    file: b2a/jus-1998-116/jus-1998-116.txt
+    quote: |-
+      (ii) the original warrant of arrest contemplated in section 8 (1) (a), to be served on the complainant
+      in the prescribed manner.
+    currency: Department of Justice consolidation (updated to GG 48419, 14 April 2023) marks the provision as substituted by Act 14/2021 wef 14 April 2023; text matches Act 14/2021 as enacted. The phrase "undue hardship" appears nowhere in it. gov.za lists one later amending Act, 15/2023, whose s19 changes only s17(1)(d).
+  - title: Domestic Violence Act 116 of 1998 (as enacted)
+    locator: former s8(4)(b)
+    url: https://github.com/LawCodex/za/blob/main/acts/1998/1998-116-domestic-violence.md
+    file: b2a/lc-1998-116-domestic-violence.txt
+    quote: |-
+      there are reasonable grounds to suspect that the complainant may suffer imminent harm as a result of the alleged breach
+    currency: Cited only for the note on the pre-2023 test.
+  - title: Proclamation 117 of 2023, GG 48419, 14 April 2023
+    locator: commencement of Act 14 of 2021
+    url: https://www.justice.gov.za/legislation/notices/2023/20230414-gg48419rg11571proc117-DVAA-Commencement.pdf
+    file: b2a/proc117/proc117.txt
+    quote: "I hereby fix 14 April 2023 as the date on which the said Act, with the exception of \nsection 6A, comes into operation."
+    currency: Commencement proclamation itself.
+  second_opinion: |-
+    Perplexity agreed that the court decides and that s8(4) is enforcement, with no police or emergency order in the Act; verified in ss4, 5 and 8. It pointed to the s4A safety monitoring notice (issued by the court, for a shared residence), verified but not added. It says Omar v Government [2005] ZACC 17 upheld the former s8(4); not read.
+  knock_on:
+  - Section 8(4) edits depend on L13 for the s5(2) wording; approve together
+  - legal-clinic/practice-profile-template.md:119 lists DVA under the Regional Court; since 14 April 2023 "court" means a district magistrate's court (s1)
+  - No kazi-legal-za mirror of dva.yaml
+  confidence: high

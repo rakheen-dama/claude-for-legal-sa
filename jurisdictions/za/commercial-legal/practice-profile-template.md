@@ -82,7 +82,7 @@ The router maps each commercial-legal skill to the SA topic overlays and statute
 - Conventional Penalties Act 15 of 1962 — penalty clauses enforceable (opposite of US liquidated damages doctrine)
 - Competition Act 89 of 1998 — restrictive practices, B-BBEE procurement scoring
 - Broad-Based Black Economic Empowerment Act 53 of 2003 (B-BBEE Act) — procurement requirements, fronting prohibition
-- Prescription Act 68 of 1969 — limitation periods (3 years debt, 6 years other)
+- Prescription Act 68 of 1969 — limitation periods (3 years for most debts, s11(d); 6 years only for bills of exchange, negotiable instruments and notarial contracts, s11(c))
 - Copyright Act 98 of 1978 — IP assignment and works in course of employment
 
 ---
@@ -127,11 +127,11 @@ The router maps each commercial-legal skill to the SA topic overlays and statute
 Key SA divergences from US/UK contract law that affect every commercial contract review:
 
 - **Specific performance is the primary remedy.** SA courts can compel the breaching party to perform the contract. Damages are an alternative, not the default. This makes uncapped liability more dangerous than in common-law jurisdictions where damages are primary.
-- **Conventional Penalties Act 15 of 1962.** Penalty clauses are enforceable in SA (opposite of US, where "penalty" clauses are void and only "liquidated damages" survive). However: s2 bars cumulation of penalty AND damages for the same breach unless expressly permitted; s3 allows courts to reduce disproportionate penalties.
+- **Conventional Penalties Act 15 of 1962.** Penalty clauses are enforceable in SA (opposite of US, where "penalty" clauses are void and only "liquidated damages" survive). However: s2(1) bars recovering both penalty and damages for the same breach, whatever the contract says, and allows damages instead of the penalty only if the contract expressly so provides; s3 allows courts to reduce disproportionate penalties.
 - **Shifren principle.** Non-variation clauses are strictly enforced — oral or informal amendments to a written contract with a non-variation clause are unenforceable. A non-variation clause must entrench itself (the clause must state that it too can only be varied in writing) to be effective.
 - **Exceptio non adimpleti contractus.** A party may withhold performance if the other party has not performed a reciprocal obligation. This common-law defence applies automatically unless the contract expressly excludes it.
 - **No consideration doctrine.** SA contract law does not require consideration for a binding contract. Agreement (consensus ad idem) and lawful cause (causa) suffice. Gratuitous promises in writing are enforceable.
-- **Prescription periods.** The Prescription Act 68 of 1969 sets default limitation periods: 3 years for debts, 6 years for other claims. Contractual limitation periods shorter than prescription may be unenforceable if unconscionably short (Barkhuizen v Napier — Constitutional Court).
+- **Prescription periods.** The Prescription Act 68 of 1969 sets default limitation periods: 3 years for any debt not listed elsewhere in s11 (s11(d)), which covers most contractual claims; 6 years only for debts from a bill of exchange, other negotiable instrument or notarial contract (s11(c)). Contractual limitation periods shorter than prescription may be unenforceable if unconscionably short (Barkhuizen v Napier — Constitutional Court).
 
 *For detailed treatment of each topic, see the overlays listed in `jurisdictions/za/commercial-legal/router.md`.*
 
@@ -186,7 +186,7 @@ The deliverable should read like a partner wrote it. The meta-commentary goes in
 
 **Cap base definition we accept:** [PLACEHOLDER — e.g., "fees paid in the 12 months preceding the claim" vs. "fees payable under the current order form"]
 
-**Conventional Penalties Act awareness:** [PLACEHOLDER — Do your standard contracts include penalty clauses? If yes: express cumulation clause permitting penalty AND damages for the same breach (s2), or penalty as exclusive remedy? Note: courts may reduce disproportionate penalties under s3.]
+**Conventional Penalties Act awareness:** [PLACEHOLDER — Do your standard contracts include penalty clauses? If yes: express right to claim damages instead of the penalty (s2(1)), or penalty as the only monetary remedy for that breach? Both can never be recovered. Note: courts may reduce disproportionate penalties under s3.]
 
 **CPA s51 — gross negligence:** If the CPA applies to the transaction, any term excluding or limiting liability for gross negligence is void. This is not negotiable.
 
@@ -276,7 +276,7 @@ The deliverable should read like a partner wrote it. The meta-commentary goes in
 
 **Cap base definition we accept:** [PLACEHOLDER — e.g., "fees paid in the 12 months preceding the claim"]
 
-**Conventional Penalties Act awareness:** [PLACEHOLDER — Do vendor contracts include penalty clauses (e.g., SLA service credits as penalties)? Check for express cumulation clause (s2). If penalty + separate damages clause for same breach and no express cumulation = flag #3.]
+**Conventional Penalties Act awareness:** [PLACEHOLDER — Do vendor contracts include penalty clauses (e.g., SLA service credits as penalties)? Check for an express right to damages in lieu of the penalty (s2(1)). If penalty + separate damages clause for same breach = flag #3: both can never be recovered, and without damages-in-lieu wording only the penalty can.]
 
 **CPA s51 — gross negligence:** If the CPA applies, any term by which the vendor excludes liability for gross negligence is void regardless of what the contract says.
 

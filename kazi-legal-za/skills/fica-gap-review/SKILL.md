@@ -33,7 +33,7 @@ runs without setup.
 
 Read the bundled SA knowledge `data/za/statutes/fica.yaml` — sections `customer_due_diligence` (s21,
 identity verification), `beneficial_ownership` (s21B, legal persons & trusts), `rmcp_requirement` (s42),
-and `cash_threshold_reporting` (s28, the R25 000 cash trigger). Use these to explain *why* each gap
+and `cash_threshold_reporting_2022` (s28, cash above R49 999.99). Use these to explain *why* each gap
 matters and *what* satisfies it.
 
 ## Workflow

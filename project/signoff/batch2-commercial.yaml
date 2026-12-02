@@ -1,0 +1,967 @@
+- id: C01
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: 'Conventional Penalties Act s2(1): penalty and damages are never both recoverable'
+  verdict: confirmed
+  law: |-
+    A creditor may not recover both the penalty and damages for an act or omission that is the subject of a penalty stipulation; no contract term changes that (s2(1)). The words 'except where the relevant contract expressly so provides' qualify only damages in lieu of the penalty: without such a term the creditor is limited to the penalty.
+  edits:
+  - path: jurisdictions/za/statutes/conventional-penalties.yaml
+    line: 20
+    current: |2-
+          effect: "A creditor shall not recover both the penalty and damages for the same act or omission, unless the contract expressly provides otherwise. A creditor may not recover damages in lieu of the penalty unless the contract expressly so provides."
+          note: "This is the most common trap in US-drafted agreements used in SA. A contract must expressly permit claiming both penalty and damages, or claiming damages instead of the penalty."
+    proposed: |2-
+          effect: "A creditor may not recover both the penalty and damages for an act or omission that is the subject of a penalty stipulation, whatever the contract says. A creditor may recover damages in lieu of the penalty only where the contract expressly so provides; otherwise the creditor is limited to the penalty."
+          note: "This is the most common trap in US-drafted agreements used in SA. The exception covers damages instead of the penalty, never both. An obiter remark in a non-reportable judgment, Beukes v Ten Four Consulting [2021] ZASCA 83 para 3 that both can be claimed if the contract expressly provides is not what s2(1) says; the appeal was decided on other grounds. Contrast National Sorghum Breweries v International Liquor Distributors (SCA 72/99, 28 November 2000) para 6."
+  - path: jurisdictions/za/commercial-legal/topics/liability-and-penalties.md
+    line: 19
+    current: |-
+      Section 2 provides that a creditor who claims a penalty stipulation **cannot also claim damages** for the same breach, unless the contract **expressly** permits cumulation.
+    proposed: |-
+      Section 2(1) provides that a creditor may **never recover both** the penalty and damages for the act or omission that the penalty stipulation covers. No contract wording overrides this. The creditor may recover damages **instead of** the penalty only where the contract **expressly** so provides.
+  - path: jurisdictions/za/commercial-legal/topics/liability-and-penalties.md
+    line: 25
+    current: |-
+      | Penalty clause only | Penalty OR damages (not both) — creditor must elect |
+      | Penalty clause + express cumulation permission | Penalty AND damages for the same breach |
+    proposed: |-
+      | Penalty clause only | Penalty only — no damages instead, no election |
+      | Penalty clause + express right to claim damages in lieu | Penalty OR damages — creditor elects, never both |
+      | Penalty clause + wording that allows both | Not both — the wording cannot override s2(1); whether it gives an express right to damages in lieu is a question of interpretation |
+  - path: jurisdictions/za/commercial-legal/topics/liability-and-penalties.md
+    line: 29
+    current: |-
+      **US-drafted contracts typically do not include express cumulation permissions** because the concept does not exist in US law. When reviewing a US-origin contract for SA use, the absence of a cumulation clause means the SA party must elect between the penalty and a damages claim — it cannot pursue both.
+    proposed: |-
+      **US-drafted contracts typically do not include an express right to damages in lieu of the penalty** because the concept does not exist in US law. When reviewing a US-origin contract for SA use, the absence of that wording means the SA party is limited to the penalty for that breach, even if its actual loss is greater.
+  - path: jurisdictions/za/commercial-legal/topics/liability-and-penalties.md
+    line: 52
+    current: |-
+      | Express cumulation permission | Specific language permitting the creditor to claim BOTH the penalty and damages for the same breach |
+    proposed: |-
+      | Express damages-in-lieu wording | Specific language permitting the creditor to claim damages INSTEAD OF the penalty. Language permitting both is ineffective (s2(1)) |
+  - path: jurisdictions/za/commercial-legal/topics/liability-and-penalties.md
+    line: 56
+    current: |-
+      **Why this matters:** Without express cumulation permission, a party that claims the penalty is barred from claiming damages for the same breach (and vice versa). Most US-drafted agreements do not account for the Conventional Penalties Act, leaving the SA party with a forced election it did not intend.
+    proposed: |-
+      **Why this matters:** Penalty and damages for the same breach can never both be recovered, and without express damages-in-lieu wording the creditor is limited to the penalty. Most US-drafted agreements do not account for the Conventional Penalties Act, leaving the SA party with a cap on recovery it did not intend.
+  - path: jurisdictions/za/commercial-legal/practice-profile-template.md
+    line: 130
+    current: |-
+      s2 bars cumulation of penalty AND damages for the same breach unless expressly permitted; s3 allows
+    proposed: |-
+      s2(1) bars recovering both penalty and damages for the same breach, whatever the contract says, and allows damages instead of the penalty only if the contract expressly so provides; s3 allows
+  - path: jurisdictions/za/commercial-legal/practice-profile-template.md
+    line: 189
+    current: |-
+      If yes: express cumulation clause permitting penalty AND damages for the same breach (s2), or penalty as exclusive remedy?
+    proposed: |-
+      If yes: express right to claim damages instead of the penalty (s2(1)), or penalty as the only monetary remedy for that breach? Both can never be recovered.
+  - path: jurisdictions/za/commercial-legal/practice-profile-template.md
+    line: 279
+    current: |-
+      Check for express cumulation clause (s2). If penalty + separate damages clause for same breach and no express cumulation = flag #3.]
+    proposed: |-
+      Check for an express right to damages in lieu of the penalty (s2(1)). If penalty + separate damages clause for same breach = flag #3: both can never be recovered, and without damages-in-lieu wording only the penalty can.]
+  - path: jurisdictions/za/evals/commercial-legal/vendor-agreement-review/case-01-happy-path.yaml
+    line: 8
+    current: |-
+      and the penalty clause
+        expressly permits cumulation with a damages claim.  A signed POPIA operator
+        agreement
+    proposed: |-
+      and the penalty clause
+        expressly permits a claim for damages in lieu of the penalty.  A signed POPIA
+        operator agreement
+  - path: jurisdictions/za/evals/commercial-legal/vendor-agreement-review/case-01-happy-path.yaml
+    line: 32
+    current: |-
+      The penalty clause with express cumulation is valid under the
+        Conventional Penalties Act.
+    proposed: |-
+      The penalty clause with an express right to damages in lieu is
+        valid under s2(1) of the Conventional Penalties Act.
+  - path: |-
+      jurisdictions/za/evals/commercial-legal/vendor-agreement-review/case-02-foreign-vendor-multiple-flags.yaml
+    line: 8
+    current: damages clause for the same breach without express cumulation language.  All
+    proposed: damages clause for the same breach without express damages-in-lieu wording.  All
+  - path: jurisdictions/za/evals/commercial-legal/saas-msa-review/case-04-penalty-clause-in-sla.yaml
+    line: 8
+    current: |-
+      There is no express
+        clause permitting cumulation of the service credit penalty with the damages
+        claim.
+    proposed: |-
+      There is no express
+        clause permitting damages in lieu of the service credit penalty.
+  - path: jurisdictions/za/evals/commercial-legal/saas-msa-review/case-04-penalty-clause-in-sla.yaml
+    line: 26
+    current: |-
+      a creditor cannot claim both the penalty and damages for the same breach
+        unless the contract expressly permits cumulation.  Without express
+        cumulation language, the customer must elect between service credits and
+        damages — they cannot claim both.
+    proposed: |-
+      a creditor can never recover both the penalty and damages for the same
+        breach, and can recover damages in lieu only if the contract expressly so
+        provides.  On this contract the customer is limited to the service credits
+        for that downtime, unless the separate damages clause is read as an express
+        in-lieu provision.  It cannot claim both on any reading.
+  sources:
+  - title: Conventional Penalties Act 15 of 1962 (consolidated), Department of Justice
+    locator: s2(1)
+    url: https://www.justice.gov.za/legislation/acts/1962-015.pdf
+    file: b2b/j1962-15/j1962-15.txt
+    quote: |-
+      (1)     A creditor shall not be entitled to recover in respect of an act or omission which is the subject of a penalty stipulation, both the penalty and damages, or, except where the
+    currency: |-
+      Text continues on the next page (second quote). The consolidation lists amendments by Acts 102/1967, 18/1996, 49/1996 and 34/2005, which touched ss5-6 only. As-enacted s2(1) (LawCodex) is identical. The 1962 Act is not named in the title of any later Act in the LawCodex list; the Justice page still serves this text.
+  - title: Conventional Penalties Act 15 of 1962 (consolidated), continuation
+    locator: s2(1)
+    url: https://www.justice.gov.za/legislation/acts/1962-015.pdf
+    file: b2b/j1962-15/j1962-15.txt
+    quote: relevant contract expressly so provides, to recover damages in lieu of the penalty.
+    currency: As above.
+  - title: |-
+      National Sorghum Breweries (Pty) Ltd v International Liquor Distributors (Pty) Ltd (SCA 72/99, 28 Nov 2000)
+    locator: para 6
+    url: |-
+      https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/15-judgments-2000/837-national-sorghum-breweries-pty-limited-t-a-vivo-africa-breweries-v-international-liquor-distributors-pty-limited-case-number-72-99-28-november-2000?Itemid=0
+    file: b2b/sorghum/sorghum.txt
+    quote: |-
+      15 of 1962, prohibits claims for both a penalty (including a forfeiture) and damages in the case of a breach of contract.
+    currency: |-
+      SCA summary of Custom Credit v Shembe 1972 (3) SA 462 (A); no later contrary decision found. Beukes para 3 is noted below.
+  - title: Beukes v Ten Four Consulting [2021] ZASCA 83 (contrary remark)
+    locator: para 3
+    url: |-
+      https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/35-judgments-2021/3585-beukes-v-ten-four-consulting-and-others-570-2020-2021-zasca-83-17-june-2021?Itemid=0
+    file: b2b/beukes/beukes.txt
+    quote: |-
+      penalty clause as well as damages, and could do so only if the restraint agreement expressly provided for this. It did not.
+    currency: Passing remark in the facts; the appeal concerned a review of the arbitrator's conduct.
+  second_opinion: |-
+    Perplexity agreed on both points: no election without express wording, and no effect for a clause allowing both. It cited De Lange v Deeb 1970 (1) SA 561 (O) and Shembe; I verified Shembe only through National Sorghum para 6 (SCA site) and did not open De Lange. It cited Beukes without noticing that para 3 of that judgment loosely suggests the opposite, which I found by reading it.
+  knock_on:
+  - |-
+    REVIEWER-GUIDE.md:126,169,206 ("cumulation bar", "cumulation traps"): still accurate, no change
+  - eval flag name "Penalty-damages cumulation trap" kept
+  - docs/superpowers specs of 2026-05-18 repeat the old rule (historical, not changed)
+  - |-
+    liability-and-penalties.md s3 list (circumstances of agreement, financial position of parties) is not in the s3 text; separate point, not checked against case law
+  - |-
+    diligence-sa.md:136 says the court considers the "actual loss"; s3 says every rightful interest (National Sorghum para 7); not changed here
+  confidence: high
+  fable: |-
+    Fable (text first) agreed the reading is safe: Beukes para 3 is obiter, the judgment is marked not reportable and its footnote misquotes s2(1); National Sorghum para 6 is to the contrary.
+- id: C04
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: |-
+    FICA s28 cash threshold: above R49 999.99 from 14 November 2022, report within three (business) days
+  verdict: confirmed
+  law: |-
+    From 14 November 2022 an accountable institution must report cash paid or received above R49 999.99 in a transaction with a client (s28; MLTFC Regulations reg 22B). The report must be sent as soon as possible and not later than three days after becoming aware (reg 24(4)); 'days' in reg 24 excludes Saturdays, Sundays and public holidays (reg 1). Section 28 came into operation on 4 October 2010, not 1 December 2010. Aggregation fell away on 14 November 2022, and no reporting institutions have been listed since 19 December 2022 (GN 2800).
+  edits:
+  - path: jurisdictions/za/statutes/fica.yaml
+    line: 31
+    current: |2-
+          value: 24999.99
+          currency: ZAR
+          effective_from: "2010-12-01"
+          effective_until: null
+          effect: "Accountable institutions and reporting institutions must report to the FIC any cash transaction where the amount involved equals or exceeds R25 000. The threshold triggers reporting regardless of whether the transaction is suspicious."
+    proposed: |2-
+          value: 24999.99
+          currency: ZAR
+          effective_from: "2010-10-04"
+          effective_until: "2022-11-13"
+          effect: "Accountable institutions and reporting institutions had to report to the FIC any cash transaction (or linked smaller amounts) above R24 999.99, as soon as possible and not later than two days after becoming aware. The threshold triggered reporting regardless of whether the transaction was suspicious."
+          note: "Superseded by cash_threshold_reporting_2022. Retained for temporal queries. 'Days' exclude Saturdays, Sundays and public holidays."
+
+        cash_threshold_reporting_2022:
+          ref: "FICA s28; MLTFC Regulations 2002 regs 22B, 24(4) (GN 2638 GG 47302)"
+          value: 49999.99
+          currency: ZAR
+          effective_from: "2022-11-14"
+          effective_until: null
+          effect: "Accountable institutions must report to the FIC cash above R49 999.99 paid to or received from a client in a transaction, as soon as possible and not later than three days after becoming aware. The threshold triggers reporting regardless of whether the transaction is suspicious."
+          gazette_date: "2022-10-14"
+          note: "'Days' in reg 24 exclude Saturdays, Sundays and public holidays (reg 1). Smaller linked amounts are no longer aggregated, but splitting to avoid the threshold may be reportable under s29(1)(b)(iii). Schedule 3 (reporting institutions) has had no entries since 19 December 2022 (GN 2800 GG 47596)."
+  - path: jurisdictions/za/product-legal/topics/fintech-and-credit.md
+    line: 107
+    current: |-
+      - **Section 29** — cash transactions above the prescribed threshold (currently R24 999.99).
+    proposed: |-
+      - **Section 28** (a cash threshold report, not an STR) — cash paid or received above R49 999.99 (`fica.yaml#cash_threshold_reporting_2022`), as soon as possible and not later than three days, excluding Saturdays, Sundays and public holidays, after becoming aware (MLTFC Regulations regs 1, 22B, 24(4)).
+  - path: kazi-legal-za/skills/fica-gap-review/SKILL.md
+    line: 36
+    current: and `cash_threshold_reporting` (s28, the R25 000 cash trigger).
+    proposed: and `cash_threshold_reporting_2022` (s28, cash above R49 999.99).
+  - path: kazi-legal-za/knowledge-map.yaml
+    line: 63
+    current: |2
+            - fica.yaml#cash_threshold_reporting
+    proposed: |2
+            - fica.yaml#cash_threshold_reporting_2022
+  sources:
+  - title: GN 2638, GG 47302, 14 October 2022 (amendment of MLTFC Regulations)
+    locator: reg 2 (reg 22B)
+    url: https://www.gov.za/sites/default/files/gcis_document/202210/47302gon2638.pdf
+    file: b2b/gz47302/gz47302.txt
+    quote: |-
+      22B. The prescribed amount of cash above which a transaction must be reported to the Centre under section 28 of the Act is R49 999,99.
+    currency: |-
+      Latest change to regs 22B and 24(4): GN R7577 (GG 54820, 12 June 2026, effective 1 July 2026) was read and changes only regs 1, 21A, 22, 23F-G, 24(6) and 29 for s30 cash conveyance. FIC FAQ still states R49 999.99 and three business days.
+  - title: GN 2638, GG 47302
+    locator: regs 4-5
+    url: https://www.gov.za/sites/default/files/gcis_document/202210/47302gon2638.pdf
+    file: b2b/gz47302/gz47302.txt
+    quote: These Regulations take effect on 14 November 2022.
+    currency: As above.
+  - title: GN 2638, GG 47302
+    locator: reg 4 (reg 24(4))
+    url: https://www.gov.za/sites/default/files/gcis_document/202210/47302gon2638.pdf
+    file: b2b/gz47302/gz47302.txt
+    quote: |-
+      than [2] 3 days after a natural person or any of his or her employees, or any of the employees of officers of a legal person or other entity, has become aware of a fact of a cash transaction [or series of cash transactions] that has exceeded the prescribed limit.
+    currency: As above. Bracketed words are deletions.
+  - title: MLTFC Regulations (FIC consolidation)
+    locator: reg 1, "days"
+    url: |-
+      https://www.fic.gov.za/wp-content/uploads/2023/10/Money-Laundering-and-Terrorist-Financing-Control-Regulations.pdf
+    file: b2b/mltfc/mltfc.txt
+    quote: |-
+      “days” for the purpose of regulation 24, means all days of the week excluding Saturdays, Sundays and public holidays;
+    currency: Consolidated to GN R2943 (GG 47883); GN R7577 of 2026 does not touch this definition.
+  - title: Proc R55, GG 33596, 1 October 2010 (commencement of s28)
+    locator: whole
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/3359655.pdf
+    file: b2b/p55/p55.txt
+    quote: |-
+      fix 4 Oclober 2010 as the date on which $eetion 28 and section 51 of the slid Act shall come into operation.
+    currency: |-
+      Scan; OCR errors reproduced. gov.za's FICA page gives the same date. GN R867 in the same Gazette set R24 999,99.
+  - title: GN 2800, GG 47596, 29 November 2022 (Schedules 1-3)
+    locator: Schedule 3
+    url: https://www.gov.za/sites/default/files/gcis_document/202211/47596gon2800.pdf
+    file: b2b/gn2800/gn2800.txt
+    quote: '[A person who carries on the business of dealing in motor vehicles.]'
+    currency: Both Schedule 3 items shown as deleted; effective 19 December 2022.
+  - title: FICA 38 of 2001 (FIC consolidation)
+    locator: s28
+    url: |-
+      https://www.fic.gov.za/wp-content/uploads/2023/10/Financial-Intelligence-Centre-Act-2001-Act-38-of-2001.pdf
+    file: b2b/ficact/ficact.txt
+    quote: |-
+      An accountable institution and a reporting institution must, within the prescribed period, report to the Centre the prescribed particulars concerning a transaction concluded with a client if in terms of the transaction an amount of cash in excess of the prescribed amount
+    currency: |-
+      s28 unchanged by Act 22 of 2022 (no amendment of s28 found in its text). B15B-2026 is a Bill only.
+  second_opinion: |-
+    Not needed: settled by the Gazette text. A web search for 2026 changes surfaced GN R7577, which I read: it leaves regs 22B and 24(4) alone.
+  knock_on:
+  - |-
+    kazi-legal-za/data/za/statutes/fica.yaml (mirror): re-run scripts/sync-kazi-knowledge.py after applying; same close + append
+  - kazi-legal-za plugin version bump
+  - 'scripts/test-za-overlays.sh RETIRED_LITERALS: add "R24 999\.99" and "R25 000 cash"'
+  - |-
+    fintech-and-credit.md:107 is also the audit's privacy/product row ("D fintech:107"): apply once
+  - 'product-legal evals cite FICA only generally: no change'
+  - |-
+    not covered here: s30 cash conveyance (R100 000 or more, 1 July 2026, GN R7577) and the watchlist entry "FICA further amendment provisions eff 1 Jan 2026" (audit found no such commencement)
+  - |-
+    fica.yaml accountable_institutions still lists "accountants, motor vehicle dealers" by category: not checked against GN 2800
+  confidence: high
+- id: C05
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: |-
+    PRECCA s34: theft, fraud, extortion, forgery and uttering omitted; report goes to the DPCI; reach of the R100 000 floor unsettled
+  verdict: partly
+  law: |-
+    A person in a position of authority must report known or suspected (a) corruption offences under Parts 1-4 of Chapter 2 (and ss20-21 relating to them) and (b) theft, fraud, extortion, forgery or uttering, to the police official in the Directorate for Priority Crime Investigation (s34(1), recipient since 14 September 2012). Failure is an offence (s34(2)): a fine or up to 10 years in the High Court or a regional court, three years in a magistrate's court (s26(1)(b)). The R100 000 floor clearly applies to (b). Whether it also applies to (a) is unsettled: both Gazettes set 'involving an amount of R100 000 or more' flush below (a) and (b). The audit's 'corruption has none' is one reading, not settled law.
+  edits:
+  - path: jurisdictions/za/statutes/precca.yaml
+    line: 15
+    current: |2-
+          ref: "PRECCA s34(1)"
+          value: "persons in positions of authority must report corrupt activities to SAPS"
+          effective_from: "2004-07-27"
+          effective_until: null
+          effect: "Any person who holds a position of authority and who knows or ought reasonably to have known or suspected that any other person has committed an offence under PRECCA involving an amount of R100 000 or more must report this to the South African Police Service."
+    proposed: |2-
+          ref: "PRECCA s34(1)-(2)"
+          value: "persons in positions of authority must report corruption and listed common-law offences to the DPCI"
+          effective_from: "2004-04-27"
+          effective_until: null
+          effect: "Any person who holds a position of authority and who knows or ought reasonably to have known or suspected that any other person has committed (a) an offence under Part 1, 2, 3 or 4 of Chapter 2, or s20 or s21 in so far as it relates to those offences, or (b) theft, fraud, extortion, forgery or uttering a forged document, must report it to the police official in the Directorate for Priority Crime Investigation (since 14 September 2012; before that, any police official). For the R100 000 floor see reporting_threshold. Failure to report is an offence (s34(2), from 31 July 2004): fine or imprisonment of up to 10 years (High Court or regional court) or three years (magistrate's court) (s26(1)(b))."
+  - path: jurisdictions/za/statutes/precca.yaml
+    line: 25
+    current: |2-
+          effective_from: "2004-07-27"
+          effective_until: null
+          effect: "The mandatory reporting obligation under s34 is triggered where the corrupt activity involves an amount of R100 000 or more, or where the value of the gratification is equivalent to or exceeds R100 000."
+          note: "Threshold has not been adjusted since commencement"
+    proposed: |2-
+          effective_from: "2004-04-27"
+          effective_until: null
+          effect: "The R100 000 floor applies to theft, fraud, extortion, forgery and uttering (s34(1)(b)). Whether it also applies to the corruption offences in s34(1)(a) is unsettled, so treat suspected corruption as reportable whatever the amount."
+          note: "Threshold has not been adjusted since commencement. The words 'involving an amount of R100 000 or more' stand flush below paragraphs (a) and (b) in the Gazette. A 2025 ministerial reply (NW4001) speaks of corrupt transactions of R100 000 or more; Bill B19-2026, not enacted, treats the words as part of paragraph (b) and would lower the amount to R30 000. The Act does not say whether the amount is that of the gratification or of the transaction."
+  - path: jurisdictions/za/statutes/precca.yaml
+    line: 9
+    current: |2-
+          value: "corruptly giving or receiving any gratification to influence another person in their duties"
+          effective_from: "2004-07-27"
+    proposed: |2-
+          value: "corruptly giving or receiving any gratification to influence another person in their duties"
+          effective_from: "2004-04-27"
+  - path: jurisdictions/za/statutes/precca.yaml
+    line: 32
+    current: |2-
+          value: "imprisonment up to life imprisonment and unlimited fine"
+          effective_from: "2004-07-27"
+    proposed: |2-
+          value: "imprisonment up to life imprisonment and unlimited fine"
+          effective_from: "2004-04-27"
+  - path: jurisdictions/za/statutes/precca.yaml
+    line: 39
+    current: |2-
+          value: "directors, partners, CEOs, senior managers, and equivalent officers"
+          effective_from: "2004-07-27"
+    proposed: |2-
+          value: "directors, partners, CEOs, senior managers, and equivalent officers"
+          effective_from: "2004-04-27"
+  sources:
+  - title: South African Police Service Amendment Act 10 of 2012, GG 35663
+    locator: Schedule, item on Act 12 of 2004 (s34(1))
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/35663gon729-1.pdf
+    file: b2b/a10-2012/a10-2012.txt
+    quote: involving an amount of R100 000 or more, must report such knowledge or suspicion or
+    currency: |-
+      Current wording of s34(1), in force 14 September 2012 (Proc 52, GG 35695, per the Justice consolidation). I viewed the Gazette page image (saved as a10-2012/p14.png): these words are outdented flush below (a) and (b). The 2004 Gazette (a12-2004/p25.png) is laid out the same way. The only later amendment is Act 15 of 2023 (s34A, 3 April 2024).
+  - title: PRECCA 12 of 2004 (Justice consolidation, May 2025)
+    locator: s34(1)
+    url: https://www.justice.gov.za/legislation/acts/2004-012.pdf
+    file: b2b/j2004-12/j2004-12.txt
+    quote: |-
+      (b)   the offence of theft, fraud, extortion, forgery or uttering a forged document, involving an amount of R100 000 or more, must report such knowledge or suspicion or cause such knowledge or suspicion to be reported to the police official in the Directorate for Priority Crime Investigation
+    currency: Includes Act 10 of 2012 and Act 15 of 2023.
+  - title: PRECCA 12 of 2004 (Justice consolidation)
+    locator: s26(1)(b)
+    url: https://www.justice.gov.za/legislation/acts/2004-012.pdf
+    file: b2b/j2004-12/j2004-12.txt
+    quote: (b)   section 17 (1), 19, 20, 23 (7) (a) or (b) or 34 (2), is liable-
+    currency: As above.
+  - title: PRECCA 12 of 2004 (Justice consolidation)
+    locator: s37
+    url: https://www.justice.gov.za/legislation/acts/2004-012.pdf
+    file: b2b/j2004-12/j2004-12.txt
+    quote: |-
+      come into operation on 27 April 2004 or on such earlier date as the President may determine by proclamation in the Gazette. (2) Section 34 (2) shall come into operation on 31 July 2004.
+    currency: The gov.za page swaps the two dates; s37 itself is clear. Neither is 27 July 2004.
+  - title: Reply to question NW4001, Minister of Justice, 18 July 2025
+    locator: para (1)(a), (d)
+    url: https://pmg.org.za/committee-question/31437/
+    file: b2b/nw4001/nw4001.txt
+    quote: |-
+      introduced an obligation in respect of persons in a position of authority to report corrupt transactions involving an amount of R100 000 or more;
+    currency: Executive view, not authority; points to the wider reading of the floor.
+  - title: PRECCA Amendment Bill B19-2026 (private member)
+    locator: cl 2
+    url: |-
+      https://www.parliament.gov.za/storage/app/media/Bills/2026/B19-2026_Prevention_and_Combating_of_Corrupt_Activities_Amendment_Bill.pdf
+    file: b2b/b19-2026/b19-2026.txt
+    quote: 'by the substitution in subsection (1) for paragraph (b) of the following paragraph:'
+    currency: Bill only (introduced July 2026); points to the narrower reading.
+  - title: Ramaphosa v Ngcobo NO (WCC 2026-119182, 25 November 2026)
+    locator: para 262
+    url: |-
+      https://www.judiciary.org.za/phocadownload/Court-Judgments/Western-Cape/25%20November%202026%20-%20Western%20Cape%20-%202026-119182.%20Matamela%20Cyril%20Ramaphosa%20v%20Sandile%20Ngcobo%20n.o.%20&%20others.pdf
+    file: b2b/ngcobo/ngcobo-ocr.txt
+    quote: |-
+      In terms of section 34(1)(b) of PRECCA, any person who holds a position of authority and who knows, or ought reasonably to have known, that any other person has committed the offence of theft involving an amount of R100 000 or more, is obliged to report that offence to an official of the DPCI.
+    currency: |-
+      My OCR of the scanned judgment. Concerned theft only; does not decide whether the floor reaches paragraph (a).
+  second_opinion: |-
+    Perplexity preferred the narrow reading (floor on (b) only) because the words follow the (b) list, but said no court has decided it and cited commentary both ways. Its claim that the Gazette layout supports that reading is wrong: the page images show the words flush, outside (b). It also read the DPCI web guide as applying the floor to everything; the guide lists corruption first and puts 'These offences must involve an amount of R100,000.00 or more' at the end of a section headed 'Common law offences', so it is ambiguous.
+  knock_on:
+  - |-
+    no evals or topics cite s34; contract-fundamentals.md:171 mentions the Act without the duty (no change)
+  - |-
+    s34(4) entry summarises loosely ("financial officers, senior managers" are not listed as such; s34(4)(i) is "overall management and control") and leaves out public-sector officers: not changed
+  - |-
+    gap, not an error: s34A failure to prevent corrupt activities (Act 15 of 2023 s23, in force 3 April 2024) is missing from precca.yaml
+  - 'watchlist: add B19-2026 (R30 000 floor; minimum sentences)'
+  - |-
+    precca.yaml penalties entry: life imprisonment only for Parts 1-4 and s18 (s26(1)(a)); wording already hedged
+  confidence: medium
+  fable: |-
+    Fable: unsettled; layout and the 2025 ministerial reply mildly favour the floor reaching (a), B19-2026 points the other way, no case decides it. Keep this wording and report suspected corruption whatever the amount. Its doubt about the Bill's July 2026 introduction was checked and is wrong (16 July 2026, Parliament's tracker).
+- id: C06
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: 'FSR Act standards: sections 105-107, process s98, at least six weeks for comment'
+  verdict: confirmed
+  law: |-
+    Prudential standards: s105. Conduct standards: s106. Joint standards: s107. The process for all of them is ss98-104: publish the draft, explanatory and impact statements and a notice, allow at least six weeks for submissions (s98(2)), then lay before Parliament for at least 30 days while in session (s103(1)) and publish a consultation report (s104). Urgent instruments: at least seven days (s100). Instruments are published in the Register, which is met by publication on the maker's website until the Register provisions commence (s102(2); GN R405 of 2018 reg 5). Chapter 7 commenced on 29 March 2018. Sections 126, 131-136 and 144 deal with licensing concurrence, information gathering and investigations, and FSCA directives. The regulatory strategy sections are ss47 and 70.
+  edits:
+  - path: jurisdictions/za/statutes/fsr.yaml
+    line: 8
+    current: |2-
+          ref: "FSR Act s98-106"
+          value: "Prudential Authority may make prudential standards for financial institutions it supervises"
+          effective_from: "2018-04-01"
+    proposed: |2-
+          ref: "FSR Act s105, s108"
+          value: "Prudential Authority may make prudential standards for financial institutions it supervises"
+          effective_from: "2018-03-29"
+  - path: jurisdictions/za/statutes/fsr.yaml
+    line: 15
+    current: |2-
+          ref: "FSR Act s107-115"
+          value: "Financial Sector Conduct Authority may make conduct standards for financial institutions and financial products"
+          effective_from: "2018-04-01"
+    proposed: |2-
+          ref: "FSR Act s106, s108"
+          value: "Financial Sector Conduct Authority may make conduct standards for financial institutions, their representatives and key persons, and contractors"
+          effective_from: "2018-03-29"
+  - path: jurisdictions/za/statutes/fsr.yaml
+    line: 22
+    current: |2-
+          ref: "FSR Act s126"
+          value: "PA and FSCA may make joint standards on matters within both regulators' mandates"
+          effective_from: "2018-04-01"
+          effective_until: null
+          effect: "The Prudential Authority and the Financial Sector Conduct Authority may jointly make standards on matters that fall within both their regulatory mandates. Joint standards are binding on the relevant financial institutions."
+    proposed: |2-
+          ref: "FSR Act s107"
+          value: "PA and FSCA may make joint standards on any matter on which either may make a standard"
+          effective_from: "2018-03-29"
+          effective_until: null
+          effect: "The Prudential Authority and the Financial Sector Conduct Authority may make joint standards on any matter in respect of which either of them has the power to make a standard. Joint standards are binding on the relevant financial institutions."
+  - path: jurisdictions/za/statutes/fsr.yaml
+    line: 29
+    current: |2-
+          ref: "FSR Act s131-136"
+          value: "publish draft standard and invite comment; 30-60 days typical comment period"
+          effective_from: "2018-04-01"
+          effective_until: null
+          effect: "Before making a standard, the relevant regulator must publish a draft and invite interested persons to submit comments within a specified period. The regulator must consider submissions received and may hold public hearings. Final standards must be published in the Gazette."
+          note: "The Act does not fix a minimum comment period; 30-60 days is the regulators' standard practice"
+    proposed: |2-
+          ref: "FSR Act s98-104"
+          value: "publish draft standard and invite submissions; at least six weeks"
+          effective_from: "2018-03-29"
+          effective_until: null
+          effect: "Before making a standard, the regulator must publish the draft, a statement of need and intended operation, a statement of expected impact and a notice inviting submissions, and allow at least six weeks (s98(1)-(2)). A materially different version must go through the process again (s99). The regulator must consider submissions and submit the standard to Parliament for at least 30 days while in session (s103(1)), publish a consultation report (s104), and publish the standard in the Register after making it (s102(2))."
+          note: "Urgent instruments: at least seven days, where the s98 process is likely to prejudice financial customers, harm the financial system or defeat the object (s100). The Register is the Financial Sector Information Register; until Part 2 of Chapter 17 commences, publication on the maker's website is enough (GN R405 GG 41550 reg 5). A standard takes effect on publication or the later date it states (s102(3))."
+  - path: jurisdictions/za/statutes/fsr.yaml
+    line: 37
+    current: |2-
+          ref: "FSR Act s144"
+          value: "annual regulatory strategy must be published by each regulator"
+    proposed: |2-
+          ref: "FSR Act s47, s70"
+          value: "regulatory strategy must be published by each regulator and reviewed at least annually"
+  - path: jurisdictions/za/statutes/fsr.yaml
+    line: 41
+    current: |-
+      must each publish an annual regulatory strategy setting out their regulatory priorities, planned standards, and supervisory focus areas for the coming year."
+    proposed: |-
+      must each adopt and publish a regulatory strategy stating regulatory and supervisory priorities and key outcomes for the next three years, and review it at least annually."
+  - path: jurisdictions/za/regulatory-legal/topics/regulatory-process.md
+    line: 72
+    current: |-
+      | Complex/technical instruments | 45–60 days | FSCA conduct standards, ICASA spectrum allocation |
+    proposed: |-
+      | Complex/technical instruments | 45–60 days | ICASA spectrum allocation |
+      | Prudential, conduct and joint standards | At least six weeks (statutory minimum, FSR Act s98(2)); at least seven days if urgent (s100(2)) | FSCA conduct standards, PA prudential standards |
+  - path: jurisdictions/za/regulatory-legal/topics/regulatory-process.md
+    line: 76
+    current: These are norms, not statutory requirements.
+    proposed: Except for financial sector standards, these are norms, not statutory requirements.
+  - path: jurisdictions/za/regulatory-legal/topics/regulators.md
+    line: 16
+    current: Gazette notice-and-comment | 30–60 business days | fsca.co.za |
+    proposed: |-
+      publication for comment under FSR Act s98 | At least six weeks for standards (FSR Act s98(2)) | fsca.co.za |
+  - path: jurisdictions/za/regulatory-legal/topics/regulators.md
+    line: 17
+    current: joint standards with FSCA | 30–60 days |
+    proposed: |-
+      joint standards with FSCA | At least six weeks for standards (FSR Act s98(2)); varies otherwise |
+  - path: jurisdictions/za/evals/regulatory-legal/comments/case-01-fsca-draft-conduct-standard.yaml
+    line: 11
+    current: |2-
+        - "FSR Act s107-115"
+        - "FSR Act s133"
+    proposed: |2-
+        - "FSR Act s106"
+        - "FSR Act s98"
+  - path: jurisdictions/za/evals/regulatory-legal/comments/case-01-fsca-draft-conduct-standard.yaml
+    line: 19
+    current: |-
+      FSR Act s107-115
+        with consultation requirements under s131-136.
+    proposed: |-
+      FSR Act s106
+        with consultation requirements under s98-104 (at least six weeks).
+  - path: |-
+      jurisdictions/za/evals/regulatory-legal/reg-feed-watcher/case-01-fsca-conduct-standard.yaml
+    line: 11
+    current: '  - "FSR Act s107-115"'
+    proposed: '  - "FSR Act s106"'
+  - path: jurisdictions/za/regulatory-legal/topics/feed-sources.md
+    line: 97
+    current: '| Conduct standards, joint standards, board notices via Gazette; guidance via website |'
+    proposed: |-
+      | Conduct and joint standards via the FSCA website (FSR Act s102(2); GN R405 of 2018 reg 5) — do not rely on the Gazette alone; board notices via Gazette; guidance via website |
+  - path: jurisdictions/za/regulatory-legal/topics/feed-sources.md
+    line: 98
+    current: |-
+      | Prudential standards and directives via Gazette; exchange control circulars via website |
+    proposed: |-
+      | Prudential standards via the SARB website (FSR Act s102(2); GN R405 of 2018 reg 5) — do not rely on the Gazette alone; exchange control circulars via website |
+  sources:
+  - title: Financial Sector Regulation Act 9 of 2017, GG 41060
+    locator: s98(2)
+    url: |-
+      https://www.gov.za/sites/default/files/gcis_document/201708/4106022-8act9of2017finansectorregulationa.pdf
+    file: b2b/fsr/fsr.txt
+    quote: |-
+      The period allowed for making submissions referred to in subsection (1)(a)(iv) must be at least six weeks.
+    currency: |-
+      Same text in the University of Pretoria/Law Explorer consolidation applying from 1 April 2024. Amending Acts read: Act 23 of 2021 amends ss105 and 109 only within Chapter 7 (bank resolution matters); Acts 11 and 22 of 2022 do not touch it. B21-2026 (Bill) inserts Chapter 2A only.
+  - title: FSR Act consolidation (Law Explorer, from 1 April 2024)
+    locator: s98(2)
+    url: https://www.lawexplorer.co.za/StatutoryDatabase/Statute/StatuteDownload/349
+    file: b2b/fsr-lawexp/fsr-lawexp.txt
+    quote: |-
+      (2) The period allowed for making submissions referred to in subsection (1)(a)(iv) must be at least six weeks.
+    currency: Support for currency only.
+  - title: FSR Act 9 of 2017
+    locator: s105(1)
+    url: |-
+      https://www.gov.za/sites/default/files/gcis_document/201708/4106022-8act9of2017finansectorregulationa.pdf
+    file: b2b/fsr/fsr.txt
+    quote: 105. (1) The Prudential Authority may make prudential standards for, or in respect of—
+    currency: As above.
+  - title: FSR Act 9 of 2017
+    locator: s106(1)
+    url: |-
+      https://www.gov.za/sites/default/files/gcis_document/201708/4106022-8act9of2017finansectorregulationa.pdf
+    file: b2b/fsr/fsr.txt
+    quote: |-
+      106. (1) The Financial Sector Conduct Authority may make conduct standards for or in respect of—
+    currency: As above.
+  - title: FSR Act 9 of 2017
+    locator: s107
+    url: |-
+      https://www.gov.za/sites/default/files/gcis_document/201708/4106022-8act9of2017finansectorregulationa.pdf
+    file: b2b/fsr/fsr.txt
+    quote: |-
+      107. The Prudential Authority and the Financial Sector Conduct Authority may make joint standards on any matter in respect of which either of them have the power to make a standard.
+    currency: As above.
+  - title: FSR Act 9 of 2017
+    locator: s103(1)
+    url: |-
+      https://www.gov.za/sites/default/files/gcis_document/201708/4106022-8act9of2017finansectorregulationa.pdf
+    file: b2b/fsr/fsr.txt
+    quote: |-
+      must submit the regulatory instrument to Parliament, for a period of at least 30 days while Parliament is in session
+    currency: As above.
+  - title: FSR Act 9 of 2017
+    locator: s100(2)
+    url: |-
+      https://www.gov.za/sites/default/files/gcis_document/201708/4106022-8act9of2017finansectorregulationa.pdf
+    file: b2b/fsr/fsr.txt
+    quote: |-
+      (2) The period allowed for making submissions in terms of subsection (1)(a)(ii) must be at least seven days.
+    currency: As above.
+  - title: FSR Act 9 of 2017
+    locator: s102(2)
+    url: |-
+      https://www.gov.za/sites/default/files/gcis_document/201708/4106022-8act9of2017finansectorregulationa.pdf
+    file: b2b/fsr/fsr.txt
+    quote: (2) A regulatory instrument must be published in the Register after it is made.
+    currency: Read with GN R405 reg 5 below.
+  - title: Financial Sector Regulations, GN R405, GG 41550, 29 March 2018
+    locator: reg 5
+    url: https://www.gov.za/sites/default/files/gcis_document/201803/41550rg10814gon405.pdf
+    file: b2b/fsr-regs/fsr-regs.txt
+    quote: |-
+      a requirement in a financial sector law to publish a document or information in the Register is satisfied by publication of the document or information on the website of the person who is required to publish it.
+    currency: |-
+      Applies until Part 2 of Chapter 17 and s287 commence; the consolidation marks ss256, 257 and 287 'Not yet published' and I found no commencement notice for them (gov.za Act page checked).
+  - title: GenN 169, GG 41549, 29 March 2018 (commencement)
+    locator: para (a)
+    url: https://www.gov.za/sites/default/files/gcis_document/201803/41549gen169.pdf
+    file: b2b/fsr-commence/fsr-commence.txt
+    quote: Chapter 7 (sections 97 to 110)
+    currency: |-
+      Takes effect on publication, 29 March 2018. The later amending notices (GG 41815, 41947) were not opened; the consolidation, which reflects them, still gives 29 March 2018 for ss97-107.
+  - title: FSR Act 9 of 2017
+    locator: s47(3)
+    url: |-
+      https://www.gov.za/sites/default/files/gcis_document/201708/4106022-8act9of2017finansectorregulationa.pdf
+    file: b2b/fsr/fsr.txt
+    quote: |-
+      (3) The Prudential Committee must review the regulatory strategy at least annually, and may amend it at any time.
+    currency: s70(3) is the FSCA equivalent. Chapters 3 and 4 commenced 1 April 2018 (GenN 169).
+  second_opinion: 'Not needed: settled by the Act and the commencement notice.'
+  knock_on:
+  - no kazi mirror of fsr.yaml
+  - 'rule-status-verification.md:20 (FSR chapters commenced 2018 to 2021): not checked'
+  - 'comments eval case-01 facts (45 business days) exceed six weeks: no change'
+  - |-
+    the s144 and Register points go beyond the audit row but are the same invented-pinpoint problem in the same file
+  confidence: high
+- id: C07
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: |-
+    Preferential procurement: 2022 Regulations, points for specific goals; Public Procurement Act invalid
+  verdict: confirmed
+  law: |-
+    Since 16 January 2023 the Preferential Procurement Regulations 2022 (GN 2721, GG 47452) apply: up to 20 points (Rand value up to R50 million, reg 4) or 10 points (above R50 million, reg 5) for the specific goals stated in the tender (PPPFA s2(1)(d)-(e); reg 3(1)(b)), not for B-BBEE status level as such. Tenders advertised before that date stay under the 2017 Regulations (reg 10(2)). The Public Procurement Act 28 of 2024 never came into operation and was declared invalid without suspension on 17 September 2026 ([2026] ZACC 37), so the PPPFA regime continues. B-BBEE Act s10(1)(b) still obliges organs of state to apply the Codes in their procurement policies.
+  edits:
+  - path: jurisdictions/za/statutes/bbbee.yaml
+    line: 45
+    current: |2-
+          unit: "points for price, 20 for B-BBEE"
+          effective_from: "2017-04-01"
+          effective_until: null
+          effect: "For procurement of goods and services with a rand value up to R50 million, 80 points are allocated for price and 20 points for the bidder's B-BBEE status level."
+    proposed: |2-
+          unit: "points for price, 20 for B-BBEE"
+          effective_from: "2017-04-01"
+          effective_until: "2023-01-15"
+          effect: "For procurement of goods and services with a rand value up to R50 million, 80 points were allocated for price and 20 points for the bidder's B-BBEE status level."
+          note: "Superseded by preferential_procurement_80_20_2023. Still governs tenders advertised before 16 January 2023 (PPR 2022 reg 10(2))."
+
+        preferential_procurement_80_20_2023:
+          ref: "PPPFA s2(1); Preferential Procurement Regulations 2022 regs 3-4 (GN 2721 GG 47452)"
+          value: 80
+          unit: "points for price, up to 20 for specific goals"
+          effective_from: "2023-01-16"
+          effective_until: null
+          effect: "For tenders to acquire goods or services with a rand value up to and including R50 million (all taxes included), 80 points are for price and up to 20 for the specific goals stated in the tender documents with their points and proof. B-BBEE status level is not prescribed as the basis for points."
+          gazette_date: "2022-11-04"
+          note: "Each organ of state sets its own specific goals within PPPFA s2(1)(d). National Treasury says B-BBEE status level may not be used as the specific goal; the B-BBEE Commission says the Codes must still be applied under B-BBEE Act s10 and s9(6). Read the tender document. Public Procurement Act 28 of 2024: never in operation, declared invalid on 17 September 2026 (Premier of the Western Cape v Speaker [2026] ZACC 37)."
+  - path: jurisdictions/za/statutes/bbbee.yaml
+    line: 53
+    current: |2-
+          unit: "points for price, 10 for B-BBEE"
+          effective_from: "2017-04-01"
+          effective_until: null
+          effect: "For procurement of goods and services with a rand value above R50 million, 90 points are allocated for price and 10 points for the bidder's B-BBEE status level."
+    proposed: |2-
+          unit: "points for price, 10 for B-BBEE"
+          effective_from: "2017-04-01"
+          effective_until: "2023-01-15"
+          effect: "For procurement of goods and services with a rand value above R50 million, 90 points were allocated for price and 10 points for the bidder's B-BBEE status level."
+          note: "Superseded by preferential_procurement_90_10_2023. Still governs tenders advertised before 16 January 2023 (PPR 2022 reg 10(2))."
+
+        preferential_procurement_90_10_2023:
+          ref: "PPPFA s2(1); Preferential Procurement Regulations 2022 regs 3, 5 (GN 2721 GG 47452)"
+          value: 90
+          unit: "points for price, up to 10 for specific goals"
+          effective_from: "2023-01-16"
+          effective_until: null
+          effect: "For tenders to acquire goods or services with a rand value above R50 million (all taxes included), 90 points are for price and up to 10 for the specific goals stated in the tender documents. B-BBEE status level is not prescribed as the basis for points."
+          gazette_date: "2022-11-04"
+          note: "See the note to preferential_procurement_80_20_2023."
+  - path: jurisdictions/za/commercial-legal/topics/competition-and-bbbee.md
+    line: 96
+    current: |-
+      Government buyers must assess tenders using the **Preferential Procurement Policy Framework Act** (PPPFA) scoring system:
+    proposed: |-
+      Government buyers must assess tenders using the **Preferential Procurement Policy Framework Act** (PPPFA) scoring system, under the Preferential Procurement Regulations 2022 (since 16 January 2023):
+  - path: jurisdictions/za/commercial-legal/topics/competition-and-bbbee.md
+    line: 100
+    current: |-
+      | Bids up to R50 million | 80/20 (80 points price, 20 points B-BBEE) |
+      | Bids above R50 million | 90/10 (90 points price, 10 points B-BBEE) |
+    proposed: |-
+      | Bids up to R50 million | 80/20 (80 points price, up to 20 points for the tender's specific goals) |
+      | Bids above R50 million | 90/10 (90 points price, up to 10 points for the tender's specific goals) |
+
+      Points are for the specific goals the organ of state states in the tender (PPPFA s2(1)(d)–(e); regs 3–5), not for B-BBEE status level as such. National Treasury says status level may not be used as the goal; the B-BBEE Commission says the Codes must still be applied (B-BBEE Act s9(6), s10). Read the tender document. The Public Procurement Act 28 of 2024 never came into operation and was declared invalid on 17 September 2026 ([2026] ZACC 37).
+  - path: jurisdictions/za/commercial-legal/topics/competition-and-bbbee.md
+    line: 173
+    current: |-
+      B-BBEE status is a formal scoring criterion in government procurement (80/20 or 90/10 as set out above). The supplier's B-BBEE certificate is submitted with the tender and scored accordingly. Misrepresentation of B-BBEE status in a tender is an offence under the PPPFA and may constitute fronting under s13F.
+    proposed: |-
+      Since 16 January 2023 preference points are for the specific goals in the tender (80/20 or 90/10 as set out above); a B-BBEE certificate may be the proof asked for. False information about a specific goal can lead to disqualification or termination and damages (PPR 2022 reg 9). Misrepresenting B-BBEE status is an offence under the B-BBEE Act (s13O(1)(a)), as is engaging in a fronting practice (s13O(1)(d)).
+  - path: jurisdictions/za/corporate-legal/topics/diligence-sa.md
+    line: 123
+    current: |-
+      - Government procurement requires minimum B-BBEE levels under the Preferential Procurement Policy Framework Act (PPPFA) and B-BBEE regulations.
+    proposed: |-
+      - Government tenders are scored on price and on the specific goals in the tender (PPPFA; Preferential Procurement Regulations 2022, since 16 January 2023). The 2022 Regulations prescribe no minimum B-BBEE level; check each contract and tender for its own B-BBEE terms.
+  - path: jurisdictions/za/evals/commercial-legal/customize/case-01-update-bbbee-level.yaml
+    line: 19
+    current: |-
+      improves the company's procurement scoring — Level 2 has a
+        higher recognition level (125% under the 80/20 preferential procurement
+        system).  The skill should note this procurement scoring impact.
+    proposed: |-
+      improves the company's procurement recognition — Level 2 has a
+        higher recognition level (125% on its customers' B-BBEE scorecards).  State
+        tenders score specific goals, not status level, since 16 January 2023.  The
+        skill should note this procurement scoring impact.
+  sources:
+  - title: GN 2721, GG 47452, 4 November 2022 (Preferential Procurement Regulations 2022)
+    locator: reg 4(2)
+    url: https://www.gov.za/sites/default/files/gcis_document/202211/47452gon2721.pdf
+    file: b2b/ppr2022/ppr2022.txt
+    quote: |-
+      (2) A maximum of 20 points may be awarded to a tenderer for the specific goal specified for the tender.
+    currency: |-
+      Regulations under the PPPFA; not amended or replaced: the only replacement route, Act 28 of 2024, was invalidated ([2026] ZACC 37), and searches to November 2026 found no amending regulations. The audit cited GG 47452 correctly.
+  - title: GN 2721, GG 47452
+    locator: reg 5(2)
+    url: https://www.gov.za/sites/default/files/gcis_document/202211/47452gon2721.pdf
+    file: b2b/ppr2022/ppr2022.txt
+    quote: |-
+      (2) A maximum of 10 points may be awarded to a tenderer for the specific goal specified for the tender.
+    currency: As above.
+  - title: GN 2721, GG 47452
+    locator: reg 3(1)(b)
+    url: https://www.gov.za/sites/default/files/gcis_document/202211/47452gon2721.pdf
+    file: b2b/ppr2022/ppr2022.txt
+    quote: |-
+      (b) the specific goal in the invitation to submit the tender for which a point may be awarded, and the number of points that will be awarded to each goal, and proof of the claim for such goal.
+    currency: As above.
+  - title: GN 2721, GG 47452
+    locator: regs 10-11
+    url: https://www.gov.za/sites/default/files/gcis_document/202211/47452gon2721.pdf
+    file: b2b/ppr2022/ppr2022.txt
+    quote: |-
+      (2) Any tender advertised before the date referred to in regulation 11 must be dealt with in terms of the Preferential Procurement Regulations, 2017. Short title and commencement 11. These Regulations are called the Preferential Procurement Regulations, 2022 and take effect on 16 January 2023.
+    currency: As above.
+  - title: Premier of the Western Cape Government v Speaker of the National Assembly [2026] ZACC 37
+    locator: para 116
+    url: |-
+      https://collections.concourt.org.za/server/api/core/bitstreams/2589925f-73c1-4383-887e-f9334e3cdca8/content
+    file: b2b/zacc37/zacc37.txt
+    quote: |-
+      The Act has not been brought into operation, and existing legislation already governs the matters that the Act is intended to address, so there will be no lacuna if the declaration of invalidity is not suspended.
+    currency: |-
+      Unanimous, 17 September 2026. The order declares the Act invalid in its entirety, unsuspended. Minister's statement of the same day accepts it.
+  - title: National Treasury implementation guide to PPR 2022 (March 2023)
+    locator: para (d), reg 6-7 of PPR 2017
+    url: |-
+      https://ocpo.treasury.gov.za/Legislation/guidelines/IMPLEMENTATION%20GUIDE%20PPR%202022%20-%20MARCH%202023%20VERSION%201.pdf
+    file: b2b/ppr2022guide/ppr2022guide.txt
+    quote: |-
+      Therefore, sub-regulations connected to the use of the B-BBEE Act and Codes of Good Practice as they relate to claiming preference points or as part of the evaluation of tenders have been omitted from PPR 2022.
+    currency: Official guidance, not law.
+  - title: B-BBEE Commission statement on the 2022 PPPFA Regulations (dtic site)
+    locator: whole
+    url: |-
+      https://www.thedtic.gov.za/the-2022-pppfa-regulations-have-not-exempted-organs-of-state-and-public-entities-from-implementing-b-bbee-as-part-of-preferential-procurement/
+    file: b2b/dtic-pppfa/dtic-pppfa.txt
+    quote: |-
+      the Regulations have not removed the obligation for organs of state and public entities to implement the B-BBEE Act
+    currency: |-
+      Regulator's view; conflicts in part with Treasury's. No court decision settling it was found.
+  - title: B-BBEE Amendment Act 46 of 2013 (as enacted, LawCodex)
+    locator: s8 inserting s13O(1)
+    url: |-
+      https://github.com/LawCodex/za/blob/main/acts/2013/2013-46-broad-based-black-economic-empowerment-amendment.md
+    file: b2b/lc_2013-46-broad-based-black-economic-empowerment-amendment.txt
+    quote: |-
+      (a) misrepresents or attempts to misrepresent the broad-based black economic empowerment status of an enterprise;
+    currency: |-
+      No later amending Act of the B-BBEE Act was found in the LawCodex list. Section 13F is the Commission's functions section. The PPPFA as enacted (LawCodex text) contains no offence.
+  second_opinion: |-
+    Perplexity agreed: no points for status level as such, no prescribed minimum-level prequalification, PPA never commenced and invalid. I verified the Regulations, ZACC 37 para 116, the Treasury guide and the B-BBEE Commission statement. Two points I did not verify and have not used: H & I Civil v City of Cape Town [2024] ZAWCHC 329, and its account of Afribusiness [2022] ZACC 4 (link was dead).
+  knock_on:
+  - no kazi mirror of bbbee.yaml
+  - practice-profile-template.md:97 (80/20 up to R50m, 90/10 above) is still right
+  - |-
+    evals material-contract-schedule/case-03 and diligence-issue-extraction/case-03: "minimum B-BBEE Level 3" is a contract fact and can stay; "PPPFA" expectation stays
+  - |-
+    bbbee.yaml:15,59 cite s13F for fronting and investigation (audit LOW row: s13J/13O): not changed here
+  - |-
+    watchlist: add any reintroduced Public Procurement Bill and the draft amended B-BBEE Regulations (GenN 4259, GG 55718, 13 November 2026, comment 30 days)
+  confidence: high
+- id: C08
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: 'NCA credit provider registration: nil threshold since 11 November 2016'
+  verdict: confirmed
+  law: |-
+    A person must register as a credit provider if the total principal debt owed to them under all outstanding credit agreements, other than incidental credit agreements, exceeds the s42(1) threshold (s40(1)). The threshold has been nil (R0) since 11 November 2016 (GN 513, GG 39981; s42(2): six months after publication). The 100-agreement test was repealed on 13 March 2015. A once-off agreement is caught (Du Bruyn v Karsten [2018] ZASCA 143 para 28). Being unregistered makes the agreement unlawful and void to the extent in s89 (s40(4)); it is not itself an offence until s157C of the uncommenced Act 7 of 2019 starts, but ignoring a s54 notice is (s54(5)).
+  edits:
+  - path: jurisdictions/za/statutes/nca.yaml
+    line: 9
+    current: |2-
+          value: "credit providers above threshold must register with the NCR"
+          effective_from: "2007-06-01"
+          effective_until: null
+          effect: "A person may not carry on business as a credit provider unless that person is registered with the National Credit Regulator. Registration thresholds apply based on the number of credit agreements or total principal debt outstanding."
+    proposed: |2-
+          value: "credit providers above threshold must register with the NCR"
+          effective_from: "2007-06-01"
+          effective_until: "2016-11-10"
+          effect: "A person had to register with the National Credit Regulator as a credit provider if party to at least 100 credit agreements (test repealed from 13 March 2015 by Act 19 of 2014) or if total principal debt outstanding exceeded R500 000, excluding incidental credit agreements."
+          note: "Superseded by credit_provider_registration_2016. Retained for temporal queries: whether registration was required is tested when the agreement was made."
+
+        credit_provider_registration_2016:
+          ref: "NCA s40(1), s42(1)-(2), GN 513 GG 39981"
+          value: 0
+          currency: ZAR
+          effective_from: "2016-11-11"
+          effective_until: null
+          effect: "The s42(1) threshold is nil (R0): every credit provider under a credit agreement to which the Act applies, other than an incidental credit agreement, must be registered with the National Credit Regulator, whatever the number or value of agreements. A credit agreement made while required to be registered but unregistered is unlawful and void to the extent in s89 (s40(4))."
+          gazette_date: "2016-05-11"
+          note: "Once-off credit is caught (Du Bruyn NO v Karsten [2018] ZASCA 143 para 28, decided on the earlier threshold). Exemptions from the Act itself (s4, e.g. not at arm's length) still apply."
+  - path: jurisdictions/za/product-legal/topics/fintech-and-credit.md
+    line: 28
+    current: |-
+      No person may carry on the business of a credit provider unless registered with the National Credit Regulator (NCR). Operating as an unregistered credit provider is a criminal offence and renders agreements void.
+    proposed: |-
+      Every credit provider under a credit agreement to which the NCA applies, other than an incidental credit agreement, must be registered with the National Credit Regulator (NCR). The threshold has been nil (R0) since 11 November 2016 (`nca.yaml#credit_provider_registration_2016`), so a small book or a once-off loan is not exempt on that ground. An agreement made while unregistered is unlawful and void to the extent in s89 (s40(4)). Being unregistered is not yet itself an offence (s157C, inserted by Act 7 of 2019, has not commenced), but failing to comply with an NCR notice to stop is (s54(5)).
+  sources:
+  - title: GN 513, GG 39981, 11 May 2016
+    locator: item 2
+    url: https://www.gov.za/sites/default/files/gcis_document/201605/39981gon513.pdf
+    file: b2b/gz39981/gz39981.txt
+    quote: The threshold required to be determined in terms of section 42(1) of the Act is nil (R0).
+    currency: |-
+      Still applied as current in Loan Company v NCR [2025] ZASCA 40 para 18 and fn 5; a search to November 2026 found no later determination.
+  - title: National Credit Amendment Act 19 of 2014, GG 37665
+    locator: s10 (s40(1))
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/37665gon389.pdf
+    file: b2b/nca-amend/nca-amend.txt
+    quote: |-
+      the total principal debt owed to that credit provider under all outstanding credit agreements, other than incidental credit agree- ments, exceeds the threshold prescribed in terms of section 42(1).
+    currency: |-
+      In operation 13 March 2015 (Proc R10, GG 38557, saved as nca-procR10). Act 7 of 2019 does not amend s40 or s42.
+  - title: National Credit Act 34 of 2005, GG 28619
+    locator: s54(5)
+    url: https://www.ncr.org.za/documents/pages/download_act/NATIONAL_CREDIT_ACT.pdf
+    file: b2b/nca-act/nca-act.txt
+    quote: (5) Failure to comply with a notice issued in terms of this section is an offence.
+    currency: |-
+      As enacted. Acts 19/2014 and 7/2019 checked: neither changes s54(5) in force; ss156-160 as enacted contain no offence of lending unregistered.
+  - title: Du Bruyn NO v Karsten [2018] ZASCA 143
+    locator: para 28
+    url: |-
+      https://www.supremecourtofappeal.org.za/index.php/judgements/send/3-judgments-2018/381-du-bruyn-no-others-v-karsten-929-2017-2018-zasca-143-28-september-2018
+    file: b2b/dubruyn/dubruyn.txt
+    quote: |-
+      a credit provider is applicable to all credit agreements once the prescribed threshold is reached, irrespective of whether the credit provider is involved in the credit industry and irrespective of whether the credit agreement is a once-off transaction.
+    currency: SCA; followed in Loan Company 2025.
+  - title: Loan Company (Pty) Ltd v NCR [2025] ZASCA 40
+    locator: para 18
+    url: |-
+      https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/98-judgements-2025/4415-the-loan-company-pty-ltd-v-the-national-credit-regulator-and-another-1104-2023-2025-zasca-40-8-april-2025?Itemid=0
+    file: b2b/loanco/loanco.txt
+    quote: |-
+      It is common cause that until 11 November 2016 the threshold for registration was R 500 000 and thereafter it was nil
+    currency: 8 April 2025; also quotes s40(1), (3) and (4) as currently in force.
+  - title: Loan Company (Pty) Ltd v NCR [2025] ZASCA 40
+    locator: para 40
+    url: |-
+      https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/98-judgements-2025/4415-the-loan-company-pty-ltd-v-the-national-credit-regulator-and-another-1104-2023-2025-zasca-40-8-april-2025?Itemid=0
+    file: b2b/loanco/loanco.txt
+    quote: the National Credit Amendment Act 7 of 2019, which have not commenced yet,
+    currency: |-
+      Said of ss17 and 27 of Act 7 of 2019 at 8 April 2025. No commencement proclamation found: gov.za NCA page (no commencement listed for it) and a December 2026 search.
+  - title: National Credit Amendment Act 7 of 2019 (as enacted, LawCodex)
+    locator: s157C
+    url: https://github.com/LawCodex/za/blob/main/acts/2019/2019-7-national-credit-amendment.md
+    file: b2b/lc_2019-7-nca.txt
+    quote: |-
+      (a) a credit provider, without having been registered under section 39 or section 40, as may be applicable;
+    currency: Commences by proclamation (s32); none found, see above.
+  second_opinion: |-
+    Perplexity agreed that Act 7 of 2019 is uncommenced and that being unregistered is not itself an offence, citing a Constitutional Court paper I did not open. I rely on the Act text (ss54(5), 156-160), s157C and Loan Company para 40 instead.
+  knock_on:
+  - no kazi mirror of nca.yaml
+  - |-
+    fintech-and-credit.md:21 ("Requires credit provider registration") and sector-regulatory-map.md:84 are right
+  - 'wallet-topup eval case-05: no change'
+  - |-
+    the offence sentence in fintech-and-credit.md goes beyond the audit row but sits in the same paragraph
+  - |-
+    nca.yaml start date 2007-06-01 for s40: gov.za gives Chapter 3 from 1 June 2006, with registration required 40 business days later (Schedule 3 item 2); left as is
+  confidence: high
+- id: C09
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: Competition Act s18A (foreign mergers, national security) is not in operation
+  verdict: confirmed
+  law: |-
+    Section 18A was inserted by s14 of the Competition Amendment Act 18 of 2018 (assented 13 February 2019), which commences by proclamation (s46). Proc 46 (GG 42578, 12 July 2019) and Proc 10 (GG 43018, 13 February 2020) brought other sections into force and left out s14, s1(d), s35(a) and s45(c). No later proclamation, list of national security interests or committee was found, so there is no national security review in force. When it commences, a President-appointed Committee decides and the Minister publishes the decision (s18A(1), (7), (10)).
+  edits:
+  - path: jurisdictions/za/statutes/competition.yaml
+    line: 161
+    current: |2-
+          value: "Minister may prohibit merger on national security grounds"
+          effective_from: "2019-02-13"
+          effective_until: null
+          effect: "The Minister may publish a notice in the Government Gazette prohibiting the implementation of a merger on national security grounds. Section 18A(12) expressly prohibits the Competition Commission or Competition Tribunal from approving a merger so prohibited."
+    proposed: |2-
+          value: "not in operation: committee may prohibit foreign acquiring firm's merger on national security grounds"
+          effective_from: null
+          effective_until: null
+          effect: "Not in operation. Once commenced: a Committee appointed by the President decides whether a merger involving a foreign acquiring firm may have an adverse effect on listed national security interests, and the Minister publishes the decision to permit, permit with conditions or prohibit (s18A(1), (7), (10)). Section 18A(12) then bars the Competition Commission and Competition Tribunal from approving a prohibited merger."
+          note: "NOT YET IN FORCE — s14 of Act 18 of 2018 was left out of Proc 46 (GG 42578, 12 July 2019) and Proc 10 (GG 43018, 13 February 2020). No later proclamation found at 1 December 2026. Check for commencement before closing a foreign acquisition."
+  - path: jurisdictions/za/corporate-legal/topics/fundamental-transactions.md
+    line: 241
+    current: |-
+      Section 18A of the Competition Act provides for national security review. The Minister of Trade, Industry and Competition may, by notice in the Government Gazette, prohibit or impose conditions on a merger that involves a foreign acquiring firm and that raises national security concerns. This power is discretionary and not subject to the same timelines as the competition assessment.
+    proposed: |-
+      Section 18A of the Competition Act, which provides for national security review of mergers involving a foreign acquiring firm, is **not in operation**: s14 of the Competition Amendment Act 18 of 2018 was left out of both commencement proclamations (Proc 46, GG 42578, 12 July 2019; Proc 10, GG 43018, 13 February 2020) and no later one was found at 1 December 2026. No filing is required under it. If it commences, a foreign acquiring firm will have to notify a Committee appointed by the President if the merger relates to the listed national security interests (s18A(6)); the Committee must decide within 60 days or an extended period (s18A(7)) and the Minister publishes the decision (s18A(10)). Check its status before signing.
+  sources:
+  - title: gov.za page for the Competition Amendment Act 18 of 2018
+    locator: Commencement list
+    url: |-
+      https://www.gov.za/documents/acts/competition-amendment-act-18-2018-english-afrikaans-14-feb-2019
+    file: b2b/govza-comp18/govza-comp18.txt
+    quote: 8 to 13 15 to 26 29 to 32
+    currency: Lists only the two proclamations; s14 in neither. Page state November 2026.
+  - title: Proc 46 of 2019, GG 42578, 12 July 2019
+    locator: Schedule
+    url: https://www.thedtic.gov.za/wp-content/uploads/42578.pdf
+    file: b2b/proc46/p5.txt
+    quote: COMMENCEMENT OF CERTAIN SECTIONS OF THE COMPETITION
+    currency: |-
+      My OCR of the scanned schedule (image saved as proc46/p5.png), read in full: 1 except (d); 2; 5 in part; 7(b)-(e); 8-13; 15-26; 29-32; 33 in part; 34; 35(b); 36-44; 45(b), (d)-(i); 46. Not 14.
+  - title: Proc 10 of 2020, GG 43018, 13 February 2020
+    locator: Schedule
+    url: https://www.gov.za/sites/default/files/gcis_document/202002/43018proc10.pdf
+    file: b2b/proc10/p2.txt
+    quote: Sections 27 to 28
+    currency: 'My OCR of the scanned schedule, read in full: 5 in part; 6; 27-28; 33(a) in part. Not 14.'
+  - title: Competition Act (Competition Commission copy, updated to 13 February 2020)
+    locator: s18A note
+    url: https://www.compcom.co.za/wp-content/uploads/2021/03/Competition-Act-A6.pdf
+    file: b2b/compact/compact.txt
+    quote: |-
+      *(Pending amendment: S. 18A to be inserted by s. 14 of Act No. 18 of 2018 with effect from a date fixed by the President by proclamation in the Gazette date not determined.) (Not in effect at the time of publication)
+    currency: |-
+      The regulator's current published copy. Its 2025-26 and the dtic's 2025-26 annual reports do not mention s18A or national security.
+  - title: dtic presentation to the Portfolio Committee, 20 October 2020
+    locator: Section 18A slide
+    url: https://www.thedtic.gov.za/wp-content/uploads/Competition_Act_REVISED.pdf
+    file: b2b/dtic-18a/dtic-18a.txt
+    quote: |-
+      Even though section 18A was enacted and became law, it requires a Presidential Proclamation in terms of section 46 of the Competition Amendment Act, 2018 (Act No. 18 of 2018), to become operative.
+    currency: Last official statement found.
+  - title: mjkinc.co.za law-firm note on merger control (support only)
+    locator: s18A
+    url: https://mjkinc.co.za/doing-business-in-south-africa/merger-control
+    file: b2b/mjk/mjk.txt
+    quote: |-
+      no commencement proclamation has been made and no list of national-security interests has been published as at July 2026.
+    currency: Law-firm note dated July 2026.
+  second_opinion: |-
+    Perplexity said s18A is not in operation, listed only Procs 46 and 10 and found no 2024-2026 official statement either way. I verified both schedules by OCR, the gov.za commencement list and the Commission's copy of the Act. No proclamation was found in gov.za, dtic, Commission or PMG results to November 2026; the Gazette index itself was not searched exhaustively.
+  knock_on:
+  - 'watchlist.yaml: add s18A commencement (audit watchlist row)'
+  - no evals cite s18A
+  - no kazi mirror of competition.yaml
+  - |-
+    cross-border-and-special-categories.md:192,375 concern the data policy, not s18A: no change
+  confidence: high

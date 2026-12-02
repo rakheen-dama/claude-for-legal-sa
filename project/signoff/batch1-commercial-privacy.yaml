@@ -1,0 +1,496 @@
+- id: C02
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: 'Prescription periods in contract prose: 3 years, not 6, for "other" claims'
+  verdict: confirmed
+  law: |-
+    Any debt not listed in s11(a)-(c) prescribes after three years unless an Act of Parliament provides otherwise (s11(d)). Six years applies only to a debt from a bill of exchange, other negotiable instrument or notarial contract (s11(c)). Section 11 applies only to a 'debt': an obligation to pay money, deliver goods or render services (Makate; Mounthaven), so a claim to transfer property is a 3-year debt. Interdicts and declaratory orders are not exempt by form: the question is whether the claim, characterised by the legal provision it is based on, enforces such an obligation (Off-Beat paras 32-34, 53).
+  edits:
+  - path: jurisdictions/za/commercial-legal/practice-profile-template.md
+    line: 85
+    current: |-
+      - Prescription Act 68 of 1969 — limitation periods (3 years debt, 6 years other)
+    proposed: |-
+      - Prescription Act 68 of 1969 — limitation periods (3 years for most debts, s11(d); 6 years only for bills of exchange, negotiable instruments and notarial contracts, s11(c))
+  - path: jurisdictions/za/commercial-legal/practice-profile-template.md
+    line: 134
+    current: |-
+      - **Prescription periods.** The Prescription Act 68 of 1969 sets default limitation periods: 3 years for debts, 6 years for other claims. Contractual limitation periods shorter than prescription may be unenforceable if unconscionably short (Barkhuizen v Napier — Constitutional Court).
+    proposed: |-
+      - **Prescription periods.** The Prescription Act 68 of 1969 sets default limitation periods: 3 years for any debt not listed elsewhere in s11 (s11(d)), which covers most contractual claims; 6 years only for debts from a bill of exchange, other negotiable instrument or notarial contract (s11(c)). Contractual limitation periods shorter than prescription may be unenforceable if unconscionably short (Barkhuizen v Napier — Constitutional Court).
+  - path: jurisdictions/za/commercial-legal/topics/liability-and-penalties.md
+    line: 147
+    current: |-
+      | Prescription | 3 years from when indemnity obligation arises | 3 years from breach (debt) or 6 years (other) |
+    proposed: |-
+      | Prescription | 3 years from when indemnity obligation arises | 3 years from when the debt is due (s11(d), s12); 6 years if the debt arises from a negotiable instrument or notarial contract (s11(c)) |
+  - path: jurisdictions/za/commercial-legal/topics/liability-and-penalties.md
+    line: 164
+    current: |-
+      | Any other claim (including specific performance, interdict) | 6 years |
+    proposed: |-
+      | Any other debt (including a claim to deliver goods, render services or transfer property) | 3 years (s11(d)) |
+      | Debt arising from a bill of exchange, other negotiable instrument or notarial contract | 6 years (s11(c)) |
+      | Interdict, declaratory order or other claim | Not exempt by form. Prescribes as a debt only if the claim, read by the legal provision it rests on, enforces an obligation to pay money, deliver goods or render services; otherwise s11 does not apply (*Makate v Vodacom* [2016] ZACC 13 paras 92–93; *Off-Beat Holiday Club* [2017] ZACC 15 paras 32–34, 53) |
+  - path: jurisdictions/za/commercial-legal/topics/dispute-resolution.md
+    line: 171
+    current: |-
+      | Other claims (specific performance, interdict, declaratory order) | 6 years |
+    proposed: |-
+      | Other contractual debts (including a claim to deliver goods, render services or transfer property) | 3 years (s11(d)) |
+      | Debt arising from a bill of exchange, other negotiable instrument or notarial contract | 6 years (s11(c)) |
+      | Interdict, declaratory order or other claim | Not exempt by form. Prescribes as a debt only if the claim, read by the legal provision it rests on, enforces an obligation to pay money, deliver goods or render services; otherwise s11 does not apply (*Makate v Vodacom* [2016] ZACC 13 paras 92–93; *Off-Beat Holiday Club* [2017] ZACC 15 paras 32–34, 53) |
+  - path: jurisdictions/za/commercial-legal/topics/dispute-resolution.md
+    line: 208
+    current: |-
+      | Comparison to statutory period | How does the contractual period compare to the applicable Prescription Act period (3 years for debt, 6 years for other)? |
+    proposed: |-
+      | Comparison to statutory period | How does the contractual period compare to the applicable Prescription Act period (3 years for most debts; 6 years only for negotiable instruments and notarial contracts)? |
+  sources:
+  - title: Prescription Act 68 of 1969
+    locator: s11(c)-(d)
+    url: https://www.justice.gov.za/legislation/acts/1969-068.pdf
+    file: com/justice_1969-068.txt
+    quote: |-
+      (c) six years in respect of a debt arising from a bill of exchange or other negotiable instrument or from a notarial
+      contract, unless a longer period applies in respect of the debt in question in terms of paragraph (a) or (b);
+      (d) save where an Act of Parliament provides otherwise, three years in respect of any other debt.
+    currency: Justice Department consolidation (Juta, downloaded 29 May 2025) including Act 15 of 2020, the last amending Act listed. No Prescription Act amendment in the titles on the gov.za Acts pages, the LawCodex 2025-2026 list or Parliament bill lists to 19 June 2026 (titles only; later enactments not searched). The pending Judicial Matters Amendment Bill B8-2025 does not touch it.
+  - title: eThekwini Municipality v Mounthaven [2018] ZACC 43
+    locator: para 8
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/e758a4a9-8657-487c-bb7e-c29f7d8d1403/content
+    file: com/mounthaven.txt
+    quote: |-
+      A claim to transfer immovable property in the name of another is thus a
+      claim to perform an obligation to deliver goods in the form of immovable property. It
+      is a “debt” in the dictionary sense accepted in Makate.
+    currency: Unanimous Constitutional Court judgment (leave to appeal refused); no later contrary Constitutional Court ruling was searched for.
+  - title: Makate v Vodacom [2016] ZACC 13
+    locator: para 93
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/4eabdc89-48d6-4a3b-9b04-0dfb891541d0/content
+    file: com/makate.txt
+    quote: |-
+      There is nothing in Escom that remotely suggests that “debt” includes every
+      obligation to do something or refrain from doing something apart from payment or
+      delivery.
+    currency: Followed in Mounthaven para 8. Para 92 leaves the exact meaning of "debt" open.
+  - title: 'Off-Beat Holiday Club v Sanbonani Holiday Spa Shareblock [2017] ZACC 15'
+    locator: 'para 32 (majority, Mhlantla J)'
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/7bbdb3e4-e6b7-4084-84c0-e61921889ce6/content
+    file: com/offbeat.txt
+    quote: |-
+      where declaratory relief immediately precedes a claim that practically is a “debt” 
+      under the narrow construction of the term in Escom.  In this sense, the declarator 
+      would be a mere litigatory framing technique that fetters even the narrow application 
+      of the Act.
+    currency: |-
+      Constitutional Court, 23 May 2017; majority [1]-[56]. No later contrary Constitutional Court ruling searched for.
+  - title: 'Off-Beat Holiday Club v Sanbonani Holiday Spa Shareblock [2017] ZACC 15'
+    locator: 'para 34 (majority)'
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/7bbdb3e4-e6b7-4084-84c0-e61921889ce6/content
+    file: com/offbeat.txt
+    quote: |-
+      the correct characterisation of a claim for purposes of the 
+      Prescription Act is the characterisation arising from the relevant legal provisions on 
+      which the claim is based.
+    currency: |-
+      As above.
+  - title: 'Off-Beat Holiday Club v Sanbonani Holiday Spa Shareblock [2017] ZACC 15'
+    locator: 'para 53 (majority)'
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/7bbdb3e4-e6b7-4084-84c0-e61921889ce6/content
+    file: com/offbeat.txt
+    quote: |-
+      Not only does their claim fall 
+      outside of the scope of “debt” under Makate and Escom
+    currency: |-
+      As above; the holding concerns s252 of the Companies Act 61 of 1973 and no wider.
+  knock_on:
+  - 'Same tables: "claims against the state: 3 years" omits the Act 40 of 2002 notice; not changed here'
+  - liability-and-penalties.md:180 (negotiations listed under s13) and dispute-resolution.md s15 passage (restart on interruption; see L02) are also doubtful; outside this item
+  - REVIEWER-GUIDE.md:129 wording is acceptable
+  - No commercial eval asserts the 6-year period; kazi mirror prescription.yaml already has s11(c)-(d) right; no mirror change
+  confidence: high
+  second_opinion: |-
+    Perplexity (asked again on 1 December 2026; the first answer was not in the working files) and Fable agree that form does not decide and that the question is whether a debt is being enforced; Perplexity misreported Makate as holding the claim prescribed, whereas para 93 says it did not. Fable points out that Off-Beat is tied to s252 of the 1973 Companies Act. We verified paras 32, 34 and 53: para 34 characterises the claim by the legal provision relied on and rejects looking to the ultimate effects or aims of the relief, so the row says so.
+- id: C03
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: 'Arbitration award: set aside under s33, six weeks, excess of powers'
+  verdict: confirmed
+  law: 'Setting aside is s33(1): misconduct, gross irregularity or exceeding powers, or award improperly obtained. The application must be made within six weeks after publication of the award; for a listed corruption offence, six weeks after discovery and at most three years after publication (s33(2)). The court may extend any period on good cause (s38). Section 30 only allows correction of clerical mistakes.'
+  edits:
+  - path: jurisdictions/za/statutes/arbitration.yaml
+    line: 30
+    current: |2-
+          ref: "Arbitration Act s30"
+          value: "limited grounds"
+          effective_from: null
+          effective_until: null
+          effect: "An arbitration award may be set aside by the court on limited grounds: (a) the arbitrator committed misconduct in relation to duties, (b) the arbitrator committed a gross irregularity in the conduct of the proceedings, or (c) the award was improperly obtained."
+    proposed: |2-
+          ref: "Arbitration Act s33(1)"
+          value: "limited grounds"
+          effective_from: null
+          effective_until: null
+          effect: "An arbitration award may be set aside by the court on limited grounds: (a) the arbitrator committed misconduct in relation to duties, (b) the tribunal committed a gross irregularity in the conduct of the proceedings or exceeded its powers, or (c) the award was improperly obtained."
+
+        setting_aside_time_limit:
+          ref: "Arbitration Act s33(2)"
+          value: 6
+          unit: "weeks"
+          effective_from: null
+          effective_until: null
+          effect: "The application to set aside must be made within six weeks after publication of the award to the parties. If the ground is a corruption offence listed in s33(2), within six weeks after discovery of the offence and in any case not later than three years after publication."
+          note: "The court may extend the period on good cause shown, even after it has expired (s38)."
+  - path: jurisdictions/za/commercial-legal/topics/dispute-resolution.md
+    line: 46
+    current: |-
+      - **Limited court review** — an arbitral award can be set aside only on narrow grounds: misconduct by the arbitrator, gross irregularity in proceedings, or the award being obtained improperly (s33).
+    proposed: |-
+      - **Limited court review** — an arbitral award can be set aside only on narrow grounds: misconduct by the arbitrator, gross irregularity in proceedings, the arbitrator exceeding powers, or the award being obtained improperly (s33(1)). The application must be made within **six weeks** after publication of the award (s33(2)); the court may extend this on good cause (s38).
+  - path: jurisdictions/za/litigation-legal/practice-profile-template.md
+    line: 536
+    current: |-
+      - **Setting aside (s30):** Limited grounds — misconduct by arbitrator, gross irregularity, arbitrator exceeding powers.
+    proposed: |-
+      - **Setting aside (s33):** Limited grounds — misconduct by arbitrator, gross irregularity, arbitrator exceeding powers, award improperly obtained. Apply within six weeks after publication of the award (s33(2)).
+  sources:
+  - title: Arbitration Act 42 of 1965
+    locator: s33(1)(b)
+    url: https://www.justice.gov.za/legislation/acts/1965-042.pdf
+    file: com/justice_1965-042.txt
+    quote: |-
+      an arbitration tribunal has committed any gross irregularity in the
+      conduct of the arbitration proceedings or has exceeded its powers; or
+      an award has been improperly obtained,
+      the court may, on the application of any party to the reference after due notice to the
+      other party or parties, make an order setting the award aside.
+    currency: Justice Department consolidation incorporating Act 12 of 2004, the only amendment to s33. The 1965 Gazette text (LawCodex) has the same six weeks; only the corruption proviso changed. No later Arbitration Act amendment in the titles on the gov.za Acts pages, LawCodex or Parliament bill lists to 19 June 2026 (titles only; later enactments not searched).
+  - title: Arbitration Act 42 of 1965
+    locator: s33(2)
+    url: https://www.justice.gov.za/legislation/acts/1965-042.pdf
+    file: com/justice_1965-042.txt
+    quote: |-
+      (2) An application pursuant to this section shall be made within six weeks after the
+      publication of the award to the parties
+    currency: Justice Department consolidation incorporating Act 12 of 2004, the only amendment to s33. The 1965 Gazette text (LawCodex) has the same six weeks; only the corruption proviso changed. No later Arbitration Act amendment in the titles on the gov.za Acts pages, LawCodex or Parliament bill lists to 19 June 2026 (titles only; later enactments not searched).
+  - title: Arbitration Act 42 of 1965
+    locator: s38
+    url: https://www.justice.gov.za/legislation/acts/1965-042.pdf
+    file: com/justice_1965-042.txt
+    quote: |-
+      The court may, on good cause shown, extend any period of time fixed by or under
+      this Act, whether such period has expired or not.
+    currency: Justice Department consolidation incorporating Act 12 of 2004, the only amendment to s33. The 1965 Gazette text (LawCodex) has the same six weeks; only the corruption proviso changed. No later Arbitration Act amendment in the titles on the gov.za Acts pages, LawCodex or Parliament bill lists to 19 June 2026 (titles only; later enactments not searched).
+  knock_on:
+  - docs/superpowers plan and spec of 2026-05-19 (historical) cite s30
+  - kazi mirror has no arbitration.yaml
+  - No eval cites s30
+  - Remittal (s32(2)) also has a six-week limit; not mentioned in the overlay
+  - Domestic awards only; international arbitration falls under Act 15 of 2017
+  confidence: high
+- id: C12
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: Appraisal rights timeline (s164)
+  verdict: confirmed
+  law: 'Demand: within 20 business days after receiving the company''s s164(4) notice (due within 10 business days of adoption) or, if none, after learning of adoption (s164(7)), copied to the Panel (s164(8)). The company must offer within 5 business days of the latest of three dates (s164(11)); the offer lapses 30 business days after it was made (s164(12)(b)). Only the shareholder may apply to court to determine fair value, if no offer was made or the offer is inadequate and has not lapsed (s164(14)).'
+  edits:
+  - path: jurisdictions/za/corporate-legal/topics/fundamental-transactions.md
+    line: 187
+    current: |-
+      1. **Advance notice** — the shareholder must have given the company written notice of their intention to oppose the resolution **before** the meeting at which the vote is taken.
+    proposed: |-
+      1. **Advance notice** — the shareholder must have given the company written notice objecting to the resolution **before** it is voted on (s164(3)), unless the company failed to give notice of the meeting or omitted the s164 statement from it (s164(6)).
+  - path: jurisdictions/za/corporate-legal/topics/fundamental-transactions.md
+    line: 189
+    current: |-
+      3. **Demand** — the shareholder must send a written demand for payment of fair value within **20 business days** after the resolution is adopted.
+    proposed: |-
+      3. **Demand** — the shareholder must deliver a written demand for payment of fair value, also delivered to the Panel (s164(8)), within **20 business days** after receiving the company's notice that the resolution was adopted (s164(4) — the company must send it within 10 business days of adoption) or, if no notice is received, within 20 business days after learning of the adoption (s164(7)).
+  - path: jurisdictions/za/corporate-legal/topics/fundamental-transactions.md
+    line: 195
+    current: |-
+      | 1 | Shareholder sends demand | Within 20 BD after resolution |
+      | 2 | Company makes written offer of fair value | Within 5 BD of receiving demand |
+      | 3 | Shareholder accepts or rejects offer | Within 30 BD of receiving offer |
+      | 4 | If rejected: either party may apply to court | No statutory deadline |
+    proposed: |-
+      | 1 | Shareholder delivers demand | Within 20 BD after receiving the s164(4) notice, or after learning of adoption if no notice (s164(7)) |
+      | 2 | Company makes written offer of fair value | Within 5 BD of the latest of: the action taking effect; the last day for demands under s164(7)(a); receipt of a demand under s164(7)(b) (s164(11)) |
+      | 3 | Shareholder accepts or rejects offer | Offer lapses 30 BD after it was made (s164(12)(b)) |
+      | 4 | If no offer, or the offer is inadequate: **shareholder** may apply to court | If an offer was made, before it lapses (s164(14)) |
+  - path: jurisdictions/za/corporate-legal/topics/fundamental-transactions.md
+    line: 204
+    current: |-
+      - Payment of fair value **does not constitute a distribution** for purposes of the solvency and liquidity test (s164(17)). This means the company can pay dissenting shareholders without satisfying the distribution requirements of s46.
+    proposed: |-
+      - Payment of fair value **does not constitute a distribution** and is not subject to the s4 solvency and liquidity test or s48 (s164(19)). If payment would leave the company unable to pay its debts as they fall due over the next 12 months, the company may ask the court to vary its obligations (s164(17)).
+  - path: jurisdictions/za/corporate-legal/topics/fundamental-transactions.md
+    line: 205
+    current: |-
+      - The company bears the costs of the court application unless the court orders otherwise.
+    proposed: |-
+      - The court may make an appropriate costs order, having regard to the company's offer and the final fair value (s164(15)(c)(iv)).
+  sources:
+  - title: Companies Act 71 of 2008 (local consolidation to Dec 2024; link is the 2008 Gazette)
+    locator: s164(7)
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/321214210.pdf
+    file: com/lex_companies_s164.txt
+    quote: |-
+      (a) 20 business days after receiving a notice under subsection (4); or
+      (b) if the shareholder does not receive a notice under subsection (4), within 20 business days after learning that the resolution has been adopted.
+    currency: 'Local consolidation to 27 Dec 2024. Section 164 was last amended by Act 3 of 2011 s103 (Panel copy of demand, s164(8); s164(15A), (20)), which did not change the periods. Section lists of Acts 16 and 17 of 2024: neither amends s164. The 2008 Gazette (gov.za PDF) has the same s164(7), (11), (12) and (14). No later Companies Act amendment in the titles on the Parliament bill lists to 19 June 2026 (later enactments not searched).'
+  - title: Companies Act 71 of 2008 (local consolidation to Dec 2024; link is the 2008 Gazette)
+    locator: s164(8)
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/321214210.pdf
+    file: com/lex_companies_s164.txt
+    quote: |-
+      (8) A demand delivered in terms of subsections (5) to (7) must also be delivered to the Panel, and must state—
+    currency: 'Local consolidation to 27 Dec 2024. Section 164 was last amended by Act 3 of 2011 s103 (Panel copy of demand, s164(8); s164(15A), (20)), which did not change the periods. Section lists of Acts 16 and 17 of 2024: neither amends s164. The 2008 Gazette (gov.za PDF) has the same s164(7), (11), (12) and (14). No later Companies Act amendment in the titles on the Parliament bill lists to 19 June 2026 (later enactments not searched).'
+  - title: Companies Act 71 of 2008 (local consolidation to Dec 2024; link is the 2008 Gazette)
+    locator: s164(11)-(12)
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/321214210.pdf
+    file: com/lex_companies_s164.txt
+    quote: |-
+      (11) Within five business days after the later of—
+      (a) the day on which the action approved by the resolution is effective;
+      (b) the last day for the receipt of demands in terms of subsection (7)(a); or
+      (c) the day the company received a demand as contemplated in subsection (7)(b), if applicable, the company must send to each shareholder who has sent such a demand a written offer
+    currency: 'Local consolidation to 27 Dec 2024. Section 164 was last amended by Act 3 of 2011 s103 (Panel copy of demand, s164(8); s164(15A), (20)), which did not change the periods. Section lists of Acts 16 and 17 of 2024: neither amends s164. The 2008 Gazette (gov.za PDF) has the same s164(7), (11), (12) and (14). No later Companies Act amendment in the titles on the Parliament bill lists to 19 June 2026 (later enactments not searched).'
+  - title: Companies Act 71 of 2008 (Gazette 32121)
+    locator: s164(12)(b)
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/321214210.pdf
+    file: com/gov_companies_2008.txt
+    quote: |-
+      (b) lapses if it has not been accepted within 30 business days after it was made.
+    currency: 'Local consolidation to 27 Dec 2024. Section 164 was last amended by Act 3 of 2011 s103 (Panel copy of demand, s164(8); s164(15A), (20)), which did not change the periods. Section lists of Acts 16 and 17 of 2024: neither amends s164. The 2008 Gazette (gov.za PDF) has the same s164(7), (11), (12) and (14). No later Companies Act amendment in the titles on the Parliament bill lists to 19 June 2026 (later enactments not searched).'
+  - title: Companies Act 71 of 2008 (Gazette 32121)
+    locator: s164(14)
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/321214210.pdf
+    file: com/gov_companies_2008.txt
+    quote: |-
+      (14) A shareholder who has made a demand in terms of subsections (5) to (8) may
+      apply to a court to determine a fair value in respect of the shares that were the subject of
+      that demand, and an order requiring the company to pay the shareholder the fair value
+      so determined, if the company has—
+      (a) failed to make an offer under subsection (11); or
+      (b) made an offer that the shareholder considers to be inadequate, and that offer
+      has not lapsed.
+    currency: 'Local consolidation to 27 Dec 2024. Section 164 was last amended by Act 3 of 2011 s103 (Panel copy of demand, s164(8); s164(15A), (20)), which did not change the periods. Section lists of Acts 16 and 17 of 2024: neither amends s164. The 2008 Gazette (gov.za PDF) has the same s164(7), (11), (12) and (14). No later Companies Act amendment in the titles on the Parliament bill lists to 19 June 2026 (later enactments not searched).'
+  - title: Companies Act 71 of 2008 (local consolidation to Dec 2024; link is the 2008 Gazette)
+    locator: s164(19)
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/321214210.pdf
+    file: com/lex_companies_s164.txt
+    quote: |-
+      (19) For greater certainty, the making of a demand, tendering of shares and payment by a company to a shareholder in terms of this section do not constitute a distribution by the company, or an acquisition of its shares by the company within the meaning of section 48, and therefore are not subject to—
+      (a) the provisions of that section; or
+      (b) the application by the company of the solvency and liquidity test set out in section 4.
+    currency: 'Local consolidation to 27 Dec 2024. Section 164 was last amended by Act 3 of 2011 s103 (Panel copy of demand, s164(8); s164(15A), (20)), which did not change the periods. Section lists of Acts 16 and 17 of 2024: neither amends s164. The 2008 Gazette (gov.za PDF) has the same s164(7), (11), (12) and (14). No later Companies Act amendment in the titles on the Parliament bill lists to 19 June 2026 (later enactments not searched).'
+  - title: Companies Act 71 of 2008 (local consolidation to Dec 2024; link is the 2008 Gazette)
+    locator: s164(15)(c)(iv)
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/321214210.pdf
+    file: com/lex_companies_s164.txt
+    quote: |-
+      (iv) may make an appropriate order of costs, having regard to any offer made by the company, and the final determination of the fair value by the court; and
+    currency: 'Local consolidation to 27 Dec 2024. Section 164 was last amended by Act 3 of 2011 s103 (Panel copy of demand, s164(8); s164(15A), (20)), which did not change the periods. Section lists of Acts 16 and 17 of 2024: neither amends s164. The 2008 Gazette (gov.za PDF) has the same s164(7), (11), (12) and (14). No later Companies Act amendment in the titles on the Parliament bill lists to 19 June 2026 (later enactments not searched).'
+  knock_on:
+  - 'statutes/companies-act.yaml:217 (C13): absent holders; its "If the company and the shareholder cannot agree" text should match s164(14)'
+  - 'Two further errors in the same section fixed here: s164(17) cited for s164(19), and the costs rule (lines 204-205)'
+  - fundamental-transactions.md:203 ("willing buyer-willing seller") not verified; s164(16) valuation date is not stated
+  - No eval states the timeline
+  confidence: high
+- id: P04
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: Operator must notify the responsible party immediately (s21(2))
+  verdict: confirmed
+  law: An operator must notify the responsible party immediately where there are reasonable grounds to believe personal information has been accessed or acquired by an unauthorised person (s21(2)). "As soon as reasonably possible" (s22(2)) is the responsible party's standard for notifying the Regulator and data subjects. The operator's duty is statutory; a contract cannot loosen it.
+  edits:
+  - path: jurisdictions/za/privacy-legal/practice-profile-template.md
+    line: 123
+    current: |-
+      | Security safeguards (s19) | [PLACEHOLDER] | | |
+      | Breach notification (s22) | [PLACEHOLDER] | | |
+    proposed: |-
+      | Security safeguards (s19) | [PLACEHOLDER] | | |
+      | Breach notification (s21(2)) | [PLACEHOLDER] | | |
+  - path: jurisdictions/za/privacy-legal/practice-profile-template.md
+    line: 135
+    current: |-
+      | Security safeguards (s19 flow-down) | [PLACEHOLDER] | | |
+      | Breach notification (s22) | [PLACEHOLDER] | | |
+    proposed: |-
+      | Security safeguards (s19 flow-down) | [PLACEHOLDER] | | |
+      | Breach notification (s21(2)) | [PLACEHOLDER] | | |
+  - path: jurisdictions/za/privacy-legal/topics/operator-agreements.md
+    line: 34
+    current: |-
+      | Breach notification | POPIA s22 | The operator must notify the responsible party immediately upon becoming aware of a security compromise |
+    proposed: |-
+      | Breach notification | POPIA s21(2) | The operator must notify the responsible party immediately where there are reasonable grounds to believe that personal information has been accessed or acquired by an unauthorised person |
+  - path: jurisdictions/za/privacy-legal/topics/operator-agreements.md
+    line: 114
+    current: |-
+      | Incident response | Breach notification via s22 | Notification timeline (contractual — POPIA says "as soon as reasonably possible"), escalation procedures |
+    proposed: |-
+      | Incident response | Breach notification via s21(2) and s22 | Operator notifies the responsible party immediately (s21(2)); the responsible party notifies the Regulator and data subjects "as soon as reasonably possible" (s22(2)); escalation procedures |
+  - path: jurisdictions/za/privacy-legal/topics/operator-agreements.md
+    line: 222
+    current: |-
+      | **Breach notification** | Operator notifies responsible party of security compromise (s22 read with s21) | **Yes — s22** | Mandatory — specify timeline and content of notification |
+    proposed: |-
+      | **Breach notification** | Operator notifies responsible party of security compromise immediately (s21(2)) | **Yes — s21(2)** | Statutory duty — record "immediately"; specify content of notification |
+  - path: jurisdictions/za/privacy-legal/topics/operator-agreements.md
+    line: 234
+    current: |-
+      | Breach notification timeline | "Immediately" or "within 24 hours" | "As soon as reasonably possible" (POPIA wording) | POPIA uses "as soon as reasonably possible" — contractual timelines beyond this are negotiable. Avoid "72 hours" (GDPR language) |
+    proposed: |-
+      | Breach notification timeline | "Immediately" or "within 24 hours" | "As soon as reasonably possible" (s22 wording, which applies to the responsible party, not the operator) | s21(2) requires the operator to notify **immediately** — do not agree a looser standard. An outer limit ("immediately, and in any event within 24 hours") and the content of the first notice are negotiable. Avoid "72 hours" (GDPR language) |
+  - path: jurisdictions/za/privacy-legal/topics/operator-agreements.md
+    line: 254
+    current: |-
+      | 4 | Is breach notification timeline realistic? | s22 | "Immediately" may not be technically possible — negotiate "as soon as reasonably possible" |
+    proposed: |-
+      | 4 | Is breach notification timeline realistic? | s21(2) | "Immediately" is the statutory standard and cannot be negotiated down — negotiate what the first notice must contain and when follow-up detail is due |
+  - path: jurisdictions/za/privacy-legal/topics/lawful-processing.md
+    line: 249
+    current: |-
+      2. The contract must require the operator to notify the responsible party of any security compromise (s22 read with s21)
+    proposed: |-
+      2. The operator must notify the responsible party immediately where there are reasonable grounds to believe that PI has been accessed or acquired by an unauthorised person (s21(2))
+  - path: jurisdictions/za/commercial-legal/topics/data-protection.md
+    line: 82
+    current: |-
+      | Breach notification included | Does the agreement require the operator to notify the responsible party immediately of any security compromise (s22)? |
+    proposed: |-
+      | Breach notification included | Does the agreement require the operator to notify the responsible party immediately of any suspected security compromise (s21(2))? |
+  - path: jurisdictions/za/commercial-legal/topics/data-protection.md
+    line: 130
+    current: |-
+      The operator must notify the **responsible party** immediately upon becoming aware of a security compromise (s21(2)). The responsible party then bears the notification obligation to the Information Regulator and data subjects.
+    proposed: |-
+      The operator must notify the **responsible party** immediately where there are reasonable grounds to believe that personal information has been accessed or acquired by an unauthorised person (s21(2)). The responsible party then bears the notification obligation to the Information Regulator and data subjects.
+  sources:
+  - title: Protection of Personal Information Act 4 of 2013
+    locator: s21(2)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: com/justice_2013-004.txt
+    quote: |-
+      (2) The operator must notify the responsible party immediately where there are reasonable grounds to believe that the
+      personal information of a data subject has been accessed or acquired by any unauthorised person.
+    currency: 'Justice Department consolidation (2025). s21 in force 1 July 2020 (Proc R21, GG 43461), compliance from 1 July 2021. Pending Judicial Matters Amendment Bill B8-2025 (PMG: under consideration by the National Assembly, last meeting 10 Nov 2026) does not amend POPIA. Titles on Parliament bill lists to 19 June 2026 show no other; later enactments not searched.'
+  - title: Protection of Personal Information Act 4 of 2013
+    locator: s22(2)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: com/justice_2013-004.txt
+    quote: |-
+      (2) The notification referred to in subsection (1) must be made as soon as reasonably possible after the discovery of the
+      compromise
+    currency: 'Justice Department consolidation (2025). s21 in force 1 July 2020 (Proc R21, GG 43461), compliance from 1 July 2021. Pending Judicial Matters Amendment Bill B8-2025 (PMG: under consideration by the National Assembly, last meeting 10 Nov 2026) does not amend POPIA. Titles on Parliament bill lists to 19 June 2026 show no other; later enactments not searched.'
+  knock_on:
+  - 'evals/privacy-legal/dpa-review/case-02-we-are-operator.yaml: 24-hour clause should be assessed against s21(2) "immediately"'
+  - operator-agreements.md:32,217,252 cite s21(2) for instruction-only processing; that is s20 (separate MED finding; left as is)
+  - statutes/popia.yaml has no s21(2) entry; could be added
+  - kazi mirror has no popia.yaml
+  confidence: high
+- id: P10
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: 'PAIA internal appeal: s75(1)(a), 60 or 30 days'
+  verdict: confirmed
+  law: An internal appeal must be lodged within 60 days, or within 30 days where notice to a third party is required by s49(1)(b), after notice of the decision is given to the appellant or, if notice is not required, after the decision was taken (s75(1)(a)). It lies only against a national, provincial or municipal body (s74, "public body" para (a)). Late lodging must be allowed on good cause (s75(2)).
+  edits:
+  - path: jurisdictions/za/statutes/paia.yaml
+    line: 39
+    current: |2-
+          ref: "PAIA s74(1)"
+          value: 60
+          unit: "days"
+          effective_from: "2001-03-09"
+          effective_until: null
+          effect: "Third party or requester who is aggrieved by a decision of the information officer of a public body may lodge an internal appeal within 60 days of notification of the decision"
+    proposed: |2-
+          ref: "PAIA s75(1)(a)(i), read with s74"
+          value: 60
+          unit: "days"
+          effective_from: "2001-03-09"
+          effective_until: null
+          effect: "A requester (s74(1)) or third party (s74(2)) may lodge an internal appeal against a decision of the information officer of a national or provincial department or administration, or a municipality (paragraph (a) of the definition of public body), within 60 days after notice of the decision is given or, if notice is not required, after the decision was taken. Where notice to a third party is required by s49(1)(b), the period is 30 days: see internal_appeal_timeline_third_party."
+          note: "The relevant authority must allow late lodging on good cause shown (s75(2))."
+
+        internal_appeal_timeline_third_party:
+          ref: "PAIA s75(1)(a)(ii)"
+          value: 30
+          unit: "days"
+          effective_from: "2001-03-09"
+          effective_until: null
+          effect: "Where notice to a third party is required by s49(1)(b), the internal appeal must be lodged within 30 days after notice of the decision is given to the appellant or, if notice to the appellant is not required, after the decision was taken."
+  sources:
+  - title: Promotion of Access to Information Act 2 of 2000
+    locator: s75(1)(a)
+    url: https://www.justice.gov.za/legislation/acts/2000-002.pdf
+    file: com/justice_2000-002.txt
+    quote: |-
+      (a) must be lodged in the prescribed form-
+      (i) within 60 days;
+      (ii) if notice to a third party is required by section 49 (1) (b), within 30 days after notice is given to the
+      appellant of the decision appealed against or, if notice to the appellant is not required, after the decision
+      was taken;
+    currency: 'Justice Department consolidation downloaded 29 May 2025. s75(1)(a) is unchanged from the 2000 Act as enacted (LawCodex). The amending Acts checked since (54/2002, 31/2019) do not touch it. Pending Judicial Matters Amendment Bill B8-2025 (PMG: under consideration, last meeting 10 Nov 2026) amends PAIA ss14-17 and 46 only. Later enactments not searched.'
+  - title: Promotion of Access to Information Act 2 of 2000
+    locator: s75(2)(a)
+    url: https://www.justice.gov.za/legislation/acts/2000-002.pdf
+    file: com/justice_2000-002.txt
+    quote: |-
+      (2)(a) If an internal appeal is lodged after the expiry of the period referred to in subsection (1) (a), the relevant authority
+      must, upon good cause shown, allow the late lodging of the internal appeal.
+    currency: 'Justice Department consolidation downloaded 29 May 2025. s75(1)(a) is unchanged from the 2000 Act as enacted (LawCodex). The amending Acts checked since (54/2002, 31/2019) do not touch it. Pending Judicial Matters Amendment Bill B8-2025 (PMG: under consideration, last meeting 10 Nov 2026) amends PAIA ss14-17 and 46 only. Later enactments not searched.'
+  - title: Promotion of Access to Information Act 2 of 2000
+    locator: s74(2)
+    url: https://www.justice.gov.za/legislation/acts/2000-002.pdf
+    file: com/justice_2000-002.txt
+    quote: |-
+      (2) A third party may lodge an internal appeal against a decision of the information officer of a public body referred to in
+      paragraph (a) of the definition of 'public body' in section 1 to grant a request for access.
+    currency: 'Justice Department consolidation downloaded 29 May 2025. s75(1)(a) is unchanged from the 2000 Act as enacted (LawCodex). The amending Acts checked since (54/2002, 31/2019) do not touch it. Pending Judicial Matters Amendment Bill B8-2025 (PMG: under consideration, last meeting 10 Nov 2026) amends PAIA ss14-17 and 46 only. Later enactments not searched.'
+  knock_on:
+  - No topic prose, eval or kazi mirror states the period
+  - Printed layout runs "after notice is given" into (ii); read as governing both (i) and (ii), as in the parallel s77(5)(c)
+  confidence: high
+- id: P11
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: 'PAIA complaint to the Regulator: exhaust internal appeal where one lies'
+  verdict: partly
+  law: Where an internal appeal lies (national, provincial or municipal bodies, s74), it must be exhausted before a complaint (s77A(1)). For other public bodies and private bodies there is no internal appeal and the complaint goes straight to the Regulator (s77A(2)(c)-(d), (3)(b)-(c)). The complaint must be made within 180 days of the decision.
+  edits:
+  - path: jurisdictions/za/statutes/paia.yaml
+    line: 51
+    current: |2-
+          effect: "A requester or third party may submit a complaint to the Information Regulator within 180 days of the decision, if dissatisfied with the information officer's decision or outcome of internal appeal"
+    proposed: |2-
+          effect: "Where an internal appeal lies (national, provincial or municipal bodies, s74), a requester or third party may complain to the Information Regulator only after exhausting it (s77A(1)). Decisions of other public bodies and of private bodies may be taken to the Regulator directly (s77A(2)(c)-(d), (3)(b)-(c)). The complaint must be submitted within 180 days of the decision."
+  sources:
+  - title: Promotion of Access to Information Act 2 of 2000
+    locator: s77A(1)
+    url: https://www.justice.gov.za/legislation/acts/2000-002.pdf
+    file: com/justice_2000-002.txt
+    quote: |-
+      (1) A requester or third party referred to in section 74 may only submit a complaint to the Information Regulator in terms of
+      this section after that requester or third party has exhausted the internal appeal procedure against a decision of the
+      information officer of a public body provided for in section 74.
+    currency: 'Justice Department consolidation downloaded 29 May 2025. s75(1)(a) is unchanged from the 2000 Act as enacted (LawCodex). The amending Acts checked since (54/2002, 31/2019) do not touch it. Pending Judicial Matters Amendment Bill B8-2025 (PMG: under consideration, last meeting 10 Nov 2026) amends PAIA ss14-17 and 46 only. Later enactments not searched. s77A inserted by POPIA s110 with effect from 30 June 2021.'
+  - title: Promotion of Access to Information Act 2 of 2000
+    locator: s77A(2)(c)-(d)
+    url: https://www.justice.gov.za/legislation/acts/2000-002.pdf
+    file: com/justice_2000-002.txt
+    quote: |-
+      (c) aggrieved by a decision of the information officer of a public body referred to in paragraph (b) of the definition of
+      'public body' in section 1-
+      (i) to refuse a request for access; or
+      (ii) taken in terms of section 22, 26 (1) or 29 (3); or
+      (d) aggrieved by a decision of the head of a private body-
+      (i) to refuse a request for access; or
+      (ii) taken in terms of section 54, 57 (1) or 60,
+      may within 180 days of the decision, submit a complaint
+    currency: 'Justice Department consolidation downloaded 29 May 2025. s75(1)(a) is unchanged from the 2000 Act as enacted (LawCodex). The amending Acts checked since (54/2002, 31/2019) do not touch it. Pending Judicial Matters Amendment Bill B8-2025 (PMG: under consideration, last meeting 10 Nov 2026) amends PAIA ss14-17 and 46 only. Later enactments not searched.'
+  knock_on:
+  - 'Audit wording ("internal appeal must be exhausted first") is too wide: it applies only where s74 gives an appeal'
+  - Court application is also conditional on exhausting s74 or s77A (s78(1)) and has its own 180 days (s78(2)); not in the overlay
+  - paia.yaml:52 note (jurisdiction taken over from SAHRC) not checked
+  confidence: high

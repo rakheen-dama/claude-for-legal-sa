@@ -54,6 +54,7 @@ sections:
     effective_from: "2011-04-01"
     effective_until: null
     effect: "A consumer who entered into a transaction as a result of direct marketing may cancel it within 5 business days after the later of the date on which the agreement was concluded or the goods were delivered."
+    note: "Does not apply if ECTA s44 applies to the transaction (s16(1))."
 
   cpa_fine_max:
     ref: "CPA s112(1)"
@@ -111,7 +112,7 @@ sections:
     value: "promotional competitions must comply with prescribed requirements"
     effective_from: "2011-04-01"
     effective_until: null
-    effect: "Promotional competitions must have written rules, may not charge entry fees beyond standard communication costs, must disclose prizes and their values, and must be subject to independent verification of results"
+    effect: "Promotional competitions must have rules prepared before they begin, may not require consideration beyond the reasonable cost of posting or transmitting an entry (electronic: at most R1.50, reg 11(1)) or an ordinary-price purchase (s36(3)(a), (4)), must state the s36(5) particulars in the offer, and must be overseen and certified by an independent accountant, registered auditor, attorney or advocate (reg 11(5))"
 
   false_representations:
     ref: "CPA s41"
@@ -141,3 +142,11 @@ sections:
     effective_until: null
     effect: "Joint and several strict liability applies to the producer, importer, distributor, and retailer for any harm caused by defective goods, a failure in goods, a hazard in goods, or inadequate instructions or warnings; liability cannot be excluded by contract per s51(1)(c)"
     note: "Application to pure software and SaaS products is untested in South African courts"
+
+  direct_marketing_opt_out_registry:
+    ref: "CPA s11(3), s11(6); CPA Regulations Reg 4(7) (GN R7380, GG 54521)"
+    value: "direct marketer must register with the NCC, renew annually and cleanse its database monthly"
+    effective_from: "2026-04-15"
+    effective_until: null
+    effect: "A direct marketer must register on the opt-out registry, renew annually, not market to a consumer who has registered a relevant pre-emptive block, cleanse its database monthly with the Commission, and not contact any consumer for direct marketing unless registered."
+    note: "2026 fees (Annexure N): registration R2,574.00, annual renewal R1,930.50, cleansing R0.12 per data entry. NCC phasing: registration 15 September to December 2026; free cleansing December 2026 to April 2027; consumer blocks from May 2027. NCC guidelines draft (GG 55465, 2 October 2026). Additional to POPIA s69."

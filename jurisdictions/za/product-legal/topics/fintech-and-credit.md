@@ -25,7 +25,7 @@ The NCA has a broad definition of "credit agreement" that captures many product 
 
 ### Registration requirement (NCA s40)
 
-No person may carry on the business of a credit provider unless registered with the National Credit Regulator (NCR). Operating as an unregistered credit provider is a criminal offence and renders agreements void.
+Every credit provider under a credit agreement to which the NCA applies, other than an incidental credit agreement, must be registered with the National Credit Regulator (NCR). The threshold has been nil (R0) since 11 November 2016 (`nca.yaml#credit_provider_registration_2016`), so a small book or a once-off loan is not exempt on that ground. An agreement made while unregistered is unlawful and void to the extent in s89 (s40(4)). Being unregistered is not yet itself an offence (s157C, inserted by Act 7 of 2019, has not commenced), but failing to comply with an NCR notice to stop is (s54(5)).
 
 ---
 
@@ -104,7 +104,7 @@ Accountable institutions must:
 
 Accountable institutions must file suspicious transaction reports (STRs) with the Financial Intelligence Centre:
 
-- **Section 29** — cash transactions above the prescribed threshold (currently R24 999.99).
+- **Section 28** (a cash threshold report, not an STR) — cash paid or received above R49 999.99 (`fica.yaml#cash_threshold_reporting_2022`), as soon as possible and not later than three days, excluding Saturdays, Sundays and public holidays, after becoming aware (MLTFC Regulations regs 1, 22B, 24(4)).
 - **Section 29** — suspicious or unusual transactions regardless of amount.
 - Failure to report is a criminal offence.
 
@@ -147,6 +147,16 @@ The NPS Act regulates payment systems and settlement systems. A fintech product 
 | Prepaid voucher for specific merchant | Less likely — limited purpose | May be exempt; assess on facts |
 | Pass-through payment (funds not held) | Payment system, not deposit-taking | NPS Act — payment system designation or exemption |
 | Crypto wallet (custody of crypto assets) | Emerging regulation | FSCA declaration of crypto as financial product (2022); FAIS licensing |
+
+### Material IT and cyber incidents (financial institutions)
+
+Financial institutions named in **Joint Standard 1 of 2023** (IT governance, in force 15 November 2024) and **Joint Standard 2 of 2024** (cybersecurity and cyber resilience, in force 1 June 2025) must notify the responsible authority of an incident once they classify it as material (JS 2 of 2024 para 9.1). **Joint Notice 2 of 2026**, effective 1 September 2026, sets the form and timing:
+
+- **Within 24 hours** (ordinary hours) after the incident is classified as material — not after detection. A material incident is one with a severe and widespread impact on the institution's operations, its services to customers or the broader financial system and economy.
+- **Within 14 calendar days** of that notification — the impact part of the template.
+- **Full report and final investigation report** — on timelines agreed with the authority.
+
+Portal: banks (including branches and controlling companies), mutual banks, insurers and controlling companies use the PA's Umoja Portal; collective investment scheme managers, market infrastructures, discretionary and administrative FSPs, Category I FSPs providing investment fund administration services, pension funds, OTC derivative providers, section 13B administrators and credit rating agencies use the FSCA Joint Standards Submission Portal. Being an FSP, credit provider or accountable institution is not enough by itself: check the list. Payment institutions and operators have a separate duty to the SARB: 24 hours, with a report within 48 hours (NPS Directive 1 of 2024). These are separate from POPIA s22.
 
 ---
 

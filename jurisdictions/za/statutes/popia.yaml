@@ -35,13 +35,13 @@ sections:
     note: "No adequacy list published by the Information Regulator as of 2025. Practical approach is data transfer agreements adapted from GDPR SCCs."
 
   administrative_fine_max:
-    ref: "POPIA s107(1)"
+    ref: "POPIA s109(2)(c)"
     value: 10000000
     currency: ZAR
-    unit: "per contravention"
+    unit: "per infringement notice"
     effective_from: "2021-07-01"
     effective_until: null
-    effect: "Any person convicted of an offence under POPIA is liable to a fine not exceeding R10 million or imprisonment for up to 10 years, or both."
+    effect: "Where a responsible party is alleged to have committed an offence under POPIA, the Information Regulator may issue an infringement notice with an administrative fine not exceeding R10 million (s109(1)-(2)). On criminal conviction s107 states no amount; the maximum fine is set by ratio (Adjustment of Fines Act 101 of 1991 s1(1)(a); R120 000 to 3 years under Magistrates' Courts Act s92(1) and GN 217, GG 37477 of 27 March 2014): ss100, 103(1), 104(2), 105(1), 106(1), (3) or (4) carry a fine (by ratio, currently up to R400 000) or imprisonment up to 10 years, or both (s107(a)); ss59, 101, 102, 103(2) or 104(1) a fine (by ratio, currently up to R40 000) or imprisonment up to 12 months, or both (s107(b)). The ratio does not affect the R10 million administrative-fine cap."
 
   direct_marketing_restrictions:
     ref: "POPIA s69(1)"
@@ -93,8 +93,8 @@ sections:
     value: true
     effective_from: "2021-07-01"
     effective_until: null
-    effect: "A data subject may request a responsible party to confirm whether it holds personal information about them and request access to that information. The responsible party may charge a reasonable fee."
-    note: "Unlike GDPR Article 15 where access is generally free, POPIA permits a reasonable fee for access requests."
+    effect: "A data subject, having provided adequate proof of identity, may request a responsible party to confirm, free of charge, whether it holds personal information about them (s23(1)(a)), and request the record or a description of it within a reasonable time, at a prescribed fee, if any (s23(1)(b)). A written estimate of any fee must be given first and a deposit may be required (s23(3))."
+    note: "A fee must be prescribed by regulation or code of conduct (s1; s111(1)(a)); none found as at December 2026 (the CBA code, for credit bureaus, refers to a reasonable fee as may be prescribed, without an amount). A responsible party may not set its own 'reasonable' fee: do not charge for a pure s23 request, and charge PAIA fees only where PAIA is expressly invoked. Unsettled. Requests follow the PAIA s18 or s53 form (s25)."
 
   data_subject_correction_deletion:
     ref: "POPIA s24"
@@ -127,13 +127,21 @@ sections:
     effect: "Processing of personal information of a child (under 18) is prohibited unless a competent person (parent or guardian) has consented on behalf of the child, or unless a s35 exception applies."
     note: "Child is defined as a natural person under the age of 18 who is not legally competent without the assistance of a competent person."
 
+  health_information_regulations_2026:
+    ref: "POPIA s32(6), s112(2)(c); GN 7198, GG 54268"
+    value: true
+    effective_from: "2026-03-06"
+    effective_until: null
+    effect: "Regulations relating to the Processing of Data Subjects' Health Information by Certain Responsible Parties, 2026: insurance companies, medical schemes, administrators, managed healthcare organisations, administrative bodies, pension funds, employers and institutions working for them (and operators) must keep reasonable safeguards and proper disposal of health records (reg 5.1-5.2), process only under a duty of confidentiality (reg 5.3), and not transfer health information to a foreign third party unless a s72(1) requirement is met (reg 6.1)."
+    note: "Commenced on publication (reg 7.2). Health information only (not sex life)."
+
   prior_authorization:
     ref: "POPIA s57"
     value: true
     effective_from: "2021-07-01"
     effective_until: null
     effect: "A responsible party must obtain prior authorisation from the Information Regulator before processing if it plans to: (a) process unique identifiers for a purpose other than collection and with aim of cross-linking across responsible parties; (b) process criminal behaviour data on behalf of third parties; (c) process information for credit reporting; (d) transfer special PI or children's PI to a foreign country without adequate protection."
-    note: "Prior authorisation is required only once per processing type (s57(4)). Not required if a code of conduct has been issued for the sector (s57(3)). Failure to notify is an offence — fine up to R10M or 12 months imprisonment (s59)."
+    note: "Prior authorisation is required only once per processing type (s57(4)). Not required if a code of conduct has been issued and has come into force in the sector (s57(3)): Credit Bureau Association and Banking Association SA codes, effective 4 November 2022, each stated to apply to members. Contravening s58(1) or (2) is an offence (s59): fine (by ratio, currently up to R40 000) or imprisonment up to 12 months, or both (s107(b)); administrative fine up to R10M possible (s109)."
 
   information_officer_registration:
     ref: "POPIA s55-s56"
@@ -142,6 +150,14 @@ sections:
     effective_until: null
     effect: "Every responsible party must register an Information Officer with the Information Regulator. The IO may only take up duties after registration (s55(2)). The IO has duties under both POPIA and PAIA including: encouraging compliance, dealing with requests, working with the IR on investigations, ensuring a compliance framework is developed and maintained."
     note: "CEO is the default IO for private bodies. Deputy IOs may be designated under s56 and must also be registered. IO must be based in South Africa per IR guidance. Not registering is not a criminal offence but the head of the organisation is personally liable."
+
+  pi_impact_assessment:
+    ref: "POPIA Regs 2018 Reg 4(1)(b)"
+    value: true
+    effective_from: "2021-05-01"
+    effective_until: null
+    effect: "The Information Officer must ensure that a personal information impact assessment is done to ensure that adequate measures and standards exist in order to comply with the conditions for the lawful processing of personal information."
+    note: "Unchanged by the April 2025 amendment. No frequency, trigger or form is prescribed."
 
   automated_decision_making:
     ref: "POPIA s71"

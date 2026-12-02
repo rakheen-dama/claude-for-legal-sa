@@ -486,7 +486,8 @@ When a skill doesn't know which matter is active and workspaces are enabled, it 
 **Committees:** [PLACEHOLDER — Audit (s94) / Social & Ethics (s72(4)) / Remuneration / Nominations / Risk / other]
 
 **Social & ethics committee (s72(4)):** [PLACEHOLDER — required / exempted (Reg 43(1)) / voluntarily established]
-- Required if public interest score ≥ 500 in any two of the preceding five years
+- Required if public interest score above 500 in any two of the previous five years (Reg 43(1)(c)), or a listed public or state-owned company
+- Public/SOC: elected at each AGM (s72(9A)(a)); other companies: appointed annually by the board (s72(9A)(b))
 
 **Board management tool:** [PLACEHOLDER — Boardvantage / Diligent / BoardEffect / manual / none]
 **Board calendar:** [PLACEHOLDER — number of regular meetings/year, typical months]
@@ -522,7 +523,7 @@ When a skill doesn't know which matter is active and workspaces are enabled, it 
 - Key King IV practices: [PLACEHOLDER — board evaluation, independent chair, separate CEO/chair, rotation]
 
 **Annual governance cycle items:**
-- [PLACEHOLDER — e.g., annual financial statements approval, auditor appointment (s90), audit committee election (s94), social & ethics committee report, solvency and liquidity tests, annual return filing]
+- [PLACEHOLDER — e.g., annual financial statements approval, auditor appointment (s90), audit committee election (s94), social & ethics committee election (public/SOC, s72(9A)(a)) and report, solvency and liquidity tests, annual return filing]
 
 ---
 
@@ -583,7 +584,7 @@ When a skill doesn't know which matter is active and workspaces are enabled, it 
 
 **Public interest score (Reg 26(2)):**
 - Current score: [PLACEHOLDER — number or "to be calculated"]
-- Determines: audit requirement, audit committee requirement, company secretary requirement
+- Determines: audit or independent review requirement, social & ethics committee requirement (Reg 43(1)(c)). It does not trigger an audit committee or company secretary (s84(1)(c)(i))
 - Calculation: employees + third-party liability + turnover + individuals with beneficial interest
 
 **Intercompany agreements in place:** [PLACEHOLDER — yes / no / partial]
@@ -594,7 +595,7 @@ When a skill doesn't know which matter is active and workspaces are enabled, it 
 **Last health audit:** [PLACEHOLDER — date or null]
 
 **Solvency and liquidity test (s4):**
-- Required before: distributions (s46), share repurchases (s48), financial assistance (s44)
+- Required before: distributions (s46), share repurchases (s48), financial assistance (s44; s45, except to subsidiaries, s45(2A))
 - Board must satisfy itself that company will satisfy solvency and liquidity test immediately after completing the proposed action
 - Record: [PLACEHOLDER — where solvency and liquidity resolutions are kept]
 

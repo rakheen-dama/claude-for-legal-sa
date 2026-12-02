@@ -31,28 +31,31 @@ sections:
     unit: "reporting deadline"
     effective_from: null
     effective_until: null
-    effect: "Electronic communications service providers and financial institutions must report to the South African Police Service within 72 hours of becoming aware that their systems have been involved in the commission of an offence under this Act."
-    note: "NOT YET IN FORCE — will commence on a date to be proclaimed by the President. When in force, creates a parallel reporting obligation alongside POPIA s22 notification to the Information Regulator."
+    effect: "Electronic communications service providers and financial institutions aware that their electronic communications service or network is involved in an offence in a category or class prescribed under s54(2) (from Part I of Chapter 2) must report it to the South African Police Service without undue delay and, where feasible, not later than 72 hours after becoming aware, and must preserve information that may assist SAPS. Failure is an offence: fine up to R50 000 (s54(3)). No duty to monitor data or seek out unlawful activity (s54(4))."
+    note: "NOT YET IN FORCE — excluded from the 1 December 2021 commencement (Proc R42 of 2021, GG 45562); will commence on a date to be proclaimed by the President, and the Minister of Police must also prescribe the offence categories and reporting form by Gazette notice. When in force, creates a parallel reporting obligation alongside POPIA s22 notification to the Information Regulator."
 
   penalties_serious:
-    ref: "Cybercrimes Act s18"
+    ref: "Cybercrimes Act s19(3)"
     value: 15
-    unit: "years maximum imprisonment"
+    unit: "years maximum imprisonment (s11(1) only)"
     effective_from: "2021-12-01"
     effective_until: null
-    effect: "Persons found guilty of cybercrime offences under this Act face fines and prison sentences of up to 15 years."
+    effect: "Fine or imprisonment, or both, up to: 15 years for aggravated offences under s11(1); 10 years for s3(1) or (2), 4(1), 5(1), 6(1) or 7(1) (s19(2)); 5 years for s2(1) or (2), 3(3) or 7(2) (s19(1)); 3 years for malicious communications under ss14-16 (s19(7)). For ss8, 9(1) or (2), 10 and 11(2) the court imposes an appropriate sentence under s276 of the Criminal Procedure Act within its penal jurisdiction, unless another law prescribes a penalty (s19(4))."
 
   evidence_preservation:
     ref: "Cybercrimes Act s41"
-    value: true
-    effective_from: "2021-12-01"
-    effective_until: null
-    effect: "A magistrate or judge may direct any person to preserve data that may be relevant to an investigation for a specified period."
-
-  csirt_reporting_obligation:
-    ref: "Cybercrimes Act s54"
-    value: "electronic communications service providers and financial institutions must report cyber offences to CSIRT"
+    value: 21
+    unit: "days"
     effective_from: null
     effective_until: null
-    effect: "ESPs and financial institutions must report certain cyber security incidents to national CSIRT within prescribed timeframe once section is brought into force"
-    note: "Section 54 NOT YET IN FORCE — awaiting proclamation. Monitor Government Gazette for commencement date"
+    effect: "A specifically designated police official may direct a person, electronic communications service provider or financial institution to preserve data for 21 days from service; it may be extended once, by a s42 direction, for up to 90 days."
+    note: "NOT YET IN FORCE — ss41-44 were excluded from the 1 December 2021 commencement (Proc R42 of 2021, GG 45562) and await proclamation."
+
+  evidence_preservation_court:
+    ref: "Cybercrimes Act s42"
+    value: 90
+    unit: "days maximum"
+    effective_from: null
+    effective_until: null
+    effect: "A magistrate or judge of the High Court may, on application by a police official, issue a preservation of evidence direction for a specified period of up to 90 days."
+    note: "NOT YET IN FORCE — see evidence_preservation."

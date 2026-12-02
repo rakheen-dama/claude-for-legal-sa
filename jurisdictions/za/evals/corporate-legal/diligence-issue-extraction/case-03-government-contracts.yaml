@@ -10,7 +10,7 @@ input: |
 expected_flags:
   - "Government contract B-BBEE minimum at risk"
   - "Change-of-control consent required"
-  - "Preferential procurement scoring impact"
+  - "Preferential procurement impact assessed on the tender's specific goals (PPR 2022), not B-BBEE level as such"
   - "Competition Commission public interest — greater spread of ownership"
   - "B-BBEE level may drop below contract minimum post-acquisition"
 

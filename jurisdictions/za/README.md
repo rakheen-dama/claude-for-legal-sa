@@ -36,7 +36,7 @@ The router, topics and statute files are shipped inside each plugin (`jurisdicti
 
 What does not exist yet: practitioner verification of the content. The validators in `scripts/` check structure (schema, cross-references, links, template wording). They do not check that the law is correct.
 
-**Audit result (November 2026).** The audit compared the best-covered areas with statute text and official sources. Of about 218 statute entries there, about 88 (40%) were wrong, stale, mis-cited or materially incomplete. Separately, 67 rows in the audit's error tables, which also cover topic files, are rated HIGH. Some of the findings were reported by agents and are awaiting practitioner sign-off. The full list is in [project/za-audit-2026-11-30.md](../../project/za-audit-2026-11-30.md). Corrections are planned and will need practitioner sign-off.
+**Audit result (November 2026).** The audit compared the best-covered areas with statute text and official sources. Of about 218 statute entries there, about 88 (40%) were wrong, stale, mis-cited or materially incomplete. Separately, 67 rows in the audit's error tables, which also cover topic files, are rated HIGH. The 67 HIGH rows, and 9 changes in the law found since July 2026, were re-verified against quoted sources, approved by a practitioner and corrected on 1 December 2026 (see [project/signoff/](../../project/signoff/)). Rows rated medium or low are not yet corrected, and entries outside the audited set have not been checked. The full audit is in [project/za-audit-2026-11-30.md](../../project/za-audit-2026-11-30.md).
 
 ## What "US defaults" Means
 

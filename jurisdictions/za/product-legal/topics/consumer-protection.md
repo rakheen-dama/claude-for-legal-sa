@@ -143,13 +143,13 @@ Two separate cooling-off regimes apply, depending on how the transaction was ini
 
 ### ECTA s44 — e-commerce
 
-- **Duration:** 7 days from date of delivery.
-- **Trigger:** Any transaction concluded by electronic means (website purchase, app purchase, online signup).
+- **Duration:** 7 days after the date of receipt of goods, or after conclusion of the agreement for services (s44(1)).
+- **Trigger:** Transaction concluded by electronic means (website purchase, app purchase, online signup) by a natural-person end user, unless excluded by s42(2) (e.g. financial services, auctions, everyday foodstuffs delivered to the home, services begun with the consumer's consent within the 7 days, made-to-order or perishable goods, unsealed software or recordings, newspapers and books, gaming and lottery services, accommodation/transport/catering/leisure for a specific date).
 - **Effect:** Consumer may cancel without reason or penalty. Supplier must refund within 30 days.
 
-### When both apply
+### Which regime applies
 
-If a consumer receives a marketing email (direct marketing) containing a link to a website (e-commerce), both CPA s16 and ECTA s44 may apply. In practice, the consumer benefits from whichever period is more favourable. Product flows must accommodate both cooling-off periods.
+The two do not overlap: CPA s16 does not apply to a transaction if ECTA s44 applies to it (CPA s16(1)). If a consumer receives a marketing email (direct marketing) and buys on the website (e-commerce), ECTA s44 governs the cooling-off. CPA s16 governs where the direct-marketing transaction is not an electronic transaction, or, on a textual reading of s16(1) with ECTA s42(2) (no case found), is an electronic transaction that s42(2) excludes from s44 (and the CPA otherwise applies). Product flows must identify which regime applies to each transaction.
 
 ---
 

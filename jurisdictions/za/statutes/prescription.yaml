@@ -21,12 +21,28 @@ sections:
     effect: "Judgment debts and debts secured by mortgage bond prescribe after 30 years. A judgment remains enforceable for 30 years from the date it was granted."
 
   tax_debt_prescription:
+    ref: "Prescription Act s11(a)(iii)"
+    value: 30
+    unit: "years"
+    effective_from: null
+    effective_until: null
+    effect: "Debts in respect of any taxation imposed or levied by or under any law prescribe after 30 years. For SARS debts under a tax Act see sars_tax_debt_recovery. Municipal rates appear to be taxation (30 years); municipal water and electricity charges prescribe after 3 years; sewerage and refuse charges are unsettled (Jordaan v City of Tshwane [2017] ZACC 31 fn 59, obiter)."
+
+  sars_tax_debt_recovery:
+    ref: "Tax Administration Act 28 of 2011 s171"
+    value: 15
+    unit: "years"
+    effective_from: null
+    effective_until: null
+    effect: "Proceedings for recovery of a tax debt under a tax Act may not be initiated after 15 years from the date the assessment, or the s104(2) decision giving rise to the liability, becomes final. Excludes customs and excise; does not cover municipal rates. Applied instead of the three-year period in CSARS v Africa Cash and Carry (Crown Mines) (GP case 42076/2022, 2 October 2026) paras 114 and 119 (not prescribed on either period, para 120). Whether a statement filed under s172, treated as a civil judgment by s174, then attracts 30 years as a judgment debt is unsettled."
+
+  state_loan_and_land_debt_prescription:
     ref: "Prescription Act s11(b)"
     value: 15
     unit: "years"
     effective_from: null
     effective_until: null
-    effect: "Debts owed to the state in respect of taxes, levies, or similar impositions prescribe after 15 years."
+    effect: "Debts owed to the State arising out of an advance or loan of money, or a sale or lease of land by the State to the debtor, prescribe after 15 years unless a longer period applies under s11(a)."
 
   bill_of_exchange_prescription:
     ref: "Prescription Act s11(c)"
@@ -41,7 +57,7 @@ sections:
     value: "when the debt is due"
     effective_from: null
     effective_until: null
-    effect: "Prescription begins to run as soon as the debt is due."
+    effect: "Prescription begins to run as soon as the debt is due, subject to s12(2)-(4). If the debtor wilfully prevents the creditor from learning of the debt, prescription does not begin until the creditor becomes aware of it (s12(2)). It does not begin for a debt based on the alleged commission of any sexual offence, or of specified trafficking offences, during the time the creditor is unable to institute proceedings because of mental or intellectual disability, disorder or incapacity, or any other factor the court deems appropriate; that limit governs both kinds of debt (s12(4))."
 
   knowledge_requirement:
     ref: "Prescription Act s12(3)"
@@ -56,7 +72,7 @@ sections:
     value: true
     effective_from: null
     effective_until: null
-    effect: "If the creditor is a minor, insane, or under curatorship, or if the debtor is outside the Republic and cannot be served, the completion of prescription is delayed until the impediment ceases, subject to maximum delay periods."
+    effect: "Impediments are: (a) the creditor is a minor, has a mental or intellectual disability, disorder or incapacity, is affected by any other factor the court deems appropriate in respect of a s12(4) offence, is under curatorship, or is prevented by superior force (including any law or court order) from interrupting prescription; (b) the debtor is outside the Republic; (c) creditor and debtor are married to each other; (d) they are partners and the debt arose from the partnership; (e) the creditor is a juristic person and the debtor a member of its governing body; (f) the debt is the object of a dispute subjected to arbitration; (g) the debt is the object of a claim filed against a deceased or insolvent estate or a company in liquidation; (h) the creditor or debtor is deceased and no executor has been appointed. Prescription keeps running, but if it would be completed before, on, or within one year after the day the impediment ceases, it is not completed until one year after that day."
 
   interruption_by_acknowledgement:
     ref: "Prescription Act s14"
@@ -66,9 +82,9 @@ sections:
     effect: "If the debtor acknowledges liability (whether expressly or by conduct such as part payment), prescription is interrupted and begins to run afresh from the date of the acknowledgement."
 
   interruption_by_service:
-    ref: "Prescription Act s15(1)"
-    value: "prescription runs afresh"
+    ref: "Prescription Act s15(1)-(4)"
+    value: "interrupted on service; lapses unless prosecuted to final judgment"
     effective_from: null
     effective_until: null
-    effect: "The service of any process whereby the creditor claims payment of the debt interrupts the running of prescription. Prescription runs afresh from the date on which the interruption ceases (typically when the litigation concludes). Issuing process alone is insufficient — service must occur."
+    effect: "Service on the debtor of any process whereby the creditor claims payment of the debt interrupts prescription (s15(1)). Issuing process alone is insufficient — service must occur. Unless the debtor acknowledges liability, the interruption lapses and prescription is deemed never to have been interrupted if the creditor does not successfully prosecute the claim under that process to final judgment, or abandons the judgment, or the judgment is set aside (s15(2)). If the claim is so prosecuted, prescription runs afresh from the day the judgment becomes executable (s15(4)). If the debtor acknowledges liability and the claim is not prosecuted to final judgment, prescription runs afresh from the acknowledgement, or from any postponed due date (s15(3))."
     note: "Service must be effected without culpable delay after issue. If summons is issued close to the prescription date but not served, the claim may still prescribe."

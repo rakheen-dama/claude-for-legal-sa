@@ -23,30 +23,38 @@ sections:
     value: "new and original"
     effective_from: null
     effective_until: null
-    effect: "An aesthetic design is registrable if it is new and original. The design must not have been published or used in SA before the filing date."
+    effect: "An aesthetic design is registrable if it is new and original (s14(1)(a)). New means different from the worldwide state of the art: everything made available to the public in SA or elsewhere by description, use or otherwise, plus earlier-dated applications (s14(3)), judged immediately before the application date or the release date, whichever is earlier. If released first, the application must be lodged within six months of the release date (two years for integrated circuit topographies and mask works) or the design is not new (s14(2))."
 
   registrability_functional:
     ref: "Designs Act s14 (functional)"
     value: "new and not commonplace"
     effective_from: null
     effective_until: null
-    effect: "A functional design is registrable if it is new and not commonplace in the art. The threshold for functional designs is lower than for aesthetic designs (not commonplace vs original)."
+    effect: "A functional design is registrable if it is new and not commonplace in the art (s14(1)(b)). The same worldwide novelty test and release grace apply (s14(2)-(3)). The originality requirement for aesthetic designs is replaced by not commonplace."
+
+  release_date:
+    ref: "Designs Act s1(1) ('release date'), s14(2)"
+    value: 6
+    unit: "months to file after release"
+    effective_from: null
+    effective_until: null
+    effect: "Release date is when the design was first made available to the public, in SA or elsewhere, with the consent of the proprietor or a predecessor in title. Registration stays available if the application is lodged within six months of release (two years for integrated circuit topographies, mask works and series of mask works). The convention application date counts as the application date (s1(1), s44). Disclosure without the proprietor's consent is dealt with in s17."
 
   term_aesthetic:
-    ref: "Designs Act s27 (aesthetic)"
+    ref: "Designs Act s22(1)(a)"
     value: 15
-    unit: "years from filing date"
+    unit: "years from registration (application) date or release date, whichever is earlier"
     effective_from: null
     effective_until: null
-    effect: "An aesthetic design registration is valid for up to 15 years from the filing date, subject to periodic renewal."
+    effect: "An aesthetic design registration lasts 15 years from the date of registration (which is the application date, s15(2)) or the release date, whichever is earlier, subject to renewal fees. A late fee can be paid within an extension of up to six months on application (s22(2))."
 
   term_functional:
-    ref: "Designs Act s27 (functional)"
+    ref: "Designs Act s22(1)(b)"
     value: 10
-    unit: "years from filing date"
+    unit: "years from registration (application) date or release date, whichever is earlier"
     effective_from: null
     effective_until: null
-    effect: "A functional design registration is valid for up to 10 years from the filing date, subject to periodic renewal."
+    effect: "A functional design registration lasts 10 years from the date of registration (which is the application date, s15(2)) or the release date, whichever is earlier, subject to renewal fees. A late fee can be paid within an extension of up to six months on application (s22(2))."
 
   infringement:
     ref: "Designs Act s20-21"

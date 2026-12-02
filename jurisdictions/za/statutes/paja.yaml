@@ -45,5 +45,5 @@ sections:
     unit: "days"
     effective_from: "2000-11-30"
     effective_until: null
-    effect: "Proceedings for judicial review must be instituted without unreasonable delay and not later than 180 days after the person concerned has been informed of the administrative action or became aware of it."
-    note: "Court may extend on application if interests of justice require"
+    effect: "Proceedings for judicial review must be instituted without unreasonable delay and not later than 180 days after the date on which internal remedies under s7(2)(a) were concluded (s7(1)(a)) or, where no such remedies exist, on which the person concerned was informed of the administrative action, became aware of the action and the reasons for it, or might reasonably have been expected to have become aware of the action and the reasons (s7(1)(b))."
+    note: "The 180 days may be extended for a fixed period by agreement between the parties or, failing agreement, by a court on application where the interests of justice so require (s9)."

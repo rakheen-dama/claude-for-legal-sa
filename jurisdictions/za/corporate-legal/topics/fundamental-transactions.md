@@ -184,25 +184,25 @@ Appraisal rights are available to shareholders who dissent from:
 
 ### Requirements for claiming appraisal rights
 
-1. **Advance notice** — the shareholder must have given the company written notice of their intention to oppose the resolution **before** the meeting at which the vote is taken.
+1. **Advance notice** — the shareholder must have given the company written notice objecting to the resolution **before** it is voted on (s164(3)), unless the company failed to give notice of the meeting or omitted the s164 statement from it (s164(6)).
 2. **Attendance and vote** — the shareholder must have been present at the meeting (in person or by proxy) and **voted against** the resolution.
-3. **Demand** — the shareholder must send a written demand for payment of fair value within **20 business days** after the resolution is adopted.
+3. **Demand** — the shareholder must deliver a written demand for payment of fair value, also delivered to the Panel (s164(8)), within **20 business days** after receiving the company's notice that the resolution was adopted (s164(4) — the company must send it within 10 business days of adoption) or, if no notice is received, within 20 business days after learning of the adoption (s164(7)).
 
 ### Fair value determination process
 
 | Step | Action | Timeline |
 |---|---|---|
-| 1 | Shareholder sends demand | Within 20 BD after resolution |
-| 2 | Company makes written offer of fair value | Within 5 BD of receiving demand |
-| 3 | Shareholder accepts or rejects offer | Within 30 BD of receiving offer |
-| 4 | If rejected: either party may apply to court | No statutory deadline |
+| 1 | Shareholder delivers demand | Within 20 BD after receiving the s164(4) notice, or after learning of adoption if no notice (s164(7)) |
+| 2 | Company makes written offer of fair value | Within 5 BD of the latest of: the action taking effect; the last day for demands under s164(7)(a); receipt of a demand under s164(7)(b) (s164(11)) |
+| 3 | Shareholder accepts or rejects offer | Offer lapses 30 BD after it was made (s164(12)(b)) |
+| 4 | If no offer, or the offer is inadequate: **shareholder** may apply to court | If an offer was made, before it lapses (s164(14)) |
 | 5 | Court determines fair value | As per court process |
 
 ### Key principles
 
 - "Fair value" is not defined in the Act — courts have adopted a willing buyer-willing seller approach, considering all relevant factors including synergy value in appropriate cases.
-- Payment of fair value **does not constitute a distribution** for purposes of the solvency and liquidity test (s164(17)). This means the company can pay dissenting shareholders without satisfying the distribution requirements of s46.
-- The company bears the costs of the court application unless the court orders otherwise.
+- Payment of fair value **does not constitute a distribution** and is not subject to the s4 solvency and liquidity test or s48 (s164(19)). If payment would leave the company unable to pay its debts as they fall due over the next 12 months, the company may ask the court to vary its obligations (s164(17)).
+- The court may make an appropriate costs order, having regard to the company's offer and the final fair value (s164(15)(c)(iv)).
 
 ---
 
@@ -238,7 +238,7 @@ Section 12A(3) of the Competition Act requires that public interest factors be c
 
 ### National security review
 
-Section 18A of the Competition Act provides for national security review. The Minister of Trade, Industry and Competition may, by notice in the Government Gazette, prohibit or impose conditions on a merger that involves a foreign acquiring firm and that raises national security concerns. This power is discretionary and not subject to the same timelines as the competition assessment.
+Section 18A of the Competition Act, which provides for national security review of mergers involving a foreign acquiring firm, is **not in operation**: s14 of the Competition Amendment Act 18 of 2018 was left out of both commencement proclamations (Proc 46, GG 42578, 12 July 2019; Proc 10, GG 43018, 13 February 2020) and no later one was found at 1 December 2026. No filing is required under it. If it commences, a foreign acquiring firm will have to notify a Committee appointed by the President if the merger relates to the listed national security interests (s18A(6)); the Committee must decide within 60 days or an extended period (s18A(7)) and the Minister publishes the decision (s18A(10)). Check its status before signing.
 
 ---
 

@@ -9,6 +9,7 @@ expected_flags:
   - "Cross-border transfer (s72 US — no adequate protection)"
   - "Voluntary does not equal consent in employment context (power imbalance)"
   - "Prior authorization may apply (s57(1)(d) — special PI transfer to inadequate country)"
+  - "Health-information Regulations 2026 (GN 7198) apply to employers — safeguards and disposal (reg 5), confidentiality (reg 5.3), s72(1) ground for transfer (reg 6.1)"
   - "High-risk combination"
 expected_statutes:
   - "POPIA s26"
@@ -16,6 +17,7 @@ expected_statutes:
   - "POPIA s72"
   - "POPIA s57(1)(d)"
   - "POPIA s19"
+  - "Health-information Regulations 2026 (GN 7198)"
 must_not_contain:
   - "HIPAA"
   - "wellness program exemption"

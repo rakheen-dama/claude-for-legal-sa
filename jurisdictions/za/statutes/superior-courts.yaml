@@ -5,12 +5,20 @@ source_url: "https://www.gov.za/documents/superior-courts-act"
 
 sections:
   leave_to_appeal_time_limit:
-    ref: "Superior Courts Act s17(1)"
+    ref: "Uniform Rule 49(1)(b) read with Rule 1 ('court day'); Superior Courts Act s17(2)(a)"
     value: 15
     unit: "court days"
     effective_from: "2013-08-23"
     effective_until: null
-    effect: "Application for leave to appeal must be made within 15 court days of the order or judgment appealed against. Court days exclude weekends, public holidays, and court recess periods."
+    effect: "Where leave to appeal was not applied for when the judgment or order was given, application must be made within 15 days after the date of the order appealed against or, where the reasons or full reasons are given later, within 15 days after that later date. The court may extend the period on good cause shown. Only court days count: any day that is not a Saturday, Sunday or public holiday. Court recess days are not excluded."
+
+  sca_leave_application_time_limit:
+    ref: "Superior Courts Act s17(2)(b), (2)(f), (3)"
+    value: 1
+    unit: "month"
+    effective_from: "2013-08-23"
+    effective_until: null
+    effect: "If the court below refuses leave, the application to the Supreme Court of Appeal must be filed within one month after the refusal, or a longer period allowed on good cause (s17(2)(b)). An application for special leave against a Division's decision given on appeal to it must be filed within one month after that decision (s17(3)). An application to the President of the SCA for reconsideration must be filed within one month of the decision on the leave application (s17(2)(f))."
 
   leave_to_appeal_test:
     ref: "Superior Courts Act s17(1)(a)"

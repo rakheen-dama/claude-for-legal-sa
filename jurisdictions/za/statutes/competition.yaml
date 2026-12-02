@@ -158,10 +158,11 @@ sections:
 
   national_security_review:
     ref: "Competition Act s18A"
-    value: "Minister may prohibit merger on national security grounds"
-    effective_from: "2019-02-13"
+    value: "not in operation: committee may prohibit foreign acquiring firm's merger on national security grounds"
+    effective_from: null
     effective_until: null
-    effect: "The Minister may publish a notice in the Government Gazette prohibiting the implementation of a merger on national security grounds. Section 18A(12) expressly prohibits the Competition Commission or Competition Tribunal from approving a merger so prohibited."
+    effect: "Not in operation. Once commenced: a Committee appointed by the President decides whether a merger involving a foreign acquiring firm may have an adverse effect on listed national security interests, and the Minister publishes the decision to permit, permit with conditions or prohibit (s18A(1), (7), (10)). Section 18A(12) then bars the Competition Commission and Competition Tribunal from approving a prohibited merger."
+    note: "NOT YET IN FORCE — s14 of Act 18 of 2018 was left out of Proc 46 (GG 42578, 12 July 2019) and Proc 10 (GG 43018, 13 February 2020). No later proclamation found at 1 December 2026. Check for commencement before closing a foreign acquisition."
 
   abuse_of_dominance_exclusionary:
     ref: "Competition Act s8(1)(d)"

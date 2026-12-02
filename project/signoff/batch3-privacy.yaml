@@ -1,0 +1,1556 @@
+- id: P01
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: POPIA s17 is a documentation duty, not prior notification to the Regulator
+  verdict: confirmed
+  law: |-
+    Section 17 requires a responsible party to maintain the documentation of all processing operations under its responsibility, as referred to in PAIA s14 (public body) or s51 (private body). POPIA has no general duty to notify the Regulator before processing starts; prior notification applies only to s57(1) processing (s58(1)).
+  edits:
+  - path: jurisdictions/za/privacy-legal/topics/lawful-processing.md
+    line: 35
+    current: '| 6 | Openness | s17–s18 | The responsible party must notify the IR and inform data subjects at collection |'
+    proposed: |-
+      | 6 | Openness | s17–s18 | The responsible party must maintain documentation of its processing operations (s17) and inform data subjects at collection (s18) |
+  - path: jurisdictions/za/privacy-legal/topics/lawful-processing.md
+    line: 195
+    current: |-
+      #### s17 — Notification to Information Regulator
+
+      Before commencing processing, the responsible party must notify the Information Regulator of:
+
+      - The categories of data subjects and PI processed
+      - The purpose of processing
+      - A description of the security measures in place
+      - Any planned cross-border or third-party transfers
+
+      **Practical note:** Notification is done through the IO registration process via the eServices portal. The IO's registration effectively serves as the s17 notification.
+    proposed: |-
+      #### s17 — Documentation of processing operations
+
+      The responsible party must maintain the documentation of all processing operations under its responsibility, as referred to in PAIA s14 (public bodies) or s51 (private bodies). For a private body the POPIA content of the PAIA manual is (PAIA s51(1)(c)):
+
+      - The purpose of the processing
+      - The categories of data subjects and of the information relating to them
+      - The recipients or categories of recipients
+      - Planned transborder flows
+      - A general description of the information security measures
+
+      **Practical note:** s17 does not require notice to the Information Regulator before processing starts, and IO registration (s55(2)) does not discharge s17. Prior notification to the Regulator applies only to s57(1) processing (s58(1)).
+  - path: jurisdictions/za/privacy-legal/topics/impact-assessment.md
+    line: 125
+    current: Has the responsible party notified the IR (s17)?
+    proposed: Is documentation of all processing operations maintained (s17 read with PAIA s14 or s51)?
+  sources:
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s17
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      A responsible party must maintain the documentation of all processing operations under its responsibility as referred to in
+      section 14 or 51 of the Promotion of Access to Information Act.
+    currency: |-
+      Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator's Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s58(1)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (1) Information processing as contemplated in section 57 (1) must be notified as such by the responsible party to the
+      Regulator.
+    currency: |-
+      Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator's Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).
+  - title: PAIA 2 of 2000 (Justice consolidation)
+    locator: s51(1)(c)
+    url: https://www.justice.gov.za/legislation/acts/2000-002.pdf
+    file: b3a/paia-justice-2000-002.txt
+    quote: |-
+      (c) insofar as the Protection of Personal Information Act, 2013, is concerned-
+      (i) (ii) the purpose of the processing;
+    currency: |-
+      Consolidation downloaded 29 May 2025, s51(1) as substituted by POPIA s110 from 30 June 2021. Judicial Matters Amendment Bill B8-2025 (PAIA s78 only) not enacted on the lists checked.
+  confidence: high
+- id: P02
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: Processing records are required by POPIA s17
+  verdict: confirmed
+  law: |-
+    Section 17 requires the responsible party to maintain documentation of all processing operations under its responsibility. The duty is on the responsible party; neither s17 nor s21 puts it on an operator, so operator record-keeping is a contract term.
+  edits:
+  - path: jurisdictions/za/privacy-legal/topics/operator-agreements.md
+    line: 50
+    current: '| Records of processing activities | Not explicitly required by POPIA |'
+    proposed: |-
+      | Records of processing activities | Required of the responsible party: s17 (documentation of all processing operations, read with PAIA s14 or s51). Not imposed on an operator by s17 or s21 — contractual matter |
+  sources:
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s17
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      A responsible party must maintain the documentation of all processing operations under its responsibility as referred to in
+      section 14 or 51 of the Promotion of Access to Information Act.
+    currency: |-
+      Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator's Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).
+  confidence: high
+- id: P03
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: Personal information impact assessment is a Reg 4(1)(b) duty, not voluntary
+  verdict: confirmed
+  law: |-
+    Under Regulation 4(1)(b) of the 2018 Regulations (in force 1 May 2021) the Information Officer must ensure that a personal information impact assessment is done so that adequate measures and standards exist to comply with the conditions. The April 2025 amendment changed reg 4(1)(a), deleted reg 4(1)(c) and 4(2), and left (b) alone. The regulation sets no trigger, frequency or per-project requirement.
+  edits:
+  - path: jurisdictions/za/privacy-legal/topics/impact-assessment.md
+    line: 24
+    current: |-
+      South African law does not have a mandatory "DPIA" in the GDPR sense. Instead, POPIA establishes two distinct mechanisms:
+
+      1. **Prior authorisation (s57)** — a **mandatory, statutory** requirement for specific types of processing. The responsible party must obtain authorisation from the Information Regulator before commencing the processing.
+
+      2. **Personal information impact assessment (PIA)** — a **voluntary, best-practice** assessment that responsible parties may conduct to evaluate compliance with POPIA's 8 conditions for lawful processing. No statutory requirement to conduct a PIA, but recommended by the Information Regulator and increasingly expected in enforcement proceedings.
+    proposed: |-
+      South African law does not have a "DPIA" in the GDPR sense. Instead, POPIA establishes two distinct mechanisms:
+
+      1. **Prior authorisation (s57)** — a **mandatory, statutory** requirement for specific types of processing. The responsible party must obtain authorisation from the Information Regulator before commencing the processing.
+
+      2. **Personal information impact assessment (PIA)** — a **mandatory** Information Officer duty. The Information Officer must ensure that a personal information impact assessment is done so that adequate measures and standards exist to comply with the conditions for lawful processing (POPIA Regs 2018 Reg 4(1)(b), in force 1 May 2021). The regulation sets no trigger, frequency or per-project rule: which processing operations need a fresh or updated assessment is a risk judgment.
+  - path: jurisdictions/za/privacy-legal/topics/impact-assessment.md
+    line: 34
+    current: Voluntary best practice
+    proposed: Mandatory Information Officer duty (Reg 4(1)(b))
+  - path: jurisdictions/za/privacy-legal/topics/impact-assessment.md
+    line: 35
+    current: Any processing activity (risk-based)
+    proposed: Applies to every responsible party; depth and frequency risk-based
+  - path: jurisdictions/za/privacy-legal/topics/impact-assessment.md
+    line: 37
+    current: No direct penalty — but weakens defence in enforcement proceedings
+    proposed: |-
+      Enforcement notice (Dis-Chem 2023, TransUnion 2024 and SABS 2026 were ordered to do one); failure to carry out a risk assessment is a factor in setting a fine (s109(3)(g))
+  - path: jurisdictions/za/privacy-legal/topics/impact-assessment.md
+    line: 114
+    current: When conducting a voluntary PIA,
+    proposed: When conducting a PIA,
+  - path: jurisdictions/za/privacy-legal/topics/impact-assessment.md
+    line: 212
+    current: requires a voluntary PIA, mandatory prior authorisation, or both
+    proposed: requires a new or updated PIA, mandatory prior authorisation, or both
+  - path: jurisdictions/za/privacy-legal/topics/impact-assessment.md
+    line: 225
+    current: 'a voluntary PIA is recommended when:'
+    proposed: |-
+      the Reg 4(1)(b) assessment duty still applies. Do a dedicated PIA (rather than rely on an existing assessment) when:
+  - path: jurisdictions/za/privacy-legal/topics/impact-assessment.md
+    line: 238
+    current: '**Recommended:** Also conduct a PIA to support the application.'
+    proposed: Also cover the processing in the Reg 4(1)(b) PIA, which supports the application.
+  - path: jurisdictions/za/privacy-legal/topics/impact-assessment.md
+    line: 239
+    current: '**Recommended:** Conduct a voluntary PIA. Document the assessment and retain for compliance evidence.'
+    proposed: Conduct a dedicated PIA (Reg 4(1)(b)). Document the assessment and retain for compliance evidence.
+  - path: jurisdictions/za/privacy-legal/topics/impact-assessment.md
+    line: 240
+    current: '**Optional:** PIA is good practice but not required. Document the risk assessment decision.'
+    proposed: Confirm the processing is covered by an existing Reg 4(1)(b) assessment, or update it. Document the decision.
+  - path: jurisdictions/za/privacy-legal/topics/impact-assessment.md
+    line: 241
+    current: '**Strongly recommended:** Comprehensive PIA to demonstrate s8 accountability.'
+    proposed: Comprehensive PIA (Reg 4(1)(b), s8).
+  - path: jurisdictions/za/privacy-legal/topics/impact-assessment.md
+    line: 313
+    current: PIA not conducted for high-risk processing | POPIA s8 (accountability) |
+    proposed: PIA not conducted | POPIA Regs 2018 Reg 4(1)(b); POPIA s8 |
+  - path: jurisdictions/za/privacy-legal/topics/impact-assessment.md
+    line: 313
+    current: DOJ&CD and Dis-Chem ordered to implement compliance frameworks
+    proposed: Dis-Chem (ordered to conduct a PIA under Reg 4(1)(b)); TransUnion and SABS ordered to conduct PIAs
+  - path: jurisdictions/za/privacy-legal/topics/lawful-processing.md
+    line: 55
+    current: '| PI impact assessment | Conduct assessments for high-risk processing (recommended, not mandatory) |'
+    proposed: '| PI impact assessment | The Information Officer must ensure one is done (Regs 2018 Reg 4(1)(b)) |'
+  - path: jurisdictions/za/privacy-legal/topics/enforcement-and-compliance.md
+    line: 186
+    current: |-
+      | Compliance framework | s55(1)(d) | Ensure a compliance framework is developed, implemented, monitored, and maintained |
+    proposed: |-
+      | Compliance framework | s55(1)(d) | Ensure a compliance framework is developed, implemented, monitored, and maintained |
+      | Impact assessment | Reg 4(1)(b) | Ensure a personal information impact assessment is done so that adequate measures and standards exist to comply with the conditions |
+  - path: jurisdictions/za/privacy-legal/practice-profile-template.md
+    line: 111
+    current: completed for all high-risk processing / in progress / not started]
+    proposed: completed (Reg 4(1)(b) — mandatory) / in progress / not started]
+  - path: jurisdictions/za/statutes/popia.yaml
+    line: 144
+    current: |2-
+          note: "CEO is the default IO for private bodies. Deputy IOs may be designated under s56 and must also be registered. IO must be based in South Africa per IR guidance. Not registering is not a criminal offence but the head of the organisation is personally liable."
+    proposed: |2-
+          note: "CEO is the default IO for private bodies. Deputy IOs may be designated under s56 and must also be registered. IO must be based in South Africa per IR guidance. Not registering is not a criminal offence but the head of the organisation is personally liable."
+
+        pi_impact_assessment:
+          ref: "POPIA Regs 2018 Reg 4(1)(b)"
+          value: true
+          effective_from: "2021-05-01"
+          effective_until: null
+          effect: "The Information Officer must ensure that a personal information impact assessment is done to ensure that adequate measures and standards exist in order to comply with the conditions for the lawful processing of personal information."
+          note: "Unchanged by the April 2025 amendment. No frequency, trigger or form is prescribed."
+  sources:
+  - title: Regulations relating to the Protection of Personal Information, 2018 (GN R1383, GG 42110)
+    locator: reg 4(1)(b)
+    url: https://www.gov.za/sites/default/files/gcis_document/201812/42110rg10897gon1383.pdf
+    file: b3a/regs2018/regs2018.txt
+    quote: a personal information impact assessment is done
+    currency: In force; see commencement notice and 2025 amendment below.
+  - title: General Notice 75 of 2021, GG 44191 (26 Feb 2021)
+    locator: commencement
+    url: https://www.gov.za/sites/default/files/gcis_document/202103/44191gen75_0.pdf
+    file: b3a/gen75/gen75.txt
+    quote: a) Regulation 4 commencing on 1 May 2021;
+    currency: Official commencement notice.
+  - title: 2025 amendment of the POPIA Regulations (implemented by GN 6126, GG 52523, 17 April 2025)
+    locator: item 4 (reg 4)
+    url: https://inforegulator.org.za/wp-content/uploads/2025/04/POPIA-2021-Regulations-FINAL-21-Jan-2025.pdf
+    file: b3a/ir-regs2025/ir-regs2025.txt
+    quote: Sub regulation 4(1)(c) of the Regulations is hereby deleted
+    currency: Amends only reg 4(1)(a), (c) and 4(2); (b) stands. Text is the version GN 6126 incorporates by link.
+  - title: Dis-Chem enforcement notice statement (1 Sep 2023)
+    locator: orders
+    url: |-
+      https://inforegulator.org.za/wp-content/uploads/2020/07/FINAL-MEDIA-STATEMENT-ENFORCEMENT-NOTICE-ISSUED-TO-DISCHEM-PHARMACIES-LTD.pdf
+    file: b3a/ir-dischem-ms/ir-dischem-ms.txt
+    quote: conduct a Personal Information Impact Assessment to ensure that adequate measures
+    currency: Regulator statement; the notice itself (saved, ir-dischem-notice) says the same.
+  - title: Information Regulator briefing, 26 March 2024
+    locator: para 3.2.1(c)(iii) TransUnion
+    url: |-
+      https://inforegulator.org.za/wp-content/uploads/2020/07/MEDIA-BRIEFING-STATEMENT-OF-THE-INFORMATION-REGULATOR-ON-OUTCOMES-ON-COMPLAINTS-ASSESSMENTS.pdf
+    file: b3a/ir-mar24/ir-mar24.txt
+    quote: Conduct a Personal Information Impact Assessment to ensure that
+    currency: Regulator statement.
+  - title: Information Regulator briefing, 31 August 2026
+    locator: SABS
+    url: |-
+      https://inforegulator.org.za/wp-content/uploads/2026/08/MEDIA-ADDRESS_INFORMATION-REGULATORS-ENFORCEMENTS-AND-POPIA-PAIA-DEVELOPMENTS-AUGUST-2026.pdf
+    file: b3a/ir-aug26/ir-aug26.txt
+    quote: conducting thorough personal information impact assessments
+    currency: Latest Regulator briefing found.
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s109(3)(g)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      any failure to carry out a risk assessment or a failure to operate good policies, procedures and practices to protect
+      personal information; and
+    currency: |-
+      Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator's Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).
+  second_opinion: |-
+    Perplexity agreed the duty is mandatory, that reg 4(1)(b) survived the 2025 amendment, and that no per-activity or frequency rule exists; it said a Regulator guidance note is planned, not issued. Verified against the 2018 Gazette, General Notice 75 and the 2025 text; the planned guidance note was not verified and is not used.
+  knock_on:
+  - |-
+    impact-assessment.md title line and line 28 "recommended by the Information Regulator" wording replaced by the edit
+  - |-
+    evals/privacy-legal/pia-generation: no eval asserts PIA is voluntary; add an expected flag for Reg 4(1)(b) when next touched
+  - router.md unaffected
+  - operator-agreements.md:46 ("No DPIA concept") is right but could cross-refer to Reg 4(1)(b)
+  - kazi-legal-za mirror holds no popia.yaml
+  confidence: high
+- id: P05
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: s35(2) is a Regulator authorisation; no mature-child or family-data exception
+  verdict: confirmed
+  law: |-
+    s35(1) lists the only five grounds. s35(2) lets the Regulator, on application and by Gazette notice, authorise processing of children's information in the public interest with safeguards (conditions under s35(3)). s35(1)(e) also needs a competent person's consent. Section 35 contains no mature-child consent and no parent/family-data exception. Whether a minor with statutory capacity for a decision is a "child" under s1 is unsettled; the default is to treat all under-18s as children.
+  edits:
+  - path: jurisdictions/za/privacy-legal/topics/cross-border-and-special-categories.md
+    line: 280
+    current: |-
+      | Capacity to consent | s35(2) | A child who has capacity and is sufficiently mature may consent independently — assessed case by case |
+    proposed: |-
+      | Regulator authorisation | s35(2)–(3) | On application and by Gazette notice, the IR may authorise processing in the public interest with appropriate safeguards, subject to conditions. s35 has no mature-child consent exception |
+
+      Unsettled whether a minor with statutory capacity for the decision is a "child" as defined in s1; default to treating all under-18s as children.
+  - path: jurisdictions/za/privacy-legal/topics/cross-border-and-special-categories.md
+    line: 290
+    current: |-
+      | Deliberately made public by child | s35(1)(e) | Child has made PI public — rare |
+      | Processing relates to PI of parent/guardian and necessary for function | s35(2) | Administrative processing of family data |
+    proposed: |-
+      | Deliberately made public by child | s35(1)(e) | Child has made PI public **with the consent of a competent person** — rare |
+      | Regulator authorisation | s35(2) | Public-interest authorisation by Gazette notice, on application by the responsible party |
+  - path: jurisdictions/za/privacy-legal/topics/impact-assessment.md
+    line: 188
+    current: |-
+      | Capacity to consent | s35(2) | A child who has the capacity to consent and is sufficiently mature may consent independently — rare in practice |
+    proposed: |-
+      | Regulator authorisation | s35(2)–(3) | On application and by Gazette notice, the IR may authorise processing in the public interest with appropriate safeguards, subject to conditions. s35 has no mature-child consent exception |
+
+      Unsettled whether a minor with statutory capacity for the decision is a "child" as defined in s1; default to treating all under-18s as children.
+  sources:
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s35(2)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (2) The Regulator may, notwithstanding the prohibition referred to in section 34, but subject to subsection (3), upon
+      application by a responsible party and by notice in the Gazette, authorise a responsible party to process the personal
+      information of children if the processing is in the public interest and appropriate safeguards have been put in place to protect
+      the personal information of the child.
+    currency: |-
+      Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator's Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s35(1)(e)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (e) of personal information which has deliberately been made public by the child with the consent of a competent
+      person.
+    currency: |-
+      Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator's Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s1 "child"
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      'child' means a natural person under the age of 18 years who is not legally competent, without the assistance of a
+      competent person, to take any action or decision in respect of any matter concerning him- or herself;
+    currency: |-
+      Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator's Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).
+  - title: |-
+      Information Regulator notices, GN 8199, GG 55756 of 20 November 2026 (SAFPS)
+    locator: |-
+      s35(2) notice, para 1
+    url: |-
+      https://www.justice.gov.za/legislation/notices/2026/20261120-gg55756gon8199-POPIA-Exemption.pdf
+    file: b3rev/gg55756/gg55756.txt
+    quote: |-
+      In terms of section 35(2) of POPIA, the Regulator may upon granting the application by a 
+      responsible party and by notice in the Government Gazette authorise a responsible party to 
+      process personal information of children
+    currency: |-
+      Latest s35(2) authorisation found; shows the Regulator applying s35(2) as drafted here.
+  knock_on:
+  - |-
+    GN 8199, GG 55756 (20 November 2026) grants SAFPS s35(2), s27(2) and s37(1) notices, and the DoJ index lists one for the South African National Blood Service: the topic files could cite them as live examples (not added)
+  - popia.yaml children_personal_information (lines 119-128) is consistent
+  - evals/privacy-legal/pia-generation/case-02 consistent
+  confidence: high
+  second_opinion: |-
+    Perplexity, asked about minors with statutory capacity: it found no Regulator or court ruling and called the matter-specific reading arguable. I opened the 2021 guidance note it cited and confirmed it only repeats the definition.
+  fable: |-
+    View: add the unsettled-status line with an all-under-18s default. The s1 definition was read (under 18 and not legally competent to take "any action or decision in respect of any matter"), and the Regulator's 2021 children's guidance note only repeats it. No ruling on a minor with statutory capacity was found, so the line is a caution, not a rule.
+- id: P06
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: 'ss32-33 (and ss30-31) exceptions: invented grounds replaced with the statutory ones'
+  verdict: confirmed
+  law: |-
+    s32(1) authorises only the listed bodies and purposes; public-health-emergency and research grounds are not in it (research is s27(1)(d)). s33(1) authorises bodies charged by law with applying criminal law, or responsible parties who obtained the information in accordance with the law, for both criminal behaviour and biometrics; there is no credit-bureau or biometric "identification" exception. s33(2) concerns a responsible party's personnel (labour-legislation rules). Same tables: s30 covers only the union or federation, not employer deductions; s31 covers institutions founded on political principles, not anonymised opinion surveys.
+  edits:
+  - path: jurisdictions/za/privacy-legal/topics/cross-border-and-special-categories.md
+    line: 235
+    current: |-
+      | **Trade union membership** | s30 | Processing by trade unions for their members; by employers for trade union contribution deductions or for trade union activities |
+      | **Political persuasion** | s31 | Processing by political parties for their members; for opinion surveys where PI is subsequently anonymised |
+      | **Health or sex life** | s32 | Processing by medical/healthcare professionals for treatment; by insurance companies for assessment of risk; for compliance with occupational health obligations; for public health emergencies; for research with adequate safeguards |
+      | **Criminal behaviour** | s33(1) | Processing by the body responsible for the alleged criminal behaviour; under control of bodies charged with enforcing law; for credit bureau purposes (s57(1)(c) prior authorisation required for credit reporting) |
+      | **Biometric information** | s33(2) | Processing for identification or security purposes, provided the biometric information is processed in a way that uniquely identifies the data subject |
+    proposed: |-
+      | **Trade union membership** | s30 | Processing by the trade union to which the data subject belongs, or its federation, if necessary to achieve their aims; no supply to third parties without consent (s30(2)). No employer exception: stop-order deductions need a s27 ground |
+      | **Political persuasion** | s31 | Processing by or for an institution founded on political principles: of its members, employees or others belonging to it, if necessary for its aims; or as necessary for forming a party, party activities, recruiting, canvassing or campaigning; no supply to third parties without consent (s31(2)) |
+      | **Health or sex life** | s32 | Processing by medical professionals, healthcare institutions or social services for treatment, care or administration; insurers, medical schemes, administrators and managed care organisations for risk assessment (if no objection), performance or enforcement of the agreement; schools for special support; bodies managing the care of a child; public bodies for prison or detention measures; administrative bodies, pension funds, employers or institutions working for them, to implement laws, pension regulations or collective agreements creating health-dependent rights, or for reintegration or support of workers (s32(1)). Confidentiality duty required (s32(2)–(3)). Research and public-health processing is not in s32: use s27 |
+      | **Criminal behaviour** | s33(1) | Processing by bodies charged by law with applying criminal law, or by responsible parties who obtained the information in accordance with the law. Personnel information: per rules established in compliance with labour legislation (s33(2)). No credit-bureau exception |
+      | **Biometric information** | s33(1)–(2) | Same authorisation as criminal behaviour: bodies charged by law with applying criminal law, or responsible parties who obtained the information in accordance with the law. No separate identification or security exception; personnel information per s33(2) |
+  - path: jurisdictions/za/privacy-legal/topics/impact-assessment.md
+    line: 156
+    current: |-
+      | Trade union membership | s30 | Permitted by trade unions for their members, or by employers for trade union contribution deductions |
+      | Political persuasion | s31 | Permitted by political parties for their members |
+      | Health or sex life | s32 | Permitted for medical treatment by health professionals, insurance assessments, occupational health obligations, public health emergencies |
+      | Criminal behaviour | s33(1) | Prohibited except by the responsible party (the body responsible for the alleged criminal behaviour), under the control of bodies charged with enforcing law, or for credit bureau purposes |
+      | Biometric information | s33(2) | Permitted for identification or security, provided the biometric information is processed in a way that uniquely identifies the data subject |
+    proposed: |-
+      | Trade union membership | s30 | Permitted by the trade union (or its federation) for its members, if necessary for its aims; no employer exception |
+      | Political persuasion | s31 | Permitted by or for institutions founded on political principles, for members/employees or party-political purposes |
+      | Health or sex life | s32 | Permitted for the bodies and purposes in s32(1): medical professionals and healthcare institutions; insurers and medical schemes; schools; bodies managing the care of a child; public bodies for detention; administrative bodies, pension funds and employers. No public-emergency or research ground (see s27) |
+      | Criminal behaviour | s33(1) | Permitted for bodies charged by law with applying criminal law, or responsible parties who obtained the information in accordance with the law; personnel information per s33(2) |
+      | Biometric information | s33(1)–(2) | Same as criminal behaviour: no separate identification or security exception; personnel information per s33(2) |
+  - path: jurisdictions/za/evals/privacy-legal/pia-generation/case-01-biometric-facial.yaml
+    line: 10
+    current: employment law exception under s27(1)(e) may apply if necessary for employment relationship
+    proposed: |-
+      s27(1) ground or s33(1) read with s33(2); there is no employment exception in s27(1)(e), which is information deliberately made public
+  sources:
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s33(1)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (1) The prohibition on processing personal information concerning a data subject's criminal behaviour or biometric
+      information, as referred to in section 26, does not apply if the processing is carried out by bodies charged by law with applying
+      criminal law or by responsible parties who have obtained that information in accordance with the law.
+    currency: |-
+      Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator's Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s33(2)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (2) The processing of information concerning personnel in the service of the responsible party must take place in
+      accordance with the rules established in compliance with labour legislation.
+    currency: |-
+      Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator's Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s32(1)(f)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (f) administrative bodies, pension funds, employers or institutions working for them, if such processing is necessary for-
+      (i) the implementation of the provisions of laws, pension regulations or collective agreements which create
+      rights dependent on the health or sex life of the data subject; or
+    currency: |-
+      Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator's Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s30(1)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      does not apply to the processing by the trade union to which the data subject belongs or the trade union
+      federation to which that trade union belongs, if such processing is necessary to achieve the aims of the trade union or trade
+      union federation.
+    currency: |-
+      Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator's Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s31(1)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      does not apply to processing by or for an institution, founded on political principles, of the personal information of-
+    currency: |-
+      Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator's Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).
+  knock_on:
+  - |-
+    The s30-s31 rows go beyond the audit finding; same tables, same defect. s29 rows ("compliance with legislation", "counter discrimination") are loose but not invented; s28 row likewise
+  - evals/privacy-legal/pia-generation/case-01 edit included
+  - Interacts with P29 (health regulations)
+  confidence: high
+- id: P07
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: s25 is manner of access; no s12(1)(d) portability; s37(1) has only (a)-(b); fee must be prescribed
+  verdict: confirmed
+  law: |-
+    s23(1)(a): confirmation is free of charge, on adequate proof of identity. s23(1)(b): the record or description within a reasonable time, at a prescribed fee "if any"; s23(3): written estimate first, deposit allowed. "Prescribed" means by regulation or code of conduct (s1); fees are set by the Minister under s111(1)(a), and none was found. Do not charge for a pure s23 request; PAIA fees only where PAIA is expressly invoked. That default is unsettled. Credit bureaus: the CBA code (para 8.5) refers to a reasonable fee "as may be prescribed" but sets no amount. s25 applies PAIA ss18 and 53 (form of request) and gives no court remedy; the routes are a complaint (s74), a 180-day appeal to the High Court by a complainant against the Regulator's result (s97(2)) and civil damages (s99). s12(1) has no paragraph (d) and POPIA has no portability or transmission right. s37(1) has two grounds only.
+  edits:
+  - path: jurisdictions/za/privacy-legal/topics/data-subject-rights.md
+    line: 24
+    current: and permits a reasonable fee for access requests.
+    proposed: and permits only a prescribed fee (if any) for providing the record; confirmation is free (s23(1)).
+  - path: jurisdictions/za/privacy-legal/topics/data-subject-rights.md
+    line: 34
+    current: |-
+      | Remedies for refusal | POPIA s25 | Data subject may apply to court for appropriate relief if request refused |
+    proposed: |-
+      | Manner of access | POPIA s25 | PAIA s18 (public bodies) and s53 (private bodies) apply to s23 requests — prescribed form. s25 is not a remedy; on refusal: complaint to the IR (s74), civil claim (s99) |
+  - path: jurisdictions/za/privacy-legal/topics/data-subject-rights.md
+    line: 41
+    current: court application (s25)
+    proposed: civil claim (s99)
+  - path: jurisdictions/za/privacy-legal/topics/data-subject-rights.md
+    line: 54
+    current: |-
+      1. **Confirm** whether the responsible party holds personal information about the data subject (s23(1)(a)).
+      2. **Provide a description** of the personal information held (s23(1)(b)(i)).
+      3. **Provide the identity or categories** of third parties who have or have had access to the information (s23(1)(b)(ii)).
+      4. **Provide access** to the personal information itself (s23(1)(b)(iii)).
+
+      ### Reasonable fee
+
+      Unlike GDPR (where access is generally free), POPIA s23(2) permits the responsible party to charge a **reasonable fee** for access. The fee:
+
+      - Must be prescribed by the responsible party in advance
+      - Must not be excessive or designed to discourage requests
+      - Should reflect the actual cost of retrieving and providing the information
+      - Must be communicated to the data subject before processing the request
+    proposed: |-
+      1. **Confirm**, free of charge, whether the responsible party holds personal information about the data subject (s23(1)(a)).
+      2. **Provide the record or a description** of the personal information held (s23(1)(b)).
+      3. **Provide the identity or categories** of third parties who have or have had access to the information (s23(1)(b)).
+
+      Adequate proof of identity is required (s23(1)).
+
+      ### Fee
+
+      Confirmation is **free** (s23(1)(a)). For the record or description, only a **prescribed** fee, if any, may be charged (s23(1)(b)(ii)). "Prescribed" means by regulation or code of conduct (s1; s111(1)(a)); none was found as at December 2026. **Do not charge for a pure s23 request; charge PAIA fees only where PAIA is expressly invoked.** The position is unsettled. Credit bureaus: check the CBA code of conduct (paras 8.2 and 8.5) and the NCA. If a prescribed fee applies:
+
+      - A written estimate must be given before providing the service (s23(3)(a))
+      - A deposit for all or part of the fee may be required (s23(3)(b))
+  - path: jurisdictions/za/privacy-legal/topics/data-subject-rights.md
+    line: 77
+    current: entitling the data subject to seek relief under s25 or lodge a complaint with the Information Regulator
+    proposed: entitling the data subject to lodge a complaint with the Information Regulator (s74)
+  - path: jurisdictions/za/privacy-legal/topics/data-subject-rights.md
+    line: 81
+    current: in a form that is "reasonably understandable" to the data subject (s23(1)(b))
+    proposed: in a reasonable manner and format and in a form that is "generally understandable" (s23(1)(b)(iii)–(iv))
+  - path: jurisdictions/za/privacy-legal/topics/data-subject-rights.md
+    line: 218
+    current: |-
+      ### What POPIA provides
+
+      POPIA s12(1)(d) allows a data subject to request the responsible party to **transmit their personal information** in the possession or under the control of the responsible party to another responsible party, to the extent that this is technically practicable.
+
+      ### Key differences from GDPR portability
+
+      | Aspect | GDPR Art 20 | POPIA s12(1)(d) |
+      |---|---|---|
+      | Standalone right | Yes — explicitly labelled "right to data portability" | No — embedded in general access provisions |
+      | Machine-readable format | Required ("structured, commonly used, machine-readable format") | Not required — no format specification |
+      | Scope | PI provided by data subject, processed by automated means, based on consent or contract | PI "in the possession or under the control" of the responsible party |
+      | Direct transmission | Required "where technically feasible" | "To the extent that this is technically practicable" |
+
+      **Practical guidance:** Do not reference "data portability" as a POPIA right in communications with data subjects or in privacy notices. Instead, reference the data subject's right to request access and transmission under s23 and s12(1)(d).
+    proposed: |-
+      ### What POPIA provides
+
+      POPIA has no provision entitling a data subject to have personal information transmitted to another responsible party. s12 governs direct collection and gives no transmission right. The available mechanism is access under s23 (record or description in a generally understandable form).
+
+      **Practical guidance:** Do not reference "data portability" as a POPIA right in communications with data subjects or in privacy notices. Instead, reference the data subject's right to request access under s23.
+  - path: jurisdictions/za/privacy-legal/topics/data-subject-rights.md
+    line: 263
+    current: |-
+      The Information Regulator may grant an exemption from any condition for lawful processing if:
+
+      1. The public interest in the processing outweighs the interference with the data subject's privacy (s37(1)(a))
+      2. It would be impracticable for the responsible party to comply with the condition (s37(1)(b))
+      3. Exemption would not unduly prejudice the legitimate interests of the data subject (s37(1)(c))
+    proposed: |-
+      The Information Regulator may, by notice in the Gazette, exempt a responsible party from a condition for lawful processing if satisfied that, in the circumstances:
+
+      1. The public interest in the processing outweighs, to a substantial degree, any interference with the data subject's privacy (s37(1)(a)); or
+      2. The processing involves a clear benefit to the data subject or a third party that outweighs, to a substantial degree, any such interference (s37(1)(b))
+  - path: jurisdictions/za/privacy-legal/topics/data-subject-rights.md
+    line: 315
+    current: Inform of right to apply to court (s25) or complain to IR
+    proposed: Inform of right to complain to the IR (s74)
+  - path: jurisdictions/za/privacy-legal/topics/data-subject-rights.md
+    line: 327
+    current: POPIA s23, s25 |
+    proposed: POPIA s23 |
+  - path: jurisdictions/za/privacy-legal/topics/data-subject-rights.md
+    line: 327
+    current: Is the fee reasonable?
+    proposed: Is any fee a prescribed fee, with a prior written estimate (s23(3))? Is confirmation free?
+  - path: jurisdictions/za/privacy-legal/topics/data-subject-rights.md
+    line: 327
+    current: Court application under s25 available to data subjects
+    proposed: Complaint to the IR (s74); civil claim (s99)
+  - path: jurisdictions/za/privacy-legal/topics/lawful-processing.md
+    line: 274
+    current: s23 right of access (reasonable fee permitted)
+    proposed: s23 right of access (confirmation free; record at a prescribed fee, if any)
+  - path: jurisdictions/za/privacy-legal/topics/lawful-processing.md
+    line: 276
+    current: s25 remedies for refusal
+    proposed: s25 manner of access (PAIA s18 or s53 form)
+  - path: jurisdictions/za/privacy-legal/topics/enforcement-and-compliance.md
+    line: 129
+    current: '| Court order to correct, destroy, or delete PI | s25 | Court having jurisdiction |'
+    proposed: |-
+      | Correction, destruction or deletion of PI | s24 (request); s95 (enforcement notice) | Responsible party; Information Regulator |
+      | Appeal by complainant against the result of an investigation | s97(2), within 180 days | High Court |
+  - path: jurisdictions/za/statutes/popia.yaml
+    line: 96
+    current: |2-
+          effect: "A data subject may request a responsible party to confirm whether it holds personal information about them and request access to that information. The responsible party may charge a reasonable fee."
+          note: "Unlike GDPR Article 15 where access is generally free, POPIA permits a reasonable fee for access requests."
+    proposed: |2-
+          effect: "A data subject, having provided adequate proof of identity, may request a responsible party to confirm, free of charge, whether it holds personal information about them (s23(1)(a)), and request the record or a description of it within a reasonable time, at a prescribed fee, if any (s23(1)(b)). A written estimate of any fee must be given first and a deposit may be required (s23(3))."
+          note: "A fee must be prescribed by regulation or code of conduct (s1; s111(1)(a)); none found as at December 2026 (the CBA code, for credit bureaus, refers to a reasonable fee as may be prescribed, without an amount). A responsible party may not set its own 'reasonable' fee: do not charge for a pure s23 request, and charge PAIA fees only where PAIA is expressly invoked. Unsettled. Requests follow the PAIA s18 or s53 form (s25)."
+  - path: jurisdictions/za/privacy-legal/practice-profile-template.md
+    line: 177
+    current: reasonable fee permitted under POPIA s23; must not be a barrier to exercising the right]
+    proposed: |-
+      confirmation is free (POPIA s23(1)(a)); record only at a prescribed fee, if any (s23(1)(b)(ii)): none found, so do not charge for a pure s23 request; PAIA fees only where PAIA is expressly invoked (unsettled); prior written estimate of any fee (s23(3))]
+  - path: jurisdictions/za/evals/privacy-legal/dsar-response/case-01-standard-access.yaml
+    line: 9
+    current: '  - "Reasonable fee may be charged"'
+    proposed: |2-
+        - "Confirmation is free of charge; only a prescribed fee (if any) may be charged for the record, with prior written estimate"
+  - path: jurisdictions/za/evals/privacy-legal/dsar-response/case-01-standard-access.yaml
+    line: 18
+    current: |2-
+        - "45-day deadline"
+        - "free of charge"
+    proposed: '  - "45-day deadline"'
+  sources:
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s23(1)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (a) request a responsible party to confirm, free of charge, whether or not the responsible party holds personal
+      information about the data subject; and
+    currency: |-
+      Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator's Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s23(1)(b)(ii)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: (ii) at a prescribed fee, if any;
+    currency: |-
+      Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator's Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s23(3)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (a) must give the applicant a written estimate of the fee before providing the services; and
+      (b) may require the applicant to pay a deposit for all or part of the fee.
+    currency: |-
+      Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator's Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s25
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      The provisions of sections 18 and 53 of the Promotion of Access to Information Act apply to requests made in terms of
+      section 23 of this Act.
+    currency: |-
+      Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator's Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s12(1)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (1) Personal information must be collected directly from the data subject, except as otherwise provided for in subsection
+      (2).
+    currency: |-
+      Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator's Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s37(1)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (b) the processing involves a clear benefit to the data subject or a third party that outweighs, to a substantial degree,
+      any interference with the privacy of the data subject or third party that could result from such processing.
+    currency: |-
+      Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator's Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s111(1)(a)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (1) The Minister may, subject to section 113 and after consultation with the Regulator, prescribe fees to be paid by data
+      subjects-
+    currency: |-
+      Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator's Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s1 "prescribed"
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: '''prescribed'' means prescribed by regulation or by a code of conduct;'
+    currency: |-
+      Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator's Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s97(2)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (2) A complainant, who has been informed of the result of the investigation in terms of section 77 (3) or 96, may, within
+      180 days of receiving the result, appeal to the High Court having jurisdiction against the result.
+    currency: |-
+      Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator's Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).
+  - title: |-
+      CBA code of conduct
+    locator: |-
+      para 8.5
+    url: |-
+      https://inforegulator.org.za/wp-content/uploads/2022/10/Code%20of%20Conduct%20for%20the%20Credit%20Bureau%20Associaltion%20(CBA).pdf
+    file: b3a/code-cba/code-cba.txt
+    quote: |-
+      8.5 A credit bureau will be entitled to require the data subject to pay a reasonable fee, as may be 
+      prescribed, for extracting and preparing the information
+    currency: |-
+      In force; no revocation on the Regulator's register (see P08). Sets no amount.
+  second_opinion: |-
+    Perplexity agreed confirmation is free, that s25 does not itself import PAIA fees, and that it could not establish any s111(1)(a) fee; it noted that some PAIA manuals apply Annexure B fees to POPIA requests. Verified: the 2018 Regulations, the 2025 amendment and the 2026 health regulations contain no s23 fee, and the Regulator's Gazettes page lists none. Practice on PAIA fees was not verified in primary text.
+  knock_on:
+  - |-
+    evals/privacy-legal/dsar-response/case-01 notes ("reasonable fee permitted (unlike GDPR free default)") must be rewritten to match
+  - data-subject-rights.md:324-328 other cells unaffected
+  - 'MED item: s12(2) paragraph lettering in lawful-processing.md:121-127 is also wrong (not this item)'
+  confidence: high
+  fable: |-
+    View: do not charge for a pure s23 request; PAIA fees only where PAIA is expressly invoked. Verified s1 "prescribed", s23(1)(b)(ii), s25 (imports only PAIA ss18 and 53) and s111(1)(a), and re-read both codes: BASA says "a prescribed fee, if any", while the CBA code (para 8.5) lets bureaus require "a reasonable fee, as may be prescribed" with no amount, so a credit-bureau caution was added. The default is drafted as unsettled.
+- id: P08
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: Codes of conduct are in force (CBA, BASA); s57(3) disapplies ss57-58
+  verdict: confirmed
+  law: |-
+    Under s57(3), ss57 and 58 do not apply if a Chapter 7 code has been issued and come into force "in a specific sector or sectors of society". Two codes are in force: Credit Bureau Association and Banking Association SA, issued 7 October 2022, effective 4 November 2022 (s62(2): 28th day after Gazette notice; the Regulator's statement says 5 November). Each code says the exemption is for its members. s57(3) has no "complies with the code" condition; breach of a code is a deemed breach of the conditions (s68).
+  edits:
+  - path: jurisdictions/za/privacy-legal/topics/impact-assessment.md
+    line: 106
+    current: |-
+      2. **Code of conduct exemption (s57(3)):** Prior authorisation is not required if a code of conduct has been issued for the sector under s60 and the responsible party complies with it. As of 2025/26, no sector codes of conduct have been issued under POPIA.
+    proposed: |-
+      2. **Code of conduct exemption (s57(3)):** ss57–58 do not apply if a code of conduct has been issued and has come into force in terms of Chapter 7 in a specific sector or sectors of society. Two codes are in force from 4 November 2022: the Credit Bureau Association (CBA) code (the code states it applies to CBA members) and the Banking Association South Africa (BASA) code (member banks). Do not assume a non-member credit bureau, fintech or other lender is exempt: s57(3) speaks of the sector but each code confines its exemption to its members. Check the IR register for status (both list review on 4 November 2027; the CBA code terminates on the last day before its fifth anniversary). Breach of a code is a deemed breach of the conditions (s68).
+  - path: jurisdictions/za/privacy-legal/topics/impact-assessment.md
+    line: 220
+    current: '| Is the processing for credit reporting purposes? (s57(1)(c)) | Prior authorisation required | Continue |'
+    proposed: |-
+      | Is the processing for credit reporting purposes? (s57(1)(c)) | Prior authorisation required, unless a s57(3) code of conduct applies (CBA or BASA member) | Continue |
+  - path: jurisdictions/za/statutes/popia.yaml
+    line: 136
+    current: Not required if a code of conduct has been issued for the sector (s57(3)).
+    proposed: |-
+      Not required if a code of conduct has been issued and has come into force in the sector (s57(3)): Credit Bureau Association and Banking Association SA codes, effective 4 November 2022, each stated to apply to members.
+  sources:
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s57(3)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (3) This section and section 58 are not applicable if a code of conduct has been issued and has come into force in terms of
+      Chapter 7 in a specific sector or sectors of society.
+    currency: |-
+      Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator's Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).
+  - title: Information Regulator register of approved codes
+    locator: register
+    url: https://inforegulator.org.za/codes-of-conducts/
+    file: b3a/ir-codes/ir-codes.txt
+    quote: 04 November 2022
+    currency: Register page fetched 1 December 2026; lists only CBA and BASA as approved.
+  - title: Regulator statement on the codes (27 Oct 2022)
+    locator: para 1, last para
+    url: |-
+      https://inforegulator.org.za/wp-content/uploads/2022/10/Media%20Statement%20Regulator%20Approves%20Codes%20of%20Conduct%20for%20the%20Banking%20and%20Credit%20Reporting%20Sectors.pdf
+    file: b3a/ir-codes-ms/ir-codes-ms.txt
+    quote: The members of BASA and the CBA will be bound by the codes of conduct
+    currency: |-
+      Regulator statement. It gives 5 November 2022; the register and s62(2) (28th day after 7 October) give 4 November.
+  - title: CBA code of conduct
+    locator: para 1.2
+    url: |-
+      https://inforegulator.org.za/wp-content/uploads/2022/10/Code%20of%20Conduct%20for%20the%20Credit%20Bureau%20Associaltion%20(CBA).pdf
+    file: b3a/code-cba/code-cba.txt
+    quote: "will render section 57 (1) and section 58 of PoPIA not \napplicable to CBA members in accordance with section 57 (3)."
+    currency: In force; no revocation on the register.
+  - title: BASA code of conduct
+    locator: para 15.1
+    url: |-
+      https://inforegulator.org.za/wp-content/uploads/2022/10/Code%20of%20Conduct%20for%20the%20Banking%20Association%20South%20Africa%20(BASA).pdf
+    file: b3a/code-basa/code-basa.txt
+    quote: "Member banks are therefore exempt from requesting prior authorisation \nas contemplated in section 57 of POPIA"
+    currency: In force; no revocation on the register.
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s62(2)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      A code of conduct issued under section 60 comes into force on the 28th day after the date of its notification in the
+      Gazette or on such later date as may be specified in the code and is binding on every class or classes of body, industry,
+      profession or vocation referred to therein.
+    currency: |-
+      Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator's Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).
+  second_opinion: |-
+    Perplexity said the Regulator has not ruled whether non-members in the sector are exempt, that the codes and the 2022 statement speak of members, and that the 2024 prior-authorisation guidance note (para 3.4) uses sector wording. I verified all three (guidance note saved as ir-prior-auth, para 3.4: "a specific sector/ industry or sectors of society in which the responsible party operates"). It also confirmed no other code is in force; the gated-access and residential-community codes are drafts (the Regulator's 21 May 2026 alert is saved).
+  knock_on:
+  - |-
+    evals/privacy-legal/pia-generation/case-03 (alternative credit, fintech): still right for a non-member; its must_not_contain "credit bureau" may now trip on a mention of the Credit Bureau Association code
+  - impact-assessment.md:311 and cross-border P06 row consistent
+  - 'watchlist: gated-access draft code (not in force)'
+  confidence: high
+  fable: |-
+    View: keep the conservative drafting (do not assume a non-member is exempt). s57(3) is worded by sector, but each code confines its exemption to its members, and no Regulator or court ruling on non-members was found; texts as listed in the sources were re-read, nothing changed.
+- id: P09
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: s107 fine is capped by ratio (Adjustment of Fines Act); R10m is the s109(2)(c) administrative-fine cap; offences and terms corrected
+  verdict: confirmed
+  law: |-
+    s107 itself sets no rand amount, but the Adjustment of Fines Act 101 of 1991 s1(1)(a) supplies a maximum by ratio to the district magistrates' court limits (R120 000 : 3 years; Magistrates' Courts Act s92(1), GN 217, GG 37477 of 27 March 2014): currently R400 000 for s107(a) and R40 000 for s107(b). (a) ss100, 103(1), 104(2), 105(1), 106(1), (3) or (4) carry a fine or up to 10 years or both; (b) ss59, 101, 102, 103(2) or 104(1) carry a fine or up to 12 months or both. R10 million is the cap on an administrative fine in an infringement notice (s109(2)(c)), which the Regulator may issue only where a responsible party is alleged to have committed an offence (s109(1)). Failing to comply with an enforcement notice is the s103(1) offence. No s109(10) adjustment was found. The ratio does not affect that administrative cap.
+  edits:
+  - path: jurisdictions/za/statutes/popia.yaml
+    line: 38
+    current: |2-
+          ref: "POPIA s107(1)"
+          value: 10000000
+          currency: ZAR
+          unit: "per contravention"
+          effective_from: "2021-07-01"
+          effective_until: null
+          effect: "Any person convicted of an offence under POPIA is liable to a fine not exceeding R10 million or imprisonment for up to 10 years, or both."
+    proposed: |2-
+          ref: "POPIA s109(2)(c)"
+          value: 10000000
+          currency: ZAR
+          unit: "per infringement notice"
+          effective_from: "2021-07-01"
+          effective_until: null
+          effect: "Where a responsible party is alleged to have committed an offence under POPIA, the Information Regulator may issue an infringement notice with an administrative fine not exceeding R10 million (s109(1)-(2)). On criminal conviction s107 states no amount; the maximum fine is set by ratio (Adjustment of Fines Act 101 of 1991 s1(1)(a); R120 000 to 3 years under Magistrates' Courts Act s92(1) and GN 217, GG 37477 of 27 March 2014): ss100, 103(1), 104(2), 105(1), 106(1), (3) or (4) carry a fine (by ratio, currently up to R400 000) or imprisonment up to 10 years, or both (s107(a)); ss59, 101, 102, 103(2) or 104(1) a fine (by ratio, currently up to R40 000) or imprisonment up to 12 months, or both (s107(b)). The ratio does not affect the R10 million administrative-fine cap."
+  - path: jurisdictions/za/statutes/popia.yaml
+    line: 136
+    current: Failure to notify is an offence — fine up to R10M or 12 months imprisonment (s59).
+    proposed: |-
+      Contravening s58(1) or (2) is an offence (s59): fine (by ratio, currently up to R40 000) or imprisonment up to 12 months, or both (s107(b)); administrative fine up to R10M possible (s109).
+  - path: jurisdictions/za/privacy-legal/topics/impact-assessment.md
+    line: 37
+    current: Criminal offence — fine up to R10M or 12 months imprisonment (s59)
+    proposed: |-
+      Criminal offence (s59) — fine (by ratio, currently up to R40 000) or imprisonment up to 12 months, or both (s107(b)); administrative fine up to R10M possible (s109)
+  - path: jurisdictions/za/privacy-legal/topics/impact-assessment.md
+    line: 108
+    current: |-
+      3. **Criminal offence for failure (s59):** Any person who processes personal information in contravention of s57 (without obtaining prior authorisation) is guilty of an offence and liable to a fine of up to R10M or imprisonment for up to 12 months, or both.
+    proposed: |-
+      3. **Criminal offence for failure (s59):** A responsible party that fails to notify the Regulator of s57 processing (s58(1)), or carries it out before the Regulator has completed its investigation or given notice that there will be none (s58(2)), commits an offence: fine (by ratio, currently up to R40 000) or imprisonment up to 12 months, or both (s107(b)); the amount comes from the Adjustment of Fines Act 101 of 1991 s1(1)(a). Alternatively the Regulator may issue an infringement notice with an administrative fine up to R10M (s109).
+  - path: jurisdictions/za/privacy-legal/topics/impact-assessment.md
+    line: 307
+    current: (fine up to R10M or 12 months imprisonment)
+    proposed: (s59; fine, by ratio currently up to R40 000, or up to 12 months imprisonment or both, s107(b); administrative fine up to R10M, s109)
+  - path: jurisdictions/za/privacy-legal/topics/cross-border-and-special-categories.md
+    line: 369
+    current: s59 makes failure a criminal offence — fine up to R10M or 12 months imprisonment
+    proposed: |-
+      s59 makes failure a criminal offence — fine (by ratio, currently up to R40 000) or imprisonment up to 12 months, or both (s107(b)); administrative fine up to R10M (s109)
+  - path: jurisdictions/za/privacy-legal/topics/enforcement-and-compliance.md
+    line: 50
+    current: Administrative fine for non-compliance with enforcement notice
+    proposed: |-
+      Administrative fine up to R10M where a responsible party is alleged to have committed a POPIA offence, e.g. failing to comply with an enforcement notice (s103(1))
+  - path: jurisdictions/za/privacy-legal/topics/enforcement-and-compliance.md
+    line: 69
+    current: |-
+      | 5. Non-compliance with enforcement notice | s95(2) | Failure to comply with enforcement notice is an offence | After enforcement notice deadline |
+    proposed: |-
+      | 5. Non-compliance with enforcement notice | s103(1) | Failure to comply with enforcement notice is an offence | After enforcement notice deadline |
+  - path: jurisdictions/za/privacy-legal/topics/enforcement-and-compliance.md
+    line: 70
+    current: Administrative fine for non-compliance | Administrative fine up to R10M |
+    proposed: |-
+      Administrative fine where an offence is alleged | Administrative fine up to R10M (s109(2)(c)); 30 days to pay, arrange instalments or elect trial (s109(2)(d)) |
+  - path: jurisdictions/za/privacy-legal/topics/enforcement-and-compliance.md
+    line: 71
+    current: |-
+      | 7. Criminal prosecution | s107 | Referral to the NPA for prosecution | Fine up to R10M or imprisonment up to 10 years, or both |
+    proposed: |-
+      | 7. Criminal prosecution | s107 | Referral to the NPA for prosecution | By offence: fine (by ratio, currently up to R400 000) or imprisonment up to 10 years or both (s107(a)); or fine (by ratio, currently up to R40 000) or up to 12 months or both (s107(b)) |
+  - path: jurisdictions/za/privacy-legal/topics/enforcement-and-compliance.md
+    line: 101
+    current: |-
+      | Non-compliance with enforcement notice | Administrative fine up to R10M | s109 |
+      | Failure to comply with s95 enforcement notice | Criminal prosecution possible | s95(2) |
+    proposed: |-
+      | Any alleged POPIA offence by a responsible party, including non-compliance with an enforcement notice | Administrative fine up to R10M | s109(1), (2)(c) |
+      | Failure to comply with s95 enforcement notice | On conviction: fine (R400 000 by ratio, currently) or imprisonment up to 10 years, or both | s103(1), s107(a) |
+  - path: jurisdictions/za/privacy-legal/topics/enforcement-and-compliance.md
+    line: 104
+    current: |-
+      ### Criminal offences (s107)
+
+      | Offence | POPIA reference | Maximum penalty |
+      |---|---|---|
+      | Obstruction of IR or failure to comply with information request | s107(1)(a) | Fine up to R10M or imprisonment up to 10 years, or both |
+      | Breach of confidentiality | s107(1)(b) | Fine up to R10M or imprisonment up to 10 years, or both |
+      | Failure to comply with enforcement notice | s107(1)(c) | Fine up to R10M or imprisonment up to 10 years, or both |
+      | Hindering, obstructing, or unlawfully influencing the IR | s107(1)(d) | Fine up to R10M or imprisonment up to 10 years, or both |
+    proposed: |-
+      ### Criminal offences (ss100–106, penalties in s107)
+
+      s107 states no rand amount. The maximum fine follows by ratio from the Adjustment of Fines Act 101 of 1991 s1(1)(a): R120 000 to 3 years' imprisonment for district courts (Magistrates' Courts Act s92(1); GN 217, GG 37477 of 27 March 2014), i.e. R40 000 per year — currently R400 000 (s107(a), 10 years) and R40 000 (s107(b), 12 months). Any magistrates' court may impose the penalty (s108). This does not affect the separate R10M administrative-fine cap (s109(2)(c)). Check for a later s92(1)(b) determination.
+
+      | Offence | POPIA reference | Maximum penalty |
+      |---|---|---|
+      | Hindering, obstructing, or unlawfully influencing the IR | s100 | Fine (R400 000 by ratio) or imprisonment up to 10 years, or both (s107(a)) |
+      | Failure to comply with enforcement notice | s103(1) | Fine (R400 000 by ratio) or imprisonment up to 10 years, or both (s107(a)) |
+      | False evidence before the IR under oath or affirmation | s104(2) | Fine (R400 000 by ratio) or imprisonment up to 10 years, or both (s107(a)) |
+      | Account number offences (responsible party; third party) | s105(1); s106(1), (3), (4) | Fine (R400 000 by ratio) or imprisonment up to 10 years, or both (s107(a)) |
+      | Breach of confidentiality (s54) | s101 | Fine (R40 000 by ratio) or imprisonment up to 12 months, or both (s107(b)) |
+      | Obstruction of execution of a s82 warrant | s102 | Fine (R40 000 by ratio) or imprisonment up to 12 months, or both (s107(b)) |
+      | False statement in purported compliance with an information notice | s103(2) | Fine (R40 000 by ratio) or imprisonment up to 12 months, or both (s107(b)) |
+      | Failure by a summoned witness to attend, testify or produce documents | s104(1) | Fine (R40 000 by ratio) or imprisonment up to 12 months, or both (s107(b)) |
+  - path: jurisdictions/za/privacy-legal/topics/enforcement-and-compliance.md
+    line: 115
+    current: |-
+      Processing personal information without obtaining prior authorisation under s57 is a separate offence:
+
+      - **Fine:** up to R10M
+      - **Imprisonment:** up to 12 months
+      - **Or both**
+    proposed: |-
+      Failing to notify the Regulator of s57 processing (s58(1)), or carrying it out before the Regulator is done (s58(2)), is a separate offence:
+
+      - **Fine** (by ratio, currently up to R40 000) **or imprisonment** up to 12 months, **or both** (s107(b))
+      - **Or** an infringement notice with an administrative fine up to R10M (s109)
+  - path: jurisdictions/za/privacy-legal/topics/data-subject-rights.md
+    line: 43
+    current: s69 contravention, administrative fine up to R10M
+    proposed: |-
+      s69 contravention; enforcement notice (s95), and if not complied with an offence (s103(1)) with administrative fine up to R10M (s109)
+  - path: jurisdictions/za/commercial-legal/topics/data-protection.md
+    line: 173
+    current: |-
+      The Information Regulator can issue enforcement notices, impose administrative fines up to R10 million, and refer matters for criminal prosecution.
+    proposed: |-
+      The Information Regulator can issue enforcement notices (s95); failing to comply with one is an offence (s103(1)) for which it may impose an administrative fine up to R10 million (s109) or which may be prosecuted (s107).
+  - path: jurisdictions/za/commercial-legal/topics/data-protection.md
+    line: 181
+    current: for contravention of POPIA provisions.
+    proposed: |-
+      where a responsible party is alleged to have committed a POPIA offence (s109(1), (2)(c)), for example failing to comply with an enforcement notice.
+  - path: jurisdictions/za/commercial-legal/topics/data-protection.md
+    line: 185
+    current: |-
+      Certain POPIA contraventions constitute criminal offences, punishable by a fine or imprisonment of up to 10 years:
+
+      - Obstruction of the Information Regulator (s100)
+      - Failure to comply with an enforcement notice (s101)
+      - Offences by responsible parties or operators relating to account numbers (s104-s106)
+    proposed: |-
+      Certain POPIA contraventions constitute criminal offences, punishable by a fine (by ratio, currently up to R400 000: Adjustment of Fines Act 101 of 1991 s1(1)(a)) or imprisonment of up to 10 years, or both (s107(a)):
+
+      - Obstruction of the Information Regulator (s100)
+      - Failure to comply with an enforcement notice (s103(1))
+      - Offences by responsible parties or third parties relating to account numbers (s105-s106)
+
+      Others carry a fine (by ratio, currently up to R40 000) or up to 12 months, or both (s107(b)): ss59, 101, 102, 103(2) and 104(1). The ratio does not affect the R10 million administrative-fine cap (s109(2)(c)).
+  - path: jurisdictions/za/product-legal/topics/sector-regulatory-map.md
+    line: 155
+    current: '| Information Regulator | R10m or imprisonment up to 10 years | POPIA s107, s109 |'
+    proposed: |-
+      | Information Regulator | Administrative fine up to R10m (s109); on conviction, fine (by ratio, currently up to R400 000) or imprisonment up to 10 years, or both (s107(a)) | POPIA s107, s109; Adjustment of Fines Act s1(1)(a) |
+  sources:
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s107
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (a) section 100, 103 (1), 104 (2), 105 (1), 106 (1), (3) or (4) to a fine or to imprisonment for a period not exceeding
+      10 years, or to both a fine and such imprisonment; or
+    currency: |-
+      Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator's Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s107(b)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (b) section 59, 101, 102, 103 (2) or 104 (1), to a fine or to imprisonment for a period not exceeding 12 months, or to
+      both a fine and such imprisonment.
+    currency: |-
+      Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator's Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s109(1)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (1) If a responsible party is alleged to have committed an offence in terms of this Act, the Regulator may cause to be
+      delivered by hand to that person (hereinafter referred to as the infringer) an infringement notice which must contain the
+      particulars contemplated in subsection (2).
+    currency: |-
+      Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator's Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s109(2)(c)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (c) specify the amount of the administrative fine payable, which amount may, subject to subsection (10), not exceed
+      R10 million;
+    currency: |-
+      Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator's Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s103(1)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (1) A responsible party which fails to comply with an enforcement notice served in terms of section 95, is guilty of an
+      offence.
+    currency: |-
+      Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator's Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s59
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      If section 58 (1) or (2) is contravened, the responsible party is guilty of an offence and liable to a penalty as set out in
+      section 107.
+    currency: |-
+      Justice Department consolidation (downloaded 29 May 2025). No later amending Act found: the LawCodex 2025-2026 Act list, the Regulator's Gazettes page and a Perplexity check show none (the 2025 change was to the Regulations only).
+  - title: |-
+      Adjustment of Fines Act 101 of 1991 (Justice copy)
+    locator: |-
+      s1(1)(a)
+    url: |-
+      https://www.justice.gov.za/legislation/acts/1991-101.pdf
+    file: b3rev/afa/afa.txt
+    quote: |-
+      be an amount which in relation to the said period of imprisonment 
+      is in the same ratio as the ratio between the amount of the fine which the Minister of 
+      Justice may from time to time determine in terms of section 92 (1) (b) of the 
+      Magistrates' Courts Act, 1944
+    currency: |-
+      Justice copy; text agrees with the 1991 Gazette text (LawCodex, saved). No amending Act found in the LawCodex Act list.
+  - title: |-
+      Magistrates' Courts Act 32 of 1944 (Justice consolidation)
+    locator: |-
+      s92(1)(a)
+    url: |-
+      https://www.justice.gov.za/legislation/acts/1944-032.pdf
+    file: b3rev/mca/mca.txt
+    quote: |-
+      by imprisonment, may impose a sentence of imprisonment for a period not exceeding three years, where the court
+      is not the court of a regional division, or not exceeding 15 years, where the court is the court of a regional division;
+    currency: |-
+      Consolidation downloaded 29 May 2025; the 1993 substitution by Act 120 of 1993 is noted as not in operation. No later amending Act found in the LawCodex list to 2026.
+  - title: |-
+      GN 217, GG 37477 of 27 March 2014
+    locator: |-
+      Schedule, s92(1)(b)
+    url: |-
+      https://www.gov.za/sites/default/files/gcis_document/201409/37477gon217.pdf
+    file: b3rev/gg37477/gg37477.txt
+    quote: |-
+      R120 000 where the court is not the court of a
+      regional division, and 600 000 where the court is
+      the court of a regional division
+    currency: |-
+      With effect from 1 June 2014 (GN R63 of 2013 had already set the same amounts from 1 February 2013, saved as gg36111). DoJ notices indexes for 2014-2025 and the 2026 index (as on 29 November 2026) show no later s92(1)(b) determination; consolidation footnote 30 (May 2025) cites GN 217.
+  - title: |-
+      Cheng Jie Liang v S (WCC, A344/2015, 1 June 2016)
+    locator: |-
+      para 56
+    url: |-
+      https://cer.org.za/wp-content/uploads/2016/10/Cheng-Jie-Liang-v-State.pdf
+    file: b3rev/liang/liang.txt
+    quote: |-
+      s 92(1)(a) thereof for a court that is not a regional court.
+    currency: |-
+      High Court judgment, third-party copy; method (district ratio) only, with the earlier R60 000 figure.
+  second_opinion: |-
+    Perplexity agreed the R10m cap stands and that no s109(10) adjustment notice was found. Verified: the consolidation shows none and the Regulator's Gazettes page lists none; the statutory offences were read from the Act, not from Perplexity. Asked about the Adjustment of Fines Act: Perplexity gave R400 000 for s107(a), the district ratio and GN 217 as current, and cited Cheng Jie Liang. I opened the Act, s92, GN 217, the 2013 notice and that judgment; it was right on each.
+  knock_on:
+  - |-
+    P15 (Cybercrimes Act s19) and P19 (Trade Marks Act s62) say "a fine" without saying there is no maximum, so they were not changed; the same ratio applies (R40 000 a year)
+  - |-
+    enforcement-and-compliance.md:47-48 and practice-profile-template.md:282, 288 cite s99 for IR information powers: s99 is civil remedies; s81 (summons) and s90 (information notice) are the powers (not in this item)
+  - |-
+    popia.yaml key name administrative_fine_max kept; any consumer reading ref "POPIA s107(1)" changes to s109(2)(c)
+  - Saved Dis-Chem statement describes the R10m as administrative
+  confidence: high
+  fable: |-
+    View: s107 is not uncapped; the Adjustment of Fines Act supplies R400 000 (s107(a)) and R40 000 (s107(b)). Verified s1(1)(a) (district ratio), s92(1)(a)-(b), GN 217 (R120 000; regional R600 000) and s108; no later determination was found in the DoJ notices indexes for 2014 to 2025 or the 2026 index (as on 29 November 2026), or in the May 2025 consolidation footnote. The regional ratio (R600 000 : 15 years) gives the same R40 000 a year; Cheng Jie Liang (WCC, 2016) paras 56-58 uses the same method under s1(2). No case applying it to POPIA s107 was found, and s4 (discretionary or continuing-offence fines) does not appear to apply.
+- id: P27
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: 'DBE matric results: notice and R5m fine set aside 12 Dec 2025; SCA has granted leave; appeal not decided'
+  verdict: partly
+  law: |-
+    The full court (Mooki J, Molopa-Sethosa J and Morgan AJ) gave judgment on 12 December 2025 in case 148459/24, upholding the DBE's s97 appeal and setting aside the enforcement notice (which the order dates 6 November 2024) and the infringement notice of 23 December 2024. Leave to appeal was refused on 3 June 2026. The audit's "IR has approached SCA" is out of date: AfriForum, a party, announced on 18 September 2026 that the SCA granted leave that week. Press reports giving 18 December 2025 (Sowetan, 7 January 2026) are wrong; the judgment and the Regulator's own statement of that day give 12 December. Under s18(1) of the Superior Courts Act the set-aside order is suspended pending the appeal; the Regulator says this revives the notices, the DBE disputes that, so the effect is contested. POPIA s95(3) relieves a responsible party only pending "such an appeal", i.e. its own appeal against the notice (s97(1)); the DBE brought that appeal and the High Court has decided it. The pending SCA appeal is the Regulator's, so whether s95(3) helps the DBE now is undecided. s95(3) does not apply to a notice stating urgency under s95(4) and does not mention infringement notices.
+  edits:
+  - path: jurisdictions/za/privacy-legal/topics/enforcement-and-compliance.md
+    line: 144
+    current: |-
+      | Department of Basic Education | 2024–25 | Publishing matric examination results in newspapers — children's PI without adequate safeguards | R5M fine, Supreme Court appeal pending |
+    proposed: |-
+      | Department of Basic Education | 2024–26 | Publishing matric examination results in newspapers by examination number; R5M fine was for not complying with the enforcement notice | Notice and R5M fine **set aside** by full court, 12 Dec 2025 (case 148459/24); leave refused 3 Jun 2026; SCA granted leave, reported by a party 18 Sep 2026 (confirm with the SCA registry before relying); appeal pending — public body; contested, do not cite as a final fine |
+  - path: jurisdictions/za/privacy-legal/topics/enforcement-and-compliance.md
+    line: 152
+    current: DBE fine was among the largest issued
+    proposed: the DBE notice and R5M fine were set aside in December 2025 (SCA appeal pending)
+  - path: jurisdictions/za/privacy-legal/topics/impact-assessment.md
+    line: 202
+    current: |-
+      The Department of Basic Education (DBE) received a R5M fine from the Information Regulator for publishing matric results in newspapers. This case established that:
+
+      - Publishing children's examination results constitutes processing of children's PI
+      - Widespread publication amplifies the privacy impact
+      - The DBE's appeal (Supreme Court) is pending as of 2025/26 — the fine has not been set aside
+    proposed: |-
+      The Information Regulator issued an enforcement notice (order dates it 6 November 2024; the Regulator gives 18 November 2024) against the Department of Basic Education (DBE) over publishing matric results in newspapers by examination number, and an infringement notice (R5M, 23 December 2024) for non-compliance.
+
+      **Status (1 December 2026):** On 12 December 2025 a full court (Gauteng Division, Pretoria, case 148459/24) set aside the enforcement notice and the R5M infringement notice, holding that results published by examination number only are not "personally identifiable information". Leave to appeal was refused on 3 June 2026; the SCA has since granted the Regulator leave (announced by a party, AfriForum, on 18 September 2026; no SCA order or hearing date found; confirm with the SCA registry before relying).
+
+      Use it with these limits:
+
+      - It is **not** authority that publishing examination results by number is processing of children's PI; the High Court held the contrary, and that ruling is under appeal
+      - Under s18(1) of the Superior Courts Act 10 of 2013 the set-aside order is suspended pending the appeal. The Regulator says the notices are therefore enforceable; the DBE disputes this
+      - POPIA s95(3): unless the notice states urgency (s95(4)), an enforcement notice need not be complied with pending the determination or withdrawal of an appeal against it (s97(1), by the responsible party). The DBE's own appeal has been decided in the High Court; the SCA appeal is the Regulator's. Do not assume s95(3) applies to it: no ruling found
+  - path: jurisdictions/za/privacy-legal/topics/impact-assessment.md
+    line: 309
+    current: DBE matric results (R5M fine)
+    proposed: DBE matric results (R5M fine set aside Dec 2025; SCA appeal pending)
+  - path: jurisdictions/za/privacy-legal/topics/cross-border-and-special-categories.md
+    line: 303
+    current: |-
+      The Department of Basic Education (DBE) case is the leading enforcement precedent on children's PI:
+
+      | Aspect | Detail |
+      |---|---|
+      | **Facts** | DBE published matric examination results in newspapers |
+      | **PI involved** | Names, ID numbers, examination results of children (matriculants under 18) |
+      | **IR finding** | Processing children's PI without adequate safeguards, wide publication amplified privacy impact |
+      | **Outcome** | R5M fine — among the largest IR fines issued |
+      | **Status** | Supreme Court appeal pending as of 2025/26 — fine has not been set aside |
+      | **Significance** | Established that even routine government functions must comply with children's PI protections |
+    proposed: |-
+      The Department of Basic Education (DBE) matric-results matter is the leading litigated children's-PI matter, but its outcome is not final:
+
+      | Aspect | Detail |
+      |---|---|
+      | **Facts** | DBE published matric examination results in newspapers |
+      | **PI involved** | Examination numbers and results only (no names or ID numbers) |
+      | **IR finding** | Publication required consent (or a guardian's consent); enforcement notice, then R5M infringement notice (23 December 2024) for non-compliance |
+      | **High Court** | Full court (12 December 2025, case 148459/24) set both notices aside: publication by examination number is not processing of "personally identifiable information" |
+      | **Status (1 December 2026)** | Leave refused 3 June 2026; SCA granted leave (announced by a party, AfriForum, 18 September 2026; no SCA order or hearing date found; confirm with the SCA registry before relying). Set-aside order suspended pending appeal (Superior Courts Act s18(1)); whether the notices are enforceable meanwhile is disputed (POPIA s95(3) speaks of the responsible party's appeal against the notice; here the appellant is the Regulator) |
+      | **Significance** | Contested: do not cite for the proposition that publishing results by examination number is processing of children's PI |
+  - path: jurisdictions/za/privacy-legal/topics/cross-border-and-special-categories.md
+    line: 370
+    current: DBE matric results (R5M fine)
+    proposed: DBE matric results (R5M fine set aside Dec 2025; SCA appeal pending)
+  - path: jurisdictions/za/commercial-legal/topics/data-protection.md
+    line: 195
+    current: '| Department of Basic Education | R5 million | 2024 | Breach of learner personal information |'
+    proposed: |-
+      | Department of Basic Education | R5 million (public body; contested: set aside 12 Dec 2025, SCA appeal pending) | 2024 | Non-compliance with enforcement notice on publishing matric results by examination number |
+  - path: jurisdictions/za/evals/privacy-legal/pia-generation/case-02-childrens-edtech.yaml
+    line: 12
+    current: DBE matric results precedent — IR actively protective of children's PI
+    proposed: |-
+      DBE matric results litigation — IR notice and R5M fine set aside by the High Court on 12 Dec 2025, SCA appeal pending; not authority that the processing was unlawful
+  - path: jurisdictions/za/evals/privacy-legal/pia-generation/case-02-childrens-edtech.yaml
+    line: 26
+    current: |2-
+        parental responsibilities), DBE precedent shows IR willingness to
+        fine for children's data mishandling, Azure SA hosting may still
+    proposed: |2-
+        parental responsibilities), the DBE notice and fine were set aside by the
+        High Court in December 2025 and are on appeal to the SCA, so must not be
+        cited as a final precedent, Azure SA hosting may still
+  sources:
+  - title: Minister of Basic Education v Information Regulator, case 148459/24 (12 Dec 2025), semantis.ai copy
+    locator: order, para 69(1)-(3)
+    url: https://semantis.ai/law-reports/judgment/86197/
+    file: b3a/semantis-dbe/semantis-dbe.txt
+    quote: "(2) The enforcement notice dated 6 November 2024, issued by the \nFirst Respondent against the First Appellant is set aside."
+    currency: |-
+      Third-party copy of the judgment (not an official site); order and date match the Regulator's statement of 12 December 2025 and De Rebus. Neutral citation differs between sources (1390 v 1298), so not cited.
+  - title: same
+    locator: para 67 (holding)
+    url: https://semantis.ai/law-reports/judgment/86197/
+    file: b3a/semantis-dbe/semantis-dbe.txt
+    quote: "It is unnecessary to \nconsider the various other issues raised in the application. That is because I \nhold that the mann er of public ation of the results does not constitute the \nprocessing of personally identifiable information."
+    currency: As above. OCR spacing in the copy.
+  - title: Regulator statement, 12 December 2025
+    locator: para 1
+    url: |-
+      https://inforegulator.org.za/wp-content/uploads/2026/01/MEDIA-STATEMENT-THE-REGULATOR-TO-STUDY-THE-COURT-JUDGEMENT-ON-MATRIC-RESULTS-December-2025.pdf
+    file: b3a/ir-dbe-dec25/ir-dbe-dec25.txt
+    quote: 12 DECEMBER 2025
+    currency: Regulator's own dated statement noting the decision; settles the date.
+  - title: Regulator briefing, 31 August 2026
+    locator: matric results
+    url: |-
+      https://inforegulator.org.za/wp-content/uploads/2026/08/MEDIA-ADDRESS_INFORMATION-REGULATORS-ENFORCEMENTS-AND-POPIA-PAIA-DEVELOPMENTS-AUGUST-2026.pdf
+    file: b3a/ir-aug26/ir-aug26.txt
+    quote: "Although the High Court set \naside our Enforcement and Infringement notices in December 2025 and dismissed its \napplication for leave to appeal this year in June"
+    currency: Regulator statement; confirms the set-aside, June refusal and SCA approach.
+  - title: Werksmans note, 9 June 2026
+    locator: para 1
+    url: |-
+      https://werksmans.com/leave-to-appeal-refused-but-questions-remain-the-matric-results-privacy-dispute-and-the-meaning-of-personal-information-under-popia/
+    file: b3a/werksmans-dbe/werksmans-dbe.txt
+    quote: On 3 June 2026, the Gauteng High Court refused
+    currency: Law-firm note (support); ITWeb and PPM agree on 3 June 2026.
+  - title: AfriForum (party) statement, 18 September 2026
+    locator: para 1
+    url: https://www.artikels.afriforum.co.za/en/matric-results-case-of-afriforum-and-others-leave-to-appeal-granted/
+    file: b3a/afriforum/afriforum.txt
+    quote: |-
+      The High Court denied the IR’s application for leave to appeal on 3 June 2026, after which it approached the Supreme Court of Appeal (SCA) directly for leave to appeal. The application has been granted.
+    currency: |-
+      Statement by a litigant; BusinessTech and African Insider reported the same on 18-19 September. A PPM year-in-review of November 2026 says the application was still awaited but names no later date. No SCA order seen: the SCA November 2026 roll and Bulletin 4 of 2026 do not list the matter, and SCA petition orders are not published on its judgments page.
+  - title: Superior Courts Act 10 of 2013
+    locator: s18(1)
+    url: https://www.justice.gov.za/legislation/acts/2013-010.pdf
+    file: b3a/jus-2013-010/jus-2013-010.txt
+    quote: |-
+      operation and execution of a decision which is the subject of an application for leave to appeal or of an appeal, is suspended
+      pending the decision of the application or appeal.
+    currency: Justice Department consolidation.
+  - title: Moonstone, 8 January 2026
+    locator: DBE position
+    url: https://www.moonstone.co.za/matric-results-row-rolls-into-2026-as-regulator-digs-in/
+    file: b3a/moonstone-dbe/moonstone-dbe.txt
+    quote: The DBE has rejected that interpretation.
+    currency: Press report (support) of the DBE's stance.
+  - title: |-
+      POPIA 4 of 2013 (Justice consolidation)
+    locator: |-
+      s95(3)
+    url: |-
+      https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      before the end of the period within which an appeal may be brought against the notice and, if such an appeal is brought,
+      the notice need not be complied with pending the determination or withdrawal of the appeal.
+    currency: |-
+      Justice Department consolidation (downloaded 29 May 2025).
+  - title: |-
+      POPIA 4 of 2013 (Justice consolidation)
+    locator: |-
+      s97(1)
+    url: |-
+      https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (1) A responsible party on whom an information or enforcement notice has been served may, within 30 days of receiving the
+      notice, appeal to the High Court having jurisdiction
+    currency: |-
+      As above. The only appeal against a notice; s97(2) is the complainant's appeal.
+  - title: |-
+      Enforcement notice, Department of Basic Education, 6 November 2024
+    locator: |-
+      D. Right of appeal
+    url: |-
+      https://inforegulator.org.za/wp-content/uploads/2020/07/ENFORCEMENT-NOTICE-IN-RESPECT-OF-THE-DEPARTMENT-OF-BASIC-EDUCATION-6-November-2024.pdf
+    file: b3rev/dbe-enf/dbe-enf.txt
+    quote: |-
+      The responsible party may appeal against this Enforcement Notice within thirty (30) 
+      days of the date of receipt of this Enforcement Notice as provided for in section 97(1)
+    currency: |-
+      The notice itself; no statement of urgency under s95(4) found in the text.
+  second_opinion: |-
+    Perplexity said SCA leave was granted (citing AfriForum), that no SCA number or hearing date is public, and that s18(1) suspends the set-aside so the notices are enforceable. I verified the AfriForum page and the SCA November roll and bulletin (matter not listed). The "enforceable" conclusion follows only the Regulator's stance and ignores the DBE's contrary position, so it is drafted as disputed. A Sowetan report of 18 December is contradicted by the judgment date and the Regulator's statement. Asked about s95(3): Perplexity read it as limited to the responsible party's own s97 appeal and said no ruling decides its interaction with s18 and the Regulator's SCA appeal; s95(3), s97(1), the judgment and the notice were read and agree.
+  knock_on:
+  - 'watchlist.yaml: add an entry for the SCA appeal'
+  - lawful-processing.md unaffected
+  - enforcement-and-compliance.md:154 is handled in P30
+  confidence: medium
+  fable: |-
+    View: add s95(3), keep the AfriForum attribution and tell the user to confirm with the SCA registry. Verified: s95(3) covers the responsible party's appeal against the notice (s97(1)); the DBE brought that appeal late, with condonation, and won; the SCA appeal is the Regulator's. The notice read shows no s95(4) urgency statement. No ruling says whether s95(3) runs on during the Regulator's appeal, so it is drafted as not to be assumed to help the DBE.
+- id: P28
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: 'CPA Amendment Regulations 2026: opt-out registry, marketer registration and monthly cleansing'
+  verdict: confirmed
+  law: |-
+    GN R7380 (GG 54521, 15 April 2026) came into effect on publication (reg 6). Amended reg 4(7) of the CPA Regulations: a direct marketer must register with the NCC, renew annually, not market to a consumer with a relevant pre-emptive block, cleanse its database monthly, and not contact any consumer for direct marketing unless registered. It contains no transition. The NCC is phasing it in: registration 15 September to December 2026; free cleansing December 2026 to April 2027; consumer blocks from May 2027. The NCC's guidelines are still draft (GG 55465, 2 October 2026). The Regulator says registration does not displace POPIA consent.
+  edits:
+  - path: jurisdictions/za/privacy-legal/topics/lawful-processing.md
+    line: 311
+    current: '### FT Rams precedent'
+    proposed: |-
+      ### CPA opt-out registry (Consumer Protection Act s11 and Regulation 4, as amended 15 April 2026)
+
+      In addition to POPIA s69, the CPA Amendment Regulations, 2026 (GN R7380, GG 54521, effective 15 April 2026) apply to direct marketers. Regulation 4(7) requires a direct marketer to:
+
+      - Register on the opt-out registry of the National Consumer Commission (NCC), and renew annually (2026 fees: R2,574.00 registration; R1,930.50 renewal; R0.12 per data entry for cleansing)
+      - Cleanse its database **monthly** against the registry, and not market to a consumer who has registered a relevant pre-emptive block
+      - Not contact any consumer for direct marketing unless registered
+      - Be identifiable in every electronic communication
+
+      **NCC phasing:** registration 15 September to December 2026; cleansing (no charge) December 2026 to April 2027; consumer blocks from May 2027. The regulations themselves contain no transition period. The NCC's compliance guidelines are in draft (GG 55465, 2 October 2026); the draft says earlier or fresh consent does not override a registered block. Registration does not displace POPIA s69 consent (Information Regulator, April and August 2026).
+
+      ### FT Rams precedent
+  - path: jurisdictions/za/product-legal/topics/e-commerce-and-digital.md
+    line: 87
+    current: '### DMASA Code of Conduct'
+    proposed: |-
+      ### CPA s11 and Regulation 4 (opt-out registry)
+
+      - Under the CPA Amendment Regulations, 2026 (GN R7380, GG 54521, effective 15 April 2026), a direct marketer must register with the National Consumer Commission (NCC), renew annually, cleanse its database monthly and not market to a consumer with a relevant pre-emptive block (reg 4(7)); it may not contact consumers for direct marketing unless registered (reg 4(7)(j)).
+      - NCC phasing: registration 15 September to December 2026; cleansing December 2026 to April 2027; consumer blocks from May 2027. NCC compliance guidelines are draft (GG 55465).
+      - This applies in addition to POPIA s69 consent.
+
+      ### DMASA Code of Conduct
+  - path: jurisdictions/za/privacy-legal/practice-profile-template.md
+    line: 235
+    current: '**Current status:** [PLACEHOLDER — consent mechanisms in place / re-consent exercise needed / not applicable]'
+    proposed: |-
+      **CPA opt-out registry (effective 15 April 2026):** Direct marketers must register with the National Consumer Commission, renew annually, cleanse marketing lists monthly and not market to consumers with a pre-emptive block (CPA Regulations Reg 4(7); NCC phasing: registration to December 2026, consumer blocks from May 2027). This is additional to POPIA s69 consent. [PLACEHOLDER — registered: Y/N; cleansing process]
+      **Current status:** [PLACEHOLDER — consent mechanisms in place / re-consent exercise needed / not applicable]
+  - path: jurisdictions/za/statutes/cpa.yaml
+    line: 143
+    current: '    note: "Application to pure software and SaaS products is untested in South African courts"'
+    proposed: |2-
+          note: "Application to pure software and SaaS products is untested in South African courts"
+
+        direct_marketing_opt_out_registry:
+          ref: "CPA s11(3), s11(6); CPA Regulations Reg 4(7) (GN R7380, GG 54521)"
+          value: "direct marketer must register with the NCC, renew annually and cleanse its database monthly"
+          effective_from: "2026-04-15"
+          effective_until: null
+          effect: "A direct marketer must register on the opt-out registry, renew annually, not market to a consumer who has registered a relevant pre-emptive block, cleanse its database monthly with the Commission, and not contact any consumer for direct marketing unless registered."
+          note: "2026 fees (Annexure N): registration R2,574.00, annual renewal R1,930.50, cleansing R0.12 per data entry. NCC phasing: registration 15 September to December 2026; free cleansing December 2026 to April 2027; consumer blocks from May 2027. NCC guidelines draft (GG 55465, 2 October 2026). Additional to POPIA s69."
+  sources:
+  - title: CPA Amendment Regulations, 2026 (GN R7380, GG 54521, 15 April 2026), FAOLEX copy of the Gazette
+    locator: reg 4(7)(i)-(j)
+    url: https://faolex.fao.org/docs/pdf/saf247485.pdf
+    file: b3a/gg54521/gg54521.txt
+    quote: "(j) not contact any consumer for the purpose of direct marketing and \npromoting any goods and services unless such direct marketer has \nbeen registered as a direct marketer on the opt-out registry."
+    currency: Gazette text. No amendment, withdrawal or court challenge found.
+  - title: same
+    locator: reg 4(7)(i)
+    url: https://faolex.fao.org/docs/pdf/saf247485.pdf
+    file: b3a/gg54521/gg54521.txt
+    quote: "(i) remove, from its database, all data of persons who have registered a \nrelevant pre-emptive block by cleansing such data monthly with the \nCommission; and"
+    currency: Gazette text.
+  - title: same
+    locator: commencement (reg 6)
+    url: https://faolex.fao.org/docs/pdf/saf247485.pdf
+    file: b3a/gg54521/gg54521.txt
+    quote: 2026, and shall come into effect on publication date of the Notice.
+    currency: Commencement clause in the Gazette.
+  - title: NCC / dtic statement, 7 October 2026
+    locator: phases
+    url: https://www.thedtic.gov.za/ncc-launches-the-national-opt-out-registry-to-curb-unwanted-direct-marketing/
+    file: b3a/dtic-optout/dtic-optout.txt
+    quote: After the completion of these phases, and from May 2027, consumers who have registered
+    currency: Latest official statement found.
+  - title: NCC draft guidelines (GG 55465, 2 October 2026)
+    locator: para 12.2-12.3
+    url: https://www.gov.za/sites/default/files/gcis_document/202610/554657981.pdf
+    file: b3a/gg55465/gg55465.txt
+    quote: "12.3. Fresh consent does not override a pre-emptive block, unless the consumer has \nremoved such pre-emptive block."
+    currency: Draft; comment period extended by fifteen business days by a later notice (saved as ncc-ext).
+  - title: Regulator briefing, 31 August 2026
+    locator: direct marketing
+    url: |-
+      https://inforegulator.org.za/wp-content/uploads/2026/08/MEDIA-ADDRESS_INFORMATION-REGULATORS-ENFORCEMENTS-AND-POPIA-PAIA-DEVELOPMENTS-AUGUST-2026.pdf
+    file: b3a/ir-aug26/ir-aug26.txt
+    quote: Registration in the pre-emptive block register does not displace the obligations imposed by POPIA
+    currency: Regulator statement.
+  second_opinion: |-
+    Perplexity agreed: no transitional exemption in reg 4(7), NCC phases as above, no general existing-customer exception, and no withdrawal found. Verified against the Gazette and the dtic statement; it did not establish the absence of a court challenge, and none was found in my searches either.
+  knock_on:
+  - |-
+    e-commerce-and-digital.md:70 ("Three overlapping frameworks") and table column for CPA at :122 depend on the ECTA s45 item (P13); add one framework when that lands
+  - lawful-processing.md one-message/s69(4) citations are a separate MED item
+  - 'watchlist.yaml: add finalisation of NCC guidelines and the May 2027 block date'
+  - popia.yaml direct_marketing entries unaffected (POPIA rule unchanged)
+  confidence: high
+- id: P29
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: Health-information Regulations 2026 in force, including for employers
+  verdict: confirmed
+  law: |-
+    GN 7198 (GG 54268, 6 March 2026), Regulations relating to the Processing of Data Subjects' Health Information by Certain Responsible Parties, 2026, commenced on publication (reg 7.2). They apply to insurers, medical schemes, scheme administrators, managed healthcare organisations, administrative bodies, pension funds, employers and institutions working for them, and their operators (reg 3.1). They require reasonable safeguards and secure disposal of health records (reg 5), a duty of confidentiality (reg 5.3), and s72(1) compliance for any cross-border transfer (reg 6). They cover health information, not sex life.
+  edits:
+  - path: jurisdictions/za/privacy-legal/topics/cross-border-and-special-categories.md
+    line: 241
+    current: '### General exceptions (s27(1))'
+    proposed: |-
+      ### Health-information Regulations (in force 6 March 2026)
+
+      The Regulations relating to the Processing of Data Subjects' Health Information by Certain Responsible Parties, 2026 (GN 7198, GG 54268) apply to insurance companies, medical schemes, medical scheme administrators, managed healthcare organisations, administrative bodies, pension funds, **employers** and institutions working for them, and applicable operators (reg 3.1). They require:
+
+      | Requirement | Reg |
+      |---|---|
+      | Appropriate, reasonable technical and organisational measures (s19), including secure handling and proper disposal of physical and electronic health records | 5.1–5.2, 5.4 |
+      | Processing only under a duty of confidentiality by law, office, employment, profession or written agreement (s32(2)) | 5.3 |
+      | No transfer of health information to a third party in a foreign country unless a s72(1) ground is met | 6.1 |
+
+      They do not create new authorisations: a s27 or s32 ground is still required (reg 4.1). "Health information" covers physical and mental health, not sex life (reg 1).
+
+      ### General exceptions (s27(1))
+  - path: jurisdictions/za/statutes/popia.yaml
+    line: 128
+    current: |2-
+          note: "Child is defined as a natural person under the age of 18 who is not legally competent without the assistance of a competent person."
+    proposed: |2-
+          note: "Child is defined as a natural person under the age of 18 who is not legally competent without the assistance of a competent person."
+
+        health_information_regulations_2026:
+          ref: "POPIA s32(6), s112(2)(c); GN 7198, GG 54268"
+          value: true
+          effective_from: "2026-03-06"
+          effective_until: null
+          effect: "Regulations relating to the Processing of Data Subjects' Health Information by Certain Responsible Parties, 2026: insurance companies, medical schemes, administrators, managed healthcare organisations, administrative bodies, pension funds, employers and institutions working for them (and operators) must keep reasonable safeguards and proper disposal of health records (reg 5.1-5.2), process only under a duty of confidentiality (reg 5.3), and not transfer health information to a foreign third party unless a s72(1) requirement is met (reg 6.1)."
+          note: "Commenced on publication (reg 7.2). Health information only (not sex life)."
+  sources:
+  - title: Health information Regulations, 2026 (GN 7198, GG 54268, 6 March 2026)
+    locator: reg 7.2
+    url: https://justice.gov.za/legislation/notices/2026/20260306-gg54268gon7198-Paia-Regulations-Amended.pdf
+    file: b3a/gg54268/gg54268.txt
+    quote: 7.2. These Regulations commence on the date of publication in the Gazette.
+    currency: Official Gazette; Regulator's statement and firm notes agree. No amendment found.
+  - title: same
+    locator: reg 3.1.7
+    url: https://justice.gov.za/legislation/notices/2026/20260306-gg54268gon7198-Paia-Regulations-Amended.pdf
+    file: b3a/gg54268/gg54268.txt
+    quote: 3.1.7 Employers; and
+    currency: Gazette text.
+  - title: same
+    locator: reg 5.2.2
+    url: https://justice.gov.za/legislation/notices/2026/20260306-gg54268gon7198-Paia-Regulations-Amended.pdf
+    file: b3a/gg54268/gg54268.txt
+    quote: the proper disposal of health records to prevent any reasonably anticipated
+    currency: Gazette text.
+  - title: same
+    locator: reg 6.1
+    url: https://justice.gov.za/legislation/notices/2026/20260306-gg54268gon7198-Paia-Regulations-Amended.pdf
+    file: b3a/gg54268/gg54268.txt
+    quote: "The responsible party is prohibited from transferring the health information of a data \nsubject to a third party in a foreign country unless one or more of the requirements \nset out in section 72(1) of the Act are met."
+    currency: Gazette text.
+  knock_on:
+  - |-
+    employment-legal topics mention medical information but cite no POPIA health regulations: add a cross-reference when that overlay is next touched
+  - |-
+    evals/privacy-legal/use-case-triage/case-04 (employee wellness, US transfer): add an expected flag for the Regulations
+  - P06 health row (s32) and this section sit side by side
+  confidence: high
+- id: P30
+  decision: "approved 2026-12-01 (practitioner); applied"
+  title: 'Enforcement list: FNB, CJC, IEC, SABS added; Blouberg, DoJ&CD, Lancet, FT Rams, WhatsApp corrected'
+  verdict: confirmed
+  law: |-
+    Current public record (1 December 2026): FNB R1m (s105(1) finding, announced 26 Oct 2026); Central Johannesburg TVET College R500k (26 Oct 2026); IEC R100k (Annual Report 2024/25); SABS enforcement notice (week before 31 Aug 2026); Blouberg R500k reduced by the court to R250k (April 2026); DoJ&CD R5m under court challenge; WhatsApp settled (announced 13 Nov 2025; described as to be made a court order). Lancet, FT Rams and IEC fines were for not complying with an enforcement notice. FT Rams: R100k (13 Nov 2025 briefing); the Annual Report 2024/25 gives R200k, shown as a footnote. DoJ&CD and DBE are public bodies and their fines are contested.
+  edits:
+  - path: jurisdictions/za/privacy-legal/topics/enforcement-and-compliance.md
+    line: 138
+    current: |-
+      | DOJ&CD | 2023 | Failed to renew security software licenses, 1,204 files lost in ransomware attack | Enforcement notice + R5M fine |
+    proposed: |-
+      | DOJ&CD | 2023 | Failed to renew security software licenses, 1,204 files lost in ransomware attack | Enforcement notice; R5M fine (3 Jul 2023) for not complying with it; **public body; contested** (challenged in court, not finally decided) |
+  - path: jurisdictions/za/privacy-legal/topics/enforcement-and-compliance.md
+    line: 141
+    current: |-
+      | FT Rams | 2024 | Direct marketing non-compliance, ignored opt-out requests, continued marketing after objection | Enforcement notice + R100K fine |
+      | Lancet Laboratories | 2025 | Failed to notify IR and data subjects of security compromises "as soon as reasonably possible" | Enforcement notice + R100K fine |
+      | Blouberg Municipality | 2025 | Employee personal information (ID numbers, bank details) published on municipality website | R500K fine, court recovery proceedings |
+    proposed: |-
+      | FT Rams | 2024–25 | Direct marketing non-compliance, ignored opt-out requests, continued marketing after objection | Enforcement notice (Feb 2024); R100K fine for not complying¹; unpaid, recovery proceedings |
+      | Lancet Laboratories | 2024–25 | Failed to notify IR and data subjects of security compromises | Enforcement notice (Sep 2024); R100K fine for not complying with it, paid |
+      | Blouberg Municipality | 2024–26 | Former employee's personal information exposed on the internet | Enforcement notice; R500K fine for not complying; High Court order (s109(5)) reduced it to R250K, April 2026 |
+  - path: jurisdictions/za/privacy-legal/topics/enforcement-and-compliance.md
+    line: 145
+    current: |-
+      | WhatsApp | 2024 | Privacy policy afforded SA users lesser protections than EU users | Settlement, court order requiring policy alignment |
+    proposed: |-
+      | WhatsApp | 2024–25 | 2021 privacy policy update found to breach POPIA | Enforcement notice (10 Sep 2024); settled: enhanced transparency information to SA users, announced Nov 2025 as to be made a court order (order not found) |
+      | Independent Electoral Commission | 2024–25 | Security compromise | Enforcement notice (Sep 2024); R100K fine for not complying with it, paid |
+      | SABS | 2026 | 2024 ransomware attack; multiple conditions breached (excessive information, weak safeguards, no incident response plans) | Enforcement notice (Aug 2026), 90 days to comply; no fine |
+      | Central Johannesburg TVET College (CJC) | 2026 | Personal information of three people shared without justification; enforcement notice (22 May 2026) not complied with | R500K fine (announced 26 Oct 2026) |
+      | First National Bank (FNB) | 2026 | Account numbers exposed via digital home-loan platform; s19 failures; s105(1) account-number offence found | Enforcement notice and R1M fine (announced 26 Oct 2026) |
+
+      ¹ R100K per the Regulator's 13 November 2025 briefing; its 2024/25 Annual Report says R200K.
+  - path: jurisdictions/za/privacy-legal/topics/enforcement-and-compliance.md
+    line: 149
+    current: DOJ&CD, Dis-Chem, TransUnion, Lancet all involved
+    proposed: DOJ&CD, Dis-Chem, TransUnion, SABS and FNB all involved
+  - path: jurisdictions/za/privacy-legal/topics/enforcement-and-compliance.md
+    line: 150
+    current: |-
+      **Breach notification delays attract separate liability** — Lancet was fined specifically for the delay, not the breach itself
+    proposed: |-
+      **Fines usually follow non-compliance with an enforcement notice** — DOJ&CD, Lancet, FT Rams, Blouberg, IEC and CJC; FNB's R1M fine was instead for a s105(1) account-number offence
+  - path: jurisdictions/za/privacy-legal/topics/enforcement-and-compliance.md
+    line: 154
+    current: '**Fines are escalating** — from R100K (FT Rams, Lancet) to R500K (Blouberg) to R5M (DOJ&CD, DBE)'
+    proposed: |-
+      **Do not treat R5M as the settled top of the range** — the DBE fine was set aside (SCA appeal pending) and DOJ&CD's is under challenge; Blouberg was halved by the court; other announced fines run from R100K to R1M (FNB; payment or challenge not found)
+  - path: jurisdictions/za/privacy-legal/topics/enforcement-and-compliance.md
+    line: 370
+    current: DOJ&CD (R5M fine)
+    proposed: DOJ&CD (R5M fine, challenged)
+  - path: jurisdictions/za/privacy-legal/topics/enforcement-and-compliance.md
+    line: 376
+    current: Lancet Labs (fined for delayed notification — suggests no plan in place)
+    proposed: Lancet Labs (R100K fine for not complying with a notice issued over missed notification)
+  - path: jurisdictions/za/privacy-legal/topics/data-subject-rights.md
+    line: 324
+    current: DOJ&CD (R5M fine)
+    proposed: DOJ&CD (R5M fine, challenged)
+  - path: jurisdictions/za/privacy-legal/topics/lawful-processing.md
+    line: 313
+    current: In 2024, FT Rams received the Information Regulator's first enforcement action
+    proposed: In February 2024, FT Rams received the Information Regulator's first enforcement notice
+  - path: jurisdictions/za/privacy-legal/topics/lawful-processing.md
+    line: 316
+    current: '- **Outcome:** Enforcement notice and R100K fine'
+    proposed: |-
+      - **Outcome:** Enforcement notice; later an infringement notice of R100K for not complying with it (the Regulator's November 2025 briefing; its 2024/25 Annual Report says R200K). Unpaid as at November 2025; recovery proceedings instituted
+  - path: jurisdictions/za/commercial-legal/topics/data-protection.md
+    line: 196
+    current: |-
+      | Department of Justice and Constitutional Development | R5 million | 2024 | Failure to implement adequate security measures |
+      | Blouberg Municipality | R500,000 | 2024 | Non-compliance with POPIA conditions |
+      | Lancet Laboratories | R100,000 | 2024 | Breach notification handling |
+    proposed: |-
+      | Department of Justice and Constitutional Development | R5 million (public body; contested: challenged in court) | 2023 | Non-compliance with enforcement notice on security measures |
+      | Blouberg Municipality | R500,000, reduced by court to R250,000 (April 2026) | 2025 | Non-compliance with enforcement notice |
+      | Lancet Laboratories | R100,000 (paid) | 2025 | Non-compliance with enforcement notice (security-compromise notification) |
+      | First National Bank | R1 million | 2026 | s105(1) account-number offence; security safeguards |
+      | Central Johannesburg TVET College | R500,000 | 2026 | Non-compliance with enforcement notice |
+  - path: jurisdictions/za/commercial-legal/topics/data-protection.md
+    line: 86
+    current: |-
+      Enforcement actions in 2024/25 include fines of R5m (Department of Basic Education), R5m (Department of Justice and Constitutional Development), R500k (Blouberg Municipality), and R100k (Lancet Laboratories).
+    proposed: |-
+      Enforcement actions include fines of R1m (First National Bank, 2026), R500k (Central Johannesburg TVET College, 2026), R250k (Blouberg Municipality, reduced by the court from R500k) and R100k (Lancet Laboratories), and contested R5m fines (Department of Basic Education, set aside and on appeal; Department of Justice and Constitutional Development, under challenge).
+  - path: jurisdictions/za/product-legal/topics/sector-regulatory-map.md
+    line: 52
+    current: |-
+      High-profile actions against Blouberg Municipality (R500k), Lancet Laboratories (R100k), and investigations into WhatsApp/Meta data transfers.
+    proposed: |-
+      High-profile actions against First National Bank (R1m, 2026), Blouberg Municipality (R500k, reduced to R250k), Lancet Laboratories (R100k), and WhatsApp (2021 privacy policy; settled, announced November 2025).
+  sources:
+  - title: Regulator statement, 26 October 2026 (CJC, FNB)
+    locator: para 1
+    url: |-
+      https://inforegulator.org.za/wp-content/uploads/2026/10/MEDIA-STATEMENT-REGULATOR-FINES-CJC-AND-FNB-FOR-POPIA-CONTRAVENTION.pdf
+    file: b3a/ir-fnbcjc/ir-fnbcjc.txt
+    quote: imposed administrative fines of R500 000 on CJC and R1 million on FNB.
+    currency: Latest Regulator enforcement statement found.
+  - title: FNB infringement notice
+    locator: particulars
+    url: |-
+      https://inforegulator.org.za/wp-content/uploads/2026/10/FIRST-NATIONAL-BANK-INFRINGEMENT-NOTICE-211026_Redacted.pdf
+    file: b3a/ir-fnb-infr/ir-fnb-infr.txt
+    quote: accordance with section 105(1) of the Protection of Personal Information Act No 4 of
+    currency: Primary notice; the FNB enforcement notice is also saved (ir-fnb-enf).
+  - title: Regulator statement, 29 April 2026 (Blouberg)
+    locator: para 4
+    url: |-
+      https://inforegulator.org.za/wp-content/uploads/2026/04/INFORMATION-REGULATOR-TURNS-TO-THE-COURTS-TO-FINE-BLOUBERG-LOCAL-MUNICIPALITY-FOR-CONTRAVENTION-OF-POPIA_.pdf
+    file: b3a/ir-blouberg/ir-blouberg.txt
+    quote: "the Judge concluded that a \nfine of R250,000 was more reasonable."
+    currency: Latest Regulator statement on it.
+  - title: Regulator briefing, 13 November 2025
+    locator: Lancet
+    url: |-
+      https://inforegulator.org.za/wp-content/uploads/2025/11/MEDIA-STATEMENT_INFORMATION-REGULATORS-LATEST-UPDATE-Journalist-ver.pdf
+    file: b3a/ir-nov25/ir-nov25.txt
+    quote: We confirm that the fine has been duly paid by Lancet Laboratories.
+    currency: |-
+      Regulator statement; also gives FT Rams R100,000, WhatsApp settlement "which will be made a court order", and DoJ&CD challenge "pending a hearing".
+  - title: Regulator briefing, 13 November 2025
+    locator: FT Rams
+    url: |-
+      https://inforegulator.org.za/wp-content/uploads/2025/11/MEDIA-STATEMENT_INFORMATION-REGULATORS-LATEST-UPDATE-Journalist-ver.pdf
+    file: b3a/ir-nov25/ir-nov25.txt
+    quote: FT Rams, like Blouberg Municipality, also failed to pay the
+    currency: Regulator statement.
+  - title: Information Regulator Annual Report, year to 31 March 2025
+    locator: enforcement
+    url: |-
+      https://inforegulator.org.za/wp-content/uploads/2025/11/Information-Regulator-Annual-Report-2025-210mm-x-260mm-1.pdf
+    file: b3a/ir-ar2025/ir-ar2025.txt
+    quote: "Notices\tcarried\tadministrative\tfines\tof\t\nR200 000, R100 000, and R5 million, \nrespectively."
+    currency: |-
+      Official report. Says FT Rams R200 000; the later November 2025 briefing says R100 000. Also dates the IEC, Lancet and WhatsApp notices 10 September 2024.
+  - title: Regulator briefing, 31 August 2026
+    locator: SABS
+    url: |-
+      https://inforegulator.org.za/wp-content/uploads/2026/08/MEDIA-ADDRESS_INFORMATION-REGULATORS-ENFORCEMENTS-AND-POPIA-PAIA-DEVELOPMENTS-AUGUST-2026.pdf
+    file: b3a/ir-aug26/ir-aug26.txt
+    quote: Last week we issued the South African Bureau of Standards (SABS) with an
+    currency: Regulator statement; the SABS notice is not on the notices page as fetched on 1 December 2026.
+  - title: ITLawCo note on the 31 August 2026 briefing
+    locator: fines table
+    url: https://itlawco.com/information-regulator-briefing-2026/
+    file: b3a/itlawco-brief/itlawco-brief.txt
+    quote: Independent Electoral Commission R100,000 Paid
+    currency: 'Firm note (support): the briefing text published does not give payment status; Werksmans (saved) agrees.'
+  second_opinion: |-
+    Perplexity confirmed the CJC/FNB fines, the IEC R100k fine (Annual Report), FT Rams R100k, the DoJ&CD challenge and the WhatsApp settlement, but said it could not verify TransUnion or SABS. I verified TransUnion from the Regulator's 26 March 2024 briefing and SABS from its 31 August 2026 briefing, and found its FT Rams figure conflicts with the Annual Report (R200k).
+  knock_on:
+  - Depends on P27 for the DBE rows (enforcement table line 144, commercial data-protection line 195)
+  - Years for Lancet (2024 notice, 2025 fine) and IEC differ between sources; drafted by event
+  - cross-border-and-special-categories.md:368 and operator-agreements.md:270 "no enforcement yet" are unaffected
+  - 'watchlist: DoJ&CD hearing, WhatsApp court order, FNB/CJC payment or election'
+  confidence: high
+  fable: |-
+    View: lead with R100K for FT Rams, footnote R200K, and keep the DoJ&CD and DBE rows labelled "public body; contested". Re-read both Regulator texts: the 13 November 2025 briefing says R100 000 and the 2024/25 Annual Report says R200 000; the DBE labels are in the P27 edits.

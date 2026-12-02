@@ -83,7 +83,7 @@ POPIA imposes heightened requirements for processing personal information of chi
 
 ### Prior authorisation from Information Regulator
 
-Certain processing of children's data requires prior authorisation from the Information Regulator before processing begins (s57(1)(c)). This applies to processing that does not meet the standard conditions and requires the responsible party to submit an application and receive authorisation.
+Prior authorisation is required before transferring children's personal information to a third party in a foreign country that does not provide an adequate level of protection (s57(1)(d), read with s72). Section 57 does not require it for processing children's data within South Africa: s57(1)(c) is about credit reporting. Processing that meets none of the s35(1) grounds needs a separate authorisation from the Information Regulator under s35(2) (public interest and appropriate safeguards, by notice in the Gazette).
 
 ### Practical implications for product design
 
@@ -107,9 +107,17 @@ The National Gambling Act establishes a closed list of permitted gambling activi
 - Sports betting (licensed by provincial boards).
 - National lottery (operated under the Lotteries Act by licence from the NLB).
 
-### Online gambling prohibition
+### Online gambling
 
-Online gambling is prohibited in South Africa. The Interactive Gambling Regulations (2008) prohibit operators from offering gambling through interactive communications, and persons from participating in such gambling. While enforcement has been inconsistent, the legal position is clear: offering online gambling to SA users is unlawful.
+Section 11 of the National Gambling Act 7 of 2004 prohibits engaging in or making available an "interactive game" (a gambling game played over the internet) except as authorised by that Act or another national law. No national law authorises it: the National Gambling Amendment Act 10 of 2008 has never been brought into operation and the Interactive Gambling Regulations were published only as a draft in 2009 (GG 31956). Online casino-style gaming offered to SA users, including from offshore, is therefore unlawful (ss8 and 11; *Casino Enterprises v Gauteng Gambling Board* [2011] ZASCA 155), with a fine of up to R10 million or 10 years' imprisonment (ss82-83). Advertising it is prohibited (s15(1)).
+
+Betting is treated differently. A bet or wager with a bookmaker is not a "gambling game" (s5(2)(a)), so s11 does not reach it; it needs a provincial licence (s8). The NGB treats online sports betting with a licensed bookmaker as an exception to the prohibition.
+
+Bets on casino-game outcomes (e.g., roulette) are unlawful for Gauteng bookmakers under the Gauteng Gambling Act (*Portapa v Casino Association of South Africa* [2025] ZASCA 158; leave to appeal refused by the Constitutional Court, CCT 343/25, 18 December 2025). Outside Gauteng the position is unsettled: the NGB treats such offerings as prohibited, at least one provincial board (Eastern Cape) disagrees, and the dispute has been escalated to the National Gambling Policy Council. Check the provincial law, the licence and current NGB notices.
+
+### Gambling advertising (s15)
+
+A gambling activity may not be advertised in a false or misleading way, if it is unlawful, or in a manner intended to target or attract minors; advertisements must carry the prescribed warning (s15, regulation 3). Section 16 deals with gambling debts, not advertising.
 
 ### Loot box risk analysis framework
 
@@ -128,10 +136,10 @@ If loot box contents can be traded, sold, or converted to real-world value, the 
 Any mechanic where users pay to participate and may win prizes of value must be assessed against:
 
 1. **National Gambling Act** — is this gambling? (Closed list; if yes, requires provincial licence.)
-2. **Lotteries Act** — is this an unlawful lottery? (Consideration + chance + prize = lottery.)
-3. **CPA s36** — can this be structured as a lawful promotional competition? (Free entry + rules + disclosure = lawful.)
+2. **Lotteries Act** — is this an unlawful lottery? (Distribution of prizes by lot or chance, s1; consideration is not an element.)
+3. **CPA s36** — can this be structured as a lawful promotional competition? (No consideration beyond an ordinary-price purchase or entry transmission cost + rules + disclosure = lawful.)
 
-The safest approach: ensure a genuine free entry method, comply with CPA s36, and avoid any mechanic that requires payment for a chance to win.
+The safest approach: comply with CPA s36 and regulation 11, and avoid any mechanic that requires payment for a chance to win beyond an ordinary-price purchase of goods or services.
 
 ---
 
@@ -139,26 +147,24 @@ The safest approach: ensure a genuine free entry method, comply with CPA s36, an
 
 ### Protection from Harassment Act 17/2011
 
-The Act allows victims of harassment, including cyberbullying and online harassment, to obtain protection orders from a Magistrate's Court. Platforms must:
-
-- Provide accessible reporting mechanisms for harassment.
-- Cooperate with court orders requiring disclosure of user information or removal of content.
-- Consider implementing proactive blocking and muting features.
+The Act allows victims of harassment, including cyberbullying and online harassment, to obtain protection orders from a Magistrate's Court. It does not require platforms to provide reporting, blocking or muting tools. A court may direct an electronic communications service provider (as defined in the Act: licensed or exempt under the Electronic Communications Act) to furnish information identifying the sender, by affidavit, within five ordinary court days (s4). Platforms must comply with court directions addressed to them. Reporting, blocking and muting features are good practice, not a requirement of this Act.
 
 ### Cybercrimes Act 19/2020 — harmful communications
 
 The Cybercrimes Act criminalises the disclosure of harmful data messages, including:
 
 - Messages inciting damage to property or violence (s14).
-- Non-consensual sharing of intimate images (s16).
-- Messages intended to cause harm to a person identified or identifiable from the message.
+- Messages threatening persons with damage to property or violence (s15).
+- Non-consensual disclosure of data messages of intimate images (s16).
 
-Platforms hosting user-generated content must implement:
+The Act does not require platforms to provide reporting or blocking tools or to moderate content. Court orders to remove or disable access, and to furnish particulars (ss20-23), and the reporting duty in s54 are not yet in force (Proclamation R42 of 2021); s54 will not require monitoring (s54(4)).
 
-- **Reporting tools** — accessible mechanism for users to report harmful content.
-- **Blocking capabilities** — users must be able to block other users.
-- **Moderation processes** — content review and removal procedures for reported content.
-- **Cooperation with law enforcement** — processes for responding to SAPS requests and court orders under the Cybercrimes Act.
+### Films and Publications Act — where moderation and reporting duties do apply
+
+- **Child-oriented services (s24C(2))** — a contact service (including chat rooms) or content service specifically targeted at children must moderate and take reasonable steps against its use for offences against children, display safety messages children understand, provide a mechanism for children to report suspicious behaviour in a chat room, report information indicating an offence against a child to SAPS and, where technically feasible, provide information on filtering and blocking tools. Breach: fine up to R50 000 or six months, or both.
+- **Internet service providers (s27A)** — registration with the FPB and reasonable steps against child pornography; on knowledge of listed prohibited content, prevent access, report to SAPS and preserve evidence.
+
+For other user-generated content platforms, reporting, blocking, moderation and SAPS co-operation processes are good practice rather than a requirement of these Acts.
 
 ### Platform design considerations
 

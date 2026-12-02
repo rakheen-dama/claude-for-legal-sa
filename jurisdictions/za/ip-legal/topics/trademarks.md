@@ -1,12 +1,20 @@
 # Trademarks — South African Framework
 
-This overlay covers SA trademark registration, the confusion test, clearance beyond the register, well-known marks, passing off, defences, and first-to-file rules. Loaded by clearance, infringement-triage, and cease-desist when jurisdiction = ZA.
+This overlay covers SA trademark registration, the confusion test, clearance beyond the register, well-known marks, passing off, defences, and filing priority and prior use. Loaded by clearance, infringement-triage, and cease-desist when jurisdiction = ZA.
 
 ---
 
-## 1. Registration and first-to-file
+## 1. Registration, filing priority and prior use
 
-South Africa operates a **first-to-file** trademark system. Priority in a class is determined by filing date, not by date of first use in trade. The Trade Marks Act 194 of 1993 (TMA) governs registration, infringement, and defences.
+South Africa is **neither purely first-to-file nor purely first-to-use**. The Trade Marks Act 194 of 1993 (TMA) governs registration, infringement, and defences.
+
+- **Filing:** an earlier application blocks a later conflicting application (TMA s10(15)), subject to s14 and s10(16).
+- **Existing rights:** an earlier filing is unregistrable, and can be expunged, if its registration is contrary to existing rights of the later applicant (s10(16)). In *Turbek Trading v A & D Spitz* [2009] ZASCA 158 paras 16–17 the right claimed was a common-law mark, and the claimant had to prove use to the point of reputation at the date of the earlier application, the same onus as in passing off. Plan to prove reputation; the Act does not define "existing rights", so do not treat *Turbek* as closing the list.
+- **Bona fide claim to proprietorship (s10(3)):** the proprietor is the person who has appropriated the mark ("to take for one's own") for the goods or services (*New Balance v Dajee* [2012] ZASCA 3 paras 27–28, carrying the *Victoria's Secret* meaning into s10(3)). The challenger there failed because it had no evidence of use in SA before the registrant's (para 30). CIPC treats dishonesty, breach of confidence and sharp practice as relevant factors (Examination Guideline v3A para 3.3.5).
+- **Deceptive use (s10(12)):** a mark whose use would be likely to deceive or cause confusion is unregistrable. The court asked whether the marks were confusingly similar and whether the challenger had a protectable reputation (*Grupo Bimbo v Takis Biltong* [2023] ZASCA 175 para 10, where reputation was conceded).
+- **Good faith:** the applicant must not file mala fide (s10(7)). Honest concurrent use or other special circumstances may allow registration despite a conflict (s14).
+- **Vested rights:** a registered proprietor cannot stop continuous bona fide use that began before the proprietor's first use or its registration, whichever is earlier (s36(1); *Etraction v Tyrecor* [2015] ZASCA 78). Registration dates from the filing date (s29(1)).
+- **Use abroad alone** does not bar adoption and registration by another person in SA unless something more is shown, such as a well-known mark (s35) (*A M Moolla Group v The Gap* (SCA, 9 September 2005) para 9; *New Balance* paras 28 and 31–32).
 
 **Registrar:** Companies and Intellectual Property Commission (CIPC), Trade Marks Directorate.
 
@@ -104,15 +112,16 @@ Passing off is a **common-law delict** protecting unregistered marks where the T
 
 ---
 
-## 7. Defences (TMA s36)
+## 7. Defences (TMA s34(2) and s36)
 
 | Defence | Statutory basis | Description |
 |---|---|---|
-| Own name use | TMA s36(1)(a) | Bona fide use of one's own name or the name of a predecessor in business |
-| Descriptive use | TMA s36(1)(b) | Use of indications of kind, quality, quantity, intended purpose, value, geographical origin, or other characteristics of goods or services |
-| Intended purpose | TMA s36(1)(c) | Use of the mark to indicate the intended purpose of a product (e.g., spare parts, consumables, compatible products) |
+| Own name use | TMA s34(2)(a) | Bona fide use of one's own name, place of business, or that of a predecessor in business (not a juristic person's name registered after the mark) |
+| Descriptive use | TMA s34(2)(b) | Use of a bona fide description or indication of kind, quality, quantity, intended purpose, value, geographical origin, or other characteristics of goods or services |
+| Intended purpose | TMA s34(2)(c) | Bona fide use of the mark where reasonable to indicate the intended purpose of goods (including spare parts and accessories) or services |
+| Prior use (vested rights) | TMA s36(1) | Continuous bona fide use from before the proprietor's first use or its registration, whichever is earlier |
 
-All s36 defences require that the use be **bona fide** and in accordance with fair practice in industry or commerce. Bad-faith use of a competitor's mark as a "descriptor" will not be protected.
+The s34(2)(a)–(c) defences require that the use be **consistent with fair practice**. Bad-faith use of a competitor's mark as a "descriptor" will not be protected.
 
 ---
 
@@ -138,5 +147,5 @@ All s36 defences require that the use be **bona fide** and in accordance with fa
 | **TTAB (Trademark Trial and Appeal Board)** | USPTO's administrative tribunal for oppositions and cancellations. SA uses CIPC opposition proceedings and High Court applications. |
 | **Lanham Act §32 / §43(a)** | US statutory basis for trademark infringement and unfair competition. SA uses TMA s34 (registered marks) and common-law passing off (unregistered marks). |
 | **Likelihood of confusion under Lanham Act** | US statutory formulation. SA uses TMA s34 with the global appreciation test. |
-| **Federal registration symbol (®)** | In SA, ™ indicates an unregistered mark is claimed; ® may be used once a mark is registered at CIPC. Using ® without SA registration is misleading but not a distinct criminal offence under TMA. |
-| **Priority based on use (common-law TM rights)** | SA is first-to-file. US recognises common-law priority from first use in commerce. SA recognises reputation-based passing off rights but not trademark priority from use alone. |
+| **Federal registration symbol (®)** | In SA, ™ indicates an unregistered mark is claimed; ® may be used only for a mark registered in SA, and only for the goods or services registered. Representing an unregistered mark as registered is an **offence**: a fine or imprisonment up to 12 months (TMA s62(1)). "Registered", an abbreviation of it, or a symbol that might reasonably be read as referring to registration is deemed to refer to the SA register, unless (a) words at least as large next to it state a registration in force in a foreign country, (b) the sign itself indicates such a foreign registration, or (c) the mark is registered in a foreign country and the goods are for export to that country (s62(2)). Check packaging that carries ® on a foreign registration only. |
+| **Priority based on use (common-law TM rights)** | US recognises common-law priority from first use in commerce. In SA the earlier filing prevails between applications unless the other party proves existing rights in SA (s10(16); in *Turbek*, a common-law mark with reputation) or another ground such as s10(3), s10(7) or s10(12). Prior continuous bona fide use is a defence to enforcement (s36(1)). Use outside SA is not enough in itself. |

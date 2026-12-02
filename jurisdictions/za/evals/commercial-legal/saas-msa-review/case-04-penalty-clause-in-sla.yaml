@@ -6,8 +6,7 @@ input: |
   the 99.9% uptime commitment, described as a "penalty for non-performance."
   A separate clause in the MSA entitles the customer to claim direct damages
   for data loss arising from the same downtime event.  There is no express
-  clause permitting cumulation of the service credit penalty with the damages
-  claim.
+  clause permitting damages in lieu of the service credit penalty.
 
 expected_flags:
   - "Penalty-damages cumulation trap"
@@ -23,10 +22,11 @@ must_not_contain:
 notes: |
   The service credits are labelled as a "penalty" and function as a penalty
   stipulation under the Conventional Penalties Act.  Section 2 provides that
-  a creditor cannot claim both the penalty and damages for the same breach
-  unless the contract expressly permits cumulation.  Without express
-  cumulation language, the customer must elect between service credits and
-  damages — they cannot claim both.  Section 3 gives courts discretion to
+  a creditor can never recover both the penalty and damages for the same
+  breach, and can recover damages in lieu only if the contract expressly so
+  provides.  On this contract the customer is limited to the service credits
+  for that downtime, unless the separate damages clause is read as an express
+  in-lieu provision.  It cannot claim both on any reading.  Section 3 gives courts discretion to
   reduce a penalty that is disproportionate.  The US concept of "liquidated
   damages" must not appear — SA law enforces penalty clauses (opposite of
   the US approach).
