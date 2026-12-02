@@ -1,0 +1,451 @@
+- id: UE01
+  title: 'EE sectoral-targets litigation: only the interim interdict (Part A) has failed; the merits challenges are pending'
+  verdict: confirmed
+  law: |-
+    The s15A sectoral numerical targets (GN 6124, GG 52514) and the 2025 EE Regulations are in force because no court has suspended or set them aside. Only NEASA and Sakeliga's urgent interdict (Part A) has been decided: dismissed by the High Court on 28 August 2025, with leave to appeal refused by the SCA on 13 March 2026 and the Constitutional Court on 22 May 2026 (CCT 86/26), which expressed no view on Part B. Part B (s15A unconstitutional; targets and regulations set aside) and the DA, Solidarity, BUSA and SASA challenges were pending at the Department's last report. The overlay's "challenge dismissed" was wrong from the start, so the entry is corrected in place.
+  edits:
+  - path: jurisdictions/za/statutes/eea.yaml
+    line: 77
+    current: |2-
+          ref: "NEASA & Sakeliga v Minister of Employment and Labour, GP High Court (28 August 2025); SCA petition dismissed early 2026"
+          value: "constitutional/administrative challenge to sectoral targets dismissed; regulations in force"
+          effective_from: "2025-08-28"
+          effective_until: null
+          effect: "NEASA and Sakeliga sought to interdict and set aside the s15A sectoral numerical targets. The Gauteng Division of the High Court dismissed the challenge on 2025-08-28, and a subsequent petition to the Supreme Court of Appeal was dismissed in early 2026. The sectoral numerical target regulations accordingly remain in force."
+          note: "Litigation status; watch for any further appeal to the Constitutional Court. Confirm the latest position before advising. [Perplexity — verify appeal history]"
+    proposed: |2-
+          ref: "NEASA & Sakeliga v Minister of Employment and Labour: Part A dismissed, Gauteng Division, Pretoria (28 August 2025); leave to appeal refused by the SCA (13 March 2026) and the Constitutional Court (CCT 86/26, 22 May 2026)"
+          value: "only the urgent interdict (Part A) has been refused; the constitutional and review challenges are pending; targets and regulations in force"
+          effective_from: "2025-08-28"
+          effective_until: null
+          effect: "NEASA and Sakeliga sought (Part A) an urgent interdict suspending the s15A sectoral numerical targets and parts of the 2025 regulations, pending (Part B) orders declaring s15A and related provisions unconstitutional and setting the targets and regulations aside. The High Court dismissed Part A on 2025-08-28; the SCA dismissed the application for leave to appeal on 2026-03-13; and on 2026-05-22 the Constitutional Court dismissed the urgent application for leave to appeal (CCT 86/26), expressing no view on Part B. Part B is pending in the High Court. Other challenges were pending at the Department's 2026 report: the Democratic Alliance (High Court, heard 6 May 2025, judgment pending), Solidarity (two Labour Court matters), BUSA (Labour Court, also attacking s53) and SASA (High Court). No court has suspended or set aside the targets, so they and the regulations are in force and designated employers must comply."
+          note: "Litigation status as at 2026-12-02, from the Department of Employment and Labour statement of 28 May 2026 and the 26th CEE Annual Report. A merits judgment in Part B or another challenge could set the targets aside: check before advising."
+  - path: jurisdictions/za/employment-legal/topics/hiring.md
+    line: 102
+    current: |-
+      A legal challenge by NEASA and Sakeliga was dismissed (Gauteng High Court, 28 August 2025; SCA petition dismissed early 2026), so the targets are in force.
+    proposed: |-
+      Only NEASA and Sakeliga's urgent application to suspend the targets (Part A) has been decided: it was dismissed (Gauteng High Court, 28 August 2025), and the SCA (13 March 2026) and the Constitutional Court (22 May 2026, CCT 86/26) refused leave to appeal. Their main constitutional and review challenge (Part B) and challenges by the DA, Solidarity, BUSA and SASA are pending. No court has suspended the targets, so they are in force; check for a merits judgment before advising.
+  sources:
+  - title: Minister welcomes Constitutional Court dismissal of Part A of NEASA and Sakeliga application (DEL media statement, 28 May 2026)
+    locator: CCT 86/26, 22 May 2026
+    url: https://www.gov.za/news/media-statements/minister-nomakhosazana-meth-welcomes-constitutional-court-dismissal-part
+    file: u-e/govza-ee.txt
+    quote: |-
+      On the 22nd May 2026, the Constitutional Court ruled that the application must be dismissed with cost, as no case is made out for urgency and the appeal against the application for an interim interdict bears no reasonable prospects of success. In concluding, the Court expressed no opinion on Part B of the Initial Application, which is still pending in the High Court.
+    currency: |-
+      Official statement of the respondent department. The ConCourt's own orders list (concourt.org.za, orders issued to 21 August 2026) lists CCT 86/26 NEASA v Minister at 22.05.26; the order itself was not found on collections.concourt.org.za.
+  - title: Minister welcomes Constitutional Court dismissal of Part A (DEL media statement, 28 May 2026)
+    locator: SCA order, 13 March 2026
+    url: https://www.gov.za/news/media-statements/minister-nomakhosazana-meth-welcomes-constitutional-court-dismissal-part
+    file: u-e/govza-ee.txt
+    quote: |-
+      On 13 March 2026, the Supreme Court of Appeal ordered that the application for leave to appeal is dismissed with costs
+    currency: As above.
+  - title: Commission for Employment Equity, 26th Annual Report 2025-2026 (litigation update)
+    locator: section 3.4, cases 1-6
+    url: https://admin.labour.gov.za/DocumentCenter/Reports/Annual%20Reports/Employment%20Equity/2026/26th%20CEE%20Report.pdf
+    file: u-e/cee26.txt
+    quote: |-
+      interim relief aimed at suspending the sectoral numerical targets has thus far been unsuccessful, several constitutional
+    currency: |-
+      Official CEE report (status as at printing, mid-2026). Next lines: 'and review challenges remain pending before the courts.' The same section lists the DA case (judgment pending), Solidarity J661/23 and 2025-117598, BUSA 171203/2025 ('pending allocation of a hearing date') and SASA (not set down).
+  - title: Commission for Employment Equity, 26th Annual Report 2025-2026 (litigation update)
+    locator: case 5, BUSA
+    url: https://admin.labour.gov.za/DocumentCenter/Reports/Annual%20Reports/Employment%20Equity/2026/26th%20CEE%20Report.pdf
+    file: u-e/cee26.txt
+    quote: |-
+      section 53 of the Employment Equity Act, 1998. The matter has been filed and is pending allocation of a hearing date.
+    currency: As above.
+  second_opinion: |-
+    Perplexity (reason) gave the same history: Part A refused at every level, Part B pending, DA, Solidarity, BUSA and SASA matters pending, no suspension. Verified in the DEL statement and the CEE report. It added that Solidarity's review (2025-117598) was on the Labour Court roll for 30 November to 4 December 2026; that roll was not opened, so it is not relied on. One commentary (saueo) also reports an earlier ConCourt refusal of direct leave on 10 March 2026; the ConCourt orders list shows CCT 287/25 (NEASA) at 10.03.26, consistent with that; not needed for the edit.
+  knock_on:
+  - 'Watchlist (owned by the watchlist agent): add or update ''EE s15A litigation'' with Part B and the DA, Solidarity, BUSA and SASA matters as pending.'
+  - Removes the '[Perplexity — verify appeal history]' tag from the eea.yaml note, as the sheet rules require.
+  - practice-profile-template.md:357 and the evals do not mention the litigation; no change.
+  confidence: high
+- id: UE02
+  title: BCEA s41(4) forfeiture also defeats contractual (enhanced) severance (NUMSA v SCAW, SCA 29 Sep 2026)
+  verdict: confirmed
+  law: |-
+    An employee who unreasonably refuses the employer's offer of alternative employment is not entitled to severance pay "in terms of subsection (2)" (BCEA s41(4)). Because s41(2) obliges the employer to pay any higher amount it agreed, a claim for contractual enhanced severance is also a claim in terms of s41(2), and s41(4) is a defence to it (NUMSA v SCAW South Africa (Pty) Ltd [2026] ZASCA 126 paras 50-52). Unreasonableness is an objective factual question; on bare assertions the SCA made no order (paras 61, 64).
+  edits:
+  - path: jurisdictions/za/employment-legal/topics/dismissal.md
+    line: 227
+    current: |-
+      is not entitled to severance pay (BCEA s41(4)).
+    proposed: |-
+      is not entitled to severance pay (BCEA s41(4)). This also defeats a claim for a higher severance amount agreed in the contract: s41(2) obliges the employer to pay the agreed amount, so the claim is one "in terms of subsection (2)" (*NUMSA v SCAW South Africa (Pty) Ltd* [2026] ZASCA 126 paras 50-52). Whether a refusal was unreasonable is an objective, fact-based question: an employer relying on s41(4) must put up facts, not just assert it (para 61).
+  - path: jurisdictions/za/statutes/lra.yaml
+    line: 176
+    current: |2-
+          effect: "An employee retrenched for operational requirements is entitled to severance pay equal to at least one week's remuneration for each completed year of continuous service with the employer."
+    proposed: |2-
+          effect: "An employee retrenched for operational requirements is entitled to severance pay equal to at least one week's remuneration for each completed year of continuous service with the employer."
+          note: "An employee who unreasonably refuses the employer's offer of alternative employment, with that employer or any other employer, is not entitled to severance pay (BCEA s41(4)). This includes a higher amount agreed in the contract, because s41(2) obliges the employer to pay the agreed amount (NUMSA v SCAW South Africa (Pty) Ltd [2026] ZASCA 126 paras 50-52). Reasonableness is judged objectively on the facts (para 61)."
+  sources:
+  - title: NUMSA and Others v SCAW South Africa (Pty) Ltd (1416/2024) [2026] ZASCA 126 (29 September 2026)
+    locator: para 50
+    url: https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/101-judgements-2026/4731-numsa-and-others-v-scaw-south-africa-pty-ltd-2026-zasca-126-29-september-2026?Itemid=0
+    file: u-e/sca126.txt
+    quote: |-
+      If an employer agrees to pay in excess of the minimum, the subsection imposes an obligation to pay that agreed amount.
+    currency: |-
+      SCA judgment delivered 29 September 2026 (reportable, unanimous judgment by Goosen JA). No further appeal found in searches; the order replaced the dismissal with no order, so the point of law stands.
+  - title: NUMSA v SCAW [2026] ZASCA 126
+    locator: para 51
+    url: https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/101-judgements-2026/4731-numsa-and-others-v-scaw-south-africa-pty-ltd-2026-zasca-126-29-september-2026?Itemid=0
+    file: u-e/sca126.txt
+    quote: |-
+      Thus, where subsection (4) speaks of a claim in terms of subsection (2), it must be understood to refer to either of the obligations imposed by that subsection.
+    currency: As above.
+  - title: NUMSA v SCAW [2026] ZASCA 126
+    locator: para 61
+    url: https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/101-judgements-2026/4731-numsa-and-others-v-scaw-south-africa-pty-ltd-2026-zasca-126-29-september-2026?Itemid=0
+    file: u-e/sca126.txt
+    quote: |-
+      Whether an employee's refusal of an offer of alternative employment is reasonable is necessarily fact- based and requires applying an objective standard.
+    currency: As above.
+  second_opinion: |-
+    Bowmans and Legal500 notes (via Perplexity search) state the same holding. Legal500 frames it narrowly (contracts that do not themselves impose the obligation); paras 50-51 state the wider rule that s41(2) carries any agreed higher amount, and para 52 applies it to the facts. The overlay text follows paras 50-52. Verified in the SCA PDF.
+  knock_on:
+  - bcea.yaml has no severance entry; the severance value lives in lra.yaml severance_pay (ref corrected to BCEA s41(2) by ME02). The note is added there.
+  - practice-profile-template.md:381 ('Release required for enhanced severance') unaffected.
+  confidence: high
+- id: UE03
+  title: 'Fixed-term contracts: s198B(5) deeming is automatic (Maphosa, LAC); a no-expectation clause is not decisive (Naidoo, LAC)'
+  verdict: confirmed
+  law: |-
+    Below the BCEA threshold, a fixed term (or successive terms) longer than three months needs a justifiable reason (LRA s198B(3)); otherwise the employment is deemed to be of indefinite duration (s198B(5)). The LAC held the deeming operates automatically, so the expiry of the term is no defence (Maphosa v New Model Private College, A2025/132542, 28 May 2026, paras 23-25). For s186(1)(b), a contract term that the employee has no expectation of renewal is not decisive; the expectation is judged on all the facts (Naidoo v Tshwane University of Technology, A2025/172473, 27 August 2026, paras 27, 32-33).
+  edits:
+  - path: jurisdictions/za/employment-legal/topics/dismissal.md
+    line: 196
+    current: |-
+      create a reasonable expectation of renewal or of permanent (indefinite) employment? |
+    proposed: |-
+      create a reasonable expectation of renewal or of permanent (indefinite) employment? A "no expectation of renewal" clause is not decisive; all the facts count (*Naidoo v Tshwane University of Technology*, LAC A2025/172473, 27 August 2026, para 27). If the employee earns at or below the BCEA threshold (and s198B(2) does not exclude the employer or the contract), was there a s198B(3) justifiable reason for a term longer than three months? If not, the employment is deemed indefinite (s198B(5)) and expiry is no defence (*Maphosa v New Model Private College*, LAC A2025/132542, 28 May 2026, paras 23-25). |
+  - path: jurisdictions/za/employment-legal/topics/classification.md
+    line: 116
+    current: |-
+      | No justifiable reason for fixed-term TES engagement beyond 3 months | Worker may claim indefinite employment | Document the justifiable reason per s198B |
+    proposed: |-
+      | No justifiable reason for a fixed term (direct or TES) beyond 3 months, employee at or below the threshold | Employment is deemed indefinite by law (s198B(5)); expiry of the term is no defence (*Maphosa v New Model Private College*, LAC A2025/132542, 28 May 2026) | Record the justifiable reason in the written offer (s198B(6)); the employer must prove it (s198B(7)) |
+  - path: jurisdictions/za/statutes/lra.yaml
+    line: 161
+    current: |2-
+          effect: "An employee employed on a fixed-term contract is dismissed if the employee reasonably expected the employer (i) to renew the contract on the same or similar terms, but the employer offered to renew it on less favourable terms or did not renew it; or (ii) to retain the employee in employment on an indefinite basis on otherwise the same or similar terms, but the employer offered to retain the employee on less favourable terms or did not offer to retain the employee."
+    proposed: |2-
+          effect: "An employee employed on a fixed-term contract is dismissed if the employee reasonably expected the employer (i) to renew the contract on the same or similar terms, but the employer offered to renew it on less favourable terms or did not renew it; or (ii) to retain the employee in employment on an indefinite basis on otherwise the same or similar terms, but the employer offered to retain the employee on less favourable terms or did not offer to retain the employee."
+          note: "A clause saying the employee has no expectation of renewal is relevant but not decisive: the expectation is judged on all the facts, such as the contract's renewal terms, assurances by management, the treatment of comparable employees and the ongoing nature of the work (Naidoo v Tshwane University of Technology, LAC A2025/172473, 27 August 2026, paras 27-33)."
+
+        fixed_term_below_threshold_2015:
+          ref: "LRA s198B, inserted by Labour Relations Amendment Act 6 of 2014"
+          value: "fixed term beyond three months needs a justifiable reason; otherwise deemed indefinite"
+          effective_from: "2015-01-01"
+          effective_until: null
+          effect: "For an employee earning at or below the BCEA s6(3) threshold, an employer may employ the employee on a fixed-term contract, or successive fixed-term contracts, for longer than three months only if the work is of limited or definite duration or the employer can demonstrate another justifiable reason (s198B(3); examples in s198B(4)). A contract concluded or renewed in contravention is deemed to be of indefinite duration (s198B(5)); the deeming operates by law, so the expiry of the term is no defence (Maphosa v New Model Private College, LAC A2025/132542, 28 May 2026, paras 23-25). The offer must be in writing and state the reason (s198B(6)), and the employer must prove the justifiable reason (s198B(7)). Section 198B does not apply to employers with fewer than 10 employees, or fewer than 50 in a business under two years old (with exceptions), or to fixed terms permitted by statute, sectoral determination or collective agreement (s198B(2))."
+  sources:
+  - title: Labour Relations Amendment Act 6 of 2014 (as enacted, LawCodex)
+    locator: s40, inserting LRA s198B(5)
+    url: https://www.gov.za/documents/labour-relations-amendment-act
+    file: emp/lc-2014-6-labour-relations-amendment.txt
+    quote: |-
+      (5) Employment in terms of a fixed term contract concluded or renewed in contravention of subsection (3) is deemed to be of indefinite duration.
+    currency: |-
+      In force 1 January 2015 (Proc R87 GG 38317, saved at emp/govza-proc87). LRA Amendment Act 8 of 2018 does not mention s198B; no later amending Act found in LawCodex Acts to October 2026.
+  - title: Labour Relations Amendment Act 6 of 2014 (as enacted, LawCodex)
+    locator: LRA s198B(3)
+    url: https://www.gov.za/documents/labour-relations-amendment-act
+    file: emp/lc-2014-6-labour-relations-amendment.txt
+    quote: |-
+      (3) An employer may employ an employee on a fixed term contract or successive fixed term contracts for longer than three months of employment only if—
+    currency: As above.
+  - title: Maphosa and Others v New Model Private College and Others (LAC, A2025/132542, 28 May 2026), copy of judgment text on SheriaHub
+    locator: para 25
+    url: https://sheriahub.com/cases/za/caselaw/maphosa-and-others-v-new-model-private-college-and-others-a2025-132542-2026-zalac-9-lawlibrary-28-may-2026-c6b67168a1ec41f3
+    file: u-e/maphosa.txt
+    quote: |-
+      the appellants were deemed to be employed by the first respondent on an indefinite basis and automatically became so employed. The first respondent's defence to the claim of unfair suspension, namely the alleged expiry of their fixed-term contracts on 31 December 2020, had no basis in law.
+    currency: |-
+      LAC appeal judgment (Van Niekerk JA, Djaje AJA and Masipa AJA). No further appeal found. Third-party copy of the judgment text; the official judiciary.org.za site has no 2026 LAC list and SAFLII/lawlibrary are off-limits.
+  - title: Naidoo v Tshwane University of Technology and Others (LAC, A2025/172473, 27 August 2026), copy of judgment text on SheriaHub
+    locator: para 27
+    url: https://sheriahub.com/cases/za/caselaw/naidoo-v-tshwane-university-of-technology-and-others-a2025-172473-2026-zalac-20-lawlibrary-27-august-2026-21808de4fe915f8f
+    file: u-e/naidoo.txt
+    quote: |-
+      the courts have consistently held that clauses to this effect are not determinative of any subjective expectation of renewal, nor the objective reasonableness of such an expectation.
+    currency: |-
+      LAC appeal judgment (Molahlehi JP, Mahalelo ADJP, Van Niekerk JA). No further appeal found. Third-party copy, as above.
+  second_opinion: |-
+    LNP, Bowmans, labourwise and mjkinc summaries (Perplexity search) state both holdings; verified in the judgment text, Maphosa paras 23-25 and Naidoo paras 27, 32-33. The neutral citations conflict: SAFLII-based notes give [2026] ZALAC 22 (Maphosa) and [2026] ZALAC 34 (Naidoo), while the lawlibrary-derived copies show [2026] ZALAC 9 and 20 (and SheriaHub lists ZALAC 22 as a different case). Neither could be checked on an allowed official site, so the overlay cites by case number.
+  knock_on:
+  - 'evals/employment-legal/termination-review/case-04-fixed-term-expectation.yaml: employee earns R220,000 on repeated 12-month terms; a reviewer could add ''LRA s198B'' to expected_statutes (s198B(4)(d) project work may justify the term). Not changed here; optional.'
+  - hiring.md:88 ('Successive short fixed-term contracts used to avoid probation') not changed.
+  - LRA Amendment Bill 2025 fixed-term proposals belong to the watchlist agent.
+  confidence: medium
+  question: 'Cite the two LAC cases by case number (as proposed) or by a neutral citation? The available copies disagree (SAFLII-based notes: ZALAC 22 and 34; lawlibrary-based copies: ZALAC 9 and 20).'
+- id: UE04
+  title: 'Constructive dismissal: anticipated intolerability is not enough; grievance procedure ordinarily first (Maleka v Boyce, ConCourt)'
+  verdict: confirmed
+  law: |-
+    Dismissal includes an employee terminating employment because the employer made continued employment intolerable (LRA s186(1)(e)). The employee must prove resignation, objective intolerability, and that the employer caused it. Section 186(1)(e) does not cover a future or anticipated set of circumstances, and an employee who does not use an available grievance procedure will ordinarily fail unless excused (Maleka v Boyce NO [2026] ZACC 7, 24 February 2026, majority paras 65, 85, 88-89). The overlay had no constructive-dismissal text.
+  edits:
+  - path: jurisdictions/za/employment-legal/topics/dismissal.md
+    line: 29
+    current: |-
+      The Labour Court or CCMA arbitrator determines the appropriate remedy. Reinstatement is the primary remedy; compensation is awarded when reinstatement is not practicable or the employment relationship has broken down.
+    proposed: |-
+      The Labour Court or CCMA arbitrator determines the appropriate remedy. Reinstatement is the primary remedy; compensation is awarded when reinstatement is not practicable or the employment relationship has broken down.
+
+      ### Constructive dismissal (LRA s186(1)(e))
+
+      An employee who resigns because the employer made continued employment intolerable is dismissed (s186(1)(e)). The employee must prove that they ended the employment, that continued employment had become objectively intolerable, and that the employer made it so. The intolerability must exist when the employee resigns: a feared or proposed change that has not happened is not enough. Where an internal grievance procedure was available and could resolve the complaint, the employee is ordinarily expected to use it first (*Maleka v Boyce NO* [2026] ZACC 7 paras 65, 85, 88-89: 5-4 majority, given in refusing condonation for lack of prospects). If a dismissal is proved, its fairness is then assessed.
+  sources:
+  - title: Maleka v Boyce N.O. and Others [2026] ZACC 7 (CCT 175/23, 24 February 2026)
+    locator: para 85 (majority, Seegobin AJ)
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/56dfb9c1-89d5-4fb1-a04f-96e2a05337a6/content
+    file: u-e/maleka.txt
+    quote: |-
+      I do not believe that section 186(1)(e) envisages a future or anticipated set of circumstances that might result in intolerability entitling an employee to resign. This would be stretching the bounds of intolerability too far.
+    currency: |-
+      Constitutional Court judgment; majority of five (Seegobin AJ, with Kollapen J, Majiedt J, Tolmay AJ and Tshiqi J); four dissented (Madlanga ADCJ, Maya CJ, Mathopo J, Rogers J). Order: condonation refused. Final court.
+  - title: Maleka v Boyce [2026] ZACC 7
+    locator: paras 88-89
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/56dfb9c1-89d5-4fb1-a04f-96e2a05337a6/content
+    file: u-e/maleka.txt
+    quote: |-
+      In circumstances where an employee elects not to follow such internal procedures, the employee cannot, as a matter of principle, claim a constructive dismissal, unless of course the employee is able to prove circumstances that make it appropriate for him to be absolved from this obligation.
+    currency: As above.
+  - title: Maleka v Boyce [2026] ZACC 7
+    locator: para 65 (quoting Solid Doors v Theron, LAC)
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/56dfb9c1-89d5-4fb1-a04f-96e2a05337a6/content
+    file: u-e/maleka.txt
+    quote: |-
+      The third is that it must have been the employee's employer who made continued employment intolerable.
+    currency: As above.
+  second_opinion: |-
+    Commentary found by Perplexity (mpc.law.za, legalwise) agrees on anticipated intolerability and the grievance point; legalwise adds that the employee must show 'no reasonable alternatives', which overstates it (the Court accepts the test does not require that the employee had no choice, para 119 dissent quoting Strategic Liquor; the majority relies on the grievance route, paras 87-89). Verified in the judgment; the proposed text does not adopt the 'no alternatives' framing.
+  knock_on:
+  - No eval covers constructive dismissal; none changed.
+  - 'Weight: majority reasoning given on prospects when refusing condonation; the overlay text says so.'
+  confidence: high
+- id: UE05
+  title: BCEA s34A now applies to Pension Funds Act funds (exclusion withdrawn, GN 6994, 13 Jan 2026)
+  verdict: confirmed
+  law: |-
+    BCEA s34A requires an employer to pay amounts deducted for a benefit fund to the fund within seven days of the deduction, and its own non-deducted contributions within seven days of the end of the period, unless the fund rules require sooner. The 2003 notice excluding s34A for funds regulated by the Pension Funds Act was withdrawn by GN 6994 (GG 53951, 13 January 2026), so labour inspectors can now enforce s34A for retirement funds. The overlay had no s34A text.
+  edits:
+  - path: jurisdictions/za/statutes/bcea.yaml
+    line: 168
+    current: |2-
+          effect: "An employer must give an employee who works continuously for more than five hours a meal interval of at least 60 minutes."
+    proposed: |2-
+          effect: "An employer must give an employee who works continuously for more than five hours a meal interval of at least 60 minutes."
+
+        benefit_fund_contributions_2026:
+          ref: "BCEA s34A (inserted by Act 11 of 2002); exclusion for Pension Funds Act funds withdrawn by GN 6994 GG 53951 (13 January 2026)"
+          value: 7
+          unit: "days"
+          effective_from: "2026-01-13"
+          effective_until: null
+          effect: "An employer that deducts an amount from an employee's remuneration for a benefit fund (pension, provident, retirement, medical aid or similar fund) must pay it to the fund within seven days of the deduction; an employer contribution that is not deducted from remuneration must be paid within seven days of the end of the period for which it is payable (s34A(1)-(3)). A shorter period in the fund's rules still applies (s34A(4)). Since 13 January 2026 this also applies to funds regulated by the Pension Funds Act, so labour inspectors can enforce it for retirement-fund contributions."
+          note: "From 24 December 2003 until GN 6994, a ministerial notice (GG 25846) excluded s34A for contributions to funds regulated by the Pension Funds Act 24 of 1956; s34A still applied to other benefit funds such as medical aid funds. GN 6994 states no separate effective date, so its publication date is used."
+  - path: jurisdictions/za/employment-legal/topics/leave-and-conditions.md
+    line: 242
+    current: |-
+      - Deductions without written consent.
+    proposed: |-
+      - Deductions without written consent.
+
+      ### Contributions to benefit funds (BCEA s34A)
+
+      Amounts deducted for a pension, provident, retirement, medical aid or similar fund must reach the fund within **7 days** of the deduction, and employer contributions within 7 days of the end of the period they cover, unless the fund's rules require sooner (BCEA s34A). Since **13 January 2026** this applies to Pension Funds Act retirement funds too (GN 6994, GG 53951, withdrawing the 2003 exclusion), so labour inspectors can enforce late retirement-fund payments. See `jurisdictions/za/statutes/bcea.yaml` → `benefit_fund_contributions_2026`.
+  sources:
+  - title: 'GN 6994, GG 53951 (13 January 2026): Withdrawal of the variation notice under BCEA s50(9)(a)'
+    locator: notice
+    url: https://www.gov.za/sites/default/files/gcis_document/202602/53951gon6994.pdf
+    file: u-e/gn6994.txt
+    quote: |-
+      withdraw the notice published in Government Gazette No. 25846 of 24 December 2003, which excluded the application of section 34A of the Act to employers and employees in respect of the payment of contributions to any benefit fund regulated under the Pension Funds Act, (No. 24 of 1956).
+    currency: |-
+      Gazetted notice; no later notice re-imposing the exclusion found (gov.za notices search, Perplexity).
+  - title: Basic Conditions of Employment Amendment Act 11 of 2002 (as enacted, LawCodex)
+    locator: s6, inserting BCEA s34A(2)
+    url: https://www.gov.za/documents/basic-conditions-employment-amendment-act
+    file: b2a/lc-2002-11-basic-conditions-of-employment-amendment.txt
+    quote: |-
+      (2) An employer that deducts from an employee's remuneration any amount for payment to a benefit fund must pay the amount to the fund within seven days of the deduction being made.
+    currency: |-
+      BCEA amending Acts 20 of 2013 and 7 of 2018 do not mention s34A (LawCodex texts saved at u-e/lc-2013-20-*.txt and u-e/lc-2018-7-*.txt); the 2026 fedsas consolidation (search result) shows s34A unchanged.
+  knock_on:
+  - No eval covers s34A.
+  - Overlaps with Pension Funds Act s13A (FSCA); not covered by the overlay; not added.
+  confidence: high
+- id: UE06
+  title: Van Wyk interim regime keeps the under-two limit for adoption leave (declared invalid but suspended)
+  verdict: confirmed
+  law: |-
+    Van Wyk [2025] ZACC 20 declared BCEA s25B(1) and UIF Act s27(1)(c) invalid to the extent that they limit leave and benefits to an adopted child below the age of two, suspended that declaration for 36 months, and in its interim reading-in kept s25B(1) as "an adoptive parent of a child who is below the age of two" (order paras 3-5). So an employee adopting a child aged two or older has no statutory adoption leave until Parliament acts. The UIF mismatch is already flagged in the overlay; no UIF amendment was found.
+  edits:
+  - path: jurisdictions/za/employment-legal/topics/leave-and-conditions.md
+    line: 105
+    current: |-
+      > - The framework is **gender-neutral** and applies to biological, adoptive and commissioning parents alike.
+    proposed: |-
+      > - The framework is **gender-neutral** and applies to biological, adoptive and commissioning parents alike. **Adoptive parents:** the interim s25B(1) still limits adoption leave to the parent of a child **below the age of two**. The Court declared that limit invalid but suspended the declaration with the rest and did not read it out (order paras 3-5), so until Parliament acts an employee adopting an older child has no statutory adoption leave: flag it and check for remedial legislation.
+  - path: jurisdictions/za/statutes/bcea.yaml
+    line: 136
+    current: |2-
+          note: "INTERIM AND UNSETTLED. The Constitutional Court declared BCEA ss25, 25A, 25B, 25C invalid but suspended the declaration for 36 months from 2025-10-03 (to ~2028-10-02) for Parliament to amend the Act; the reading-in above applies immediately in the meantime. The Court did NOT read in a corresponding amendment to the UIF Act, so UIF maternity/parental benefits still follow the old categories pending legislation — a known mismatch. Verify the current position before advising; watch for the BCEA amendment that replaces this reading-in. Source: Van Wyk [2025] ZACC 20 (SAFLII); confirm against gazetted amendment when enacted."
+    proposed: |2-
+          note: "INTERIM AND UNSETTLED. The Constitutional Court declared BCEA ss25, 25A, 25B, 25C invalid but suspended the declaration for 36 months from 2025-10-03 (to ~2028-10-02) for Parliament to amend the Act; the reading-in above applies immediately in the meantime. The Court did NOT read in a corresponding amendment to the UIF Act, so UIF maternity/parental benefits still follow the old categories pending legislation — a known mismatch. Verify the current position before advising; watch for the BCEA amendment that replaces this reading-in. Source: Van Wyk [2025] ZACC 20 (SAFLII); confirm against gazetted amendment when enacted. The interim s25B(1) still limits adoption leave to an adoptive parent of a child below the age of two: the Court declared that limit (and UIF Act s27(1)(c)) invalid but suspended the declaration for the same 36 months without reading it out (order paras 3-5)."
+  sources:
+  - title: Van Wyk and Others v Minister of Employment and Labour; CGE v Minister [2025] ZACC 20 (3 October 2025), copy hosted by Parliament
+    locator: order para 3
+    url: https://www.parliament.gov.za/storage/app/media/OISD/ISD_Related_Constitutional_Court_Judgements/2026/5-may/14-05-2026/judgment-for-issuance-cct-309-23-cct-308-23-werner-van-wyk-others-v-minister-for-employment-and-labour-cge-and-others.pdf
+    file: u-e/vanwyk.txt
+    quote: |-
+      It is declared that section 25B(1) of the BCEA and section 27(1)(c) of the UIF Act are invalid and inconsistent with the Constitution to the extent that they limit parental leave and related benefits to the case where the adopted child is below the age of two years.
+    currency: |-
+      Constitutional Court order, unanimous (Tshiqi J). Suspension runs 36 months from 3 October 2025; no remedial BCEA or UIF amendment found (Perplexity search of parliament.gov.za and gov.za).
+  - title: Van Wyk [2025] ZACC 20
+    locator: order para 5(c), interim s25B(1)
+    url: https://www.parliament.gov.za/storage/app/media/OISD/ISD_Related_Constitutional_Court_Judgements/2026/5-may/14-05-2026/judgment-for-issuance-cct-309-23-cct-308-23-werner-van-wyk-others-v-minister-for-employment-and-labour-cge-and-others.pdf
+    file: u-e/vanwyk.txt
+    quote: |-
+      (1) An employee, who is an adoptive parent of a child who is below the age of two, is subject to subsection (6), entitled to the parental leave referred to in section 25(1).
+    currency: As above.
+  second_opinion: |-
+    Perplexity found no UIF Act amendment or Gazette notice aligning benefits; it cited a DEL report of 1 July 2026 saying an Unemployment Insurance Amendment Bill 2026 (governance and coverage) was heading to Cabinet; not verified and not used. Commentary (recordinglaw.com) also reads the interim text as keeping the under-two limit; verified in the order text.
+  knock_on:
+  - 'Watchlist: Van Wyk remedial BCEA/UIF legislation (deadline about 2 October 2028) and the UIF Amendment Bill 2026, for the watchlist agent.'
+  - No leave-tracker eval covers adoption of an older child; none changed.
+  confidence: high
+- id: UE07
+  title: 'OHSA: Physical Agents Regulations, 2024 replaced the Environmental Regulations for Workplaces from September 2026'
+  verdict: confirmed
+  law: |-
+    The Physical Agents Regulations, 2024 (GN 5952, GG 52226, 6 March 2025) cover heat and cold stress, illumination, indoor air quality, vibration and non-ionising radiation (noise is under the Noise Exposure Regulations). Regulation 21 repealed the Environmental Regulations for Workplaces, 1987 18 months after promulgation: 5 September 2026 according to the Department (6 September 2026 on a calendar count). The overlay had no reference to either set of regulations.
+  edits:
+  - path: jurisdictions/za/statutes/ohsa.yaml
+    line: 41
+    current: |2-
+          effect: "An inspector who finds that any article, substance, plant, machinery, or working environment poses an imminent risk to the health or safety of any person may issue a prohibition notice, prohibiting the use of the article, substance, plant, machinery, or workplace until the risk has been eliminated."
+    proposed: |2-
+          effect: "An inspector who finds that any article, substance, plant, machinery, or working environment poses an imminent risk to the health or safety of any person may issue a prohibition notice, prohibiting the use of the article, substance, plant, machinery, or workplace until the risk has been eliminated."
+
+        physical_agents_regulations_2024:
+          ref: "Physical Agents Regulations, 2024 (OHSA s43; GN 5952 GG 52226, 6 March 2025), reg 21; amended by GN 7149 GG 54177 (20 February 2026)"
+          value: "Physical Agents Regulations replace the Environmental Regulations for Workplaces, 1987"
+          effective_from: "2026-09-05"
+          effective_until: null
+          effect: "An employer or self-employed person whose work may expose any person to a physical agent (such as heat or cold stress, illumination, indoor air quality, vibration or non-ionising radiation) must comply with the Physical Agents Regulations, 2024, including physical agent exposure risk assessment and monitoring, medical screening and surveillance, control measures and records. Regulation 21 repealed the Environmental Regulations for Workplaces, 1987 (GN R.2281) 18 months after promulgation, so the new Regulations now govern alone. Noise is excluded: the Noise Exposure Regulations apply to it (reg 2(3)); they replaced the Noise-Induced Hearing Loss Regulations, 2003 on the same date."
+          note: "The Department of Employment and Labour gives 5 September 2026 as the date the new regulations come into effect; counting 18 months from publication on 6 March 2025 gives 6 September 2026. Before then the 1987 Environmental Regulations were still enforceable."
+  - path: jurisdictions/za/employment-legal/topics/policy-and-handbook.md
+    line: 91
+    current: |-
+      incident reporting, risk assessments. |
+    proposed: |-
+      incident reporting, risk assessments. Since September 2026 the Physical Agents Regulations, 2024 (heat, cold, lighting, indoor air, vibration, non-ionising radiation) and the Noise Exposure Regulations replace the Environmental Regulations for Workplaces, 1987 and the Noise-Induced Hearing Loss Regulations, 2003: update risk assessments and the policy (see `jurisdictions/za/statutes/ohsa.yaml` → `physical_agents_regulations_2024`). |
+  sources:
+  - title: Physical Agents Regulations, 2024, GN 5952, GG 52226 (6 March 2025)
+    locator: reg 21
+    url: https://www.gov.za/sites/default/files/gcis_document/202503/52226gon5952.pdf
+    file: u-e/gn5952.txt
+    quote: |-
+      The Environmental Regulations for Workplaces, 1987 as amended, published as Government Notice No. R. 2281 of 16 October 1987, will be repealed 18-months after the date of promulgation of the Physical Agents Regulations.
+    currency: |-
+      Amended only by GN 7149 (GG 54177, 20 February 2026: reg 3(4)(k) and Tables 2, 4, 6; saved at u-e/gn7149.txt), which does not touch reg 21. GN 6907 (GG 53783, 5 December 2025) amended the 1987 Environmental Regulations and the General Safety Regulations, not reg 21 (per CDH note; notice not opened). No separate commencement or repeal notice found (Perplexity search of gov.za and labour.gov.za).
+  - title: Physical Agents Regulations, 2024
+    locator: reg 2(3)
+    url: https://www.gov.za/sites/default/files/gcis_document/202503/52226gon5952.pdf
+    file: u-e/gn5952.txt
+    quote: |-
+      The provisions of these Regulations do not apply in the case of noise, where the Noise Exposure Regulations apply.
+    currency: As above.
+  - title: 'DEL media advisory: launch of Noise Exposure and Physical Agents Regulations (9 April 2025)'
+    locator: advisory
+    url: https://www.labour.gov.za/Media-Desk/Media-Advisory/Pages/Department-of-Employment-and-Labour-launches-amended-Noise-Exposure-and-Physical-Agents-Regulations.aspx
+    file: u-e/del-par.txt
+    quote: |-
+      The launch follows the amendments and replacement to the Noise-Induced Hearing Loss Regulations of 2003 and the Environmental Regulations Workplaces of 1987, with the new Noise Exposure Regulations as well as the Physical Agents Regulations respectively.
+    currency: |-
+      Regulator guidance. Same page: 'two new regulations which are coming into effect from 5 September 2026'.
+  second_opinion: |-
+    Perplexity search showed commentators split between 5 September (DEL, Tabacks) and 6 September 2026 (grcshop, saueo). Verified reg 21 wording and the DEL advisory. The date difference no longer matters for current advice; the YAML uses DEL's date and notes the other.
+  knock_on:
+  - No eval covers OHSA physical agents.
+  - The Noise Exposure Regulations (GN 5953) are mentioned but not given a YAML entry; add one if the practitioner wants it.
+  confidence: high
+- id: UE08
+  title: 'Draft reviewed Code of Good Practice on EE plans (GN 7719, GG 55046): draft only'
+  verdict: not_yet_law
+  law: |-
+    On 24 July 2026 the Minister published a Draft Reviewed Code of Good Practice on the Preparation, Implementation and Monitoring of the EE Plan for 60 days' public comment (GN 7719, GG 55046, under EEA s55(1)). No final Code had been gazetted by 2 December 2026, so it is not in force.
+  edits:
+  - path: jurisdictions/za/statutes/eea.yaml
+    line: 74
+    current: |2-
+          note: "Reporting/plan cycle dates flow from the 2025 regulations; confirm current DEL reporting deadlines each cycle. The Minister may issue an EE compliance certificate under s53 (requested on form EEA15, issued on EEA16A for designated employers) only if the employer met each applicable sectoral target or raised a reasonable ground for not meeting it, and has met the other s53(6) conditions; an employer tendering to an organ of state must attach this certificate or a verified declaration of compliance (s53(1)(b)). EEA13 is the EE plan template, not the certificate."
+    proposed: |2-
+          note: "Reporting/plan cycle dates flow from the 2025 regulations; confirm current DEL reporting deadlines each cycle. The Minister may issue an EE compliance certificate under s53 (requested on form EEA15, issued on EEA16A for designated employers) only if the employer met each applicable sectoral target or raised a reasonable ground for not meeting it, and has met the other s53(6) conditions; an employer tendering to an organ of state must attach this certificate or a verified declaration of compliance (s53(1)(b)). EEA13 is the EE plan template, not the certificate. A draft reviewed Code of Good Practice on the Preparation, Implementation and Monitoring of the EE Plan (GN 7719, GG 55046, 24 July 2026) was published for 60 days' comment; it is a draft only and must not be applied as the Code until a final Code is gazetted."
+  sources:
+  - title: 'GN 7719, GG 55046 (24 July 2026): Draft Reviewed Code of Good Practice on the Preparation and Implementation of the Employment Equity Plan'
+    locator: notice
+    url: https://www.gov.za/sites/default/files/gcis_document/202607/55046gon7719.pdf
+    file: u-e/gn7719.txt
+    quote: |-
+      hereby publish this notice on the Draft Reviewed Code of Good Practice on the Preparation and Implementation of the Employment Equity Plan for public comment for 60 days from the date of publication.
+    currency: |-
+      No final Code found (Perplexity search, month filter, of gov.za and commentary; Sage 5 November 2026 and Tech4Law 23 November 2026 still describe it as a draft).
+  knock_on:
+  - 'Watchlist (watchlist agent): add ''Draft reviewed EE Plan Code (GN 7719, GG 55046), comment closed about 22 September 2026''.'
+  confidence: high
+- id: UE09
+  title: 'Earnings threshold ref: add GN 7384; NMW 2027 not yet set'
+  verdict: confirmed
+  law: |-
+    The current BCEA s6(3) earnings threshold is R269 600.90 a year from 1 May 2026 under GN 7384, GG 54544 (17 April 2026); only the GN number was missing from bcea.yaml. The national minimum wage is R30.23 an hour from 1 March 2026 (GN R.7083); the 2027 rate is not yet set: the Commission invited representations by 4 September 2026 (GN R.7772, GG 55135) and the Minister fixes the rate by notice under National Minimum Wage Act s6(5).
+  edits:
+  - path: jurisdictions/za/statutes/bcea.yaml
+    line: 31
+    current: |2-
+          ref: "BCEA s6(3), GG 54544"
+    proposed: |2-
+          ref: "BCEA s6(3), GN 7384 GG 54544"
+  - path: jurisdictions/za/statutes/sectoral-determinations.yaml
+    line: 125
+    current: |2-
+          effect: "Every worker is entitled to a national minimum wage of not less than R30.23 per ordinary hour worked. This is the current rate, reviewed annually by the National Minimum Wage Commission."
+    proposed: |2-
+          effect: "Every worker is entitled to a national minimum wage of not less than R30.23 per ordinary hour worked. This is the current rate, reviewed annually by the National Minimum Wage Commission."
+          note: "The 2027 adjustment had not been made at 2 December 2026. The Commission began its review with GN R.7772 (GG 55135, 5 August 2026; representations by 4 September 2026); the Minister fixes any new rate, and its binding date, by notice under s6(5). Check for that notice before relying on this rate after February 2027."
+  sources:
+  - title: 'Determination: Earnings Threshold, GN 7384, GG 54544, 17 April 2026'
+    locator: notice (scanned page, transcribed; reused from approved batch 2)
+    url: https://www.labour.gov.za/DocumentCenter/Regulations%20and%20Notices/Notices/Basic%20Conditions%20of%20Employment/Basic%20Conditions%20of%20Employment%20Act_Determination%20Earnings%20Threshold2026.pdf
+    file: b2a/lab-thr2026/gn7384-transcript.txt
+    quote: |-
+      NO. 7384 17 April 2026
+    currency: |-
+      No later s6(3) determination found (Perplexity search of gov.za and labour.gov.za, month filter, 2 December 2026).
+  - title: 'GN R.7772, GG 55135 (5 August 2026): National Minimum Wage Act, investigation into the national minimum wage, invitation for written representations'
+    locator: notice
+    url: https://www.gov.za/sites/default/files/gcis_document/202608/55135rg12031gon7772.pdf
+    file: u-e/gn7772.txt
+    quote: |-
+      or be sent to nmwreview@labour.gov.za by 04 September 2026.
+    currency: |-
+      Opens the 2027 review. Press reports of 2 December 2026 (TimesLive, News24, acts.co.za) say the Commission gazetted its report that day recommending CPI + 1% from 1 March 2027, comments by 11 January 2027; the Gazette was not located, and in any case it is a recommendation, not a rate.
+  - title: National Minimum Wage Amendment 2026, GN R.7083, GG 54075 (3 February 2026)
+    locator: preamble, s6(5)
+    url: https://www.gov.za/documents/notices/national-minimum-wage-act-national-minimum-wage-amendment-2026-3-feb-2026
+    file: med-e1/gnr7083-gg54075.txt
+    quote: |-
+      hereby in terms of section 6(5) of the National
+    currency: |-
+      Reused from approved MED items; current rate until a 2027 notice.
+  knock_on:
+  - 'Watchlist (watchlist agent): 2027 NMW: Commission recommendation reported 2 December 2026 (CPI + 1%, comments by 11 January 2027); Minister''s s6(5) notice expected February 2027.'
+  - The same note could be added to the domestic, farm, hospitality and EPWP 2026 entries; left out to keep the change minimal.
+  confidence: high

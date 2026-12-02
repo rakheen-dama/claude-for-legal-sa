@@ -1,0 +1,694 @@
+- id: UL01
+  title: 'Rule 41A mediation notices; Gauteng mandatory mediation for civil trials (22 Apr 2025, amended 27 Oct 2025 and 25 Nov 2026)'
+  verdict: confirmed
+  law: 'Uniform Rule 41A(2) (as substituted from 4 July 2025): every new action or application must be served with a notice saying whether the plaintiff or applicant agrees to or opposes mediation; the defendant or respondent serves its own notice no later than its plea or answering affidavit (urgent applications may be excused). In the Gauteng Division the Judge President''s Mediation Directive (in force 22 April 2025) makes a mediator''s report a precondition to any civil trial date and withdrew trial dates set down after 1 January 2027; the 27 October 2025 amendments allow a joint minute or Umpire''s direction where the dispute cannot be mediated, and the 25 November 2026 amendments route an unanswered Rule 41A notice through a Rule 30A notice (10 days) to an application for a default judgment roll date (Protocol para 4.9A).'
+  edits:
+  - path: jurisdictions/za/litigation-legal/practice-profile-template.md
+    line: 544
+    current: |-
+      - Voluntary in most commercial disputes (no mandatory court-annexed mediation as of right, though some divisions have voluntary mediation rules).
+    proposed: |-
+      - Every new High Court action or application must be served with a Rule 41A notice stating whether the party agrees to or opposes mediation; the defendant or respondent serves its notice by its plea or answering affidavit at the latest (Uniform Rule 41A(2)). Mediation itself is voluntary in most divisions.
+      - **Gauteng Division (Pretoria and Johannesburg): mediation is mandatory for civil trials.** No trial date is allocated unless the request comes with a mediator's report (or, since 27 October 2025, a joint minute or Umpire's direction that the dispute cannot be mediated); trial dates set down after 1 January 2027 were withdrawn (Judge President's Mediation Directive and Protocol of 22 April 2025, as amended 27 October 2025 and 25 November 2026). Since 25 November 2026 an unanswered Rule 41A notice is followed by a Rule 30A notice (10 days) and then an application to the registrar for a date on the default judgment roll (Protocol para 4.9A).
+  - path: jurisdictions/za/litigation-legal/topics/court-structure-and-procedure.md
+    line: 75
+    current: |-
+      | 11. Judgment | Court delivers (sometimes reserved) | Days to months after trial |
+    proposed: |-
+      | 11. Judgment | Court delivers (sometimes reserved) | Days to months after trial |
+
+      **Mediation (Rule 41A):** Serve a Rule 41A notice (agree to or oppose mediation) with every summons or notice of motion; a defendant or respondent serves its notice by its plea or answering affidavit at the latest (Uniform Rule 41A(2)). **Gauteng Division:** no civil trial date is allocated without a mediator's report, or a joint minute or Umpire's direction that the dispute cannot be mediated (Judge President's Mediation Directive of 22 April 2025, as amended 27 October 2025 and 25 November 2026). An unanswered Rule 41A notice is followed by a Rule 30A notice and an application for a default judgment roll date (Protocol para 4.9A). Check the division's current directive before requesting a trial date.
+  - path: jurisdictions/za/commercial-legal/topics/dispute-resolution.md
+    line: 148
+    current: |-
+      | Trial date allocated | 12-36 months after close of pleadings (varies by division) |
+    proposed: |-
+      | Trial date allocated | 12-36 months after close of pleadings (varies by division). Gauteng: only on a mediator's report under the Mediation Directive of 22 April 2025 (as amended); fresh enrolments within 18 months of a compliant request |
+  - path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+    line: 160
+    current: |-
+      4. **Exhaustion of internal remedies (PAJA s7(2)):** A court may not review an administrative action until internal remedies have been exhausted, unless the court, in exceptional circumstances, exempts the applicant.
+    proposed: |-
+      4. **Exhaustion of internal remedies (PAJA s7(2)):** A court may not review an administrative action until internal remedies have been exhausted, unless the court, in exceptional circumstances, exempts the applicant.
+
+      ### 4.6 Mediation notice (Rule 41A)
+
+      Every new High Court action or application must be served with a notice stating whether the plaintiff or applicant agrees to or opposes mediation; the defendant or respondent must serve its own notice no later than its plea or answering affidavit (Uniform Rule 41A(2)). In the Gauteng Division, including RAF matters, no civil trial date is allocated without a mediator's report (Mediation Directive of 22 April 2025, as amended).
+  sources:
+  - title: GN R6230, GG 52750, 30 May 2025 (Uniform Rules amendment)
+    locator: rule 41A(2)(a)-(b); commencement item 5
+    url: https://www.justice.gov.za/legislation/notices/2025/20250530-gg52750rg11838gon6230-RB-HC.pdf
+    file: u-l/gon6230-ocr.txt
+    quote: |-
+      “(2)(a) In every new action or application proceeding, the plaintiff or applicant
+      shall, together with the summons or combined summons or notice of motion, serve on
+      each defendant or respondent a notice indicating whether such plaintiff or applicant
+    currency: OCR of the gazette page images. Commencement 4 July 2025 (item 5, same file). Later Uniform Rules amendments GN R6504, R6753, R6975, R7531 and R7532 were indexed and do not touch rule 41A.
+  - title: GN R6230 (same), rule 41A(2)(b)
+    locator: rule 41A(2)(b)
+    url: https://www.justice.gov.za/legislation/notices/2025/20250530-gg52750rg11838gon6230-RB-HC.pdf
+    file: u-l/gon6230-ocr.txt
+    quote: |-
+      or a notice of intention to oppose, or at any time thereafter, but not later than the
+      delivery of a plea or answering affidavit, serve on each plaintiff or applicant or the
+    currency: As above.
+  - title: Directive introducing Mandatory Mediation in the Gauteng Division, 22 April 2025 (judiciary.org.za)
+    locator: paras 2, 12, 13
+    url: https://www.judiciary.org.za/images/Directives/Directives_2025/DIRECTIVE%20ON%20MEDIATION%20IN%20THE%20GAUTENG%20DIVISION%20-%2022042025.pdf
+    file: u-l/gp-mediation-directive-2025.txt
+    quote: |-
+      13. With effect from the date of this Directive, no case shall be issued a trial date
+      unless the request is accompanied by a report on the mediation as
+      contemplated in the Protocol
+    currency: Official copy on judiciary.org.za (Gauteng directives page, still listed 2 Dec 2026). Amended 27 October 2025 and 25 November 2026 (below); neither removes para 13.
+  - title: Mediation Protocol for the Gauteng Division, 22 April 2025 (judiciary.org.za)
+    locator: para 2.2.1
+    url: https://www.judiciary.org.za/images/Directives/Directives_2025/MEDIATION%20PROTOCOL%20FOR%20THE%20GAUTENG%20DIVISION%20-%2022042025.pdf
+    file: u-l/gp-mediation-protocol-2025.txt
+    quote: |-
+      2.2.1. This Protocol applies to all civil trials in the Gauteng Division, including but not limited
+      to commercial disputes, delictual claims, family disputes and personal injury claims
+      (including, specifically, all actions where habitual litigants such as the Road Accident
+    currency: Official copy; amended as below.
+  - title: Amendments to the Revised Directive Introducing Mandatory Mediation and to the Mediation Protocol, 27 October 2025 (Acting JP Ledwaba)
+    locator: para A.1
+    url: https://www.ppv.co.za/wp-content/uploads/2025/10/Amendments-to-the-Revised-Directive-Introducing-Mandatory-Mediation-in-the-Gauteng-Division-and-to-the-Mediation-Protocol.pdf
+    file: u-l/gp-mediation-amendments-20251027.txt
+    quote: |-
+      1. The following is added to the end of paras 13, 17 and 19.1 of the Mediation
+      Directive: “or in matters not being capable of being mediated by virtue of
+    currency: OCR of the copy circulated by the Pretoria Attorneys Association; not found on judiciary.org.za. Judiciary.org.za Johannesburg civil rolls refer to the Directive "as amended on 27 October 2025".
+  - title: Amendments to the Mandatory Mediation Directive and Protocol in the Gauteng Division, 25 November 2026 (JP Ledwaba)
+    locator: paras 6 and 11 (new Protocol para 4.9A)
+    url: https://circlechambers.co.za/wp-content/uploads/AMENDMENTS%20TO%20THE%20MANDATORY%20MEDIATION%20DIRECTIVE%20PROTOCOL%20IN%20THE%20GAUTENG%20DIVISION.pdf
+    file: u-l/gp-mediation-amendments-20261125-ocr.txt
+    quote: |-
+      Those matters are henceforth simply to be dealt with by way of Rule 30A
+      notices and that the aggrieved parties be entitled, upon non-compliance to
+      apply directly to the registrar for enrollment on the default judgment roll.
+    currency: OCR of a copy posted by an advocates' chambers; not yet on judiciary.org.za's Gauteng directives page (checked 2 Dec 2026). The signature date is partly illegible in the scan; reports (bizcommunity, 30 Nov 2026) give 25 November 2026.
+  - title: Same, para 11 (Protocol para 4.9A)
+    locator: para 11
+    url: https://circlechambers.co.za/wp-content/uploads/AMENDMENTS%20TO%20THE%20MANDATORY%20MEDIATION%20DIRECTIVE%20PROTOCOL%20IN%20THE%20GAUTENG%20DIVISION.pdf
+    file: u-l/gp-mediation-amendments-20261125-ocr.txt
+    quote: |-
+      expiry of the period called for in the Rule 30A notice and if no reply has been
+      delivered as called for in such notice, apply to the relevant Registrar for the
+    currency: As above.
+  knock_on:
+  - 'watchlist: confirm the 25 November 2026 amendments are posted on judiciary.org.za (official copy) and track any further amendment of the Gauteng Directive/Protocol'
+  - 'Other divisions: no equivalent mandatory-mediation directive was looked for beyond Gauteng; the edits state only Rule 41A (national) and Gauteng'
+  confidence: medium
+  second_opinion: |-
+    Perplexity found the 22 April 2025 Directive and Protocol on judiciary.org.za, the 27 October 2025 amendments (Pretoria Attorneys Association copy) and the 25 November 2026 amendments (chambers copy, bizcommunity report). Each was opened and read; the Directive and Protocol texts are official, the two amendment notices are secondary copies, hence medium confidence. One summary (globallegalinsights) said the Directive was "revised 9 June 2025"; no such revision was found.
+
+- id: UL02
+  title: 'Magistrates'' Courts Rules: address within jurisdiction or 25 km (28 Nov 2025), compulsory attorney email, e-justice; rules 18/43A/51 (3 Jul 2026)'
+  verdict: confirmed
+  law: 'From 28 November 2025 (GN R6752, corrected by GN R6825) a summons, notice of intention to defend and application notices must give a physical address within the court''s jurisdiction or within 25 km of the courthouse, plus an email address; the 15 km rule is gone. Where a party has an attorney, an email address and service by email are compulsory in addition to any other method (rules 5(3), 13(3), 55(1)). "Deliver" now means serve and file through the e-justice system or the conventional method (rule 2), and non-process documents are served at the address for service by hand, registered post, fax or email, through the e-justice system where both parties are registered users (rule 9(9)(a)). From 3 July 2026 GN R7530 applies the same 25 km test to rules 18(8) and 43A and makes appeal security no longer automatic (rule 51(4)).'
+  edits:
+  - path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+    line: 70
+    current: |-
+      ### 2.5 Address for service (Rule 5)
+
+      A party who sues or appears in the Magistrates' Court must give an address for service **within 15km of the courthouse** where three or more attorneys practise (Rule 5(1)). In smaller towns where fewer than three attorneys practise, the court may direct an appropriate address. The address for service must be a physical address (not a post office box).
+    proposed: |-
+      ### 2.5 Address for service (Rules 5(3), 13(3) and 55(1))
+
+      A summons (rule 5(3)(a)), a notice of intention to defend (rule 13(3)(a)) and an applicant's or opposing respondent's notice (rule 55(1)(e) and (g)) must give a **physical address within the court's jurisdiction or within 25 kilometres of the courthouse**, an email address and a postal address. The old rule (within 15 km where three or more attorneys practise) was removed from 28 November 2025 (GN R6752, corrected by GN R6825). From 3 July 2026 the same 25 km test applies to addresses under rules 18(8) and 43A (GN R7530). Where a party is represented by an attorney, an email address is compulsory and service by email is compulsory in addition to any other preferred method. The address for service must be a physical address (not a post office box).
+  - path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+    line: 78
+    current: |-
+      Rule 1's definition of "deliver" includes electronic delivery **by agreement between the parties or by court order**. Without such agreement, process must be served by the sheriff in the traditional manner.
+
+      Practical steps for electronic service by agreement:
+      1. Record the agreement in writing (an email exchange suffices).
+      2. Specify the email address to which documents will be delivered.
+      3. Specify the time at which emailed documents will be deemed delivered (e.g., if sent before 16:00, same day; after 16:00, next business day).
+      4. Keep records of all delivery correspondence.
+    proposed: |-
+      Since 28 November 2025 "deliver" means to serve copies on all parties and file the original with the registrar or clerk, either through the e-justice system or by the conventional (paper) method (rule 2(1), GN R6752). The e-justice system applies only in courts where it is in operation (rule 2A). Documents that are not process of the court may be served at the address for service by hand, registered post, fax or email; where both parties are registered e-justice users, service other than by the sheriff must go through the e-justice system, and service on a party who is not a registered user uses the conventional method, with proof of service filed with the original (rule 9(9)(a)). Process is still served by the sheriff (section 2.1).
+
+      Practical steps:
+      1. If the client is represented, give an email address in the summons, notice of intention to defend or application: service by email is then compulsory in addition to any other method (rules 5(3)(b), 13(3), 55(1)).
+      2. File proof of electronic service: confirmation that service was effected electronically, the email address used and the electronic delivery receipt (rule 9A).
+      3. Keep records of all delivery correspondence.
+  - path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+    line: 105
+    current: |-
+      1. State the defendant's address for service (within 15km of the courthouse — Rule 5).
+    proposed: |-
+      1. State the defendant's physical address within the court's jurisdiction or within 25 km of the courthouse, email address (compulsory if represented) and postal address, and select the preferred address for service (rule 13(3)(a)).
+  sources:
+  - title: GN R6752, GG 53572, 24 October 2025 (MCR amendment)
+    locator: rule 5(3)(a)(i)
+    url: https://www.justice.gov.za/legislation/notices/2025/20251024-gg53572rg11899gon6752-RB-MC.pdf
+    file: u-l/20251024-gg53572rg11899gon6752-RB-MC.txt
+    quote: |-
+      the plaintiff and shall bear the attorney's physical address situated in an area either
+      within the court’s jurisdiction or within 25 kilometres of the courthouse and the
+      attorney’s electronic mail address at which plaintiff will accept service of all subsequent
+    currency: Commencement 28 November 2025 (item 21). Later MCR amendments read - GN R6825 (correction of item 14, rule 55, same 25 km wording), GN R6974 (rule 2 'affidavit' only), GN R7178 (Table B tariff only), GN R7530 (rules 18, 43A, 51, 52A, 58 and forms) - none changes rules 5(3) or 13(3).
+  - title: GN R6752 (same), rule 13(3)(a)-(b)
+    locator: rule 13(3)(a)(i), (b)
+    url: https://www.justice.gov.za/legislation/notices/2025/20251024-gg53572rg11899gon6752-RB-MC.pdf
+    file: u-l/20251024-gg53572rg11899gon6752-RB-MC.txt
+    quote: |-
+      residential or business address in an area either within the
+      court’s jurisdiction or within 25 kilometres of the courthouse,
+      electronic mail address, postal address and, where available,
+    currency: As above.
+  - title: GN R6752 (same), rule 13(3)(b) proviso
+    locator: rule 13(3)(b)
+    url: https://www.justice.gov.za/legislation/notices/2025/20251024-gg53572rg11899gon6752-RB-MC.pdf
+    file: u-l/20251024-gg53572rg11899gon6752-RB-MC.txt
+    quote: |-
+      address and, if so, shall state such preferred manner of service: Provided that
+      where the defendant is represented by an attorney service by electronic mail
+      shall be compulsory in addition to any other preferred method of service.”.
+    currency: As above.
+  - title: GN R6752 (same), rule 2(1) 'deliver' and rule 2A
+    locator: rule 2(1) "deliver"; rule 2A
+    url: https://www.justice.gov.za/legislation/notices/2025/20251024-gg53572rg11899gon6752-RB-MC.pdf
+    file: u-l/20251024-gg53572rg11899gon6752-RB-MC.txt
+    quote: |-
+      'deliver' means to serve copies on all parties and file the original with the
+      registrar or clerk of the court, either through the e-justice system or the
+      conventional method
+    currency: As above.
+  - title: GN R6752 (same), rule 9(9)(a)
+    locator: rule 9(9)(a)
+    url: https://www.justice.gov.za/legislation/notices/2025/20251024-gg53572rg11899gon6752-RB-MC.pdf
+    file: u-l/20251024-gg53572rg11899gon6752-RB-MC.txt
+    quote: |-
+      (aa) where the party effecting service and the party being
+      served are registered users, service of a document,
+      other than service by the sheriff or as ordered by the
+      court, shall be done through the e-justice system; and
+    currency: As above.
+  - title: GN R6752 (same), commencement
+    locator: item 21
+    url: https://www.justice.gov.za/legislation/notices/2025/20251024-gg53572rg11899gon6752-RB-MC.pdf
+    file: u-l/20251024-gg53572rg11899gon6752-RB-MC.txt
+    quote: 21. These Rules come into operation on 28 November 2025.
+    currency: Commencement stated in the notice itself.
+  - title: GN R6825, GG 53661, 14 November 2025 (correction of GN R6752 item 14)
+    locator: rule 55(1)(e)(i)
+    url: https://www.justice.gov.za/legislation/notices/2025/20251114-gg53661rg11905gon6825-RB-MC-Correction.pdf
+    file: u-l/20251114-gg53661rg11905gon6825-RB-MC-Correction.txt
+    quote: |-
+      the applicant is represented by an attorney the appointment of an electronic mail
+      address shall be compulsory, in addition to that of a physical address;”.
+    currency: Correction notice published before commencement; substitutes item 14 of GN R6752.
+  - title: GN R7530, GG 54757, 29 May 2026 (MCR amendment)
+    locator: rule 18(8); commencement item 8
+    url: https://www.justice.gov.za/legislation/notices/2026/20260529-gg54757-RG7530-RB-MagistrateCourt.pdf
+    file: u-l/20260529-gg54757-RG7530-RB-MagistrateCourt.txt
+    quote: |-
+      of the court at which such notice must be delivered] situated in an area either
+      within the court’s jurisdiction or within 25 kilometres of the courthouse.”.
+    currency: 'Commencement: "These Rules and Forms come into operation on 03 July 2026" (item 8, same file). Latest MCR notice on the justice.gov.za list (checked 2 Dec 2026).'
+  knock_on:
+  - 'MCR rule 51(4) (appeal security no longer automatic from 3 July 2026) is added in UL03''s appeals edit together with Uniform Rule 49(13)'
+  - 'statutes/magistrates-courts.yaml (mirrored in kazi-legal-za/data) is not changed: it does not state the address rule'
+  confidence: high
+
+- id: UL03
+  title: 'Uniform Rules e-justice amendments (GN R6975, from 30 Jan 2026); Court Online (NW exclusive from 13 Apr 2026; KZN directive from 1 Jun 2026); appeal security (3 Jul 2026)'
+  verdict: confirmed
+  law: 'From 30 January 2026 (GN R6975) "deliver" in the Uniform Rules means serve on all parties and file the original through the e-justice system or the conventional method; the e-justice system applies in courts where it is in operation (rule 1A); between registered users, service other than by the sheriff must go through it, and service on an unregistered party uses the conventional method with proof of service filed (rule 1B(17)); documents filed after the rule 3 closing time are filed on the next court day (rule 1B(11)(b)). Divisional directives decide the rest: North West has required all filing and service through the e-justice system since 13 April 2026; in KwaZulu-Natal all new cases from 1 April 2025 must be uploaded on Court Online (Directive 1 of 2026, from 1 June 2026). From 3 July 2026 appeal security is no longer automatic in the High Court (rule 49(13), GN R7532) or the Magistrates'' Courts (rule 51(4), GN R7530): a party must apply, on good cause.'
+  edits:
+  - path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+    line: 288
+    current: |-
+      Documents are filed at the **Registrar's office**. Gauteng and Western Cape have implemented e-filing portals. Hard copy filing is still accepted. Urgent applications are filed with the duty registrar and must be accompanied by a certificate of urgency.
+    proposed: |-
+      Documents are filed at the **Registrar's office**. From 30 January 2026 the Uniform Rules provide for an e-justice system (Court Online) in the divisions where it is in operation (rules 1A and 1B, GN R6975). Between registered users, service other than by the sheriff must go through the system; with a party who is not registered, use the conventional method and file proof of service (rule 1B(17)). Documents filed on the system after the rule 3 closing time are deemed filed on the next court day (rule 1B(11)(b)). Whether paper filing is still allowed depends on the division's directive: the North West Division has required all filing and service through the e-justice system since 13 April 2026 (hard copy filing is not regarded as proper filing); in KwaZulu-Natal all new cases from 1 April 2025 must be on Court Online (Directive 1 of 2026). Check the division's current directive before filing. Urgent applications are filed with the duty registrar and must be accompanied by a certificate of urgency.
+  - path: jurisdictions/za/litigation-legal/topics/court-structure-and-procedure.md
+    line: 89
+    current: |-
+      **Urgent applications:** Rule 6(12) — applicant must show urgency and that ordinary time periods would defeat the object of the application.
+    proposed: |-
+      **Urgent applications:** Rule 6(12) — applicant must show urgency and that ordinary time periods would defeat the object of the application.
+
+      **Filing and service (e-justice):** From 30 January 2026 "deliver" means serve on all parties and file the original through the e-justice system (Court Online) or the conventional method (rule 1, GN R6975). The system applies where it is in operation (rule 1A); between registered users, service other than by the sheriff must go through it (rule 1B(17)). Divisional directives set the details: North West has required e-filing and e-service exclusively since 13 April 2026; KwaZulu-Natal requires Court Online for all cases issued from 1 April 2025.
+  - path: jurisdictions/za/litigation-legal/topics/court-structure-and-procedure.md
+    line: 138
+    current: |-
+      3. If SCA refuses → may petition ConCourt if a constitutional issue arises
+    proposed: |-
+      3. If SCA refuses → may petition ConCourt if a constitutional issue arises
+
+      **Security for appeal costs:** From 3 July 2026 security is no longer automatic. A party wanting security must apply, on good cause, to the court granting leave or the court of appeal; the registrar (or clerk) fixes the amount only if the court orders security (Uniform Rule 49(13), GN R7532; Magistrates' Courts Rule 51(4), GN R7530).
+  sources:
+  - title: GN R6975, GG 53897, 24 December 2025 (Uniform Rules amendment)
+    locator: rule 1 "deliver"
+    url: https://www.justice.gov.za/legislation/notices/2025/20251224-gg53897rg11922gon6975-RB-HC.pdf
+    file: u-l/20251224-gg53897rg11922gon6975-RB-HC.txt
+    quote: |-
+      “'deliver' means to serve copies on all parties and file the original with the
+      registrar, either through the e-justice system or the conventional method
+    currency: 'Commencement: "These Rules come into operation on 30 January 2026" (item 15, same file). Later High Court amendments GN R7531 (rule 54, Form 16B) and GN R7532 (rule 49(13)) do not touch rules 1, 1A or 1B.'
+  - title: GN R6975 (same), rules 1A and 1B(17)
+    locator: rules 1A, 1B(17)(a)
+    url: https://www.justice.gov.za/legislation/notices/2025/20251224-gg53897rg11922gon6975-RB-HC.pdf
+    file: u-l/20251224-gg53897rg11922gon6975-RB-HC.txt
+    quote: |-
+      (17) (a) Where the party effecting service and the party being
+      served are registered users, service of a document, other than service by the
+      sheriff or as ordered by the court, shall be done through the e-justice system.
+    currency: As above.
+  - title: GN R6975 (same), rule 1B(11)(b)
+    locator: rule 1B(11)(b)
+    url: https://www.justice.gov.za/legislation/notices/2025/20251224-gg53897rg11922gon6975-RB-HC.pdf
+    file: u-l/20251224-gg53897rg11922gon6975-RB-HC.txt
+    quote: |-
+      (b) Documents filed on the e-justice system after the
+      closing time prescribed by rule 3 shall be deemed to have been filed on the next
+      court day.
+    currency: As above.
+  - title: North West Division Practice Directives, Amendment 1 of 2026 (judiciary.org.za)
+    locator: PD 23(1)
+    url: https://www.judiciary.org.za/images/Directives/Directives_2026/Draft%20Practice%20Directives%20Amendment%201%20of%202026.pdf
+    file: u-l/nw-practice-directives-amendment1-2026.txt
+    quote: |-
+      (1) With effect from 13 April 2026, all filing and service of documents must be conducted
+      exclusively via the e-justice system. The conventional method of filing in hard copy at the
+    currency: Listed on judiciary.org.za's North West directives page as "Practice Directives Amendment 1 of 2026" (18 March 2026). The file name says "Draft" and the cover retains a drafting note ("Update QR destination URL before publication"); no later version was listed.
+  - title: KwaZulu-Natal Division Directive 1 of 2026, Revised Practice Directives for Court Online and CaseLines (judiciary.org.za)
+    locator: para 3.1; applicability
+    url: https://www.judiciary.org.za/images/Directives/Directives_2026/KZN%20Court%20Online%20Directives%20(Final%20June%202026).pdf
+    file: u-l/kzn-court-online-directive1-2026.txt
+    quote: 3.1 All new cases initiated from 1 April 2025 must be uploaded onto Court Online.
+    currency: '"These directives are appplicable from 1 June 2026" (same file). Listed on judiciary.org.za KZN directives page under 1 June 2026.'
+  - title: GN R7532, GG 54757, 29 May 2026 (Uniform Rules amendment)
+    locator: rule 49(13)(a); commencement item 3
+    url: https://www.justice.gov.za/legislation/notices/2026/20260529-gg54757-RG7532-RB-HighCourt.pdf
+    file: u-l/20260529-gg54757-RG7532-RB-HighCourt.txt
+    quote: |-
+      costs of appeal.] A party desiring security for costs may, upon good cause,
+      apply to the court granting leave to appeal or to the court of appeal, for such
+      security for costs to be provided.
+    currency: 'Commencement: "These Rules come into operation on 03 July 2026" (item 3, same file). Latest High Court rules notice on the justice.gov.za list (checked 2 Dec 2026).'
+  - title: GN R7530, GG 54757, 29 May 2026 (MCR amendment)
+    locator: rule 51(4)(a)
+    url: https://www.justice.gov.za/legislation/notices/2026/20260529-gg54757-RG7530-RB-MagistrateCourt.pdf
+    file: u-l/20260529-gg54757-RG7530-RB-MagistrateCourt.txt
+    quote: |-
+      A party desiring to apply for security for costs may, upon good cause, apply to the court
+      granting leave to appeal or to the court of appeal, for such security for costs to be provided.
+    currency: In force 3 July 2026 (item 8).
+  knock_on:
+  - 'Western Cape and other divisions: the old text said Gauteng and Western Cape had e-filing portals; Gauteng/Western Cape directives were not re-read, so the proposal names only North West and KwaZulu-Natal and tells the user to check the division''s directive'
+  - 'URC rule 49(1)(b) (leave to appeal within 15 days) was re-enacted unchanged in substance by GN R6975; court-structure-and-procedure.md:136 stays correct'
+  confidence: high
+
+- id: UL04
+  title: 'LPC annual fees: tiered R2,295-R6,800 from 1 January 2026 (Notice 3682, GG 53814)'
+  verdict: confirmed
+  law: 'From 1 January 2026 the annual fee payable to the Legal Practice Council under rule 4 (VAT inclusive) is R2,295 for practitioners practising less than 3 years, R5,355 for over 4-10 years, R5,900 for 11-20 years, R6,350 for 21 years and above and R6,800 for Senior Counsel (LPC Notice 3682 of 2025, GG 53814, 12 December 2025). The 2025 fees shown in the same notice were R2,135 and R4,980. The overlay''s R2,500 and R1,500 (first-year) figures match neither year and no source for them was found.'
+  edits:
+  - path: jurisdictions/za/statutes/lpc-rules.yaml
+    line: 44
+    current: |2-
+        annual_fee_practitioner:
+          ref: "LPC Rule 4.1.1"
+          value: 2500
+          currency: "ZAR"
+          unit: "per year"
+          effective_from: null
+          effective_until: null
+          effect: "Practising legal practitioners pay R2,500 annual fee to the Council. First-year practitioners pay R1,500."
+
+        annual_fee_first_year:
+          ref: "LPC Rule 4.1.1 proviso"
+          value: 1500
+          currency: "ZAR"
+          unit: "per year"
+          effective_from: null
+          effective_until: null
+          effect: "Legal practitioners in their first year of practice pay a reduced annual fee of R1,500."
+    proposed: |2-
+        annual_fee_practitioner:
+          ref: "LPC Rules rule 4.1 (2025 amounts as shown in the 'FEES 2025' column of LPC Notice 3682 of 2025, GG 53814)"
+          value: 4980
+          currency: "ZAR"
+          unit: "per year"
+          effective_from: null
+          effective_until: "2025-12-31"
+          effect: "Closed historical entry. In 2025 the annual fee payable to the Council (VAT inclusive) was R4,980 for every tier other than practitioners practising for less than 3 years (see annual_fee_first_year)."
+          note: "The earlier R2,500 figure had no traceable source and was replaced. Superseded by annual_fee_2026 from 2026-01-01."
+
+        annual_fee_first_year:
+          ref: "LPC Rules rule 4.1 (2025 amounts as shown in the 'FEES 2025' column of LPC Notice 3682 of 2025, GG 53814)"
+          value: 2135
+          currency: "ZAR"
+          unit: "per year"
+          effective_from: null
+          effective_until: "2025-12-31"
+          effect: "Closed historical entry. In 2025 legal practitioners practising for less than 3 years paid an annual fee of R2,135 (VAT inclusive)."
+          note: "The earlier R1,500 first-year figure had no traceable source and was replaced. Superseded by annual_fee_2026 from 2026-01-01."
+
+        annual_fee_2026:
+          ref: "LPC Rules rule 4.1; LPC Notice 3682 of 2025 (GG 53814, 12 December 2025), Schedule 1"
+          value: "R2,295 (less than 3 years); R5,355 (over 4-10 years); R5,900 (11-20 years); R6,350 (21 years and above); R6,800 (Senior Counsel)"
+          currency: "ZAR"
+          unit: "per year, VAT inclusive"
+          effective_from: "2026-01-01"
+          effective_until: null
+          effect: "From 1 January 2026 the annual fee payable to the Council by all legal practitioners is tiered by years of practice: R2,295 for less than 3 years, R5,355 for over 4 to 10 years, R5,900 for 11 to 20 years, R6,350 for 21 years and above, and R6,800 for Senior Counsel."
+          note: "As gazetted, Schedule 1 states no tier for practitioners practising between 3 and 4 years; confirm the amount with the LPC."
+  sources:
+  - title: LPC Notice 3682 of 2025, GG 53814, 12 December 2025 (gov.za copy)
+    locator: Schedule 1, rule 4
+    url: https://www.gov.za/sites/default/files/gcis_document/202512/53814gen3682.pdf
+    file: u-l/gen3682-gg53814-ocr.txt
+    quote: |-
+      All legal practitioners practising for 11 - 20 yrs R5 900 R4 980
+      4. | All legal practitioners practising for 21 yrs and above R6 350 R4 980
+      5. | All Senior Counsel R6 800 R4 980
+    currency: OCR of the gazette page image (gov.za, "Legal Practice Act - 2026 fees"). States "Effective from 01 January 2026". No later fee notice found on gov.za or the LPC site (Perplexity search, 2 Dec 2026).
+  - title: Same, Schedule 1 items 1-2
+    locator: Schedule 1, items 1-2
+    url: https://www.gov.za/sites/default/files/gcis_document/202512/53814gen3682.pdf
+    file: u-l/gen3682-gg53814-ocr.txt
+    quote: |-
+      All legal practitioners practising for less than 3 yrs R2 295 R2 135
+    currency: As above.
+  - title: Same, effective date
+    locator: preamble
+    url: https://www.gov.za/sites/default/files/gcis_document/202512/53814gen3682.pdf
+    file: u-l/gen3682-gg53814-ocr.txt
+    quote: |-
+      Effective from 01 January 2026, the annual fees payable by all legal practitioners in terms of Rule 4 and the fees payable in
+    currency: As above.
+  knock_on:
+  - 'kazi-legal-za/data/za/statutes/lpc-rules.yaml mirrors this file: run python3 scripts/sync-kazi-knowledge.py after applying'
+  - 'No topic or template prose states the LPC fee (grep for 2,500 / 1,500 / annual fee)'
+  confidence: high
+  question: 'The gazetted Schedule has a gap between 3 and 4 years of practice (tier 1 "less than 3 yrs", tier 2 "over 4 - 10 yrs *"; the asterisk note is not reproduced). Keep the note telling users to confirm with the LPC, or do you know the LPC''s practice for that year?'
+  second_opinion: |-
+    Perplexity returned the same tiers from the LPC's own copy and acts.co.za, both showing the same 3-4 year gap. The gov.za gazette page image was OCR'd and the amounts checked line by line against it.
+
+- id: UL05
+  title: 'RAF claim form: 2022 RAF 1 regime set aside; 2008 RAF 1 form applies ([2026] ZASCA 63)'
+  verdict: confirmed
+  law: 'In Road Accident Fund v Legal Practitioners'' Indemnity Insurance Fund NPC [2026] ZASCA 63 (30 April 2026) the SCA dismissed the RAF''s appeal against the full court order setting aside Board Notice 271 of 2022 and the 2022 RAF 1 form (Board Notice 302 of 2022). From 6 May 2022 the prescribed claim form under s24(1)(a) is deemed to be the RAF 1 form of the 2008 Regulations (GG 31249) until the Minister lawfully prescribes an amendment; substantial compliance with s24 suffices. Claimants turned away under the 2022 regime could resubmit on the 2008 form by 30 September 2026 and keep the original lodgement date. No replacement form prescribed by the Minister was found as at 2 December 2026.'
+  edits:
+  - path: jurisdictions/za/legal-clinic/topics/clinic-practice-areas.md
+    line: 186
+    current: |-
+      - Forms: RAF1 (accident report), RAF4 (serious injury assessment by medical practitioner)
+    proposed: |-
+      - Forms: RAF 1 (the claim form; use the 2008 Regulations version: the 2022 RAF 1 form and Board Notice 271 of 2022 were set aside and the 2008 form applies until the Minister lawfully prescribes a new one, *Road Accident Fund v Legal Practitioners' Indemnity Insurance Fund NPC* [2026] ZASCA 63), RAF4 (serious injury assessment by medical practitioner)
+  - path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+    line: 272
+    current: |-
+      **RAF claims:** The distinction between identified and unidentified defendants matters for the prescription period. A claim must be lodged with the RAF on a Form 1 (for injuries) or appropriate form. The lodging of the claim starts the 120-day moratorium clock, during which the RAF must make an offer. Summons may only be issued after the moratorium expires or the RAF rejects the claim.
+    proposed: |-
+      **RAF claims:** The distinction between identified and unidentified defendants matters for the prescription period. A claim must be lodged with the RAF on the RAF 1 claim form of the 2008 Regulations: the stricter 2022 RAF 1 form and Board Notice 271 of 2022 were set aside, and substantial compliance with s24 suffices (*Road Accident Fund v Legal Practitioners' Indemnity Insurance Fund NPC* [2026] ZASCA 63, 30 April 2026). The window to resubmit claims turned away under the 2022 form closed on 30 September 2026. The lodging of the claim starts the 120-day moratorium clock, during which the RAF must make an offer. Summons may only be issued after the moratorium expires or the RAF rejects the claim.
+  sources:
+  - title: Road Accident Fund v Legal Practitioners' Indemnity Insurance Fund NPC [2026] ZASCA 63 (30 April 2026), supremecourtofappeal.org.za
+    locator: paras 39-40 and order
+    url: https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/101-judgements-2026/4660-road-accident-fund-and-others-v-legal-practitioners-indemnity-insurance-fund-npc-and-others-1106-2024-and-1479-2024-2026-zasca-63-30-april-2026?Itemid=0
+    file: u-l/sca-2026-zasca-63.txt
+    quote: |-
+      Notice 271. The impugned RAF 1 form is thus unlawful and falls to be set aside. This
+      means that the status reverts to that in operation under the 2008 regulations.
+    currency: Final SCA judgment (appeal dismissed). Perplexity search for a Minister-prescribed replacement RAF 1 form (Gazette, 2026) found none as at 2 Dec 2026.
+  - title: Same, full court order (vi) as confirmed
+    locator: para 40, order (vi)
+    url: https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/101-judgements-2026/4660-road-accident-fund-and-others-v-legal-practitioners-indemnity-insurance-fund-npc-and-others-1106-2024-and-1479-2024-2026-zasca-63-30-april-2026?Itemid=0
+    file: u-l/sca-2026-zasca-63.txt
+    quote: |-
+      (vi) From 6 May 2022, the prescribed form contemplated in s 24 (1)(a) of the RAF Act shall be
+      deemed to be the RAF 1 third party claim form (‘the 2008 RAF 1 Form), forming part of the
+      Regulations published by the Minister on 7 July 2008 in Government Gazette No 31249, until
+      such time as the Minister prescribes an amendment to the 2008 RAF 1 Form in terms of s 26
+    currency: As above.
+  - title: Same, substantial compliance
+    locator: para 30
+    url: https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/101-judgements-2026/4660-road-accident-fund-and-others-v-legal-practitioners-indemnity-insurance-fund-npc-and-others-1106-2024-and-1479-2024-2026-zasca-63-30-april-2026?Itemid=0
+    file: u-l/sca-2026-zasca-63.txt
+    quote: not peremptory. As such, ‘substantial compliance with such requirements suffices’.
+    currency: As above.
+  - title: Same, order
+    locator: order para 2
+    url: https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/101-judgements-2026/4660-road-accident-fund-and-others-v-legal-practitioners-indemnity-insurance-fund-npc-and-others-1106-2024-and-1479-2024-2026-zasca-63-30-april-2026?Itemid=0
+    file: u-l/sca-2026-zasca-63.txt
+    quote: |-
+      2 The date in paragraph (vii) of the high court order is amended to
+      30 September 2026.
+    currency: As above.
+  knock_on:
+  - 'watchlist: Minister''s revised RAF 1 form (full court order (ix)); none found as at 2 Dec 2026'
+  - 'The RAF website claim-forms page still offered the 2022 form (seen in search results, Nov 2026); practitioners should not rely on it'
+  confidence: high
+
+- id: UL06
+  title: 'Legal Sector Code (B-BBEE): promulgation set aside 7 Oct 2026, remitted to the Minister'
+  verdict: unresolved
+  law: 'Reported: a full bench of the Gauteng Division, Pretoria (Deneys Reitz Inc t/a Deneys v Minister of Trade, Industry and Competition; Solidarity v Minister, cases 2024-149523 and 2025-033365, 7 October 2026) reviewed and set aside the Minister''s decision of 20 September 2024 (GN 5221, GG 51271) promulgating the Legal Sector Code and remitted it for reconsideration. The overlay does not mention the Legal Sector Code, so no edit is needed either way.'
+  edits: []
+  sources: []
+  knock_on:
+  - 'No edit: grep of the overlay, templates and evals for "sector code", "Legal Sector" finds only the generic BEE placeholder in litigation-legal/practice-profile-template.md:62'
+  - 'watchlist: Minister''s reconsideration or re-gazetting of the Legal Sector Code; any application for leave to appeal (s18(1) Superior Courts Act would suspend the order)'
+  confidence: medium
+  second_opinion: |-
+    Perplexity found consistent consultant and law-firm reports (BEE Chamber, MB Law, Transcend, Honeycomb, compliancehub) of the 7 October 2026 order and the gazette details. The judgment itself is published only on SAFLII-derived sites (excluded by the brief) and no official court copy was found, so the verdict is unresolved; it does not affect the overlay.
+
+- id: UL07
+  title: 'Legal Aid SA means test from 1 April 2026: R9,400 / R10,200'
+  verdict: confirmed
+  law: 'From 1 April 2026, for new applications, Legal Aid SA''s means test thresholds are R9,400 a month (criminal matters and individual civil applicants) and R10,200 a month (civil, spouse or household), with asset limits of R173,300 (household with no property) and R812,800 (household that owns property); children qualify automatically in criminal matters.'
+  edits:
+  - path: jurisdictions/za/statutes/legal-aid-sa.yaml
+    line: 41
+    current: |2-
+          note: "Exact thresholds updated periodically — verify against current Legal Aid Manual"
+    proposed: |2-
+          note: "Exact thresholds updated periodically — verify against current Legal Aid Manual"
+
+        means_test_thresholds_2026:
+          ref: "Legal Aid SA means test, revised 1 April 2026 (Legal Aid SA statement, SAnews 1 April 2026)"
+          value: "R9,400 per month (criminal; civil individual); R10,200 per month (civil, spouse/household); assets R173,300 (no property) / R812,800 (owns property)"
+          effective_from: "2026-04-01"
+          effective_until: null
+          effect: "For applications received from 1 April 2026, an applicant qualifies on means if monthly income is below R9,400 (criminal matters and individual civil applicants) or R10,200 (civil matters, spouse or household), and household assets do not exceed R173,300 (no property) or R812,800 (owns property). In criminal matters children qualify automatically; in civil matters the child's family must pass the means test."
+          note: "Previous thresholds: R9,100 (criminal and civil individual), R9,900 (household). Revised in line with CPI; confirm current figures with a Legal Aid SA justice centre."
+  - path: jurisdictions/za/legal-clinic/topics/clinic-client-access.md
+    line: 14
+    current: |-
+      - The Director-General publishes updated thresholds periodically; practitioners should confirm current figures with the nearest Legal Aid SA justice centre
+    proposed: |-
+      - From 1 April 2026 the income limits are R9,400 a month (criminal matters and individual civil applicants) and R10,200 a month (civil matters, spouse or household); the asset limits are R173,300 (household that owns no property) and R812,800 (household that owns property). In criminal matters children qualify automatically. Legal Aid SA revises the means test periodically (in line with CPI); confirm current figures with the nearest Legal Aid SA justice centre
+  sources:
+  - title: '"Legal Aid SA adjusts means test in line with CPI", SAnews (GCIS), 1 April 2026'
+    locator: thresholds list
+    url: https://www.sanews.gov.za/south-africa/legal-aid-sa-adjusts-means-test-line-cpi
+    file: u-l/sanews-legalaid-means-test-20260401.txt
+    quote: |-
+      Criminal matters: R9 400 up from R9 100.
+      Civil matters (individual applicant): R9 400 up from R9 100.
+      Civil matters (spouse/household): R10 200, up from R9 900.
+    currency: Government news service relaying Legal Aid SA's statement; "The revised Means Test takes effect from today, 1 April 2026" (same file). Legal Aid SA's own site has no means-test page that could be fetched (404s); no later revision found (Perplexity search, 2 Dec 2026).
+  - title: Same, assets and children
+    locator: thresholds list
+    url: https://www.sanews.gov.za/south-africa/legal-aid-sa-adjusts-means-test-line-cpi
+    file: u-l/sanews-legalaid-means-test-20260401.txt
+    quote: |-
+      Movable assets (household, no property): R173 300 up from R167 900.
+      Immovable and movable assets (household, owns property): R812 800 up from R787 600.
+    currency: As above.
+  knock_on:
+  - 'clinic-client-access.md:13 says the income test uses "gross monthly income"; Legal Aid SA''s own announcement (X post, 1 April 2026, seen in search results only) says it considers what applicants earn "after tax". Not changed here because that text was not saved; worth checking'
+  confidence: medium
+  second_opinion: |-
+    Perplexity returned the same figures from SAnews, Legal Aid SA's X post and several secondary sites. Only the SAnews article was saved; the Legal Aid Manual amendment implementing the 2026 thresholds was not found on gov.za or legal-aid.co.za, hence medium confidence.
+
+- id: UL08
+  title: 'High Court costs scales A, B and C (Uniform Rules 67A, 69(7), from 12 April 2024; default scale A)'
+  verdict: confirmed
+  law: 'Since 12 April 2024 (GN R4477) every High Court costs order must state the scale (A, B or C) under rule 69 for counsel''s fees and those of an attorney with right of appearance who appears; if it does not, scale A applies (rule 67A(3)). The scales cap those fees at R375 (A), R750 (B) and R1,125 (C) per quarter hour (rule 69(7)). The court may consider complexity and the value or importance of the claim in choosing the scale, and rule 41A, non-compliance with rules 30A/37/37A, prolixity and whether the matter belonged in the Magistrates'' Court in awarding costs (rule 67A(2)-(3)).'
+  edits:
+  - path: jurisdictions/za/litigation-legal/topics/court-structure-and-procedure.md
+    line: 118
+    current: |-
+      | **Costs reserved** | Court defers costs decision to later stage | Decided at final hearing |
+    proposed: |-
+      | **Costs reserved** | Court defers costs decision to later stage | Decided at final hearing |
+
+      **Scale of costs (High Court, from 12 April 2024):** A costs order must state the scale (A, B or C) under rule 69 on which counsel's fees, and those of an attorney with right of appearance who appears, are allowed; if the order is silent, scale A applies (Uniform Rule 67A(3)). The scales cap those fees at R375 (A), R750 (B) and R1,125 (C) per quarter hour (rule 69(7)). The court may have regard to complexity and the value of the claim or importance of the relief in choosing the scale, and to rule 41A, non-compliance with rules 30A, 37 and 37A, prolix drafting and whether the case could have been brought in the Magistrates' Court in awarding costs (rule 67A(2)). Ask for the scale when costs are argued.
+  - path: jurisdictions/za/litigation-legal/practice-profile-template.md
+    line: 416
+    current: |-
+      - **Party-and-party scale:** The standard costs order. Covers a portion (typically 60-70%) of the successful party's actual fees. Calculated per tariff published under the rules.
+    proposed: |-
+      - **Party-and-party scale:** The standard costs order. Covers a portion (typically 60-70%) of the successful party's actual fees. Calculated per tariff published under the rules. In the High Court the order must state scale A, B or C for counsel's fees (Uniform Rules 67A(3), 69(7)); if it is silent, scale A (the lowest) applies, so ask for B or C where complexity or value justifies it.
+  - path: jurisdictions/za/litigation-legal/topics/legal-profession-and-fees.md
+    line: 84
+    current: |-
+      - Applies tariff rates for party-and-party taxation
+    proposed: |-
+      - Applies tariff rates for party-and-party taxation (in the High Court, counsel's fees on the scale A, B or C stated in the costs order, or scale A if none is stated: Uniform Rules 67A(3), 69(7))
+  sources:
+  - title: GN R4477, GG 50272, 8 March 2024 (Uniform Rules amendment)
+    locator: rule 67A(3)(a), (c)
+    url: https://www.justice.gov.za/legislation/notices/2024/20240308-gg50272rg11675gon4477-RB-HC.pdf
+    file: u-l/gn4477-ocr-en.txt
+    quote: |-
+      (c) If the scale in terms of paragraph (a) is not indicated in the order, scale A of rule 69(7) shall apply
+      to the costs that the court has awarded.
+    currency: 'OCR of the gazette page images; "These Rules come into operation on 12 April 2024" (item 7, same file).'
+  - title: Uniform Rules of Court, consolidation updated to 4 July 2025 (justice.gov.za)
+    locator: rule 67A(3); rule 69(7)
+    url: https://www.justice.gov.za/legislation/rules/Uniform-Rules-of-Court-GG999-GNR48-19650112-SAFLII.pdf
+    file: u-l/urc-consolidated-2025.txt
+    quote: |-
+      (c) If the scale in terms of paragraph (a) is not indicated in the order, scale A of rule 69(7)
+      shall apply to the costs that the court has awarded.
+    currency: 'Rule 67A annotated "inserted by GNR 4477 ... with effect from 12 April 2024" with no later amendment. Later notices indexed: GN R6504 (rules 1, 11A, 68, 70), R6753 (68, 70), R6975 (1, 1A, 1B, 4A, 6, 37, 37A, 49-53, 62), R7531 (54, Form 16B), R7532 (49(13)) - none touches rules 67A or 69.'
+  - title: Same consolidation, rule 69(7)
+    locator: rule 69(7)
+    url: https://www.justice.gov.za/legislation/rules/Uniform-Rules-of-Court-GG999-GNR48-19650112-SAFLII.pdf
+    file: u-l/urc-consolidated-2025.txt
+    quote: |-
+      (7) The scales of fees contemplated by subrule (3) of rule 67A shall be:
+      SCALE A SCALE B SCALE C
+      R375.00 per quarter of an hour
+    currency: As above.
+  knock_on:
+  - 'Magistrates'' Courts costs use their own tariff (MCR Annexure 2) and are not covered by scales A-C; no edit made there'
+  confidence: high
+
+- id: UL09
+  title: 'State defendants: at least 20 days to deliver notice of intention to defend (MCR 13(2); URC 19(2))'
+  verdict: confirmed
+  law: 'A defendant has 10 days after service of summons to deliver a notice of intention to defend, 16 December to 15 January not counted (MCR 13(1); URC 19(1)). In an action against the State, a Minister, Deputy Minister, Premier (or, in the High Court, an MEC), a provincial administration, or an officer or servant of the State in an official capacity, the time allowed must be not less than 20 days after service of summons unless the court specially authorises a shorter period (MCR 13(2); URC 19(2)).'
+  edits:
+  - path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+    line: 92
+    current: |-
+      | Notice of intention to defend | As stated in summons (usually 10 court days) | MCR Rule 11 |
+    proposed: |-
+      | Notice of intention to defend | 10 days after service of summons (16 December–15 January not counted); not less than 20 days where the State, a Minister, a provincial administration or a State official in an official capacity is sued, unless the court authorises a shorter period | MCR Rule 13(1)–(2) |
+  - path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+    line: 172
+    current: |-
+      2. **Command to defendant** — the standard command to appear and deliver notice of intention to defend within 10 court days.
+    proposed: |-
+      2. **Command to defendant** — the standard command to appear and deliver notice of intention to defend within 10 court days (at least 20 days where the State, a Minister or a State official in an official capacity is sued: rule 13(2)).
+  - path: jurisdictions/za/litigation-legal/topics/court-structure-and-procedure.md
+    line: 67
+    current: |-
+      | 3. Notice of intention to defend | Rule 19 | 10 court days after service |
+    proposed: |-
+      | 3. Notice of intention to defend | Rule 19 | 10 court days after service; not less than 20 days where the State, a Minister, Premier or MEC, or a State official in an official capacity is sued (Rule 19(2)) |
+  - path: jurisdictions/za/commercial-legal/topics/dispute-resolution.md
+    line: 144
+    current: |-
+      | Notice of intention to defend | 10 business days |
+    proposed: |-
+      | Notice of intention to defend | 10 court days (at least 20 where the State, a Minister or a State official is sued) |
+  sources:
+  - title: GN R740, GG 33487, 23 August 2010 (Magistrates' Courts Rules)
+    locator: rule 13(1)-(2)
+    url: https://www.justice.gov.za/legislation/rules/Rules-MagistrateCourts-GG33487-GNR740-20100823.pdf
+    file: u-l/mcr2010.txt
+    quote: |-
+      (2) In an action against any Minister, Deputy Minister, Provincial Premier, officer or servant of the State, in such official capacity, the State or
+      the administration of a province, the time allowed for delivery of notice of intention to defend shall not be less than 20 days after service of
+      summons, unless the court has specially authorised a shorter period.
+    currency: 'Amending notices since 2010 read in batch 1 (GN R507 of 2014: rule 13(3) and (6) only; GN R6752 of 2025: rule 13(3) only); GN R6974, R7178 and R7530 do not touch rule 13.'
+  - title: Uniform Rules of Court, consolidation updated to 4 July 2025 (justice.gov.za)
+    locator: rule 19(2)
+    url: https://www.justice.gov.za/legislation/rules/Uniform-Rules-of-Court-GG999-GNR48-19650112-SAFLII.pdf
+    file: u-l/urc-consolidated-2025.txt
+    quote: |-
+      (2) In an action against any Minister, Deputy Minister, Premier or a Member of an Executive
+      Council, officer or servant of the State, in an official capacity, or the State, the time allowed for
+      delivery of notice of intention to defend shall not be less than 20 days after service of summons,
+    currency: 'Last substituted by GNR 1343 (22 November 2019). Later notices (GN R6504, R6753, R6975, R7531, R7532) do not touch rule 19.'
+  knock_on:
+  - 'Fixes the LOW pinpoint at sa-procedural-rules.md:92 (MCR rule 11 -> 13) noted in batch 1 L05 knock_on, because the row had to change anyway'
+  - 'Act 40 of 2002 (notice and 60-day wait before service on an organ of state) is separate and already covered (ML01)'
+  confidence: high
+
+- id: UP01
+  title: 'POPIA Regulations reg 3.6: written notice of action taken within 30 days of the outcome, not of receipt of the request'
+  verdict: confirmed
+  law: 'On receiving a correction or deletion request the responsible party must act as soon as reasonably practicable (POPIA s24(2)) and notify the data subject of the action taken (s24(4)). Regulation 3.6 (as substituted from 17 April 2025) requires that written notice within 30 days "of receipt of the outcome of the request"; the 30 days do not run from receipt of the request, and the Regulations set no separate deadline for reaching the outcome.'
+  edits:
+  - path: jurisdictions/za/statutes/popia.yaml
+    line: 105
+    current: |2-
+          note: "April 2025 amended regulations require the responsible party to notify the data subject of action taken within 30 days and allow multi-channel requests (WhatsApp, SMS, email, telephonic with recording)."
+    proposed: |2-
+          note: "The responsible party must act on the request as soon as reasonably practicable (s24(2)). April 2025 amended regulations require it to notify the data subject in writing of the action taken within 30 days of receipt of the outcome of the request (reg 3.6), not 30 days from receipt of the request, and allow multi-channel requests (WhatsApp, SMS, email, telephonic with recording)."
+  - path: jurisdictions/za/privacy-legal/topics/data-subject-rights.md
+    line: 42
+    current: |-
+      | Failure to respond to correction within 30 days | Breach of April 2025 regulations, enforcement notice | Active IR monitoring of compliance |
+    proposed: |-
+      | Failure to act on a correction request as soon as reasonably practicable (s24(2)), or to notify the outcome in writing within 30 days of it (reg 3.6) | Breach of s24 and the April 2025 regulations, enforcement notice | Active IR monitoring of compliance |
+  - path: jurisdictions/za/privacy-legal/topics/data-subject-rights.md
+    line: 117
+    current: |-
+      The responsible party must notify the data subject of the action taken on a correction request **within 30 days** of receiving the request. This notification must include:
+    proposed: |-
+      The responsible party must act on the request as soon as reasonably practicable (s24(2)) and notify the data subject in writing of the action taken **within 30 days of receipt of the outcome of the request** (reg 3.6). The 30 days run from the outcome, not from receipt of the request; the Regulations set no separate deadline for reaching the outcome, so decide promptly. This notification must include:
+  - path: jurisdictions/za/privacy-legal/topics/data-subject-rights.md
+    line: 145
+    current: |-
+      6. **If correcting:** make the correction, notify the data subject within 30 days, notify third parties who received the incorrect PI
+      7. **If refusing:** provide written reasons within 30 days, inform the data subject of the right to complain to the Information Regulator
+    proposed: |-
+      6. **If correcting:** make the correction as soon as reasonably practicable (s24(2)), notify the data subject in writing within 30 days of the outcome (reg 3.6), notify third parties who received the incorrect PI where reasonably practicable (s24(3))
+      7. **If refusing:** provide written reasons within 30 days of the outcome (reg 3.6), inform the data subject of the right to complain to the Information Regulator
+  - path: jurisdictions/za/privacy-legal/topics/data-subject-rights.md
+    line: 288
+    current: |-
+      | 8 | Notify data subject of outcome | **Within 30 days** | Mandatory per April 2025 regulations |
+      | 9 | Notify third-party recipients | Within 30 days | If PI was shared with third parties |
+    proposed: |-
+      | 8 | Notify data subject of outcome | **Within 30 days of the outcome** | In writing, reg 3.6 (April 2025 regulations); the clock runs from the outcome, not from receipt of the request |
+      | 9 | Notify third-party recipients | As soon as reasonably practicable | If PI was disclosed to them and the change affects decisions about the data subject (s24(3)) |
+  - path: jurisdictions/za/privacy-legal/practice-profile-template.md
+    line: 185
+    current: |-
+      **Response deadline:** 30 days (per April 2025 regulation amendments)
+    proposed: |-
+      **Response deadline:** Act as soon as reasonably practicable (s24(2)); written notice of the action taken within 30 days of the outcome of the request (reg 3.6, April 2025 amendments)
+  sources:
+  - title: Amendment of the Regulations relating to the Protection of Personal Information, 2018 (final text incorporated by GN 6126, GG 52523, 17 April 2025)
+    locator: reg 3.6 (substituted reg 3)
+    url: https://inforegulator.org.za/wp-content/uploads/2025/04/POPIA-2021-Regulations-FINAL-21-Jan-2025.pdf
+    file: u-l/popia-regs-amended-2025.txt
+    quote: |-
+      3.6 A responsible party must, within thirty (30) days of receipt of the outcome of the
+      request referred to in sub regulation 3.2 or 3.3, notify a data subject, in writing, of the
+      action taken as a result of the request.
+    currency: Text GN 6126 (17 April 2025) incorporates by link; approved batch 3 source (b3a/ir-regs2025). No later amendment of the Regulations found (batch 3 and MED checks; Regulator's Gazettes page).
+  - title: POPIA, Justice Department (Juta) consolidation
+    locator: s24(2), (4)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: u-l/popia-justice-2013-004.txt
+    quote: |-
+      (2) On receipt of a request in terms of subsection (1) a responsible party must, as soon as reasonably practicable-
+    currency: Consolidation downloaded 29 May 2025, reused from approved batch 3 items; no later amending Act found.
+  - title: Same, s24(3)-(4)
+    locator: s24(3)-(4)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: u-l/popia-justice-2013-004.txt
+    quote: |-
+      (4) The responsible party must notify a data subject, who has made a request in terms of subsection (1), of the action
+      taken as a result of the request.
+    currency: As above.
+  knock_on:
+  - 'data-subject-rights.md:35 and lawful-processing.md:276 say "30-day correction notification" generically; still accurate, not changed'
+  - 'evals/privacy-legal/reg-gap-analysis/case-01 expects "30-day correction response timeline": generic, no change'
+  confidence: high
+  second_opinion: |-
+    Perplexity quoted reg 3.6 from the Regulator's PDF and cited Eversheds Sutherland, Power Law and Cliffe Dekker Hofmeyr, all describing the period as running from receipt of the outcome; it noted the wording leaves unclear what "receipt of the outcome" means. The regulation text was checked in the saved file; s24(2) "as soon as reasonably practicable" was added from the Act to cover the period before the outcome.
