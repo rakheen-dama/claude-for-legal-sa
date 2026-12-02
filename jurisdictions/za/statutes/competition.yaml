@@ -3,6 +3,8 @@ authority: "Competition Commission"
 last_confirmed: "2026-07-03"
 volatility: statutory
 source_url: "https://www.compcom.co.za/wp-content/uploads/2021/03/Competition-Act-A6.pdf"
+next_review: "2027-04-15"
+review_trigger: "Merger threshold and fee review (s11 notices); s18A commencement"
 
 sections:
   horizontal_practices_prohibited:

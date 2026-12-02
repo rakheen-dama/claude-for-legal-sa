@@ -2,6 +2,8 @@ statute: "Small Claims Courts Act 61 of 1984"
 authority: "Department of Justice and Constitutional Development"
 last_confirmed: "2026-07-03"
 source_url: "https://www.saflii.org/za/legis/consol_act/scca1984214/"
+next_review: "2027-08-01"
+review_trigger: "Annual check of the Small Claims monetary limit"
 
 sections:
   monetary_jurisdiction:

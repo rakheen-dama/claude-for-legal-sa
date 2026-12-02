@@ -1,7 +1,9 @@
 #!/usr/bin/env bash
 # Run all ZA overlay validation checks.
-# Usage: bash scripts/test-za-overlays.sh
+# Usage: bash scripts/test-za-overlays.sh [--strict-due]
 # Exits 0 if all pass, 1 if any fail.
+#   --strict-due   Check 10 also fails when any statute file or watchlist item is
+#                  overdue for review (used by the scheduled CI job).
 
 set -euo pipefail
 
@@ -9,6 +11,14 @@ SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 ROOT="$(dirname "$SCRIPT_DIR")"
 ERRORS=0
 SKIPPED=0
+STRICT_DUE=0
+
+for arg in "$@"; do
+    case "$arg" in
+        --strict-due) STRICT_DUE=1 ;;
+        *) echo "Unknown argument: $arg (supported: --strict-due)" >&2; exit 1 ;;
+    esac
+done
 
 echo "=== ZA Overlay Validation ==="
 echo ""
@@ -179,6 +189,26 @@ if [ "$CLAIM_FAIL" -eq 0 ]; then
     echo "PASS: no readiness claims"
 else
     ERRORS=$((ERRORS + 1))
+fi
+echo ""
+
+echo "--- 10. What's due (informational; fails on overdue only with --strict-due) ---"
+if [ "$STRICT_DUE" -eq 1 ]; then
+    if python3 "$SCRIPT_DIR/za-due.py" --strict; then
+        echo "PASS: nothing overdue"
+    else
+        echo "FAIL: overdue reviews (--strict-due)"
+        ERRORS=$((ERRORS + 1))
+    fi
+else
+    DUE_OUT=$(python3 "$SCRIPT_DIR/za-due.py") && DUE_RC=0 || DUE_RC=$?
+    echo "$DUE_OUT" | grep -E '^(ZA review status|OVERDUE|DUE WITHIN|OK \()'
+    if [ "$DUE_RC" -ne 0 ]; then
+        echo "FAIL: za-due.py could not run"
+        ERRORS=$((ERRORS + 1))
+    else
+        echo "PASS: due check (informational)"
+    fi
 fi
 echo ""
 

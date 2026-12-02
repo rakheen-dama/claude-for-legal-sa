@@ -3,6 +3,8 @@ authority: "South African Revenue Service (SARS)"
 last_confirmed: "2026-07-03"
 volatility: annual
 source_url: "https://www.sars.gov.za/types-of-tax/value-added-tax/"
+next_review: "2027-01-15"
+review_trigger: "Passage of Bill B34-2026 (registration thresholds) and Budget Review Feb 2027"
 
 sections:
   standard_rate:

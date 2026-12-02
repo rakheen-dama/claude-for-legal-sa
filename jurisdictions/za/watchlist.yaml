@@ -1,6 +1,7 @@
 # ZA Pending-Legislation Watchlist
 # Fields: item, type, status, expected_effect, affected_statutes (list of statute file base names),
 #         affected_topics (list), source_url, last_checked (YYYY-MM-DD)
+#         optional: next_check (YYYY-MM-DD), check_trigger (why that date)
 # Validate with: python3 scripts/validate-za-watchlist.py
 
 items:
@@ -17,6 +18,8 @@ items:
     affected_topics: []
     source_url: "https://pmg.org.za/bill/1348/"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "Protected Disclosures Bill, 2026 (draft; DoJ&CD, 9 April 2026)"
     type: bill
@@ -32,6 +35,8 @@ items:
     affected_topics: []
     source_url: "https://www.gov.za/documents/bills/protected-disclosures-bill-comments-invited-09-apr-2026"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "Employment Equity Act s15A sectoral targets: pending challenges"
     type: case
@@ -45,6 +50,8 @@ items:
     affected_topics: []
     source_url: "https://admin.labour.gov.za/DocumentCenter/Reports/Annual%20Reports/Employment%20Equity/2026/26th%20CEE%20Report.pdf"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "Draft reviewed Code of Good Practice on the Preparation, Implementation and Monitoring of the EE Plan (GN 7719, GG 55046)"
     type: regulation
@@ -58,6 +65,8 @@ items:
     affected_topics: []
     source_url: "https://www.gov.za/sites/default/files/gcis_document/202607/55046gon7719.pdf"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "National minimum wage for 2027 (National Minimum Wage Act s6)"
     type: consultation
@@ -71,6 +80,8 @@ items:
     affected_topics: []
     source_url: "https://www.gov.za/sites/default/files/gcis_document/202608/55135rg12031gon7772.pdf"
     last_checked: "2026-12-02"
+    next_check: "2027-01-11"
+    check_trigger: "Comment deadline (11 January 2027) on the NMW Commission's 2027 recommendation, named in the status"
 
   - item: "Unemployment Insurance Amendment Bill and COID Amendment Bill (2026, not yet published)"
     type: bill
@@ -82,6 +93,8 @@ items:
     affected_topics: []
     source_url: "https://www.labour.gov.za/DocumentCenter/Publications/Writeups/2026/Special%20Executive%20Committee%20Meeting%201%20July%202026.pdf"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "General Laws (Anti-Money Laundering and Combating Terrorism Financing) Amendment Bill [B15B-2026]"
     type: bill
@@ -102,6 +115,8 @@ items:
     affected_topics: []
     source_url: "https://www.parliament.gov.za/bill/2330292"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "Conduct of Financial Institutions Bill, 2026 (COFI)"
     type: bill
@@ -116,6 +131,8 @@ items:
     affected_topics: []
     source_url: "https://www.gov.za/sites/default/files/gcis_document/202604/54520gon7376.pdf"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "Draft Capital Flow Management Regulations, 2026 (to replace the Exchange Control Regulations, 1961)"
     type: regulation
@@ -129,6 +146,8 @@ items:
     affected_topics: []
     source_url: "https://www.gov.za/sites/default/files/gcis_document/202604/54520gon7375.pdf"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "Draft amended B-BBEE Codes incl. Transformation Fund (GG 54032, 29 January 2026) and draft amended B-BBEE Regulations (GenN 4259, GG 55718, 13 November 2026)"
     type: regulation
@@ -144,6 +163,8 @@ items:
     affected_topics: []
     source_url: "https://www.gov.za/sites/default/files/gcis_document/202601/54032gon3743_0.pdf"
     last_checked: "2026-12-02"
+    next_check: "2026-12-13"
+    check_trigger: "Close of 30 days' comment on the draft B-BBEE Regulations (from 13 November 2026, per the status; computed date)"
 
   - item: "Prevention and Combating of Corrupt Activities Amendment Bill [B19-2026] (private member's Bill)"
     type: bill
@@ -157,6 +178,8 @@ items:
     affected_topics: []
     source_url: "https://pmg.org.za/bill/1354/"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "Companies Amendment Act 16 of 2024: provisions not yet in force (Companies Act ss25, 26, 33, 38A, 72(6B), 72(12), 118, 195)"
     type: commencement
@@ -171,6 +194,8 @@ items:
     affected_topics: []
     source_url: "https://www.gov.za/sites/default/files/gcis_document/202605/54722pro313.pdf"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "Competition Act s18A national-security merger review (s14 of Act 18 of 2018, not commenced)"
     type: commencement
@@ -184,6 +209,8 @@ items:
     affected_topics: []
     source_url: "https://www.compcom.co.za/wp-content/uploads/2021/03/Competition-Act-A6.pdf"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "Cybercrimes Act 19 of 2020: provisions not yet in force (Part VI of Chapter 2, ss20-23; ss38(1)(d)-(f), 40(3)-(4), 41-44; s54)"
     type: commencement
@@ -198,6 +225,8 @@ items:
     affected_topics: []
     source_url: "https://www.gov.za/sites/default/files/gcis_document/202112/45562re11363proc42.pdf"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "Legal Practice Amendment Bill, 2026 (draft; GenN 4088, GG 55166, 7 August 2026)"
     type: bill
@@ -212,6 +241,8 @@ items:
     affected_topics: []
     source_url: "https://www.justice.gov.za/legislation/invitations/20260807-gg55166gon4088-LPA-Bill-2026.pdf"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "Judicial Matters Amendment Bill [B8-2025]"
     type: bill
@@ -229,6 +260,8 @@ items:
     affected_topics: []
     source_url: "https://pmg.org.za/bill/1268/"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "Prevention of Illegal Eviction from and Unlawful Occupation of Land Amendment Bill [B6-2023] (private member's Bill)"
     type: bill
@@ -242,6 +275,8 @@ items:
     affected_topics: []
     source_url: "https://www.parliament.gov.za/bill/2320316"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "Children's Amendment Bill, 2025 (DSD draft; GoN 6677, GG 53426, 26 September 2025)"
     type: bill
@@ -257,6 +292,8 @@ items:
     affected_topics: []
     source_url: "https://www.gov.za/sites/default/files/gcis_document/202509/53426gon6677.pdf"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "Children's Amendment Bill [B36-2026] (early childhood development; Minister of Basic Education)"
     type: bill
@@ -271,6 +308,8 @@ items:
     affected_topics: []
     source_url: "https://pmg.org.za/bill/1393/"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "Rules Board proposal: Uniform Rule 23(1) and Magistrates' Courts Rule 19(1) (exceptions)"
     type: regulation
@@ -284,6 +323,8 @@ items:
     affected_topics: []
     source_url: "https://www.justice.gov.za/rules_board/invite/20260826-RB-InviteToComment-URC23-1_MCR19-1.pdf"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "LPC draft amendments to the Rules (47.7.3, 54.37) and Code of Conduct (18.23, 46.6; ADR briefs) (GenN 4256-4258, GG 55718, 13 November 2026)"
     type: regulation
@@ -299,6 +340,8 @@ items:
     affected_topics: []
     source_url: "https://www.gov.za/sites/default/files/gcis_document/202611/55718-gen4256.pdf"
     last_checked: "2026-12-02"
+    next_check: "2026-12-14"
+    check_trigger: "LPC Rules comment deadline (14 December 2026), named in the status"
 
   - item: "National Artificial Intelligence Policy (draft GN 3880, GG 54477, withdrawn by GenN 3978, GG 54840, 12 June 2026)"
     type: consultation
@@ -310,6 +353,8 @@ items:
     affected_topics: []
     source_url: "https://www.gov.za/sites/default/files/gcis_document/202606/54840gen3978.pdf"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "White Paper on Audio and Audiovisual Media Services and Online Safety (draft, GenN 3369, GG 52972, 11 July 2025)"
     type: consultation
@@ -323,6 +368,8 @@ items:
     affected_topics: []
     source_url: "https://www.gov.za/sites/default/files/gcis_document/202507/52972gen3369.pdf"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "Information Regulator v Department of Basic Education (matric results): appeal to the SCA"
     type: case
@@ -336,6 +383,8 @@ items:
     affected_topics: []
     source_url: "https://inforegulator.org.za/wp-content/uploads/2026/08/MEDIA-ADDRESS_INFORMATION-REGULATORS-ENFORCEMENTS-AND-POPIA-PAIA-DEVELOPMENTS-AUGUST-2026.pdf"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "Information Regulator: draft Code of Conduct on gated accesses (GG 54594, 30 April 2026) and planned Guidance Note on transborder flows"
     type: consultation
@@ -350,6 +399,8 @@ items:
     affected_topics: []
     source_url: "https://www.gov.za/sites/default/files/gcis_document/202605/54594-30gon7415.pdf"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "CPA Opt-Out Registry: draft NCC compliance guidelines (GN 7981, GG 55465, 2 October 2026) and consumer blocking from May 2027"
     type: consultation
@@ -364,6 +415,8 @@ items:
     affected_topics: []
     source_url: "https://www.thedtic.gov.za/ncc-launches-the-national-opt-out-registry-to-curb-unwanted-direct-marketing/"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "Prudential Authority: intended withdrawal of Banks Act Directive 2 of 2019 (material IT and cyber incident reporting)"
     type: regulation
@@ -377,6 +430,8 @@ items:
     affected_topics: []
     source_url: "https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-public-awareness/communication/2026/joint-communication-5-of-2026/FSCA-PA%20Joint%20Communication%205%20of%202026%20-%20Determination%20of%20the%20Notification%20Template_310826.pdf"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "Online gambling reform: National Gambling Amendment Bill [B27D-2018] and DTIC online gambling policy"
     type: bill
@@ -390,6 +445,8 @@ items:
     affected_topics: []
     source_url: "https://pmg.org.za/bill/827/"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "Prescribed rate of interest: SARB MPC decision of 28 January 2027"
     type: regulation
@@ -403,6 +460,8 @@ items:
     affected_topics: []
     source_url: "https://www.resbank.co.za/content/dam/sarb/publications/statements/monetary-policy-statements/2026/november/november-statement.pdf"
     last_checked: "2026-12-02"
+    next_check: "2027-01-29"
+    check_trigger: "SARB MPC announcement of 28 January 2027 (status); re-check the day after"
 
   - item: "Rates and Monetary Amounts and Amendment of Revenue Laws Bill [B34-2026] (VAT registration thresholds)"
     type: bill
@@ -416,6 +475,8 @@ items:
     affected_topics: []
     source_url: "https://www.parliament.gov.za/bill/2335584"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "Draft amendment of the NEMA s24G administrative fine regulations (GN 7486, GG 54694, 15 May 2026)"
     type: regulation
@@ -429,6 +490,8 @@ items:
     affected_topics: []
     source_url: "https://www.gov.za/sites/default/files/gcis_document/202605/54694gen7486.pdf"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "Copyright Amendment Bill [B13F-2017] and Performers' Protection Amendment Bill [B24F-2016]"
     type: bill
@@ -443,6 +506,8 @@ items:
     affected_topics: []
     source_url: "https://www.parliament.gov.za/bill/2291650"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "Labour Law Amendment Bill, 2025 (printed as the Employment Laws Amendment Bill; GenN 3801, GG 54220, 26 February 2026)"
     type: bill
@@ -460,6 +525,8 @@ items:
     affected_topics: []
     source_url: "https://www.gov.za/documents/notices/labour-law-amendment-bill-draft-comments-invited-26-feb-2026"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "Labour Relations Amendment Bill, 2025 (draft; published with the Labour Law Amendment Bill in GG 54220, 26 February 2026)"
     type: bill
@@ -477,6 +544,8 @@ items:
     affected_topics: []
     source_url: "https://www.gov.za/sites/default/files/gcis_document/202602/54220gen3801.pdf"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "Small Claims Court monetary jurisdiction limit increase to R30 000 (GoN 7717, effective 1 August 2026)"
     type: consultation
@@ -489,6 +558,8 @@ items:
     affected_topics: []
     source_url: "https://www.justice.gov.za/legislation/rules/rules-small-claims.html"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "POPIA/PAIA amendment proposals (Information Regulator)"
     type: consultation
@@ -502,6 +573,8 @@ items:
     affected_topics: []
     source_url: "https://inforegulator.org.za/wp-content/uploads/2026/08/MEDIA-ADDRESS_INFORMATION-REGULATORS-ENFORCEMENTS-AND-POPIA-PAIA-DEVELOPMENTS-AUGUST-2026.pdf"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "Expropriation Act 13 of 2024 (assented 20 December 2024, GG 51964 of 24 January 2025; not in operation)"
     type: commencement
@@ -515,6 +588,8 @@ items:
     affected_topics: []
     source_url: "https://www.parliament.gov.za/storage/app/media/Acts/2024/Act_13_of_2024_Expropriation_Act_2024.pdf"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"
 
   - item: "FIC Act s30 cash-conveyance reporting (ss30, 54, 55 and 70 in effect 1 July 2026; Proc 317, GG 54783)"
     type: commencement
@@ -530,3 +605,5 @@ items:
     affected_topics: []
     source_url: "https://www.gov.za/sites/default/files/gcis_document/202606/54783gon317.pdf"
     last_checked: "2026-12-02"
+    next_check: "2027-03-02"
+    check_trigger: "Routine 90-day status check"

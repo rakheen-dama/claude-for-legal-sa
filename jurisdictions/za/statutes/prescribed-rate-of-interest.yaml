@@ -3,6 +3,8 @@ authority: "Minister of Justice and Constitutional Development"
 last_confirmed: "2026-07-04"
 volatility: annual
 source_url: "https://www.justice.gov.za/legislation/acts/1975-055.pdf"
+next_review: "2027-01-29"
+review_trigger: "SARB MPC announcements 2027: 28 Jan, 18 Mar, 27 May, 22 Jul, 29 Sep, 25 Nov; rate changes on the first day of the second month after a repo change (s1(2)(c))"
 
 sections:
   formula:

@@ -3,6 +3,8 @@ authority: "Companies and Intellectual Property Commission"
 last_confirmed: "2026-07-03"
 volatility: statutory
 source_url: "https://www.gov.za/documents/companies-act"
+next_review: "2027-03-01"
+review_trigger: "Commencement of the remaining Companies Amendment Act 16 of 2024 provisions"
 
 sections:
   solvency_and_liquidity_test:
