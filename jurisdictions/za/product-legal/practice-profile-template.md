@@ -36,6 +36,10 @@ including deadlines and forums. Tag every statement of law taken from the overla
 [ZA overlay draft - verify], and confirm every deadline, forum, threshold, rate and section reference
 against the official text, for the relevant date, before anyone relies on it. Markers inside the overlay
 such as "[Gazette - confirmed]" (with any dash) and last_confirmed dates are not proof of verification.
+Statute files keep superseded values as closed entries (effective_until set) for questions about
+earlier dates. Apply only the entry whose effective_from and effective_until cover the date that
+matters (today, unless the facts turn on an earlier date). A closed entry is history, not a competing
+or uncertain current rule.
 
 **Shared company profile.** Company-level facts (who you are, what you do, where you operate, your risk posture, key people) live in `~/.claude/plugins/config/claude-for-legal/company-profile.md` — one level above this file, shared by all 12 plugins. Read it before this plugin's practice profile. If it doesn't exist, this plugin's setup will create it.
 -->

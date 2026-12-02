@@ -86,5 +86,5 @@ After setup, confirm the overlay is active:
 
 - [ ] Your company profile (`~/.claude/plugins/config/claude-for-legal/company-profile.md`) contains `Primary jurisdiction: South Africa`.
 - [ ] Your practice profile (`~/.claude/plugins/config/claude-for-legal/<plugin>/CLAUDE.md`) was written from the ZA template — it should contain an instruction to read the router at `jurisdictions/za/<plugin>/router.md`.
-- [ ] That profile contains `OVERLAY LOCATION`. Profiles written by version 1.0.2 or earlier do not; regenerate them with `/<plugin>:cold-start-interview --redo` (no section name), which re-runs the interview.
+- [ ] That profile contains `OVERLAY LOCATION`. Profiles written by version 1.0.2 or earlier do not; regenerate them with `/<plugin>:cold-start-interview --redo` (no section name), which re-runs the interview. Profiles written by 1.0.5 or earlier also lack the rule on closed (historical) statute entries; regenerate them the same way.
 - [ ] Run `/employment-legal:termination-review` on a test fact pattern and confirm the output cites SA statutes (LRA, BCEA) and CCMA procedure — not FMLA, at-will employment, or US state rules.

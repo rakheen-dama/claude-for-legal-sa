@@ -45,7 +45,11 @@ OVERLAY STATUS - DRAFT, UNDER VERIFICATION: A November 2026 audit found errors i
 including deadlines and forums. Tag every statement of law taken from the overlay
 [ZA overlay draft - verify], and confirm every deadline, forum, threshold, rate and section reference
 against the official text, for the relevant date, before anyone relies on it. Markers inside the overlay
-such as "[Gazette - confirmed]" (with any dash) and last_confirmed dates are not proof of verification."""
+such as "[Gazette - confirmed]" (with any dash) and last_confirmed dates are not proof of verification.
+Statute files keep superseded values as closed entries (effective_until set) for questions about
+earlier dates. Apply only the entry whose effective_from and effective_until cover the date that
+matters (today, unless the facts turn on an earlier date). A closed entry is history, not a competing
+or uncertain current rule."""
 
 ROOT_VAR = "${CLAUDE_PLUGIN_ROOT}/"
 
