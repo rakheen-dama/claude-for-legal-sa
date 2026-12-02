@@ -45,6 +45,16 @@ sections:
     gazette_date: "2022-10-14"
     note: "'Days' in reg 24 exclude Saturdays, Sundays and public holidays (reg 1). Smaller linked amounts are no longer aggregated, but splitting to avoid the threshold may be reportable under s29(1)(b)(iii). Schedule 3 (reporting institutions) has had no entries since 19 December 2022 (GN 2800 GG 47596)."
 
+  cash_conveyance_reporting:
+    ref: "FICA ss30, 54, 68(1), 70; Proclamation 317 of 2026 (GG 54783); MLTFC Regulations regs 21A, 22(3), 23F, 23G, 24(6) (GN R7577 GG 54820)"
+    value: 100000
+    currency: ZAR
+    effective_from: "2026-07-01"
+    effective_until: null
+    effect: "Any person (not only an accountable institution) who intends to convey, is conveying or has conveyed cash or a bearer negotiable instrument of R100 000 or more (or the foreign-currency equivalent) into or out of South Africa must, on demand, report the prescribed particulars, including where the funds came from and why they are being conveyed, to a customs officer in the format SARS specifies; the officer sends the report to the FIC. Wilful failure to report is an offence (s54; up to 15 years' imprisonment or a R100 million fine, s68(1)), and the cash or instrument may be searched for and seized (s70)."
+    gazette_date: "2026-06-12"
+    note: "Section 30(1) says 'in excess of the prescribed amount' but reg 23F prescribes 'R100 000,00 or higher': treat R100 000 itself as reportable. The regulations took effect on 1 July 2026, the date Proclamation 317 of 2026 (GG 54783, 5 June 2026) fixed for ss30, 54, 55 and 70."
+
   accountable_institutions:
     ref: "FICA Schedule 1"
     value: "categories of accountable institutions subject to FICA obligations"

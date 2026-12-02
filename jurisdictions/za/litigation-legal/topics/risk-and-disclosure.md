@@ -35,7 +35,7 @@ SA-listed and most large SA companies apply **IFRS**, not US GAAP. IAS 37 govern
 
 ## 2. King IV — Corporate governance
 
-SA corporate governance is guided by the **King IV Report on Corporate Governance** (2016) — a principle-based, apply-and-explain code. It is not a statute, but JSE Listings Requirements incorporate it.
+SA corporate governance is guided by the **King IV Report on Corporate Governance** (2016) — a principle-based, apply-and-explain code. It is not a statute, but JSE Listings Requirements incorporate it (para 5.7(a)). King V (released 31 October 2025) replaces King IV for financial years starting on or after 1 January 2026 and has 13 principles, not 17: the King IV principle numbers below do not carry over, so check King V before citing one.
 
 ### Litigation relevance
 

@@ -11,7 +11,7 @@ Legal Aid South Africa Act 39 of 2014 establishes Legal Aid SA as the national p
 **Means test — eligibility:**
 
 - Eligibility is determined by a two-part test: household income (gross monthly income of the applicant and contributing household members) and assets (excluding a primary residence below a threshold)
-- The Director-General publishes updated thresholds periodically; practitioners should confirm current figures with the nearest Legal Aid SA justice centre
+- From 1 April 2026 the income limits are R9,400 a month (criminal matters and individual civil applicants) and R10,200 a month (civil matters, spouse or household); the asset limits are R173,300 (household that owns no property) and R812,800 (household that owns property). In criminal matters children qualify automatically. Legal Aid SA revises the means test periodically (in line with CPI); confirm current figures with the nearest Legal Aid SA justice centre
 
 **Criminal legal aid (Legal Aid SA Regulations 4–8):**
 

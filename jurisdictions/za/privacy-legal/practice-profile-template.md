@@ -182,7 +182,7 @@ The deliverable should read like a partner wrote it. The meta-commentary goes in
 
 ### s24 — Correction and deletion
 
-**Response deadline:** 30 days (per April 2025 regulation amendments)
+**Response deadline:** Act as soon as reasonably practicable (s24(2)); written notice of the action taken within 30 days of the outcome of the request (reg 3.6, April 2025 amendments)
 **Multi-channel:** April 2025 regs require responsible parties to accept correction requests via any reasonable channel — WhatsApp, SMS, email, in person.
 **Written notification:** Notify data subject of action taken or reasons for refusal.
 

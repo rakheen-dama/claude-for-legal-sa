@@ -105,6 +105,7 @@ Accountable institutions must:
 Accountable institutions must file suspicious transaction reports (STRs) with the Financial Intelligence Centre:
 
 - **Section 28** (a cash threshold report, not an STR) — cash paid or received above R49 999.99 (`fica.yaml#cash_threshold_reporting_2022`), as soon as possible and not later than three days, excluding Saturdays, Sundays and public holidays, after becoming aware (MLTFC Regulations regs 1, 22B, 24(4)).
+- **Section 30** (from 1 July 2026; a cash conveyance report, not an STR) — any person carrying cash or bearer negotiable instruments of R100 000 or more into or out of SA must, on demand, report it to a customs official in SARS's format (`fica.yaml#cash_conveyance_reporting`; MLTFC Regulations regs 23F, 23G).
 - **Section 29** — suspicious or unusual transactions regardless of amount.
 - Failure to report is a criminal offence.
 

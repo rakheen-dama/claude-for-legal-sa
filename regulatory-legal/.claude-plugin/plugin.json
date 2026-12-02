@@ -1,6 +1,6 @@
 {
   "name": "regulatory-legal",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Watches Government Gazette and sector-regulator feeds (FSCA, SARB, ICASA, and others), diffs new rules against your policy library, tracks comment deadlines and open gaps, and writes the digest your team reads Monday morning — grounded in SA regulatory process and rule-status verification. SA overlay: draft, unverified.",
   "author": {
     "name": "Anthropic"

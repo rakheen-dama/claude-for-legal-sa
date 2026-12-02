@@ -76,7 +76,7 @@ or uncertain current rule.
 
 **Governing statute:** Companies Act 71 of 2008 (as amended by Companies Amendment Act 16 of 2024)
 **Regulations:** Companies Regulations, 2011 (including Takeover Regulations)
-**Governance code:** King IV Report on Corporate Governance for South Africa (2016) — [PLACEHOLDER — mandatory (JSE-listed/SOC) / voluntary / not applied]
+**Governance code:** King V Code on Corporate Governance for South Africa (financial years from 1 January 2026; King IV (2016) before) — [PLACEHOLDER — mandatory (JSE-listed/SOC) / voluntary / not applied]
 **Registrar:** Companies and Intellectual Property Commission (CIPC)
 **MOI type:** [PLACEHOLDER — standard Table 1 (CoR15.1A/B) / customised]
 **Key non-standard MOI provisions:** [PLACEHOLDER — entrenched provisions, special voting thresholds, restrictions on consent in lieu of meeting, pre-emptive rights, or "standard — no material deviations"]

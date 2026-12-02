@@ -113,7 +113,7 @@ Section 198B provides that a fixed-term contract (or TES placement) beyond three
 | TES worker placed for more than 3 months, earning below threshold | Deemed employment has triggered — client is the employer | Assess whether to formalise direct employment or ensure equal treatment |
 | Client exercises day-to-day control over TES worker | Strengthens deemed employment, increases client liability | Review operational control arrangements |
 | TES worker paid less than direct employees doing similar work | Contravention of s198A(5) equal treatment | Equalise conditions or justify the differential |
-| No justifiable reason for fixed-term TES engagement beyond 3 months | Worker may claim indefinite employment | Document the justifiable reason per s198B |
+| No justifiable reason for a fixed term (direct or TES) beyond 3 months, employee at or below the threshold | Employment is deemed indefinite by law (s198B(5)); expiry of the term is no defence (*Maphosa v New Model Private College*, LAC A2025/132542, 28 May 2026) | Record the justifiable reason in the written offer (s198B(6)); the employer must prove it (s198B(7)) |
 
 ---
 

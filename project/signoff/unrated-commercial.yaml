@@ -1,0 +1,398 @@
+- id: UC01
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: VAT registration thresholds R2.3m / R120k are a Bill, not yet law (SARS applies them from 1 April 2026)
+  verdict: not_yet_law
+  law: >-
+    The VAT Act still reads R1 million for compulsory registration (s23(1)(a)) and for foreign electronic-services
+    suppliers (s23(1A)), and R50 000 for voluntary registration (s23(3)(b)). Clause 21 of the Rates and Monetary
+    Amounts and Amendment of Revenue Laws Bill [B34-2026] would substitute R2,3 million and R120 000, deemed in
+    operation from 1 April 2026; the Bill was introduced on 21 October 2026 and had gone no further by 27 November
+    2026 (Parliament's bill page still showed "Introduction" on 2 December 2026). SARS, on the strength of the
+    Budget announcement, administers new registrations on R2.3 million and R120 000 from 1 April 2026 although
+    the amendments are not promulgated.
+  edits:
+    - path: jurisdictions/za/statutes/vat.yaml
+      line: 33
+      current: |2-
+            effect: "A foreign supplier of electronic services must register for SA VAT if the value of electronic services supplied to SA recipients exceeds R1 million in any consecutive 12-month period. The R1 million threshold replaced the earlier R50,000 threshold from 2019-04-01. A B2B exclusion applies only where every SA recipient is a registered VAT vendor; a single non-registered SA customer invalidates the exclusion."
+      proposed: |2-
+            effect: "A foreign supplier of electronic services must register for SA VAT if the value of electronic services supplied to SA recipients exceeds R1 million in any consecutive 12-month period. The R1 million threshold replaced the earlier R50,000 threshold from 2019-04-01. A B2B exclusion applies only where every SA recipient is a registered VAT vendor; a single non-registered SA customer invalidates the exclusion."
+            note: "Not yet law: the Rates and Monetary Amounts and Amendment of Revenue Laws Bill [B34-2026] cl 21 (introduced 21 October 2026; not passed as at 27 November 2026) would raise this threshold and the general s23(1)(a) threshold from R1 million to R2.3 million, and the voluntary threshold in s23(3)(b) from R50 000 to R120 000, deemed in operation from 1 April 2026. SARS already processes new registrations on the higher figures from 1 April 2026 although the Act is unamended (SARS Budget 2026 FAQ). Until the Bill is enacted, say both: the Act says R1 million; SARS administers R2.3 million. Check the Bill's status before advising."
+    - path: jurisdictions/za/commercial-legal/topics/contract-fundamentals.md
+      line: 221
+      current: |-
+        A foreign supplier of electronic services must register for SA VAT if the value of electronic services supplied to SA recipients exceeds **R1 million** in any consecutive 12-month period (VAT Act s23(1A); Electronic Services Regulations GN 429 GG 42316; see `statutes/vat.yaml` → `electronic_services_registration_threshold`).
+      proposed: |-
+        A foreign supplier of electronic services must register for SA VAT if the value of electronic services supplied to SA recipients exceeds **R1 million** in any consecutive 12-month period (VAT Act s23(1A); Electronic Services Regulations GN 429 GG 42316; see `statutes/vat.yaml` → `electronic_services_registration_threshold`).
+
+        > **Pending increase (not yet law).** Bill B34-2026 (introduced 21 October 2026, not yet passed) would raise this threshold, and the general s23(1)(a) threshold, to **R2.3 million**, and the voluntary threshold (s23(3)(b)) from R50 000 to R120 000, deemed effective from 1 April 2026. SARS already processes new registrations on the higher figures from 1 April 2026, although the Act has not been amended (SARS Budget 2026 FAQ). Until the Bill is enacted, state both: the Act says R1 million; SARS administers R2.3 million. Check the Bill's status before advising.
+  sources:
+    - title: Rates and Monetary Amounts and Amendment of Revenue Laws Bill [B34-2026] (as introduced)
+      locator: cl 21(1)(a)-(c), 21(2)
+      url: https://www.parliament.gov.za/storage/app/media/Bills/2026/B34-2026_Rates_and_Monetary_Amounts.pdf
+      file: u-c/b34-2026-rates-bill.txt
+      quote: |-
+        21. (1) Section 23 of the Value-Added Tax Act, 1991, is hereby amended—
+      currency: The Bill shows the Act's current words in bold brackets ([R1 million], [R50 000]) and lists s23's amendment history up to Act 43 of 2024, so no later Act (including Act 3 of 2026) has amended s23.
+    - title: B34-2026, clause 21 (voluntary threshold and deemed commencement)
+      locator: cl 21(1)(c), 21(2)
+      url: https://www.parliament.gov.za/storage/app/media/Bills/2026/B34-2026_Rates_and_Monetary_Amounts.pdf
+      file: u-c/b34-2026-rates-bill.txt
+      quote: |-
+        [R50 000] R120 000; or
+      currency: As above; cl 21(2) reads "Subsection (1) is deemed to have come into operation on 1 April 2026."
+    - title: Parliament, bill page B34-2026
+      locator: Stage
+      url: https://www.parliament.gov.za/bill/2335584
+      file: u-c/parl-bill-b34.txt
+      quote: |-
+        Stage Introduction
+      currency: Fetched 2 December 2026; introduction dated 21-10-2026, no later stage recorded.
+    - title: Parliament, Proceedings on Bills 2026 (27 November 2026)
+      locator: row 34-2026
+      url: https://www.parliament.gov.za/storage/app/media/Docs/proc_bill/01ls62wgb63qoezow2hzcyur7imjagu5jg.pdf
+      file: u-c/parl-proceedings-on-bills-2026-11-27.txt
+      quote: |-
+        34-2026 Rates and Monetary 21 Oct
+      currency: Status table dated 27 November 2026; no committee, NA, NCOP or assent date against B34-2026.
+    - title: SARS, Budget 2026 Frequently Asked Questions (VAT registration threshold increases)
+      locator: first two questions
+      url: https://www.sars.gov.za/about/sars-tax-and-customs-system/budget/budget-2026-frequently-asked-questions/
+      file: u-c/sars-budget-2026-faq.txt
+      quote: |-
+        Yes. Although the amendments have not yet been promulgated, the Minister of Finance announced these amendments to be effective from 1 April 2026. SARS is therefore administering new VAT registration applications on the increased threshold with effect from 1 April 2026.
+      currency: Live SARS page fetched 2 December 2026.
+    - title: SARS, Register for VAT (electronic services suppliers)
+      locator: compulsory registration
+      url: https://www.sars.gov.za/types-of-tax/value-added-tax/register-for-vat/
+      file: u-c/sars-register-for-vat.txt
+      quote: |-
+        Non-resident suppliers of certain electronic services are also liable for compulsory VAT registration at the end of the month in which the total value of taxable supplies exceeds R2.3 million.
+      currency: Live SARS page fetched 2 December 2026; same page says "While the Regulation has not yet been updated, SARS is administering new VAT registration applications based on the increased threshold".
+  second_opinion: |-
+    Perplexity said the R2.3m/R120k figures (including s23(1A)) are in B34-2026, still at introduction, and that SARS applies them administratively from 1 April 2026. Verified in the Bill text, Parliament's bill page and the 27 November Proceedings on Bills, and SARS's FAQ. It dated Act 3 of 2026's assent 31 March; Parliament's table gives 2 April (immaterial: that Act did not amend s23).
+  knock_on:
+    - "watchlist.yaml (watchlist agent): add B34-2026 VAT thresholds (cl 21, deemed 1 April 2026); promote to vat.yaml when assented (close electronic_services_registration_threshold at 2026-03-31 and add a R2.3m entry from 2026-04-01)."
+    - "contract-fundamentals.md:235 still says 'above R1m must register'; correct under the Act, left as is (the new note sits just above)."
+  confidence: high
+
+- id: UC02
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: King V replaces King IV (FYs from 1 Jan 2026); JSE para 3.84 replaced by para 5.7
+  verdict: confirmed
+  law: >-
+    King V was released on 31 October 2025, replaces King IV and applies to financial years starting on or after
+    1 January 2026 (13 principles; apply-and-explain, with a required Disclosure Framework). It is not law. The
+    simplified JSE Listings Requirements replaced the previous version (new applicants 13 January 2026, existing
+    issuers 16 February 2026): main-board issuers must adopt and apply the King Code (defined as amended) through
+    its application and disclosure regime (para 5.7(a)) and must have audit, remuneration and social and ethics
+    committees of at least three members (para 5.7(g)); AltX issuers apply Part 5.3 only (para 5.8(a)).
+    Para 3.84 no longer exists.
+  edits:
+    - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+      line: 34
+      current: |-
+        ### King IV
+
+        The King IV Report on Corporate Governance for South Africa (2016) applies on an **apply-and-explain** basis. For JSE-listed companies, compliance with King IV is **mandatory** through the JSE Listings Requirements (para 3.84). For all other companies, King IV is voluntary but recommended as best practice.
+      proposed: |-
+        ### King Code (King V)
+
+        King V (released 31 October 2025) replaces King IV for financial years starting on or after 1 January 2026; King IV (2016) governs earlier years. It applies on an **apply-and-explain** basis, and an organisation claiming to apply King V must report using its Disclosure Framework. For JSE main-board issuers, adopting and applying the King Code (defined "as amended") is **mandatory** through the JSE Listings Requirements (para 5.7(a); AltX: Part 5.3 only, para 5.8(a)); the simplified Requirements replaced the former para 3.84 from 13 January 2026 (new applicants) and 16 February 2026 (existing issuers). For all other companies, the King Code is voluntary but recommended as best practice.
+    - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+      line: 352
+      current: |-
+        ## 10. King IV governance principles
+
+        ### Overview
+
+        The King IV Report on Corporate Governance for South Africa (2016) replaces King III (2009) and establishes **17 governance principles** organised around four governance outcomes:
+      proposed: |-
+        ## 10. King IV governance principles
+
+        > **King V.** For financial years starting on or after 1 January 2026, King V (released 31 October 2025) replaces King IV in its entirety and consolidates the principles from 17 to 13. The principles and recommendations below are King IV's; check the King V Code before relying on them for those years.
+
+        ### Overview
+
+        The King IV Report on Corporate Governance for South Africa (2016) replaces King III (2009) and establishes **17 governance principles** organised around four governance outcomes:
+    - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+      line: 367
+      current: |-
+        | JSE-listed | **Mandatory** via JSE Listings Requirements (para 3.84) |
+      proposed: |-
+        | JSE-listed | **Mandatory** via JSE Listings Requirements (main board para 5.7(a); AltX Part 5.3 only, para 5.8(a)) |
+    - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+      line: 403
+      current: |-
+        | Feature | Audit Committee (s94) | Social & Ethics Committee (s72(4)) | Remuneration Committee (King IV) |
+        |---|---|---|---|
+        | Mandatory for | Public, SOC, MOI-required | Listed public, SOC, PI above 500 | JSE-listed (King IV / JSE LR) |
+        | Min members | 3 | 3 | 3 (King IV) |
+      proposed: |-
+        | Feature | Audit Committee (s94) | Social & Ethics Committee (s72(4)) | Remuneration Committee (King Code / JSE LR) |
+        |---|---|---|---|
+        | Mandatory for | Public, SOC, MOI-required | Listed public, SOC, PI above 500 | JSE main board (JSE LR para 5.7(g)) |
+        | Min members | 3 | 3 | 3 (JSE LR para 5.7(g)(iii)) |
+    - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+      line: 411
+      current: |-
+        | Statutory basis | Companies Act s94 | Companies Act s72(4), Reg 43 | King IV (no statutory basis) |
+      proposed: |-
+        | Statutory basis | Companies Act s94 | Companies Act s72(4), Reg 43 | King Code; JSE LR para 5.7(g) (no statutory basis) |
+    - path: jurisdictions/za/corporate-legal/practice-profile-template.md
+      line: 79
+      current: |-
+        **Governance code:** King IV Report on Corporate Governance for South Africa (2016) — [PLACEHOLDER — mandatory (JSE-listed/SOC) / voluntary / not applied]
+      proposed: |-
+        **Governance code:** King V Code on Corporate Governance for South Africa (financial years from 1 January 2026; King IV (2016) before) — [PLACEHOLDER — mandatory (JSE-listed/SOC) / voluntary / not applied]
+    - path: jurisdictions/za/litigation-legal/topics/risk-and-disclosure.md
+      line: 38
+      current: |-
+        SA corporate governance is guided by the **King IV Report on Corporate Governance** (2016) — a principle-based, apply-and-explain code. It is not a statute, but JSE Listings Requirements incorporate it.
+      proposed: |-
+        SA corporate governance is guided by the **King IV Report on Corporate Governance** (2016) — a principle-based, apply-and-explain code. It is not a statute, but JSE Listings Requirements incorporate it (para 5.7(a)). King V (released 31 October 2025) replaces King IV for financial years starting on or after 1 January 2026 and has 13 principles, not 17: the King IV principle numbers below do not carry over, so check King V before citing one.
+  sources:
+    - title: IoDSA, "King V released" media statement (3 November 2025)
+      locator: paras 1 and 4
+      url: https://www.iodsa.co.za/news/713677/King-V-released-A-new-governance-Code-to-navigate-an-increasingly-complex-landscape-.htm
+      file: u-c/iodsa-king-v-released.txt
+      quote: |-
+        has been released on 31 October 2025, replacing King IV in its entirety. It will take effect for financial years starting on or after 1 January 2026, with earlier adoption being encouraged.
+      currency: Issuer of the Code; the IoDSA King V page (same file) says it "supersedes King IV and is effective for financial years beginning on or after 1 January 2026".
+    - title: IoDSA, King V media statement (principles)
+      locator: "What's new?"
+      url: https://www.iodsa.co.za/news/713677/King-V-released-A-new-governance-Code-to-navigate-an-increasingly-complex-landscape-.htm
+      file: u-c/iodsa-king-v-released.txt
+      quote: |-
+        (from 17 in King IV to 13 in King V)
+      currency: As above.
+    - title: IoDSA, King V Disclosure Framework (7 November 2025)
+      locator: apply and explain
+      url: https://www.iodsa.co.za/news/714081/
+      file: u-c/iodsa-king-v-released.txt
+      quote: |-
+        Any organisation wanting to apply the new Code is required to use this framework and publish their governance disclosures in accordance with its specifications.
+      currency: As above.
+    - title: JSE Listings Requirements (simplified), Final @ 12 December 2025, Section 5
+      locator: paras 5.1, 5.7(a), 5.7(g), 5.8(a); definition "King Code"
+      url: https://www.jse.co.za/sites/default/files/media/documents/jse-listings-requirements-simplified/JSE_Listings_Requirements_Simplified_Final_%40_12_December_2025_Final.pdf
+      file: u-c/jse-lr-simplified-2025-s5.txt
+      quote: |-
+        5.7 Applicant issuers on the main board must comply with the following:
+        (a) adopt and apply the King Code through the King Code application and
+        disclosure regime;
+      currency: FSCA-approved version in force from 13 January 2026 (new applicants) and 16 February 2026 (existing issuers); King Code defined as "the King Code on Corporate Governance for South Africa, as amended"; the Appendix makes 5.7(a) a listing condition and continuing obligation. Later amendments, if any, not checked.
+    - title: JSE Listings Requirements (simplified), para 5.7(g)
+      locator: para 5.7(g)
+      url: https://www.jse.co.za/sites/default/files/media/documents/jse-listings-requirements-simplified/JSE_Listings_Requirements_Simplified_Final_%40_12_December_2025_Final.pdf
+      file: u-c/jse-lr-simplified-2025-s5.txt
+      quote: |-
+        (g) have an audit, remuneration and social and ethics committee. These
+        committees:
+        (i) must comply with the Act (as applicable);
+        (ii) should comply with the recommended practices in the King Code,
+        on an apply and explain basis; and
+        (iii) must have at least three members;
+      currency: As above.
+    - title: JSE, "FSCA Greenlights JSE Simplification Project" (20 January 2026)
+      locator: para 2
+      url: https://www.jse.co.za/news/news/fsca-greenlights-jse-simplification-project
+      file: u-c/jse-simplification-commencement.txt
+      quote: |-
+        The simplified Listings Requirements will replace the previous version in its entirety and will come into force for new applicants seeking a listing on 13 January 2026 and existing issuers on 16 February 2026.
+      currency: JSE's own commencement announcement.
+  second_opinion: |-
+    Perplexity said King V took effect for financial years from 1 January 2026 with 13 principles, and that para 5.7(a) of the simplified Requirements replaced para 3.84, in force 13 January / 16 February 2026. Verified in the IoDSA statements and the JSE PDF and announcement. It also noted the old para 3.84 referred to "the King Code" rather than King IV by name; immaterial to the edits.
+  knock_on:
+    - "Not edited, still say King IV (read as the code for pre-2026 years or update in a follow-up): corporate-legal/practice-profile-template.md:285, 287, 525-527; litigation-legal/practice-profile-template.md:77, 597, 708, 799-800, 817; litigation-legal/topics/risk-and-disclosure.md:3, 36, 48, 94-95."
+    - "Evals naming King IV: evals/corporate-legal/cold-start-interview/case-01-jse-listed-all-modules.yaml:6,10,33; evals/corporate-legal/board-minutes/case-03-social-ethics-committee.yaml:12; evals/litigation-legal/portfolio-status/case-03-jse-listed.yaml:12,26; evals/litigation-legal/oc-status/case-01-brief-senior-counsel.yaml:22. Suggest accepting 'King Code / King V' as passing."
+    - "board-governance.md:3 (scope line) says 'King IV'; cosmetic."
+    - "The King IV recommendations in board-governance.md s10 (9-year tenure, evaluation cycles) were not compared with King V; the new note flags them."
+  confidence: high
+
+- id: UC03
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: FICA s30 cash conveyance reporting (R100 000 or more) in force from 1 July 2026
+  verdict: confirmed
+  law: >-
+    From 1 July 2026 (Proclamation 317 of 2026, GG 54783) FICA ss30, 54, 55 and 70 are in force. Any person who
+    intends to convey, is conveying or has conveyed cash or a bearer negotiable instrument above the prescribed
+    amount into or out of the Republic must, on demand, report the prescribed particulars to a customs officer, in
+    SARS's format; the official sends it to the FIC within two days (s30; regs 21A, 22(3), 24(6)). The prescribed
+    amount is "R100 000,00 or higher" or the foreign-currency equivalent (reg 23F, GN R7577 GG 54820). Wilful
+    failure to report is an offence (s54; s68(1): up to 15 years or R100 million), and the cash may be searched for
+    and seized (s70). No FICA provision was found commencing on 1 January 2026.
+  edits:
+    - path: jurisdictions/za/statutes/fica.yaml
+      line: 46
+      current: |2-
+            note: "'Days' in reg 24 exclude Saturdays, Sundays and public holidays (reg 1). Smaller linked amounts are no longer aggregated, but splitting to avoid the threshold may be reportable under s29(1)(b)(iii). Schedule 3 (reporting institutions) has had no entries since 19 December 2022 (GN 2800 GG 47596)."
+      proposed: |2-
+            note: "'Days' in reg 24 exclude Saturdays, Sundays and public holidays (reg 1). Smaller linked amounts are no longer aggregated, but splitting to avoid the threshold may be reportable under s29(1)(b)(iii). Schedule 3 (reporting institutions) has had no entries since 19 December 2022 (GN 2800 GG 47596)."
+
+          cash_conveyance_reporting:
+            ref: "FICA ss30, 54, 68(1), 70; Proclamation 317 of 2026 (GG 54783); MLTFC Regulations regs 21A, 22(3), 23F, 23G, 24(6) (GN R7577 GG 54820)"
+            value: 100000
+            currency: ZAR
+            effective_from: "2026-07-01"
+            effective_until: null
+            effect: "Any person (not only an accountable institution) who intends to convey, is conveying or has conveyed cash or a bearer negotiable instrument of R100 000 or more (or the foreign-currency equivalent) into or out of South Africa must, on demand, report the prescribed particulars, including where the funds came from and why they are being conveyed, to a customs officer in the format SARS specifies; the officer sends the report to the FIC. Wilful failure to report is an offence (s54; up to 15 years' imprisonment or a R100 million fine, s68(1)), and the cash or instrument may be searched for and seized (s70)."
+            gazette_date: "2026-06-12"
+            note: "Section 30(1) says 'in excess of the prescribed amount' but reg 23F prescribes 'R100 000,00 or higher': treat R100 000 itself as reportable. The regulations took effect on 1 July 2026, the date Proclamation 317 of 2026 (GG 54783, 5 June 2026) fixed for ss30, 54, 55 and 70."
+    - path: jurisdictions/za/product-legal/topics/fintech-and-credit.md
+      line: 107
+      current: |-
+        - **Section 28** (a cash threshold report, not an STR) — cash paid or received above R49 999.99 (`fica.yaml#cash_threshold_reporting_2022`), as soon as possible and not later than three days, excluding Saturdays, Sundays and public holidays, after becoming aware (MLTFC Regulations regs 1, 22B, 24(4)).
+      proposed: |-
+        - **Section 28** (a cash threshold report, not an STR) — cash paid or received above R49 999.99 (`fica.yaml#cash_threshold_reporting_2022`), as soon as possible and not later than three days, excluding Saturdays, Sundays and public holidays, after becoming aware (MLTFC Regulations regs 1, 22B, 24(4)).
+        - **Section 30** (from 1 July 2026; a cash conveyance report, not an STR) — any person carrying cash or bearer negotiable instruments of R100 000 or more into or out of SA must, on demand, report it to a customs official in SARS's format (`fica.yaml#cash_conveyance_reporting`; MLTFC Regulations regs 23F, 23G).
+  sources:
+    - title: Proclamation Notice 317 of 2026, GG 54783 (5 June 2026)
+      locator: whole notice
+      url: https://www.gov.za/sites/default/files/gcis_document/202606/54783gon317.pdf
+      file: u-c/gg54783-proc317.txt
+      quote: |-
+        as the date on which sections 30, 54, 55 and 70 of the said Act take
+      currency: Commencement notice under FICA s82; date fixed is 1 July 2026 (text reads "fix I July 2026", OCR of "1").
+    - title: Financial Intelligence Centre Act 38 of 2001 (FIC consolidation to Act 1 of 2017)
+      locator: s30
+      url: https://www.fic.gov.za/wp-content/uploads/2023/10/Financial-Intelligence-Centre-Act-2001-Act-38-of-2001.pdf
+      file: u-c/fica-act-fic-consolidation.txt
+      quote: |-
+        (1) A person who intends conveying or who has conveyed or who is conveying an amount of
+        cash or a bearer negotiable instrument in excess of the prescribed amount to or from the
+        Republic must, on demand, report the prescribed particulars concerning that conveyance
+        to a person authorised by the Minister for this purpose.
+      currency: Consolidation runs to Act 1 of 2017 and the FSR Act; Act 22 of 2022 (LawCodex as-enacted text, u-c/lc-2022-22-aml-cft-amendment.txt) amends ss1-79B but not ss30, 54, 55, 68 or 70, so these texts are current.
+    - title: FICA s54 and s68(1)
+      locator: ss54, 68(1)
+      url: https://www.fic.gov.za/wp-content/uploads/2023/10/Financial-Intelligence-Centre-Act-2001-Act-38-of-2001.pdf
+      file: u-c/fica-act-fic-consolidation.txt
+      quote: |-
+        Any person who wilfully fails to report the conveyance of cash or a bearer negotiable instrument
+        into or out of the Republic in accordance with section 30(1), is guilty of an offence.
+      currency: As above; s68(1) "imprisonment for a period not exceeding 15 years or to a fine not exceeding R100 million".
+    - title: GN R7577, GG 54820 (12 June 2026), amending the MLTFC Regulations
+      locator: regs 23F, 22(3), 24(6), Schedule para 8
+      url: https://www.gov.za/sites/default/files/gcis_document/202606/54820rg12003gon7577.pdf
+      file: u-c/gg54820-gnr7577.txt
+      quote: |-
+        23F. The prescribed amount which the conveyance of an amount of cash or
+        bearer negotiable instruments into or out of the Republic must be reported to an authorised
+        official under section 30 of the Act is R100 000,00 or higher, or the equivalent thereof in
+        any foreign currency.
+      currency: Para 8 reads "These Regulations take effect on 1 July 2026."; "authorised official" means a Customs and Excise Act officer (reg 1 as amended).
+  second_opinion: |-
+    Perplexity said Proclamation 317 commenced FICA ss30, 54, 55 and 70 (principal Act sections, not amending-Act sections) from 1 July 2026 and that reg 23F sets R100 000 or higher, reported on demand to customs. Verified in both Gazettes and the Act text; it also said no FICA provision commenced on 1 January 2026, consistent with what I found (no such notice located).
+  knock_on:
+    - "kazi-legal-za/data/za/statutes/fica.yaml: mirror the new cash_conveyance_reporting entry (lead runs the kazi mirror sync)."
+    - "watchlist.yaml (watchlist agent): the 'FICA further amendment provisions eff 1 Jan 2026' entry has no commencement behind it; close/replace with FICA ss30, 54, 55, 70 commenced 1 July 2026 (Proc 317 GG 54783; GN R7577 GG 54820), promoted to fica.yaml#cash_conveyance_reporting."
+  confidence: high
+
+- id: UC04
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: Exchange control - Circular 6/2026 raised the single discretionary allowance to R2m; foreign capital allowance unchanged at R10m
+  verdict: partly
+  law: >-
+    Exchange Control Circular 6/2026 (8 April 2026) raised the single discretionary allowance for resident
+    individuals aged 18 or older from R1 million to R2 million per calendar year (usable for any legal purpose
+    abroad, including investment), and the under-18 travel allowance from R200 000 to R400 000, effective from
+    the date of the circular (Authorised Dealer Manual B.4(A)(i), B.4(B)). The separate R10 million foreign capital
+    allowance was not changed. The lead's "individual foreign investment allowance R2m" mislabels it.
+  edits: []
+  sources:
+    - title: SARB Exchange Control Circular No. 6/2026 (8 April 2026)
+      locator: introduction; B.4(A)(i); B.4(G)(i)(f)
+      url: https://www.resbank.co.za/content/dam/sarb/what-we-do/financial-surveillance/financial-surveillance-documents/2026/6-2026.pdf
+      file: u-c/sarb-excon-circular-6-2026.txt
+      quote: |-
+        for this single discretionary allowance of R1 million and R200 000 mentioned therein
+        are increased to R2 million and R400 000, respectively, effective from the date of this
+        Circular.
+      currency: Issued by the SARB Financial Surveillance Department under the Exchange Control Regulations; B.4(G)(i)(f) in the same circular still refers to "the R10 million foreign capital allowance".
+  second_opinion: |-
+    Perplexity said Circular 6/2026 raised the SDA to R2m and the under-18 allowance to R400 000 from 8 April 2026 and left the R10m foreign capital allowance unchanged. Verified in the circular text. It also listed other 2026 circulars (11/2026 miscellaneous-payment limit R200 000; 14/2026 inward loans) that I did not open; they could affect contract-fundamentals.md s6 and are worth a separate check.
+  knock_on:
+    - "No edit: the overlay says nothing about individual allowances (contract-fundamentals.md s6 and the corporate topics deal with business payments), so nothing is wrong. Add a line only if individual clients are in scope."
+    - "Unverified lead from the second opinion: Circular 11/2026 (miscellaneous transfers R100 000 to R200 000 per transaction, B.14) may bear on contract-fundamentals.md:185 (Circular 13/2024 bullet); check separately."
+  confidence: high
+
+- id: UC05
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: NEMA s24G administrative fine cap R10 million from 30 June 2023 (NEMLAA 2 of 2022)
+  verdict: confirmed
+  law: >-
+    From 30 June 2023 (Proclamation 125 of 2023, GG 48869), s24G(4) of NEMA as amended by s5 of NEMLAA 2 of 2022
+    caps the s24G administrative fine at R10 million (previously R5 million). The fine must be paid before the
+    application is decided. A person in control of, or successor in title to, land on which someone else unlawfully
+    started a listed or specified activity, or a waste management activity, may now also apply, and the competent
+    authority must (previously may) direct the applicant to cease the activity (unless that would cause serious
+    harm), assess and remedy its impacts, undertake public participation and compile a report. Draft amendments to
+    the s24G fine regulations (GN 7486 GG 54694, 15 May 2026) are for comment only.
+  edits:
+    - path: jurisdictions/za/statutes/nema.yaml
+      line: 37
+      current: |2-
+          administrative_fines:
+            ref: "NEMA s24G"
+            value: "administrative fine for commencing listed activity without authorisation"
+            effective_from: "2014-06-02"
+            effective_until: null
+            effect: "A person who commences a listed activity without the required environmental authorisation may apply for rectification under s24G. The competent authority may impose an administrative fine and require the applicant to take specified remedial measures."
+      proposed: |2-
+          administrative_fines:
+            ref: "NEMA s24G"
+            value: "administrative fine for commencing listed activity without authorisation"
+            effective_from: "2014-06-02"
+            effective_until: "2023-06-29"
+            effect: "A person who commenced a listed activity without the required environmental authorisation could apply for rectification under s24G. The applicant had to pay an administrative fine, determined by the competent authority and not exceeding R5 million, before the application was decided (s24G(4)); the competent authority could also direct specified remedial measures."
+            note: "Superseded by administrative_fines_2023 (cap raised to R10 million). Retained for temporal queries."
+
+          administrative_fines_2023:
+            ref: "NEMA s24G(1), (4), as amended by NEMLAA 2 of 2022 s5; Proclamation 125 of 2023 (GG 48869)"
+            value: 10000000
+            currency: ZAR
+            unit: "maximum administrative fine"
+            effective_from: "2023-06-30"
+            effective_until: null
+            effect: "A person who started a listed or specified activity without an environmental authorisation, or a waste management activity without a waste management licence, or who controls or is successor in title to land on which another person did so, may apply for rectification under s24G(1). The competent authority must direct the applicant to cease the activity (unless cessation would cause serious environmental harm), assess and remedy its impacts, undertake public participation and compile a report. The applicant must pay an administrative fine, determined by the competent authority and not exceeding R10 million, before the application is decided (s24G(4))."
+            note: "Draft amendments to the s24G fine regulations, to align them with the amended section (GN 7486 GG 54694, 15 May 2026), were published for comment only; apply the existing fine regulations until final amendments are gazetted."
+  sources:
+    - title: National Environmental Management Laws Amendment Act 2 of 2022 (as enacted, GG 46602), s5
+      locator: s5(b), substituting NEMA s24G(4)
+      url: https://www.gov.za/documents/acts/national-environmental-management-laws-amendment-act-2-2022-english-afrikaans-24-jun
+      file: u-c/lc-2022-2-nemlaa.txt
+      quote: |-
+        “(4) A person contemplated in subsection (1) must pay an administrative fine, which may not exceed [R5] R10 million and which must be determined by the competent authority, before the Minister, Minister responsible for mineral resources or MEC concerned may act in terms of subsection (2)(a) or (b).”
+      currency: Brought into force 30 June 2023 by Proclamation 125 of 2023; s5 is not among the excluded sections. No later amendment of s24G found (the 2026 Gazette notice below treats this text as current).
+    - title: NEMLAA 2 of 2022 s5(a), new s24G(1)(c) and mandatory directions
+      locator: s5(a)
+      url: https://www.gov.za/documents/acts/national-environmental-management-laws-amendment-act-2-2022-english-afrikaans-24-jun
+      file: u-c/lc-2022-2-nemlaa.txt
+      quote: |-
+        (c) is in control of, or successor in title to, land on which a person—
+      currency: As above; s5(a) also substitutes "[may] must direct the applicant to—".
+    - title: Proclamation Notice 125 of 2023, GG 48869 (30 June 2023)
+      locator: whole notice
+      url: https://cer.org.za/wp-content/uploads/2023/06/NEMLAA-Commencement-proclamation.pdf
+      file: u-c/gg48869-proc125-nemlaa-commencement.txt
+      quote: |-
+        Amendment Act, 2022, save for sections 11, 35(a), 57, 60, 61(c), 61(j), 61(k), 62,63, 64,65,
+        66, 72, 76, 77, 86, 87 and 88, will come into operation on the date of publication of this
+        Proclamation in the Gazette.
+      currency: Sabinet reproduction of the Gazette page; published 30 June 2023.
+    - title: GN 7486, GG 54694 (15 May 2026), consultation on amending the s24G fine regulations
+      locator: preamble
+      url: https://www.gov.za/sites/default/files/gcis_document/202605/54694gen7486.pdf
+      file: u-c/gg54694-draft-24g-fine-regs.txt
+      quote: |-
+        Section 24G of the National Environmental Management Act, 1998 has been amended by the National
+        Environmental Management Laws Amendment Act, 2022 (Act No. 2 of 2022) with effect from 30 June
+        2023.
+      currency: Consultation notice only (30-day comment period); no final amendment found.
+  second_opinion: |-
+    Perplexity said NEMLAA commenced on 30 June 2023 by Proclamation 125 of 2023 (GG 48869), save for listed sections excluding s5, and that GG 54694 is a draft for comment. Verified in the proclamation text, the Act's s5 and the 2026 notice; no discrepancy found.
+  knock_on:
+    - "watchlist.yaml (watchlist agent): optionally track the draft s24G fine-regulation amendments (GN 7486 GG 54694, 15 May 2026)."
+    - "The pre-2023 R5 million cap is taken from the bracketed text in NEMLAA s5; when the R5 million cap began was not checked, so the closed entry's 2014-06-02 start date is left unchanged."
+  confidence: high

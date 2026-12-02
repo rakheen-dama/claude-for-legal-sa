@@ -39,3 +39,11 @@ sections:
     effective_until: null
     effect: "Legal aid applicants must meet a means test based on household income and assets. Thresholds are updated periodically by regulation."
     note: "Exact thresholds updated periodically — verify against current Legal Aid Manual"
+
+  means_test_thresholds_2026:
+    ref: "Legal Aid SA means test, revised 1 April 2026 (Legal Aid SA statement, SAnews 1 April 2026)"
+    value: "R9,400 per month (criminal; civil individual); R10,200 per month (civil, spouse/household); assets R173,300 (no property) / R812,800 (owns property)"
+    effective_from: "2026-04-01"
+    effective_until: null
+    effect: "For applications received from 1 April 2026, an applicant qualifies on means if monthly income is below R9,400 (criminal matters and individual civil applicants) or R10,200 (civil matters, spouse or household), and household assets do not exceed R173,300 (no property) or R812,800 (owns property). In criminal matters children qualify automatically; in civil matters the child's family must pass the means test."
+    note: "Previous thresholds: R9,100 (criminal and civil individual), R9,900 (household). Revised in line with CPI; confirm current figures with a Legal Aid SA justice centre."

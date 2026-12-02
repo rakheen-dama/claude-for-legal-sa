@@ -39,7 +39,7 @@ POPIA establishes data subject rights primarily through Condition 8 (Data Subjec
 | Failure | Consequence | Enforcement precedent |
 |---|---|---|
 | Refusal to process valid access request | Complaint to Information Regulator, enforcement notice (s95), civil claim (s99) | IR processing complaints via eServices portal |
-| Failure to respond to correction within 30 days | Breach of April 2025 regulations, enforcement notice | Active IR monitoring of compliance |
+| Failure to act on a correction request as soon as reasonably practicable (s24(2)), or to notify the outcome in writing within 30 days of it (reg 3.6) | Breach of s24 and the April 2025 regulations, enforcement notice | Active IR monitoring of compliance |
 | Failure to honour objection to direct marketing | s69 contravention; enforcement notice (s95), and if not complied with an offence (s103(1)) with administrative fine up to R10M (s109) | FT Rams (R100K fine — first direct marketing enforcement) |
 | Systemic failure to facilitate rights | s8 accountability breach, compliance framework deficiency | Dis-Chem, DOJ&CD (compliance framework ordered) |
 
@@ -114,7 +114,7 @@ The amended POPIA regulations (effective 17 April 2025) introduced significant c
 
 #### 30-day response requirement
 
-The responsible party must notify the data subject of the action taken on a correction request **within 30 days** of receiving the request. This notification must include:
+The responsible party must act on the request as soon as reasonably practicable (s24(2)) and notify the data subject in writing of the action taken **within 30 days of receipt of the outcome of the request** (reg 3.6). The 30 days run from the outcome, not from receipt of the request; the Regulations set no separate deadline for reaching the outcome, so decide promptly. This notification must include:
 
 - What correction was made (or why the request was refused)
 - Whether third parties who received the incorrect information have been notified
@@ -142,8 +142,8 @@ Data subjects may now submit correction requests through any of the following ch
 3. **Acknowledge receipt** — confirm the request has been received and provide a reference number
 4. **Locate the PI** across all systems where it is held
 5. **Assess the request** — does the PI fall within one of the s24 grounds?
-6. **If correcting:** make the correction, notify the data subject within 30 days, notify third parties who received the incorrect PI
-7. **If refusing:** provide written reasons within 30 days, inform the data subject of the right to complain to the Information Regulator
+6. **If correcting:** make the correction as soon as reasonably practicable (s24(2)), notify the data subject in writing within 30 days of the outcome (reg 3.6), notify third parties who received the incorrect PI where reasonably practicable (s24(3))
+7. **If refusing:** provide written reasons within 30 days of the outcome (reg 3.6), inform the data subject of the right to complain to the Information Regulator
 8. **Record the decision** and retain the record for compliance evidence
 9. **If the PI was provided by a third party:** notify that third party of the correction request
 
@@ -285,8 +285,8 @@ Exemptions are published in the Government Gazette and may be subject to conditi
 | 5 | Locate PI across systems | Days 3–10 | All databases, backups, third-party recipients |
 | 6 | Assess against s24 grounds | Days 5–15 | Inaccurate, irrelevant, excessive, outdated, incomplete, misleading, unlawful |
 | 7 | Make correction or prepare refusal reasons | Days 10–25 | Document rationale |
-| 8 | Notify data subject of outcome | **Within 30 days** | Mandatory per April 2025 regulations |
-| 9 | Notify third-party recipients | Within 30 days | If PI was shared with third parties |
+| 8 | Notify data subject of outcome | **Within 30 days of the outcome** | In writing, reg 3.6 (April 2025 regulations); the clock runs from the outcome, not from receipt of the request |
+| 9 | Notify third-party recipients | As soon as reasonably practicable | If PI was disclosed to them and the change affects decisions about the data subject (s24(3)) |
 | 10 | Inform of complaint right | Same day as notification | Right to complain to Information Regulator |
 
 ### Checklist: handling an objection (s11(3))

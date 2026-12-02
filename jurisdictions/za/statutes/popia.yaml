@@ -102,7 +102,7 @@ sections:
     effective_from: "2021-07-01"
     effective_until: null
     effect: "A data subject may request correction or deletion of personal information that is inaccurate, irrelevant, excessive, out of date, incomplete, misleading, or obtained unlawfully."
-    note: "April 2025 amended regulations require the responsible party to notify the data subject of action taken within 30 days and allow multi-channel requests (WhatsApp, SMS, email, telephonic with recording)."
+    note: "The responsible party must act on the request as soon as reasonably practicable (s24(2)). April 2025 amended regulations require it to notify the data subject in writing of the action taken within 30 days of receipt of the outcome of the request (reg 3.6), not 30 days from receipt of the request, and allow multi-channel requests (WhatsApp, SMS, email, telephonic with recording)."
 
   data_subject_objection:
     ref: "POPIA s11(3)(a)"

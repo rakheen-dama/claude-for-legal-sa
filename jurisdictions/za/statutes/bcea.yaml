@@ -28,7 +28,7 @@ sections:
     note: "The earnings threshold is gazetted on its own irregular cycle (this determination took effect 1 April), not the 1-March national minimum wage cycle. Superseded by earnings_threshold_2026 effective 2026-05-01."
 
   earnings_threshold_2026:
-    ref: "BCEA s6(3), GG 54544"
+    ref: "BCEA s6(3), GN 7384 GG 54544"
     value: 269600.90
     currency: ZAR
     unit: "per year"
@@ -133,7 +133,7 @@ sections:
     effective_from: "2025-10-03"
     effective_until: null
     effect: "Interim regime pending remedial legislation. A single employed parent is entitled to four consecutive months' parental leave. Where both parents are employed, they share an aggregate of four months plus ten days, taken consecutively or concurrently, each parent's portion in a single block; if they cannot agree on the split it must be divided as equally as possible. The framework is gender-neutral and applies to birth, adoptive and commissioning parents. A birth mother retains pregnancy protection: she may begin leave up to four weeks before the expected date of birth and may not work for six weeks after the birth unless medically certified fit, and these periods count towards and are taken from the shared allocation."
-    note: "INTERIM AND UNSETTLED. The Constitutional Court declared BCEA ss25, 25A, 25B, 25C invalid but suspended the declaration for 36 months from 2025-10-03 (to ~2028-10-02) for Parliament to amend the Act; the reading-in above applies immediately in the meantime. The Court did NOT read in a corresponding amendment to the UIF Act, so UIF maternity/parental benefits still follow the old categories pending legislation — a known mismatch. Verify the current position before advising; watch for the BCEA amendment that replaces this reading-in. Source: Van Wyk [2025] ZACC 20 (SAFLII); confirm against gazetted amendment when enacted."
+    note: "INTERIM AND UNSETTLED. The Constitutional Court declared BCEA ss25, 25A, 25B, 25C invalid but suspended the declaration for 36 months from 2025-10-03 (to ~2028-10-02) for Parliament to amend the Act; the reading-in above applies immediately in the meantime. The Court did NOT read in a corresponding amendment to the UIF Act, so UIF maternity/parental benefits still follow the old categories pending legislation — a known mismatch. Verify the current position before advising; watch for the BCEA amendment that replaces this reading-in. Source: Van Wyk [2025] ZACC 20 (SAFLII); confirm against gazetted amendment when enacted. The interim s25B(1) still limits adoption leave to an adoptive parent of a child below the age of two: the Court declared that limit (and UIF Act s27(1)(c)) invalid but suspended the declaration for the same 36 months without reading it out (order paras 3-5)."
 
   notice_period_less_than_6_months:
     ref: "BCEA s37(1)(a)"
@@ -166,3 +166,12 @@ sections:
     effective_from: null
     effective_until: null
     effect: "An employer must give an employee who works continuously for more than five hours a meal interval of at least 60 minutes."
+
+  benefit_fund_contributions_2026:
+    ref: "BCEA s34A (inserted by Act 11 of 2002); exclusion for Pension Funds Act funds withdrawn by GN 6994 GG 53951 (13 January 2026)"
+    value: 7
+    unit: "days"
+    effective_from: "2026-01-13"
+    effective_until: null
+    effect: "An employer that deducts an amount from an employee's remuneration for a benefit fund (pension, provident, retirement, medical aid or similar fund) must pay it to the fund within seven days of the deduction; an employer contribution that is not deducted from remuneration must be paid within seven days of the end of the period for which it is payable (s34A(1)-(3)). A shorter period in the fund's rules still applies (s34A(4)). Since 13 January 2026 this also applies to funds regulated by the Pension Funds Act, so labour inspectors can enforce it for retirement-fund contributions."
+    note: "From 24 December 2003 until GN 6994, a ministerial notice (GG 25846) excluded s34A for contributions to funds regulated by the Pension Funds Act 24 of 1956; s34A still applied to other benefit funds such as medical aid funds. GN 6994 states no separate effective date, so its publication date is used."

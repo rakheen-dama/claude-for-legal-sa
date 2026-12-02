@@ -413,7 +413,7 @@ The canonical column maps to the cross-plugin severity floor described in `## Sh
 **Costs default:** Loser pays. The general rule in South African civil litigation is that the unsuccessful party pays the successful party's costs on a party-and-party basis. This is not a rule of statute — it is a common-law rule subject to judicial discretion, but the discretion is exercised within well-established principles.
 
 **Costs scales:**
-- **Party-and-party scale:** The standard costs order. Covers a portion (typically 60-70%) of the successful party's actual fees. Calculated per tariff published under the rules.
+- **Party-and-party scale:** The standard costs order. Covers a portion (typically 60-70%) of the successful party's actual fees. Calculated per tariff published under the rules. In the High Court the order must state scale A, B or C for counsel's fees (Uniform Rules 67A(3), 69(7)); if it is silent, scale A (the lowest) applies, so ask for B or C where complexity or value justifies it.
 - **Attorney-and-client scale:** A punitive costs order awarded where the court disapproves of a party's conduct — vexatious litigation, abuse of process, dishonesty, or unreasonable refusal to settle. Covers a higher percentage of actual fees.
 - **Wasted costs:** Costs thrown away due to postponements, amendments, or procedural failures. Awarded against the party whose conduct caused the waste, regardless of the ultimate outcome.
 - **De bonis propriis:** Costs awarded against the legal practitioner personally (from their own pocket), not the client. Reserved for cases of serious professional misconduct, grossly negligent conduct of litigation, or abuse of court process. The most severe costs sanction.
@@ -541,7 +541,8 @@ The canonical column maps to the cross-plugin severity floor described in `## Sh
 - **Enforcement (s31):** An arbitral award can be made an order of court on application.
 
 **Mediation:**
-- Voluntary in most commercial disputes (no mandatory court-annexed mediation as of right, though some divisions have voluntary mediation rules).
+- Every new High Court action or application must be served with a Rule 41A notice stating whether the party agrees to or opposes mediation; the defendant or respondent serves its notice by its plea or answering affidavit at the latest (Uniform Rule 41A(2)). Mediation itself is voluntary in most divisions.
+- **Gauteng Division (Pretoria and Johannesburg): mediation is mandatory for civil trials.** No trial date is allocated unless the request comes with a mediator's report (or, since 27 October 2025, a joint minute or Umpire's direction that the dispute cannot be mediated); trial dates set down after 1 January 2027 were withdrawn (Judge President's Mediation Directive and Protocol of 22 April 2025, as amended 27 October 2025 and 25 November 2026). Since 25 November 2026 an unanswered Rule 41A notice is followed by a Rule 30A notice (10 days) and then an application to the registrar for a date on the default judgment roll (Protocol para 4.9A).
 - Increasingly used in commercial and construction disputes.
 - Without-prejudice communications in mediation are protected.
 
