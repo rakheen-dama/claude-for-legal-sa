@@ -37,7 +37,7 @@ Section 5(2) prohibits a supplier from requiring or inducing a customer to sell 
 
 ### Penalty for contravention
 
-The Competition Tribunal may impose an administrative penalty of up to **10% of the firm's annual turnover in the Republic** for a first contravention of s4(1)(b) (per se horizontal) or s5(2) (minimum RPM). Repeat offences attract penalties up to **25% of turnover**.
+The Competition Tribunal may impose an administrative penalty of up to **10% of the firm's annual turnover in, and exports from, the Republic** in its preceding financial year (s59(2)) for, among others, a contravention of s4(1)(b) (per se horizontal) or s5(2) (minimum RPM). Where the conduct substantially repeats conduct previously found to be a prohibited practice, the cap is **25%** (s59(2A)).
 
 ### Exclusivity clauses through the competition lens
 

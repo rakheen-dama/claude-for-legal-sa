@@ -53,7 +53,7 @@ The quorum for a board meeting is a **majority of the directors** (s73(5)), unle
 
 - Each director has **one vote** (s73(5)).
 - A matter before the board is decided by a **majority of the votes** cast by directors present at the meeting.
-- In the event of a tied vote, the chairperson does **not** have a casting vote unless the MOI specifically provides for one.
+- In the event of a tied vote, unless the MOI provides otherwise, the chair may cast a deciding vote only if the chair did not initially have or cast a vote; in any other case the matter fails (s73(5)(e)).
 
 ### Electronic participation
 
@@ -80,7 +80,7 @@ Section 74 permits directors to take decisions **other than at a meeting** by wa
 
 ### Requirements
 
-1. **Signed by a majority** of directors (or the number specified in the MOI if different) — s74(1).
+1. **Written consent of a majority** of directors (unless the MOI provides otherwise), given in person or by electronic communication, **provided each director has received notice** of the matter to be decided — s74(1).
 2. **Effective** when the last required signature is obtained.
 3. **Same legal effect** as a resolution passed at a properly constituted board meeting.
 4. **Multiple copies** — each signatory may sign a different copy of the resolution; the copies together constitute the resolution.
@@ -88,7 +88,7 @@ Section 74 permits directors to take decisions **other than at a meeting** by wa
 
 ### MOI restrictions
 
-The MOI may **restrict or prohibit** the use of round-robin resolutions (s74(2)). Where the MOI imposes restrictions (e.g., requiring unanimity instead of a majority, or prohibiting round-robins for specific types of decisions), those restrictions must be observed.
+The MOI may **restrict or prohibit** the use of round-robin resolutions (s74(1)). Where the MOI imposes restrictions (e.g., requiring unanimity instead of a majority, or prohibiting round-robins for specific types of decisions), those restrictions must be observed.
 
 ### Practical considerations
 
@@ -149,16 +149,15 @@ A director must exercise the powers and perform the functions of director:
 
 | Duty | Standard |
 |---|---|
-| (a) Good faith | Act in good faith and for a proper purpose |
-| (b) Proper purpose | Exercise powers for the purpose for which they were conferred |
-| (c) Best interests | Act in the best interests of the company |
-| (d) Care, skill, and diligence | Exercise the degree of care, skill, and diligence that may reasonably be expected of a person carrying out the same functions, having the general knowledge, skill, and experience of that director |
+| (a) Good faith and proper purpose | Act in good faith and for a proper purpose (powers used for the purpose for which they were conferred) |
+| (b) Best interests | Act in the best interests of the company |
+| (c) Care, skill, and diligence | Exercise the degree of care, skill, and diligence that may reasonably be expected of a person carrying out the same functions, having the general knowledge, skill, and experience of that director |
 
-The standard in s76(3)(d) is both **objective** (reasonable person carrying out the same functions) and **subjective** (having the knowledge, skill, and experience of that particular director). A director with specialist knowledge (e.g., an accountant or lawyer) is held to a higher standard in relation to their area of expertise.
+The standard in s76(3)(c) is both **objective** (reasonable person carrying out the same functions) and **subjective** (having the knowledge, skill, and experience of that particular director). A director with specialist knowledge (e.g., an accountant or lawyer) is held to a higher standard in relation to their area of expertise.
 
 ### Business judgment rule (s76(4))
 
-A director satisfies the obligations of s76(3)(b) and (c) if the director:
+A director satisfies the obligations of s76(3)(b) (best interests) and (c) (care, skill and diligence) if the director (s76(4)(a)); the rule does not cover the s76(3)(a) duty of good faith and proper purpose:
 
 1. Took reasonably diligent steps to become informed about the matter.
 2. Had no personal financial interest in the matter (or complied with s75).
@@ -180,15 +179,17 @@ A director satisfies the obligations of s76(3)(b) and (c) if the director:
 
 A director who has a **personal financial interest** in respect of a matter to be considered at a meeting of the board must:
 
-1. **Declare** the nature and extent of the interest **at each meeting** at which the matter is to be considered, **before** the matter is considered.
+1. **Disclose** the interest and its general nature **before** the matter is considered at the meeting (s75(5)(a)), unless the director has given the board a standing written notice of the interest under s75(4).
 2. The declaration must be made to the board (not privately to the chairperson).
 
 ### Recusal requirement
 
-An interested director:
+An interested director (s75(5)):
 
-- May **not attend** the portion of the meeting during which the matter is considered (unless required to constitute a quorum, in which case the director may attend but may **not vote**).
-- May **not vote** on the matter under any circumstances.
+- Must disclose to the meeting any material information about the matter known to the director, and may give observations or insights if the other directors ask (s75(5)(b)-(c)).
+- If present, must **leave the meeting** immediately after those disclosures and take no other part in considering the matter (s75(5)(d)-(e)).
+- While absent, is **counted as present for the quorum**, but not when deciding whether the resolution has enough support to be adopted (s75(5)(f)).
+- May **not vote** on the matter, and may not sign documents for the company in relation to it unless the board specifically asks (s75(5)(e), (g)).
 
 ### "Personal financial interest"
 
@@ -202,13 +203,13 @@ Defined in s1 as a direct material interest of the director, of a financial, mon
 
 | Consequence | Detail |
 |---|---|
-| Void resolution | Board resolution may be declared void or voidable if an interested director voted and the vote was material to the outcome |
+| Validity | A decision, or a transaction or agreement approved by the board, is valid despite the interest only if it was approved after proper disclosure, later ratified by an ordinary resolution of shareholders after disclosure, or declared valid by a court (s75(7)-(8)) |
 | Personal liability | Director is liable to the company for any loss, damages, or costs sustained as a result of the breach (s77(2)(a)) |
 | Delinquency | Repeated or material failure to comply may ground a delinquency application (s162) |
 
 ### Ongoing duty
 
-The duty to declare a personal financial interest is an **ongoing duty** — it is not discharged by a single declaration. If the matter comes before the board at a subsequent meeting, the director must declare the interest again at that meeting.
+A director may give the board a standing written notice of the nature and extent of a personal financial interest, which applies generally for s75 until changed or withdrawn by further written notice (s75(4)). Without one, the interest must be disclosed before the matter is considered at each meeting (s75(5)(a)). Material information about the matter must still be disclosed to the meeting (s75(5)(b)), and an interest acquired after the company has approved the matter must be disclosed promptly (s75(6)).
 
 ---
 
@@ -216,11 +217,10 @@ The duty to declare a personal financial interest is an **ongoing duty** — it 
 
 ### Statutory liability
 
-**Section 77(2)** — a director is liable to the company for any loss, damages, or costs sustained by the company as a consequence of:
+**Section 77(2)** — a director may be held liable to the company for any loss, damages, or costs sustained by the company as a consequence of:
 
-- A **breach of a fiduciary duty** arising from s75 (personal financial interests), s76 (standards of conduct), or any other provision of the Act.
-- A breach of any provision of the Act.
-- Any act or omission that amounts to a breach of the director's fiduciary duties at common law.
+- A breach of a duty in s75, s76(2) or s76(3)(a) or (b), under the common-law principles of **breach of fiduciary duty** (s77(2)(a)).
+- A breach of the s76(3)(c) duty of care, skill and diligence, of any other provision of the Act, or of the MOI, under the common-law principles of **delict** (s77(2)(b)).
 
 **Section 77(3)** — a director is liable for any loss, damages, or costs sustained by the company as a direct or indirect consequence of the director having:
 
@@ -234,10 +234,10 @@ Section 77(6) provides that where two or more directors are liable under s77, th
 
 ### 2024 Amendment
 
-The Companies Amendment Act 16 of 2024 introduced two significant changes (effective 27 December 2024):
+The Companies Second Amendment Act 17 of 2024 made two changes (in force 27 December 2024, Proc 237, GG 51837):
 
-1. **Extended prescription** — a court may extend the 3-year prescription period for claims against directors on good cause shown.
-2. **Delinquency period** — the period for bringing a delinquency application under s162 has been extended to **5 years** after the person ceases to be a director (previously 2 years). This extension applies **retrospectively**.
+1. **Time bar for s77 claims** — the Prescription Act does not apply; proceedings may not be commenced more than 3 years after the act or omission, but a court may extend that period on good cause shown, whether or not it has expired and even where the act or omission occurred before the 2024 Act (s77(7)).
+2. **Delinquency and probation** — an application may be brought against a person who was a director within the **60 months** (previously 24 months) before the application, and a court may extend that period on good cause shown, whether or not it has expired and even where the circumstances occurred before the 2024 Act (s162(2)(a), (2A), (3)(a), (3A)).
 
 ### Indemnification and insurance (s78)
 

@@ -82,13 +82,13 @@ When drafting or reviewing limitation of liability clauses for SA:
 - Specify which heads of loss are excluded (e.g., loss of profit, loss of data, business interruption) rather than using the undefined "consequential damages" label
 - Exclusion of general damages is uncommon and may face a reasonableness challenge
 
-### Drax Energy — per-claim vs aggregate cap
+### Per-claim vs aggregate cap (English example: Drax v Wipro)
 
-In the **Drax Energy** matter (Cliffe Dekker Hofmeyr, March 2024), the court addressed the interpretation of liability caps in commercial contracts. The key takeaway:
+In **Drax Energy Solutions Ltd v Wipro Ltd** [2023] EWHC 1342 (TCC), an English High Court decision (persuasive only in SA courts), the court held that a clause limiting the supplier's "total liability" to 150% of the preceding twelve months' charges imposed a **single aggregate cap** for all claims, not a separate cap per claim. The court found the language not ambiguous, so it did not resolve the point against the party relying on the cap. The key takeaway:
 
-- A cap expressed as "aggregate liability" applies to all claims combined
+- A cap expressed as "aggregate" or "total" liability is likely to apply to all claims combined
 - A cap expressed as "liability per claim" or "per event" applies separately to each breach
-- Ambiguous drafting (cap without specifying per-claim or aggregate) is construed against the party seeking to rely on the cap (contra proferentem)
+- Do not rely on ambiguity being resolved in your client's favour
 
 Draft liability caps with explicit per-claim and aggregate mechanics to avoid this ambiguity.
 

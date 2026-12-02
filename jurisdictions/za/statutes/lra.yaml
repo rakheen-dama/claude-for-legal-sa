@@ -50,12 +50,12 @@ sections:
     effect: "The commissioner must attempt to resolve the dispute through conciliation within 30 days of the date the CCMA or council received the referral."
 
   ccma_arbitration_after_conciliation:
-    ref: "LRA s191(5)(a)"
+    ref: "LRA s191(5)(a) read with s136(1)(b)"
     value: 90
     unit: "days"
     effective_from: null
     effective_until: null
-    effect: "If the dispute remains unresolved after conciliation, the employee may refer it to arbitration within 90 days of the date on which the certificate of non-resolution was issued."
+    effect: "If a dispute that s191(5)(a) sends to arbitration remains unresolved after conciliation, a party may request arbitration within 90 days after the date on which the certificate of non-resolution was issued (s136(1)(b)); the CCMA may condone a late request on good cause shown. Disputes referred to the Labour Court under s191(5)(b) have their own 90-day period (s191(11))."
 
   compensation_cap_unfair_dismissal:
     ref: "LRA s194(1)"
@@ -129,11 +129,11 @@ sections:
     note: "Governed by the Schedule 8 Code, repealed on 2025-09-04 by the 2025 Code of Good Practice: Dismissal. Retained for temporal queries about dismissals effected before 2025-09-04. For probation on/after 2025-09-04, see probation_2025."
 
   probation_2025:
-    ref: "Code of Good Practice: Dismissal (2025), probation item; GenN 3470 GG 53294 (issued under LRA s203(2A))"
+    ref: "Code of Good Practice: Dismissal (2025), Part E items 14-18; GenN 3470 GG 53294 (issued under LRA s203(2A))"
     value: "fair procedure required during probation"
     effective_from: "2025-09-04"
     effective_until: null
-    effect: "An employer may not dismiss a probationary employee without a fair procedure. The 2025 Code frames probation around both performance and suitability for employment, and applies more flexible, less formal procedures than for a confirmed employee: the employee must receive reasonable evaluation, instruction, training, guidance and counselling and a reasonable opportunity to meet the required standard, and be given a chance to respond before dismissal. The former Schedule 8 Item 8 provisions were repealed by this Code on 2025-09-04."
+    effect: "An employer may not dismiss a probationary employee without a fair procedure. The 2025 Code frames probation as an opportunity to evaluate the employee's performance and suitability for employment before confirming the appointment (item 15(1)). During probation the employer should give reasonable guidance, appropriate to the nature and size of the employer and the job, which may include instruction, training or counselling (item 17). The employer may decide to dismiss or to extend probation only after giving the employee an opportunity to make representations and considering them (item 18(1)). Reasons for dismissal during or on expiry of probation may be less compelling than after probation (item 18(2)); the duty to give appropriate evaluation, instruction, training, guidance or counselling and a reasonable period to improve applies after probation (item 19(1)). The former Schedule 8 Item 8 provisions were repealed by this Code on 2025-09-04."
     gazette_date: "2025-09-04"
 
   dismissal_code:
@@ -149,18 +149,26 @@ sections:
     ref: "LRA s186(1)(b)"
     value: "non-renewal of fixed-term contract may constitute dismissal"
     effective_from: null
+    effective_until: "2014-12-31"
+    effect: "An employee who reasonably expected the employer to renew a fixed-term contract on the same or similar terms is dismissed if the employer offered to renew it on less favourable terms, or did not renew it."
+    note: "Superseded by fixed_term_reasonable_expectation_2015 when the Labour Relations Amendment Act 6 of 2014 came into force on 2015-01-01. Retained for temporal queries."
+
+  fixed_term_reasonable_expectation_2015:
+    ref: "LRA s186(1)(b)(i)-(ii), as substituted by Labour Relations Amendment Act 6 of 2014 s30"
+    value: "non-renewal, or failure to retain indefinitely, may constitute dismissal"
+    effective_from: "2015-01-01"
     effective_until: null
-    effect: "An employee employed under a fixed-term contract who reasonably expected the employer to renew the contract on the same or similar terms, and the employer fails to do so, is deemed to have been dismissed for purposes of the Act."
+    effect: "An employee employed on a fixed-term contract is dismissed if the employee reasonably expected the employer (i) to renew the contract on the same or similar terms, but the employer offered to renew it on less favourable terms or did not renew it; or (ii) to retain the employee in employment on an indefinite basis on otherwise the same or similar terms, but the employer offered to retain the employee on less favourable terms or did not offer to retain the employee."
 
   unfair_labour_practice:
     ref: "LRA s186(2)"
     value: "listed acts or omissions"
     effective_from: null
     effective_until: null
-    effect: "An unfair labour practice means any unfair act or omission that arises between an employer and employee involving unfair conduct relating to promotion, demotion, probation, provision of benefits, training and development, suspension, or failure to reinstate or re-employ a former employee."
+    effect: "An unfair labour practice means any unfair act or omission that arises between an employer and an employee involving: (a) unfair conduct by the employer relating to promotion, demotion, probation (excluding disputes about dismissals for a reason relating to probation) or training, or relating to the provision of benefits; (b) unfair suspension or any other unfair disciplinary action short of dismissal; (c) a failure or refusal to reinstate or re-employ a former employee in terms of any agreement; and (d) an occupational detriment, other than dismissal, in contravention of the Protected Disclosures Act 26 of 2000 on account of a protected disclosure."
 
   severance_pay:
-    ref: "LRA s41(2)"
+    ref: "BCEA s41(2) (Basic Conditions of Employment Act 75 of 1997)"
     value: 1
     unit: "week per completed year of service"
     effective_from: null

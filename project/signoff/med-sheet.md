@@ -1,6 +1,6 @@
 # Sign-off sheet
 
-Tick one box per item. Nothing is applied until you decide.
+**All 63 items approved by the practitioner on 2026-12-02 and applied** (MP12 already fixed; no edit). Kept as the record of what was approved and why.
 
 | ID | Item | Finding | Confidence | Question for you |
 |---|---|---|---|---|
@@ -136,7 +136,7 @@ Tick one box per item. Nothing is applied until you decide.
 
 **Also affects:** board-governance.md:45 says any director may call a meeting (s73(1)); s73(1)(a) gives that power to a director authorised by the board. Outside this item; not changed.; board-governance.md:50 says the MOI quorum may not be less than enough to ensure one director is present; that limit is not in s73(5)(b). Outside this item; not changed.; MC03 rewrites the s75 disclosure lines (board-governance.md:183, 205, 211; companies-act.yaml:112-115) consistently with this item.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -202,7 +202,7 @@ Notes:
 
 **Also affects:** board-governance.md:84 and companies-act.yaml:100 say the decision is effective when the last required director signs; s74 is silent and s73(7)(b) makes board resolutions effective from their date unless they state otherwise. Kept as is (not wrong enough to change under this item).; Eval written-consent/case-02 already expects notice to each director (line 35); case-01 notes 'signed by majority' without the notice condition. Left as is.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -420,7 +420,7 @@ Notes:
 
 **Second opinions:** Perplexity said a s75(4) standing notice ordinarily satisfies s75(5)(a) but not the s75(5)(b) duty to give material information, and that no case squarely decides it; that matches the s75(4) text ('to be used generally for the purposes of this section'), which is what the proposal relies on. It said courts differ on whether non-compliance makes a transaction void or voidable (citing Omar, Atlas Park, Dimension Data, De Wit); none of these was opened, so the proposal states only the s75(7) test and drops the 'voidable at the instance of the company' label.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -515,7 +515,7 @@ Notes:
 
 **Also affects:** Eval closing-checklist/case-03 expected_flags line 12 already says 'Notice ... within 1 business day'; kept. Only the notes are changed.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -801,7 +801,7 @@ Notes:
 
 **Second opinions:** Perplexity search found the final notices (GN 7458 GG 54640 on gov.za; GN 7459 GG 54641 listed on Gazette Finder) and a Commission newsletter saying the thresholds were gazetted on 8 May 2026 with effect from 1 May 2026. Both gazettes were downloaded and read (OCR of the scanned pages): figures and effective dates confirmed. The fee gazette was not on gov.za under the usual file name, so the Gazette Finder copy of the GPW gazette was used.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -989,7 +989,7 @@ Notes:
 
 **Also affects:** fundamental-transactions.md:323 says 'gun-jumping penalties up to 10% turnover'; consistent, not changed.; sector-regulatory-map.md:156 ('Up to 10% of annual turnover', s59) omits exports; minor, not changed.; competition.yaml investigation_powers effective_from '2009-08-28' is doubtful (ss46-49A date from the original Act and Act 39 of 2000); not changed.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1122,7 +1122,7 @@ Notes:
 
 **Second opinions:** Perplexity said the court held the Charter is policy (para 59), listed the set-aside clauses in para 68, said 2.1.3.1 (30% new rights) and 2.1.1.1 survived while 2.1.5.2 fell, and that the department did not appeal. All of that was checked in the judgment (CER copy), the Charter Gazette and the PMG minutes. It gave the case number as 20341/19, not the 50635/2018 I asked about; the judgment confirms 20341/19. It said a 2025 draft MPRDA replacement Bill (GN 6210, GG 52704) is not enacted; not opened, but no MPRDA amending Act appears in LawCodex to 2026.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1223,7 +1223,7 @@ Notes:
 
 **Second opinions:** Perplexity listed ConCourt judgments citing Webster for the prima facie right test (OUTA para 34 among them). The OUTA link it gave was counsel's written submissions in Public Protector v Gordhan, not a judgment, so it was discarded; the Western Cape judgment in the ConCourt record (para 8) was used instead. Drax was read in full text from the National Archives.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1321,7 +1321,7 @@ Notes:
 
 **Also affects:** product-legal/topics/consumer-protection.md:19 already asks only whether the juristic contracting party exceeds R2m; consistent.; contract-fundamentals.md:250 refers to the recipient's 'reverse charge obligation'; acceptable shorthand once line 231 is fixed, not changed.; commercial-legal cold-start SKILL.md:268 asks about 'reverse charge' for imported services; a question, not a statement of law; not changed.; The register's reference to 'Consol ZASCA 175' was not needed; the statutory text settles the point.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1451,7 +1451,7 @@ Notes:
 
 **Fable:** Fable said material error of fact is a recognised ground located in s6(2)(e)(iii) (also s6(2)(i)), confined to material, uncontentious, objectively verifiable facts. Verified from the SCA's own copies of Dumani (paras 29, 30, 32), Granor Passi (para 14) and South Durban (paras 22-23); the 'no separate ground' row was replaced and the question dropped. Note Dumani paras 26-33 are Cloete JA's concurring judgment, with all members concurring.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1558,7 +1558,7 @@ Notes:
 
 **Also affects:** The old CoR40.1 row also said deregistration requires 'no liabilities'; s82(3)(b)(ii) does not say that, and the proposed row follows the section.; entity-compliance-cipc.md:297 (late CoR39 filing) is consistent; unchanged.; Evals entity-compliance/case-03 (CoR40.5 reinstatement) and integration-management/case-01 (CoR39 directors) are consistent; unchanged.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1617,7 +1617,7 @@ Notes:
 
 **Also affects:** entity-compliance-cipc.md:131 and :145 treat the FAS (CoR30.2) as the alternative to audited or reviewed AFS; the FAS is filed with the annual return by companies that do not file AFS. Outside this item; not changed.; entity-compliance-cipc.md:131 ('PI score ≤ threshold: independently reviewed AFS') omits the owner-managed exemption (s30(2A)); not changed.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1644,7 +1644,7 @@ Notes:
 
 **Also affects:** Already fixed by batch 4 X10 (approved): dismissal.md:133 (more than 50, with the s189A(1)(b) 12-month count), :137 (51-200), :194, and practice-profile-template.md:433. Batch 4 X09 fixed the cold-start SKILL.md:253.; Only the non-lawyer example gloss in practice-profile-template.md:108 still says 50+.; lra.yaml:89 (large_scale_retrenchment_threshold effect) does not mention the 12-month count; not wrong, not changed.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1733,7 +1733,7 @@ Notes:
 
 **Also affects:** The severance_pay entry stays in lra.yaml (ref corrected); moving it to bcea.yaml would be cleaner but is not needed to avoid a wrong result.; dismissal.md:224 'operational requirements dismissals only': s41(2) also covers Insolvency Act s38 terminations (since Act 11 of 2002). Not changed; flag if wanted.; Eval case-02 was edited by batch 1 E01/E04; these edits touch only line 16 and the last two lines of notes.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1776,7 +1776,7 @@ Notes:
 
 **Also affects:** dismissal.md:172-175 already cite s136(1)(b) and s191(11) correctly (batch 1 E01/E03).
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1809,7 +1809,7 @@ Notes:
 
 **Also affects:** No other overlay file lists the s186(2) categories.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1873,7 +1873,7 @@ Notes:
 
 **Also affects:** Eval termination-review/case-04 (renewal scenario) stays right; its last sentence on '2014 LRA amendments' is vague but not wrong.; No other file references the fixed_term_reasonable_expectation key.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1969,7 +1969,7 @@ Notes:
 
 **Second opinions:** Perplexity (gov.za Gazette PDF and CDH guide cited) said item 17 requires reasonable guidance that 'may include' instruction, training or counselling, and that the evaluation phrase is item 19(1)(a), after probation; it found no amendment or replacement of the Code. Verified against the OCR of the Gazette itself; Perplexity was right on both points. It could not confirm status beyond its sources, so currency rests on no notice being found.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2022,7 +2022,7 @@ Notes:
 
 **Also affects:** jurisdictions/za/ARCHITECTURE.md:168-171 and .claude/skills/za-statute-refresh/SKILL.md:82 use 2024-03-01 in a schema example only; not changed.; The gazette notice is numbered 'NO. 4468' (not R.4468, as the finding had it).
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2113,7 +2113,7 @@ Notes:
 
 **Also affects:** The 2026 notice is 'NO. R. 7083' in Regulation Gazette 11941; sectoral-determinations.yaml cites 'GN 7083' in five 2026 entries. Not changed here (number is right; gov.za lists it as GoN 7083).; The 2025 rate R15.83 was not re-verified against GG 52053 (only its s6(6) label is changed).
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2158,7 +2158,7 @@ Notes:
 
 **Also affects:** The sentence 'applies only to retrenchment as defined in the Income Tax Act' is narrower than the 'severance benefit' definition (also age 55, incapacity, employer ceasing trade); not changed.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2211,7 +2211,7 @@ Notes:
 
 **Second opinions:** Perplexity said s198A(3) is limited to the LRA, that Assign held the client is the sole employer for LRA purposes, that the TES remains the BCEA employer, and that s198(4A)(b) is a BCEA enforcement mechanism rather than a deeming rule. Verified in the Act 6 of 2014 text and in Assign paras 46 and 84 (the 'TES remains BCEA employer' point is the majority's para 46 description of BCEA s82; the dissent says the same at para 107). No error found.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2331,7 +2331,7 @@ Notes:
 
 **Also affects:** Same files also cite 'BCEA s200A' (eval case-01 expected_statutes and notes): the presumption is LRA s200A / BCEA s83A. Not changed here (not this finding); flag for the lead.; employment-legal/skills/cold-start-interview/SKILL.md:283 is in the plugin skill, not the overlay, but is ZA-only text.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2371,7 +2371,7 @@ Notes:
 
 **Also affects:** dismissal.md:191 flag 3 check ('or any other EEA-listed ground') and REVIEWER-GUIDE.md:194 ('other EEA grounds') are prompts, not statements of the rule; could add 'or any arbitrary ground'. Not changed.; Commencement of Act 47 of 2013 (1 August 2014) is not in issue; not separately sourced.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2418,7 +2418,7 @@ Notes:
 
 **Also affects:** Key name income_differentials kept so no pointers break.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2504,7 +2504,7 @@ Notes:
 
 **Also affects:** hiring.md:102 and eea.yaml ee_plan_obligation_2025 note are also touched by ME15 (EEA13 certificate, other agent): this item edits only the GG/regulation wording (hiring.md first sentence; eea.yaml ref lines and the start of the line-66 note). Apply both together.; The gov.za file name for GG 52515 is 52515gon6125.pdf; GN 6125 is the repeal of the 2014 Regulations printed at its head. Whether the 2025 Regulations carry their own GN number was not confirmed, so the proposals cite GG 52515 only.; The '[Gazette — confirmed]' tag in the eea.yaml note is dropped because it vouched for the wrong Gazette.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2570,7 +2570,7 @@ Notes:
 
 **Also affects:** ME14 (other sheet) edits other words in the same hiring.md:102 paragraph and eea.yaml sectoral_numerical_targets_2025 (GG 52514 vs 52515). The two edits here touch only the last sentence of hiring.md:102 and the last sentence of the eea.yaml:74 note, so they do not overlap; apply after ME14 or re-anchor.; No eval, cold-start skill, practice-profile template or kazi mirror names EEA13 (grepped the repo).
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2626,7 +2626,7 @@ Notes:
 
 **Also affects:** hiring.md:127 ("Medical testing must be authorised by the employer's own policies") has no basis in s7; not changed here, flag for review.; evals/employment-legal/hiring-review/case-03-ee-obligations.yaml:23 says "unless legislation requires it" (s7(1)(a) also covers "permits"); and :31-33 still expects HPCSA certification of psychometric tests, but Act 4 of 2022 s2 deleted s8(d). Not part of this item; flag for the item that covers s8.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2687,7 +2687,7 @@ Notes:
 
 **Also affects:** The eval's input (lines 4-5) is left naming the 2005 Code on purpose, so the case tests that the answer flags the repeal; its name line could also be updated if the practitioner prefers.; docs/superpowers plan (historical) repeats the old Code name; not changed.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2727,7 +2727,7 @@ Notes:
 
 **Also affects:** No eval, template or kazi mirror names the 2000 Code (grepped the repo).
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2790,7 +2790,7 @@ Notes:
 
 **Also affects:** No other overlay, eval, template or kazi file states the RICA rule (grepped "RICA").
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2820,7 +2820,7 @@ Notes:
 
 **Fable:** Fable agreed to replace the row rather than delete it, adding that the contract ground is narrow. Re-checked the s11(1)(b) and (c) wording in the saved POPIA text; the proposed row now says (b) covers only what performing the contract requires and that (f) and (c) remain primary. Question removed.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2864,7 +2864,7 @@ Notes:
 
 **Also affects:** Whether the CCMA is a "tribunal" for s18(4)(c)(iii) is not decided in the text; the proposal names it as an example. Drop "such as the CCMA" if the practitioner prefers not to assert it.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2920,7 +2920,7 @@ Notes:
 
 **Second opinions:** Perplexity said Euroshipping was a waiver case and Mohamed the salaried-adviser case. The Euroshipping headnote and judgment opening confirm it is about litigation privilege, insured-insurer communications and loss of privilege by disclosure (so "waiver only" is incomplete), and SAA v BDFM fn 2 confirms Mohamed (with both Van der Heever decisions) as the in-house authority. I could not open Mohamed or the SCA Van der Heever judgment itself, so their holdings are taken from the SAA judgment's summary.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2961,7 +2961,7 @@ Notes:
 
 **Also affects:** No overlay topic, eval or template repeats the "unless assigned" rule (grepped "chief executive" and "s16(1)").
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3035,7 +3035,7 @@ Notes:
 
 **Second opinions:** Perplexity said R.929 is still current, reg 8's seven-day WCL1/WCL2 notice is unchanged, and ss16, 17, 19 and 24 have not been amended since Act 181 of 1993 (a later OHS Amendment Bill not enacted). The reg 8 and reg 9 wording was checked in the Gazette copy and the s24 wording in the as-enacted Act; Act 181 was read to confirm it does not touch s24. I could not extract the labour.gov.za consolidated Act (font-encoded PDF), so currency rests on the amending-Act check.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3068,7 +3068,7 @@ Notes:
 
 **Also affects:** No other overlay, eval or template states the 20-employee rule (grepped "safety committee", "H&S rep").
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3097,7 +3097,7 @@ Notes:
 
 **Second opinions:** Perplexity agreed s23(2) does not name traditional health practitioners and said a healer's note can qualify only if the practitioner is registered with the statutory council, but that it could not confirm whether registration under s21 of the Traditional Health Practitioners Act 22 of 2007 is operational. The s23(2) wording was checked in the Act; I did not verify the commencement of that Act's registration provisions, so the proposal does not say that registration is available.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3136,7 +3136,7 @@ Notes:
 
 **Also affects:** This edits the same line as batch 2 E08 (approved), keeping E08's pointer wording unchanged.; policy-and-handbook.md:90 ("BCEA ss9-16 | Applicable to employees below the earnings threshold") and the section heading leave-and-conditions.md:156 use the same shorthand; not changed, flag if the practitioner wants them aligned.; jurisdictions/za/ARCHITECTURE.md:170,181 illustrate the YAML pattern with "excluded from ss9-16, 17(2), 18(3)"; illustration only.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3302,7 +3302,7 @@ Notes:
 
 **Second opinions:** Perplexity (reason) said a contract-price claim is not a 'debt' (Vhembe para 16, Goldfields para 29) and, unprompted, that s5(2) became 60 days in 2017 with a repudiation proviso. Both verified in the judgments and in Act 8 of 2017 s33 as published. It cited Thabani Zulu correctly as the High Court decision Vhembe approved.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3427,7 +3427,7 @@ Notes:
 
 **Also affects:** Not in this finding: discovery-and-evidence.md:54 heads interrogatories 'Rule 35(1)-(5)'; those subrules are discovery, not interrogatories. Needs its own fix; Not in this finding: practice-profile-template.md:518-521 calls Rule 35(12) a tool to compel a non-compliant party and Rule 35(3) inspection; 35(12) is production of documents referred to in pleadings or affidavits (as discovery-and-evidence.md:46-48 says)
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3562,7 +3562,7 @@ Notes:
 
 **Also affects:** Kazi mirror: kazi-legal-za/data/za/statutes/superior-courts.yaml (identical copy); Not in this finding: superior-courts.yaml s18(3) entry says 'irreversible harm' and makes 'exceptional circumstances' part of s18(3); the Act says 'irreparable harm' (s18(3)) and puts exceptional circumstances in s18(1)-(2); sa-court-system.md:19 still calls the Constitutional Court highest 'on all constitutional matters'; s167(3)(a) makes it the highest court outright. Left, as it is not wrong in result
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3703,7 +3703,7 @@ Notes:
 
 **Second opinions:** Perplexity (ask) claimed GN 216/217 'have been superseded' by new determinations, but its two citations were the 2014 notices themselves. Rejected: the justice.gov.za notice lists for 2015 to November 2026 show no new Magistrates' Courts Act monetary determination,.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3805,7 +3805,7 @@ Notes:
 
 **Second opinions:** Perplexity (ask) said PIE's 'court' definition is unamended and that a 2025 Land Court judgment treats PIE eviction jurisdiction as the High Court's and magistrates' courts'. The definition and the Land Court Act Schedule were verified in the Act texts; the Land Court judgment was not opened and is not relied on.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3908,7 +3908,7 @@ Notes:
 
 **Also affects:** Not in this finding: small-claims.yaml no_legal_representation 'value' is not the text of s7; s7(2) says a party shall appear in person and shall not be represented by any person (subject to s7(4)); sa-court-system.md:88 already states the s7 rule correctly; :122 'Natural persons only' is shorthand, left; Commencement of the 2022 Rules (GN R2573 r28: a date fixed by the Minister) was not confirmed; GN R3058 of 2023 was not opened. The proposal states neither
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3981,7 +3981,7 @@ Notes:
 
 **Second opinions:** Perplexity (ask) found no Constitutional Court appeal, overruling or qualification of KLD to 2026, while noting it could not prove the negative. The holding was verified in the SCA judgment (para 39, majority); para 39 also says the exception is not absolute and the parties may oust it, which the proposal does not overstate.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -4112,7 +4112,7 @@ Notes:
 
 **Fable:** Fable said the 25% caps the whole fee (normal fee plus uplift), citing LPC rules 1.12 and 6.7 and De Bod v RAF (GP full bench, 7 Nov 2025) para 20, which also puts VAT inside the cap. Verified the rules from the Gazette notice on justice.gov.za; the s2(2) effect now states the whole-fee reading on the rules alone. De Bod could not be opened from an official copy (only legalbrief.co.za and commercial copies; none on judiciary.org.za), and Mkuyana was not opened, so neither is cited and VAT is not addressed.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -4157,7 +4157,7 @@ Notes:
 
 **Also affects:** Kazi mirror: kazi-legal-za/data/za/statutes/lpa.yaml (identical copy); kazi-legal-za/CLAUDE.md:72 mentions s86(4) investment practice only as a placeholder: no change; Not in this finding: lpa.yaml trust_banking_account cites s86(1) for the duty to keep the account at a Fund-approved bank (that is s86(2); s86(1) only requires a trust account), and trust_interest_to_fund / trust_investment_surplus cite s86(2) and (3) for the interest rule, which is s86(5)(a)
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -4227,7 +4227,7 @@ Notes:
 
 **Also affects:** Kazi mirror: kazi-legal-za/data/za/statutes/lpa.yaml (identical copy); clinic-regulatory-framework.md:26 ('The university's accreditation status') and the practice-profile template title ('University Law Clinic Practice Profile') assume a university clinic; accurate for university users, left; lpc-rules.yaml:9-12 cite s34(8)(a) without saying university: no change needed; Rule 36.1(a) of the LPC Rules was not re-read; the row edit at :40 only corrects what s34(8)(a) requires
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -4299,7 +4299,7 @@ Notes:
 
 **Also affects:** criminal-procedure.yaml:12 ('Schedule 5 and 6 offences have reverse onus') is right; no change; 'Bail authority' column left as it was; for Schedule 6 the first bail application must be heard by a magistrate's court unless the DPP directs a regional court (s50(6)(c))
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -4439,7 +4439,7 @@ Notes:
 
 **Also affects:** privacy-legal/topics/enforcement-and-compliance.md:46-68 already cites s89, s95, s74 and s60 correctly: no change; regulatory-legal eval reg-feed-watcher/case-02 expects 'POPIA s60-65' (codes are ss60-68): acceptable, not changed; kazi-legal-za mirror holds no popia.yaml; the s89 value line is reworded because the Act says 'must' (if appropriate), not 'may'
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -4582,7 +4582,7 @@ Notes:
 
 **Also affects:** s69 part already fixed by approved item X07 (batch 4): no edit; commercial-legal/topics/data-protection.md is a commercial-area file; it carries the same s21(1)(a)/(b) misattribution, so it is included here. If the commercial MED sheet also edits lines 50-51, apply one; lawful-processing.md old item 3 ('same level of security as if it were the responsible party') is not in s20 or s21; replaced by the s20 duties; operator-agreements.md:33 ('Operator treated as responsible party for security | s21(1) read with s19') is a loose paraphrase of s21(1); not changed; privacy-legal/topics/impact-assessment.md:301 ('Record the logic') and the s71 evals are consistent: no change
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -4654,7 +4654,7 @@ Notes:
 
 **Also affects:** enforcement-and-compliance.md:281 and step 6 at :312 say data subjects are notified 'after IR notification'; s22(2) sets the same 'as soon as reasonably possible after the discovery' standard for both. Not in this finding; not changed; line 295 heading ('to the IR and data subjects must include') kept: s22(5) applies to 'the notification referred to in subsection (1)', which covers both
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -4748,7 +4748,7 @@ Notes:
 
 **Second opinions:** Perplexity said the IR invites private bodies to submit s83(4) reports, that its annual reports give private-body submission counts (34,460 for 2023/24; 91,096 for 2024/25) and no percentage, and that no private-body IO registration rate is published. Verified the counts in the 2024/25 annual report and the invitation in the 2025 notice. It cited a '33%' for 295 entities that I did not use; the 33% in the overlay matches the public-body 2024/25 figure in the 31 August 2026 briefing.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -4802,7 +4802,7 @@ Notes:
 
 **Second opinions:** Same Perplexity query as MP04: it said the Regulator 'invited' and 'requested' private bodies to submit s83(4) reports for 2024/25. Verified in the Regulator's notice ("are hereby requested") and in s83(4) itself ("if so requested ... may"). It did not suggest any statutory duty for private bodies.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -4943,7 +4943,7 @@ Notes:
 
 **Fable:** Fable agreed to keep the s13 corrections with the Schedule and s72 fixes. Re-checked s13(1)-(4) in the saved Gazette text: (1) is the advanced-signature rule where a law requires a signature, (2)-(3) give ordinary electronic signatures effect, (4) is the presumption for advanced signatures, so the corrected pinpoints stand. Question removed.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -4998,7 +4998,7 @@ Notes:
 
 **Also affects:** line 78 ('does not fall within one of the four listed purposes') reads as covering s12(1) only; the new paragraph after the table qualifies it. Not changed separately; the Copyright Regulations, 1978 (s13) were not retrieved; the proposal points to them without stating their limits; Bill s12D (educational copying) was held invalid in [2026] ZACC 26; the 1978 Act s12(4) is unaffected
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -5112,7 +5112,7 @@ Notes:
 
 **Also affects:** defences pinpoint (s36 -> s34(2)) already fixed by approved item P20: no edit; eval cease-desist/case-02 (s34(1)(a), identical goods) is consistent: no change; well_known_unregistered (trade-marks.yaml:49-54) and trademarks.md:88 omit that s35 protects only marks of convention-country nationals or residents and only against use on identical or similar goods with likely confusion (s35(1), (3)); not in this finding; trade-marks.yaml key name well_known_marks_registered kept for consumers
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -5360,7 +5360,7 @@ Notes:
 
 **Second opinions:** Perplexity said s26 has no exhibition exception and quoted s26(a)-(b) as in force. Its quote matches the dtic text verbatim. Nothing it said was wrong.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -5433,7 +5433,7 @@ Notes:
 
 **Also affects:** takedown_obligations was pinned to s24C, which is the 2009 child-oriented services duty (approved item P25 describes it); the FPB take-down power is s18E, so the ref changes with the date. If you prefer to keep s24C, its commencement under Act 3 of 2009 would need checking instead; sector-regulatory-map.md:80 ('2019 online content amendments') is a label, not a date: not changed; content-and-minors.md:44-50 (takedown) could cross-refer to s18E: not changed
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -5553,7 +5553,7 @@ Notes:
 
 **Also affects:** origin_claims (line 15) carried the same wrong s2(1)(a) pinpoint; corrected in the same item; protected_marks_and_symbols (lines 21-26) cites s15 (Minister's prohibition by Gazette notice) for flags and emblems that s14 governs directly; not in this finding; product-legal/topics/advertising-and-claims.md:141-159 (Merchandise Marks section) has no pinpoints and does not mention s15A; not changed; new key protected_event_ambush_marketing added; product-legal router already loads merchandise-marks
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -5567,7 +5567,7 @@ Notes:
 
 **Also affects:** lotteries.yaml criminal_penalties still cites 's57' for penalties ('as determined by the court'); the Act has a separate Penalties provision. Not in this finding
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -5614,7 +5614,7 @@ Notes:
 
 **Also affects:** no other EAAB / Estate Agency Affairs Act references in the overlay or skills
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 

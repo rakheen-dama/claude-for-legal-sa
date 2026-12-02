@@ -199,29 +199,29 @@ sections:
     note: "Mandatory since 1 April 2025. Portal URL: https://eservices.inforegulator.org.za"
 
   enforcement_powers_assessment:
-    ref: "POPIA s73"
-    value: "Regulator may conduct assessment of compliance by responsible party"
+    ref: "POPIA s89"
+    value: "Regulator must assess compliance on its own initiative or on request"
     effective_from: "2021-07-01"
     effective_until: null
-    effect: "Information Regulator may conduct an assessment of processing of personal information by a responsible party to determine compliance with conditions for lawful processing"
+    effect: "The Regulator, on its own initiative or at the request of the responsible party, a data subject or any other person, must make an assessment in the prescribed manner of whether an instance of processing complies with the Act, if it appears appropriate (s89(1)-(3)). A requester must be told whether an assessment was made (s89(4))."
 
   enforcement_notice:
-    ref: "POPIA s74"
+    ref: "POPIA s95"
     value: "enforcement notice requiring responsible party to take or cease steps"
     effective_from: "2021-07-01"
     effective_until: null
-    effect: "Information Regulator may serve enforcement notice on a responsible party requiring it to take specified steps or cease specified processing within a specified period"
+    effect: "After considering the Enforcement Committee's recommendation (s93), if satisfied that a responsible party has interfered or is interfering with the protection of personal information (s73), the Regulator may serve an enforcement notice requiring it to take or refrain from specified steps, or to stop specified processing, within a specified period (s95(1))"
 
   code_of_conduct_submission:
-    ref: "POPIA s60"
-    value: "responsible party or industry body may submit code of conduct to Regulator"
+    ref: "POPIA s61(1)(b)"
+    value: "a sufficiently representative body may apply for a code of conduct to be issued"
     effective_from: "2021-07-01"
     effective_until: null
-    effect: "Any responsible party or body representing a category of responsible parties may submit a code of conduct to the Information Regulator for approval — code must apply the conditions for lawful processing to the specific sector"
+    effect: "A body which, in the Regulator's opinion, is sufficiently representative of a class of bodies or of an industry, profession or vocation may apply in the prescribed form for the Regulator to issue a code of conduct (s61(1)(b)). An individual responsible party cannot apply. The code must incorporate all the conditions for lawful processing (or a functional equivalent) and prescribe how they apply in the sector (s60(2)). The decision on an application must be made within a reasonable period not exceeding 13 weeks (s61(4))."
 
   code_of_conduct_approval:
-    ref: "POPIA s65"
-    value: "Regulator may issue or approve code of conduct"
+    ref: "POPIA ss60-62"
+    value: "Regulator issues codes of conduct"
     effective_from: "2021-07-01"
     effective_until: null
-    effect: "Information Regulator may approve a submitted code of conduct after public comment process, or may itself issue a code of conduct for a sector if no adequate code has been submitted"
+    effect: "The Regulator issues codes of conduct (s60(1)), on its own initiative after consultation with affected stakeholders, or on application by a representative body (s61(1)). It must first give notice in the Gazette inviting written submissions and consider them (s61(2)-(3)). A code comes into force on the 28th day after notification in the Gazette, or a later date in the code, and binds the classes of body, industry, profession or vocation it names (s62(2)). Guidelines about codes are s65."

@@ -8,9 +8,9 @@ This overlay covers the statutory and regulatory framework governing South Afric
 
 Section 34(8) of the LPA creates the legal basis for law clinics in South Africa. A body qualifies as a law clinic only if it meets all four cumulative requirements:
 
-1. **University attachment** — the clinic must be attached to a university faculty of law, or to an institution offering equivalent legal education recognised by the LPC (LPA s34(8)(a)).
+1. **Establishment** — the clinic must be established, with LPC approval under the rules, either by a non-profit juristic entity registered under the Nonprofit Organisations Act whose governing body has a majority of legal practitioners (LPA s34(8)(a)(i)), or by a university as part of its faculty of law (LPA s34(8)(a)(ii)).
 2. **Supervised service delivery** — legal services must be rendered by or under the supervision of admitted attorneys on the professional staff of the clinic (LPA s34(8)(b)(i)). Supervision is not merely nominal — the supervising attorney is personally accountable for work product quality.
-3. **Public accessibility** — the clinic must be accessible to members of the public, ensuring that the target population (indigent or otherwise underserved) can actually obtain its services (LPA s34(8)(a)).
+3. **Public accessibility** — the clinic must be accessible to members of the public, ensuring that the target population (indigent or otherwise underserved) can actually obtain its services (LPA s34(8)(c)(i)).
 4. **Free-of-charge services** — the clinic must provide services free of charge. The only permitted recovery is disbursements actually incurred (LPA s34(8)(c)).
 
 ### 1.1 Prohibition on fee sharing
@@ -37,7 +37,7 @@ Rule 36.1 requires every law clinic to apply annually to the LPC for recognition
 
 | Criterion | Rule reference | What the LPC checks |
 |---|---|---|
-| Compliance with LPA s34(8)(a) | Rule 36.1(a) | University attachment, public accessibility, free services |
+| Compliance with LPA s34(8)(a) | Rule 36.1(a) | Established by a registered non-profit entity or a university law faculty; public accessibility, free services |
 | Proper constitution | Rule 36.1(b) | Formal instrument establishing the clinic (deed of establishment or equivalent) |
 | Proper organisation | Rule 36.1(c) | Governance structure, reporting lines, management arrangements |
 | Adequate control | Rule 36.1(d) | Supervision hierarchy, file control, quality assurance procedures |

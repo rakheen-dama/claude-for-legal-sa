@@ -1,4 +1,5 @@
 - id: ME15
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: EEA13 is the EE plan template, not the compliance certificate
   verdict: confirmed
   law: Under the Employment Equity Regulations, 2025 (GN 6125, GG 52515, 15 April 2025) EEA13 is the template for the s20 employment equity plan. An employer asks for an EE compliance certificate under EEA s53 on form EEA15 and the certificate is issued on EEA16A (designated employers) or EEA16B (non-designated employers) (reg 16). Since 1 January 2025 (s53(6), inserted by Act 4 of 2022) the Minister may issue the certificate only if, among other things, the employer met each applicable s15A sectoral target or raised a reasonable ground (s42(4)) for missing it. A tender to an organ of state must attach either the certificate or a verified declaration of compliance (s53(1)(b)), so the certificate is not the only route.
@@ -66,6 +67,7 @@
   confidence: high
 
 - id: ME16
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: HIV-testing factors are the s7(1)(b) medical-testing factors; "EE plan" is not one
   verdict: confirmed
   law: EEA s7(1) prohibits medical testing unless (a) legislation permits or requires it, or (b) it is justifiable in the light of medical facts, employment conditions, social policy, the fair distribution of employee benefits or the inherent requirements of a job. Under s7(2) HIV testing is prohibited unless the Labour Court determines it to be justifiable under s50(4), which lets the court attach conditions (counselling, confidentiality, the period of the authorisation and the categories of jobs or employees covered). The employment equity plan is not a factor anywhere in s7.
@@ -119,6 +121,7 @@
   confidence: high
 
 - id: ME17
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: The 2005 Sexual Harassment Code was repealed by the 2022 Harassment Code
   verdict: confirmed
   law: The Code of Good Practice on the Prevention and Elimination of Harassment in the Workplace (GN R.1890, GG 46056, 18 March 2022, issued under EEA s54(1)(b)) repealed and replaced the Amended Code of Good Practice on the Handling of Sexual Harassment Cases in the Workplace, 2005, with effect from publication. It covers all forms of harassment, and item 9.1 says employers should adopt a harassment policy guided by the Code.
@@ -176,6 +179,7 @@
   confidence: high
 
 - id: ME18
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: Cite the 2012 HIV and AIDS Code, not the 2000 Key Aspects Code
   verdict: confirmed
   law: The Code of Good Practice on HIV and AIDS and the World of Work (GN 451, GG 35435, 15 June 2012), issued under EEA s54(1)(a), is the revised version of the 2000 Code of Good Practice on Key Aspects of HIV/AIDS and Employment. Item 7.2.1 says mandatory HIV testing may be authorised only by the Labour Court under EEA s7(2). The 2012 notice does not expressly repeal the 2000 Code; it describes itself as the review that replaces it in substance.
@@ -214,6 +218,7 @@
   confidence: high
 
 - id: ME19
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'RICA: consent is s5, s6 is the business exception, and employers cannot get a court order'
   verdict: confirmed
   law: RICA s2 prohibits interception unless an exception applies. A party to a communication may intercept it (s4(1)); anyone may intercept with the prior written consent of one of the parties (s5(1)); and in the course of business anyone may intercept indirect communications on a system provided for the business, with the system controller's consent, for the listed purposes, if the system controller made all reasonable efforts to inform users in advance or the user consented (s6). Interception directions are issued by a designated judge only on application by an "applicant" as defined (police, defence, intelligence and other state investigators), so an employer cannot obtain a court order to intercept (s16(1), s1).
@@ -276,6 +281,7 @@
   confidence: high
 
 - id: ME20
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: POPIA s11(1)(b) is the contract ground, not "compliance with the law"
   verdict: confirmed
   law: POPIA s11(1)(b) permits processing necessary to carry out actions for the conclusion or performance of a contract to which the data subject is party; s11(1)(c) covers processing that complies with an obligation imposed by law on the responsible party. The overlay's row calling (b) "compliance with the law" duplicates (c) under the wrong letter.
@@ -302,6 +308,7 @@
     Fable agreed to replace the row rather than delete it, adding that the contract ground is narrow. Re-checked the s11(1)(b) and (c) wording in the saved POPIA text; the proposed row now says (b) covers only what performing the contract requires and that (f) and (c) remain primary. Question removed.
 
 - id: ME21
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'POPIA s18(4)(b) is "no prejudice to the data subject"; the investigation grounds are (c) and (d)'
   verdict: confirmed
   law: POPIA s18(4) excuses notification where (a) the data subject consented, (b) non-compliance would not prejudice the data subject's legitimate interests, (c) non-compliance is necessary for, among others, (i) maintenance of the law by any public body or (iii) proceedings in a court or tribunal commenced or reasonably contemplated, (d) compliance would prejudice a lawful purpose of the collection, or (e) compliance is not reasonably practicable. For a private employer's investigation the fitting grounds are (d) and, where CCMA or court proceedings are contemplated, (c)(iii); (c)(i) is limited to a public body.
@@ -342,6 +349,7 @@
   confidence: high
 
 - id: ME22
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: Euroshipping is not an in-house counsel case
   verdict: confirmed
   law: Euroshipping Corporation of Monrovia v Minister of Agricultural Economics and Marketing 1979 (1) SA 637 (C) concerned litigation privilege (information gathered for pending or contemplated litigation, insured-insurer communications), "once privileged always privileged", and when disclosure loses privilege. It did not decide whether a salaried legal adviser's advice is privileged. That rule comes from Van der Heever v Die Meester 1997 (3) SA 93 (T), Kommissaris van Binnelandse Inkomste v Van der Heever 1999 (3) SA 1051 (SCA) and Mohamed v President, RSA 2001 (2) SA 1145 (C), as summarised in South African Airways SOC Ltd v BDFM Publishers (GJ case 2015/33205, 17 December 2015), which also treats advice given "in her capacity as legal advisor" as the condition.
@@ -398,6 +406,7 @@
   confidence: medium
 
 - id: ME23
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: OHSA s16 - assigning duties does not relieve the CEO
   verdict: confirmed
   law: Every chief executive officer must, as far as reasonably practicable, ensure that the employer's duties under the Act are properly discharged (s16(1)). The CEO may assign any of those duties to a person under his or her control, who acts under the CEO's control and directions, but the assignment does not derogate from the CEO's own responsibility or liability (s16(2)). Section 16(1) does not relieve the employer of its own responsibility or liability (s16(3)).
@@ -436,6 +445,7 @@
   confidence: high
 
 - id: ME24
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: OHSA s24 reporting is wider, and the 7-day notice is GAR reg 8, not reg 9
   verdict: confirmed
   law: Section 24(1) requires the employer (or user of plant or machinery) to report to an inspector, within the prescribed period and manner, every work incident in which any person dies, becomes unconscious, loses a limb or part of a limb, or is injured or ill to a degree likely to cause death, a permanent physical defect or inability to work for at least 14 days; any major incident; and listed dangerous occurrences (spills, uncontrolled release under pressure, machinery failure with flying objects, runaway machinery). Under General Administrative Regulations, 2003 (GN R.929) reg 8(1), notice of a s24(1)(a) incident goes to the provincial director within seven days on WCL 1 or WCL 2, and deaths, serious injuries and s24(1)(b) and (c) incidents must also be reported forthwith by telephone, fax or similar means. Regulation 9 covers recording (Annexure 1) and investigation, not reporting.
@@ -510,6 +520,7 @@
   confidence: high
 
 - id: ME25
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: OHSA - representatives above 20 employees; committees where two or more representatives
   verdict: confirmed
   law: An employer with more than 20 employees at a workplace must designate health and safety representatives (s17(1)), at least one per 100 employees in shops and offices and one per 50 elsewhere (s17(5)). A health and safety committee is required at each workplace where two or more representatives have been designated (s19(1)), not at a 20-employee headcount.
@@ -540,6 +551,7 @@
   confidence: high
 
 - id: ME26
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: BCEA s23(2) does not name traditional health practitioners
   verdict: confirmed
   law: Under BCEA s23(2) the medical certificate must be issued and signed by a medical practitioner or any other person who is certified to diagnose and treat patients and who is registered with a professional council established by an Act of Parliament. Traditional health practitioners are not named; a certificate from one qualifies only if both requirements are met.
@@ -565,6 +577,7 @@
   confidence: high
 
 - id: ME27
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: Threshold exclusion covers ss9-12, 14-16, 17(2), 18(3) only, plus the s6(1) exclusions
   verdict: confirmed
   law: The s6(3) earnings-threshold determination (currently GN 7384, GG 54544, from 1 May 2026) excludes employees earning in excess of the threshold from BCEA ss9, 10, 11, 12, 14, 15, 16, 17(2) and 18(3) only; s13 and the rest of Chapter Two still apply to them. Separately, s6(1) excludes senior managerial employees, sales staff who travel to customers' premises and regulate their own hours, and employees who work less than 24 hours a month for an employer from all of Chapter Two except s7, whatever they earn.

@@ -1,4 +1,5 @@
 - id: MC01
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: |-
     Board meetings: chair's deciding vote (s73(5)(e)); conflicted director must leave but counts for quorum (s75(5))
   verdict: confirmed
@@ -80,6 +81,7 @@
     MC03 rewrites the s75 disclosure lines (board-governance.md:183, 205, 211; companies-act.yaml:112-115) consistently with this item.
   confidence: high
 - id: MC02
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Round-robin board decisions (s74(1)): every director must have received notice'
   verdict: confirmed
   law: |-
@@ -144,6 +146,7 @@
     Eval written-consent/case-02 already expects notice to each director (line 35); case-01 notes 'signed by majority' without the notice condition. Left as is.
   confidence: high
 - id: MC03
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: |-
     Directors' interests, business judgment rule, s77 liability and the 2024 time-bar amendments
   verdict: confirmed
@@ -367,6 +370,7 @@
   second_opinion: |-
     Perplexity said a s75(4) standing notice ordinarily satisfies s75(5)(a) but not the s75(5)(b) duty to give material information, and that no case squarely decides it; that matches the s75(4) text ('to be used generally for the purposes of this section'), which is what the proposal relies on. It said courts differ on whether non-compliance makes a transaction void or voidable (citing Omar, Atlas Park, Dimension Data, De Wit); none of these was opened, so the proposal states only the s75(7) test and drops the 'voidable at the instance of the company' label.
 - id: MC04
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: |-
     Mandatory offer: notice within 1 business day, written offer within 1 month (s123(3)-(4))
   verdict: confirmed
@@ -464,6 +468,7 @@
     Eval closing-checklist/case-03 expected_flags line 12 already says 'Notice ... within 1 business day'; kept. Only the notes are changed.
   confidence: high
 - id: MC05
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: |-
     Merger thresholds and filing fees: cite the final notices (GN 7458 GG 54640; GN 7459 GG 54641), not the January draft
   verdict: confirmed
@@ -753,6 +758,7 @@
   second_opinion: |-
     Perplexity search found the final notices (GN 7458 GG 54640 on gov.za; GN 7459 GG 54641 listed on Gazette Finder) and a Commission newsletter saying the thresholds were gazetted on 8 May 2026 with effect from 1 May 2026. Both gazettes were downloaded and read (OCR of the scanned pages): figures and effective dates confirmed. The fee gazette was not on gov.za under the usual file name, so the Gazette Finder copy of the GPW gazette was used.
 - id: MC06
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: |-
     Competition Act: penalty base includes exports and 25% repeat cap; search powers ss46-48; leniency s49E; extension 'by' 40 BD; gun-jumping is administrative
   verdict: confirmed
@@ -951,6 +957,7 @@
     competition.yaml investigation_powers effective_from '2009-08-28' is doubtful (ss46-49A date from the original Act and Act 39 of 2000); not changed.
   confidence: high
 - id: MC07
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: |-
     Mining Charter 2018 is policy; existing-right 26% is a recognition rule; 30% for duration set aside
   verdict: partly
@@ -1099,6 +1106,7 @@
   second_opinion: |-
     Perplexity said the court held the Charter is policy (para 59), listed the set-aside clauses in para 68, said 2.1.3.1 (30% new rights) and 2.1.1.1 survived while 2.1.5.2 fell, and that the department did not appeal. All of that was checked in the judgment (CER copy), the Charter Gazette and the PMG minutes. It gave the case number as 20341/19, not the 50635/2018 I asked about; the judgment confirms 20341/19. It said a 2025 draft MPRDA replacement Bill (GN 6210, GG 52704) is not enacted; not opened, but no MPRDA amending Act appears in LawCodex to 2026.
 - id: MC08
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: |-
     Drax v Wipro is an English case (single aggregate cap, no contra proferentem); Webster v Mitchell is a 1948 (W) prima facie right case, not an SCA urgency case
   verdict: confirmed
@@ -1200,6 +1208,7 @@
   second_opinion: |-
     Perplexity listed ConCourt judgments citing Webster for the prima facie right test (OUTA para 34 among them). The OUTA link it gave was counsel's written submissions in Public Protector v Gordhan, not a judgment, so it was discarded; the Western Cape judgment in the ConCourt record (para 8) was used instead. Drax was read in full text from the National Archives.
 - id: MC09
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: |-
     CPA s5(2)(b) turns on the consumer's size only; s14 never applies between juristic persons; VAT on imported services only for non-taxable use
   verdict: confirmed
@@ -1298,6 +1307,7 @@
     The register's reference to 'Consol ZASCA 175' was not needed; the statutory text settles the point.
   confidence: high
 - id: MC10
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: PAJA s4(1) options and s6(2) grounds mis-lettered
   verdict: confirmed
   law: |-
@@ -1440,6 +1450,7 @@
   fable: |-
     Fable said material error of fact is a recognised ground located in s6(2)(e)(iii) (also s6(2)(i)), confined to material, uncontentious, objectively verifiable facts. Verified from the SCA's own copies of Dumani (paras 29, 30, 32), Granor Passi (para 14) and South Durban (paras 22-23); the 'no separate ground' row was replaced and the question dropped. Note Dumani paras 26-33 are Cloete JA's concurring judgment, with all members concurring.
 - id: MC11
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: |-
     CIPC form numbers: CoR39 directors only; CoR44 auditor/secretary; CoR25 year-end; CoR40.1 solvent winding-up; name change is CoR15.2
   verdict: confirmed
@@ -1557,6 +1568,7 @@
     Evals entity-compliance/case-03 (CoR40.5 reinstatement) and integration-management/case-01 (CoR39 directors) are consistent; unchanged.
   confidence: high
 - id: MC12
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: |-
     Public interest score uses average employees; audit thresholds 350 / 100 (reg 26(2), 28)
   verdict: confirmed

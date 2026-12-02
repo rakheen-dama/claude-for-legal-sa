@@ -55,9 +55,9 @@ South African legal professional privilege is **narrower** than the attorney-cli
 
 ## In-house counsel distinction
 
-### The Euroshipping principle
+### Employed (in-house) legal advisers
 
-The South African position on in-house counsel privilege is informed by *Euroshipping Corporation of Monrovia v Minister of Agricultural Economics and Marketing* (1979) 1 SA 637 (C), which drew a distinction between an in-house legal adviser acting **as a legal adviser** and the same person acting **as a member of the management team**.
+South African law recognises that an attorney employed by an organisation, rather than in private practice, can be a "legal adviser" for legal advice privilege: *Van der Heever v Die Meester* 1997 (3) SA 93 (T), *Kommissaris van Binnelandse Inkomste v Van der Heever* 1999 (3) SA 1051 (SCA) and *Mohamed v President, RSA* 2001 (2) SA 1145 (C), as summarised in *South African Airways SOC Ltd v BDFM Publishers (Pty) Ltd* (GJ case 2015/33205, 17 December 2015) fn 2. The privilege attaches only where the in-house lawyer gives the advice in confidence and **in the capacity of legal adviser**, not when acting **as a member of the management team**. (*Euroshipping Corporation of Monrovia v Minister of Agricultural Economics and Marketing* 1979 (1) SA 637 (C), sometimes cited here, is a litigation-privilege and waiver case, not an in-house counsel case.)
 
 ### Practical implications
 
@@ -127,7 +127,7 @@ An employer conducting an internal investigation may rely on one or more of the 
 |---|---|---|
 | **Legitimate interests** | POPIA s11(1)(f) | The employer's legitimate interest in investigating misconduct, provided it does not infringe the employee's right to privacy disproportionately. A balancing test applies. |
 | **Legal obligation** | POPIA s11(1)(c) | Where the employer is legally obliged to investigate (e.g., OHSA incident reporting, EEA compliance, or a bargaining council requirement). |
-| **Compliance with the law** | POPIA s11(1)(b) | Processing necessary for compliance with an obligation imposed by law (broader than a specific legal duty). |
+| **Contract** | POPIA s11(1)(b) | Processing necessary to carry out actions for the performance of a contract to which the employee is party (e.g., applying a disciplinary code that forms part of the employment contract). Narrow: only what performing the contract requires; (f) and (c) remain the primary bases. |
 
 Consent (POPIA s11(1)(a)) is generally **not the appropriate basis** for processing employee personal information during an investigation, because the power imbalance in the employment relationship means consent is unlikely to be freely given.
 
@@ -137,11 +137,11 @@ Consent (POPIA s11(1)(a)) is generally **not the appropriate basis** for process
 |---|---|---|
 | **Purpose limitation** | s13 | Process personal information only for the purpose of the investigation. Do not use information gathered for the investigation for unrelated purposes (e.g., performance management, general surveillance). |
 | **Minimality** | s10 | Collect only the personal information that is necessary and relevant to the investigation. Do not conduct a broad trawl of an employee's records beyond what the investigation requires. |
-| **Notification** | s18 | The data subject (employee being investigated) must be notified that their personal information is being processed — **unless** the investigation exemption applies: notification may be delayed where it would prejudice the investigation (POPIA s18(4)(b): processing is necessary for the enforcement of the law, or it would prejudice a lawful purpose of the collection). |
+| **Notification** | s18 | The data subject (employee being investigated) must be notified that their personal information is being processed — **unless** the investigation exemption applies: notification may be delayed where it would prejudice the investigation (POPIA s18(4)(d): compliance would prejudice a lawful purpose of the collection; or s18(4)(c)(iii): non-compliance is necessary for the conduct of proceedings in a court or tribunal, such as the CCMA, that have been commenced or are reasonably contemplated. The law-enforcement ground in s18(4)(c)(i) applies only to maintenance of the law by a public body). |
 | **Security** | s19 | Investigation materials (documents, witness statements, recordings) must be secured against unauthorised access. Restrict access to those involved in the investigation. |
 | **Retention** | s14 | Do not retain investigation records indefinitely. Consider CCMA referral timelines (30 days for unfair dismissal, 90 days for unfair labour practice: LRA s191(1)(b)) plus a reasonable buffer for litigation. A retention period of 3 years from the conclusion of the investigation or the resolution of any related dispute is common practice. |
 
-### Investigation exemption for notification (POPIA s18(4)(b))
+### Investigation exemption for notification (POPIA s18(4)(c)(iii), (d))
 
 Where notifying the subject of the investigation would **prejudice the purpose of the investigation** (e.g., risk of evidence destruction, witness intimidation, or flight), the employer may delay notification. However:
 
@@ -173,7 +173,7 @@ When an investigation may lead to a CCMA referral (unfair dismissal, unfair labo
 | **Hearsay** | Admissible, but carries **less weight** than direct evidence. A commissioner will consider hearsay but may require corroboration before relying on it. |
 | **Standard of proof** | **Balance of probabilities** — not beyond reasonable doubt. The employer must show that it is more probable than not that the employee committed the misconduct. |
 | **Documentary evidence** | The employer should prepare a bundle of documents. Originals are preferred; copies are admissible but may be challenged. |
-| **Video/audio recordings** | Admissible subject to authentication. RICA (Regulation of Interception of Communications and Provision of Communication-Related Information Act 70 of 2002) governs interception — a party to a communication may record it, but interception of a communication to which you are not a party requires a court order. |
+| **Video/audio recordings** | Admissible subject to authentication. RICA (Regulation of Interception of Communications and Provision of Communication-Related Information Act 70 of 2002) governs interception — a party to a communication may record it (s4), but an employer that is not a party may intercept only with the prior written consent of a party (s5) or under the s6 business exception (its own system, listed business purposes, users told in advance or consenting). Interception directions from a designated judge (s16) are available only to state law-enforcement and intelligence applicants, not to employers. |
 
 ### Privilege log — narrower scope
 

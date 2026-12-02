@@ -140,18 +140,18 @@ The interdict is the SA equivalent of an injunction. It is the primary enforceme
 
 The applicant must establish:
 
-1. **Prima facie right** — a right that, though open to some doubt, is not frivolous. In restraint/NDA cases, the contract itself is usually sufficient.
+1. **Prima facie right** — a right that, though open to some doubt, is not frivolous (Setlogelo v Setlogelo 1914 AD 221, as refined in Webster v Mitchell 1948 (1) SA 1186 (W)). In restraint/NDA cases, the contract itself is usually sufficient.
 2. **Well-grounded apprehension of irreparable harm** — the applicant will suffer harm that cannot be adequately compensated by an award of damages if the interdict is not granted.
 3. **Balance of convenience** — the balance of prejudice favours granting the interdict.
 4. **No alternative remedy** — there is no other satisfactory remedy available to the applicant.
 
-### Urgency (Webster v Mitchell)
+### Urgency (Uniform Rule 6(12))
 
-The Supreme Court of Appeal in **Webster v Mitchell** established that an applicant seeking an urgent interdict must demonstrate:
+In urgent applications the court may dispense with the ordinary forms and service (Uniform Rule 6(12)(a)). The founding affidavit must set out explicitly the circumstances that make the matter urgent and why the applicant could not be afforded substantial redress at a hearing in due course (Rule 6(12)(b)). In practice:
 
 - The matter cannot wait for the normal court process
 - The applicant has not been dilatory — delay in bringing the application undermines the claim of urgency
-- The consequences of not granting urgent relief are serious and irreversible
+- The applicant could not obtain substantial redress at a hearing in due course
 
 **Practical timeline:** An urgent interdict application in the High Court can be heard within 1-5 days of filing. A contested interim interdict on the normal roll takes 4-8 weeks. A final interdict at trial takes 12-24 months (longer in the Johannesburg division — see dispute-resolution.md).
 

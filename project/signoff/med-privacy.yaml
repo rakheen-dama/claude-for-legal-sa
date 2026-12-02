@@ -1,4 +1,5 @@
 - id: MP01
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'POPIA pinpoints in popia.yaml: assessment s89, enforcement notice s95, codes of conduct ss60-62'
   verdict: confirmed
   law: The Regulator's assessment of whether processing complies with the Act is s89 (s73 defines 'interference', s74 is complaints). Enforcement notices are s95, served after considering the Enforcement Committee's recommendation (s93). Codes of conduct are issued by the Regulator (s60), on its own initiative after consultation or on application by a sufficiently representative body (s61(1)); notice for comment in the Gazette (s61(2)), decision on an application within 13 weeks (s61(4)), in force 28 days after Gazette notification (s62(2)). s65 is guidelines about codes.
@@ -141,6 +142,7 @@
   - the s89 value line is reworded because the Act says 'must' (if appropriate), not 'may'
   confidence: high
 - id: MP02
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Remaining POPIA pinpoints: s71 exceptions are s71(2), safeguards s71(3); operator acts on authority under s20, not s21'
   verdict: confirmed
   law: 'The s69 pinpoints (request for consent s69(2), customer exception s69(3)) were fixed by approved item X07. Still wrong: the s71(1) prohibition is lifted by s71(2): (a) a decision taken in connection with concluding or executing a contract where the data subject''s request under it has been met or appropriate measures protect their legitimate interests, or (b) a decision governed by a law or code of conduct specifying such measures. The ''appropriate measures'' must give an opportunity to make representations and sufficient information about the underlying logic (s71(3)). s71 has no separate duty to notify. An operator may process only with the responsible party''s knowledge or authorisation and must keep the information confidential (s20(a)-(b)); s21(1) is the written-contract security duty and s21(2) the operator''s breach notice; s21(1) has no paragraphs.'
@@ -272,6 +274,7 @@
   - 'privacy-legal/topics/impact-assessment.md:301 (''Record the logic'') and the s71 evals are consistent: no change'
   confidence: high
 - id: MP03
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 's22 breach notice: delay is s22(3) (data subject only); content is s22(5)(a)-(d)'
   verdict: confirmed
   law: 'A responsible party may delay notifying the data subject only if a public body responsible for preventing, detecting or investigating offences, or the Regulator, determines that notification will impede a criminal investigation by that public body (s22(3)); s22(3) does not cover notice to the Regulator. Section 22(4) sets the means of notifying a data subject (in writing: mail, e-mail, website, news media or as the Regulator directs). Section 22(5) requires enough information for the data subject to take protective measures, including (a) possible consequences, (b) the responsible party''s measures, (c) a recommendation for the data subject, and (d) the identity of the unauthorised person if known.'
@@ -340,6 +343,7 @@
   - 'line 295 heading (''to the IR and data subjects must include'') kept: s22(5) applies to ''the notification referred to in subsection (1)'', which covers both'
   confidence: high
 - id: MP04
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: The 2%/33% figures are not Information Officer registration rates; 33% was public-body PAIA annual reporting in 2024/25 (52% in 2025/26)
   verdict: confirmed
   law: The Regulator's 31 August 2026 briefing reports that 417 of 853 public bodies (about 52%) submitted PAIA annual reports (s32) for 2025/26, up from 358 (33%) in 2024/25. Its 2024/25 annual report gives private-body s83(4) submissions as counts (91,096; 34,460 in 2023/24), not a percentage. No published Information Officer registration rate and no source for '~2%' was found.
@@ -416,6 +420,7 @@
   confidence: high
   second_opinion: Perplexity said the IR invites private bodies to submit s83(4) reports, that its annual reports give private-body submission counts (34,460 for 2023/24; 91,096 for 2024/25) and no percentage, and that no private-body IO registration rate is published. Verified the counts in the 2024/25 annual report and the invitation in the 2025 notice. It cited a '33%' for 295 entities that I did not use; the 33% in the overlay matches the public-body 2024/25 figure in the 31 August 2026 briefing.
 - id: MP05
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'PAIA annual reports: mandatory for public bodies (s32); private bodies report only if the Regulator requests (s83(4))'
   verdict: confirmed
   law: 'The information officer of each public body must report annually to the Regulator (s32). The head of a private body ''may'' furnish information about access requests, for the Regulator''s s84 annual report, ''if so requested'' (s83(4)). The Regulator does request it each year (2024/25 cycle: 1 April-30 June 2025, via the eServices portal).'
@@ -463,6 +468,7 @@
   confidence: high
   second_opinion: 'Same Perplexity query as MP04: it said the Regulator ''invited'' and ''requested'' private bodies to submit s83(4) reports for 2024/25. Verified in the Regulator''s notice ("are hereby requested") and in s83(4) itself ("if so requested ... may"). It did not suggest any statutory duty for private bodies.'
 - id: MP06
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'ECTA: excluded transactions are in Schedule 2 (s4(4)); Schedule 1 disapplies listed sections; safe harbour needs s72 membership'
   verdict: partly
   law: 'ECTA does not give validity to the Schedule 2 transactions: an agreement for the alienation of immovable property, a long-term lease of immovable property over 20 years (both under the Alienation of Land Act), the execution of a bill of exchange, and the execution, retention and presentation of a will or codicil (s4(4)). Separately, the sections listed in column B of Schedule 1 do not apply to the laws in column A (s4(3)). Where a law requires a signature without specifying the type, only an advanced electronic signature meets it for a data message (s13(1)). The Chapter XI limitations of liability apply only to a service provider that is a member of a representative body recognised by the Minister under s71 and has adopted and implemented its code of conduct (s72); the Internet Service Providers'' Association was recognised by GN 588 of 22 May 2009. The cooling-off points (s42(2) exclusions; services run from conclusion) were already fixed by approved item P14.'
@@ -584,6 +590,7 @@
   fable: |-
     Fable agreed to keep the s13 corrections with the Schedule and s72 fixes. Re-checked s13(1)-(4) in the saved Gazette text: (1) is the advanced-signature rule where a law requires a signature, (2)-(3) give ordinary electronic signatures effect, (4) is the presumption for advanced signatures, so the corrected pinpoints stand. Question removed.
 - id: MP07
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Copyright: use by way of illustration for teaching is permitted (s12(4)); s13 regulations also allow some reproduction'
   verdict: confirmed
   law: Copyright in a literary or musical work is not infringed by using it, to the extent justified by the purpose, by way of illustration in any publication, broadcast or sound or visual record for teaching, if compatible with fair practice and the source and author are mentioned (s12(4)). Reproduction is also permitted as prescribed by regulation, if not in conflict with normal exploitation and not unreasonably prejudicial to the owner (s13). Section 12 also contains other specific exceptions besides the s12(1) fair-dealing purposes, e.g. judicial proceedings (s12(2)) and quotation (s12(3)).
@@ -624,6 +631,7 @@
   - Bill s12D (educational copying) was held invalid in [2026] ZACC 26; the 1978 Act s12(4) is unaffected
   confidence: high
 - id: MP08
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Trade marks: s10 paragraph pinpoints; well-known marks are s10(6)/s35, not s11; s34(1)(a) covers registered goods only'
   verdict: confirmed
   law: 'Under s10: (1) a mark that does not constitute a trade mark; (2)(a) not capable of distinguishing, (2)(b) descriptive, (2)(c) customary/generic; (12) inherently deceptive, or use likely to deceive or confuse, contrary to law or contra bonos mores; (13) likely to deceive or confuse because of how it has been used; (10) is prohibited marks in the regulations and (11) containers and shapes limiting the development of an art or industry. Section 11 is registration by class. Well-known marks: refusal (s10(6)) and protection against use (s35(3)). s34(1)(a) covers goods or services for which the mark is registered; similar goods fall under s34(1)(b). The defences pinpoint (s34(2)) was fixed by approved item P20.'
@@ -698,6 +706,7 @@
   - trade-marks.yaml key name well_known_marks_registered kept for consumers
   confidence: high
 - id: MP09
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Patents: treatment methods s25(11); no exhibition exception (s26); rights s45, remedies s65(3), declaration s69'
   verdict: confirmed
   law: Methods of treatment by surgery or therapy, or diagnosis practised on the human or animal body, are deemed not industrially applicable (s25(11)); products for use in them are not excluded (s25(12)). s25(4)(a) excludes inventions whose publication or exploitation would be expected to encourage offensive or immoral behaviour; there is no s25(4)(c). Section 26 excuses only (a) disclosure or use without the patentee's knowledge or consent derived from the patentee (with diligent filing if learnt of before the priority date) and (b) working in the Republic by way of reasonable technical trial or experiment; there is no exhibition exception. The patentee's rights are in s45(1) (make, use, exercise, dispose or offer to dispose of, import); relief is interdict, delivery up and damages (s65(3)), or a reasonable royalty in lieu of damages (s65(6)); s66 restricts damages; s67 is presumptions for process products; the declaration of non-infringement is s69.
@@ -900,6 +909,7 @@
   confidence: high
   second_opinion: Perplexity said s26 has no exhibition exception and quoted s26(a)-(b) as in force. Its quote matches the dtic text verbatim. Nothing it said was wrong.
 - id: MP10
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: Films and Publications Amendment Act 11 of 2019 commenced 1 March 2022; FPB take-down notices are s18E
   verdict: confirmed
   law: The Films and Publications Amendment Act 11 of 2019 (assented October 2019) came into operation on 1 March 2022 (Proclamation 52 of 2022, GG 45959 of 25 February 2022). The Board's power to issue take-down notices (through the ECTA s77 procedure) to non-commercial online distributors and internet service providers is s18E(2), inserted by that Act; s24C (inserted in 2009) is the child-oriented services duty.
@@ -966,6 +976,7 @@
   - 'content-and-minors.md:44-50 (takedown) could cross-refer to s18E: not changed'
   confidence: high
 - id: MP11
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Merchandise Marks Act: offences are s6 (applying) and s7 (selling); s2 only defines ''applying''; s15A event protection omitted'
   verdict: confirmed
   law: 'Section 2 says what amounts to applying a trade description. Applying a false trade description is an offence if the person knew or had reason to suspect it was not genuine, or did not take all reasonable steps to avoid the offence (s6(1)); selling, letting or offering for sale or hire goods bearing one is an offence on the same basis (s7). Penalty: on a first conviction a fine per article or up to three years'' imprisonment, or both; five years on a later conviction (s20(1)(a)). ''Trade description'' includes the place or country of manufacture (s1). During a protected event designated by the Minister, no person may use a trade mark to derive special promotional benefit from the event without the organiser''s authority (s15A(2)); contravention is an offence (s15A(4)).'
@@ -1059,6 +1070,7 @@
   - new key protected_event_ambush_marketing added; product-legal router already loads merchandise-marks
   confidence: high
 - id: MP12
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Lotteries Act s54 (repealed by CPA): already fixed'
   verdict: already_fixed
   law: 'Fixed by approved item P22 (batch 3, product): lotteries.yaml now cites s57(1) read with s56 for unlawful lotteries and records that s54 was repealed by CPA Schedule 1 (promotional_competition_boundary); advertising-and-claims.md:122 says the same. No edits.'
@@ -1066,6 +1078,7 @@
   - lotteries.yaml criminal_penalties still cites 's57' for penalties ('as determined by the court'); the Act has a separate Penalties provision. Not in this finding
   confidence: high
 - id: MP13
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Property sector: Property Practitioners Act 22 of 2019 (from 1 February 2022) replaced the Estate Agency Affairs Act; regulator PPRA'
   verdict: confirmed
   law: The Property Practitioners Act 22 of 2019 came into operation on 1 February 2022 (Proclamation 47 of 2022, GG 45735 of 14 January 2022). It repealed the Estate Agency Affairs Act 112 of 1976 (s76), disestablished the Estate Agency Affairs Board (s75(1)(a)) and established the Property Practitioners Regulatory Authority (s5(1)).

@@ -1,4 +1,4 @@
-# Classification — BCEA s213, Control Test, Deemed Employees
+# Classification — BCEA s1 / LRA s213, Control Test, Deemed Employees
 
 South African overlay for worker classification skills. Covers the statutory definition of employee, the presumption of employment, the common law dominant impression test, deemed employees under TES/labour broker provisions, and a practical classification review checklist.
 
@@ -6,9 +6,9 @@ South African overlay for worker classification skills. Covers the statutory def
 
 ## Statutory definition of employee
 
-### BCEA s213 / LRA s213
+### BCEA s1 / LRA s213
 
-Both the Basic Conditions of Employment Act 75 of 1997 (s213) and the Labour Relations Act 66 of 1995 (s213) define "employee" as:
+Both the Basic Conditions of Employment Act 75 of 1997 (s1) and the Labour Relations Act 66 of 1995 (s213) define "employee" as:
 
 > (a) any person, excluding an independent contractor, who works for another person or for the State and who receives, or is entitled to receive, any remuneration; and
 >
@@ -88,7 +88,7 @@ Workers earning **above the BCEA earnings threshold** are not covered by s198A. 
 
 | Consequence | Detail |
 |---|---|
-| **Client becomes employer** | The client is the deemed employer for purposes of the LRA and BCEA |
+| **Client becomes employer** | For the purposes of the LRA, the client is deemed the employer and the employee is employed on an indefinite basis (LRA s198A(3)(b)); the client is the sole employer for LRA purposes (*Assign Services v NUMSA* [2018] ZACC 22). The BCEA has no equivalent deeming provision, but a BCEA labour inspector may enforce compliance against the TES or the client, or both, as if it were the employer (LRA s198(4A)(b)) |
 | **Joint and several liability** | The TES and the client are jointly and severally liable for contraventions of employment laws, collective agreements, and arbitration awards (LRA s198(4)) |
 | **Equal treatment** | The deemed employee is entitled to conditions of employment that are on the whole not less favourable than those of directly employed employees performing the same or similar work (LRA s198A(5)) |
 | **Unfair dismissal protection** | If the client terminates the placement, this may constitute a dismissal — the deemed employee has recourse to the CCMA |

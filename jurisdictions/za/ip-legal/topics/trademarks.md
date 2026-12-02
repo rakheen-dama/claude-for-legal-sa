@@ -20,7 +20,7 @@ South Africa is **neither purely first-to-file nor purely first-to-use**. The Tr
 
 **Registrability (TMA s9):** A mark is registrable if it is capable of distinguishing the goods or services of one person from those of another in the course of trade. Marks may be inherently distinctive or may have acquired distinctiveness through use.
 
-**Unregistrable marks (TMA s10):** Grounds for refusal include marks that are devoid of distinctive character (s10(1)), descriptive or generic marks (s10(2)), marks without a bona fide claim to proprietorship (s10(3)), marks confusingly similar to earlier marks (s10(12)), marks contrary to law or morality (s10(10)), and deceptive marks (s10(11)).
+**Unregistrable marks (TMA s10):** Grounds for refusal include a mark that does not constitute a trade mark (s10(1)), marks not capable of distinguishing (s10(2)(a)), descriptive or customary marks (s10(2)(b)-(c)), marks without a bona fide claim to proprietorship (s10(3)), marks confusingly similar to earlier marks (s10(12), s10(14)-(15)), marks contrary to law or morality or inherently deceptive (s10(12)), and marks likely to deceive or confuse because of how they have been used (s10(13)).
 
 ---
 
@@ -61,7 +61,7 @@ Courts draw on UK and EU case law. The analysis is impressionistic and holistic,
 
 | Section | Type | Test |
 |---|---|---|
-| s34(1)(a) | Identical/similar mark on identical/similar goods | Likely to cause deception or confusion |
+| s34(1)(a) | Identical or confusingly similar mark on the goods/services for which the mark is registered | Likely to cause deception or confusion |
 | s34(1)(b) | Similar mark on similar goods | Likely to cause deception or confusion |
 | s34(1)(c) | Dilution — well-known registered mark on any goods | Unfair advantage of, or detriment to, distinctive character or repute. No confusion required. |
 

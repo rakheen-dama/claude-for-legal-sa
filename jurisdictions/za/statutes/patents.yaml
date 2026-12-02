@@ -16,7 +16,7 @@ sections:
     value: "worldwide, no grace period"
     effective_from: null
     effective_until: null
-    effect: "SA applies absolute worldwide novelty. Any prior disclosure anywhere in the world before the priority date is prior art. There is NO general 12-month grace period like the US (35 USC §102(a)(1)). Very limited exceptions exist (officially recognised exhibitions, unlawful third-party disclosure) but should not be relied upon."
+    effect: "SA applies absolute worldwide novelty. Any prior disclosure anywhere in the world before the priority date is prior art. There is NO general 12-month grace period like the US (35 USC §102(a)(1)). Section 26 excuses only (a) a disclosure or use made without the patentee's knowledge or consent and derived from the patentee (with diligent filing after learning of it, if before the priority date) and (b) working of the invention in the Republic by way of reasonable technical trial or experiment by the applicant. There is no exhibition exception. Do not rely on s26."
     note: "This is the single most important difference from US patent practice. Public disclosure before filing — conference presentations, demos, website launches, investor decks, academic publications, product samples — will almost certainly destroy novelty."
 
   exclusions_as_such:
@@ -28,7 +28,7 @@ sections:
     note: "Similar to EPC/European approach. Software and business methods are excluded 'as such' but computer-implemented inventions with a technical character/effect can be patentable. Drafting must emphasise technical features and effects."
 
   methods_of_treatment:
-    ref: "Patents Act s25(4)(a)"
+    ref: "Patents Act s25(11)-(12)"
     value: "excluded"
     effective_from: null
     effective_until: null
@@ -51,25 +51,25 @@ sections:
     effect: "The Commissioner of Patents may grant a compulsory licence where the patentee abuses patent rights, including: failure to work the invention in SA on a scale adequate to meet demand on reasonable terms, refusal to grant licences on reasonable terms leading to anti-competitive effects, or unreasonable pricing. Also used in public health contexts consistent with TRIPS flexibilities."
 
   infringement:
-    ref: "Patents Act s65-66"
+    ref: "Patents Act s45(1), s65"
     value: true
     effective_from: null
     effective_until: null
-    effect: "Patent infringement includes: for product patents — making, using, exercising, disposing of, offering to dispose of, importing, or stocking the patented product; for process patents — using the patented process and dealing in products obtained directly by that process. SA does not have the same developed doctrine of indirect/contributory infringement as the US."
+    effect: "A patent gives the patentee the right to exclude others from making, using, exercising, disposing or offering to dispose of, or importing the invention (s45(1)); the patentee may sue for infringement (s65(1)). A process claim extends to the product of the process, and a new product is presumed to have been made by the patented process unless the contrary is proved (s67). SA does not have the same developed doctrine of indirect/contributory infringement as the US."
 
   remedies:
-    ref: "Patents Act s67"
+    ref: "Patents Act s65(3), (6); s66"
     value: true
     effective_from: null
     effective_until: null
-    effect: "Remedies for patent infringement include: interdict, damages (compensatory only — no treble/enhanced damages), reasonable royalty, and delivery up. The Commissioner of Patents (a High Court judge sitting in that capacity) hears patent matters."
+    effect: "Remedies for patent infringement: interdict, delivery up of the infringing product (or an article of which it forms an inseparable part), and damages (s65(3)), or at the plaintiff's option a reasonable royalty in lieu of damages (s65(6)) — compensatory only, no treble/enhanced damages. No damages against a defendant who proves it was not aware and had no reasonable means of becoming aware of the patent; marking 'patent' without the number is not notice (s66(1)). The Commissioner of Patents (a High Court judge sitting in that capacity) hears patent matters."
 
   declaration_of_non_infringement:
-    ref: "Patents Act s68"
+    ref: "Patents Act s69(1)"
     value: true
     effective_from: null
     effective_until: null
-    effect: "Any person may apply to the Commissioner for a declaration that a process or article does not infringe a patent. The applicant must first request and be refused or not receive a written acknowledgement from the patentee."
+    effect: "Any person may obtain from the Commissioner a declaration that a process or article does not or would not infringe a patent, even if the patentee has not asserted infringement, if that person applied in writing to the patentee for a written acknowledgement to that effect, with full particulars of the process or article, and the patentee failed to give it (s69(1))."
 
   depository_system:
     ref: "Patents Act (administrative practice)"

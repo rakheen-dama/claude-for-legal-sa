@@ -41,16 +41,30 @@ sections:
     effective_until: null
     effect: "A court may only order that the operation or execution of a decision is not suspended if exceptional circumstances exist, and the applicant would suffer irreversible harm if the order is not made, and the other party would not suffer irreversible harm if the order is made."
 
+  interlocutory_order_not_suspended:
+    ref: "Superior Courts Act s18(2)"
+    value: true
+    effective_from: "2013-08-23"
+    effective_until: null
+    effect: "An interlocutory order not having the effect of a final judgment is not suspended by an application for leave to appeal or an appeal, unless the court under exceptional circumstances orders otherwise (subject to s18(3))."
+
+  execution_order_automatic_appeal:
+    ref: "Superior Courts Act s18(4)"
+    value: true
+    effective_from: "2013-08-23"
+    effective_until: null
+    effect: "If a court orders that a decision is not suspended under s18(1), it must immediately record its reasons; the aggrieved party has an automatic right of appeal to the next highest court (a full court of the Division where a single judge decided; otherwise the SCA), which must deal with it as a matter of extreme urgency; and the order is automatically suspended pending that appeal."
+
   high_court_jurisdiction:
-    ref: "Superior Courts Act s19"
+    ref: "Constitution s169(1), s173; Superior Courts Act s21"
     value: "inherent jurisdiction"
     effective_from: "2013-08-23"
     effective_until: null
-    effect: "The High Court has inherent jurisdiction over all persons and matters within the area of its division, subject to the Constitution. It has original jurisdiction in all civil and criminal matters, except where jurisdiction is excluded by law."
+    effect: "The High Court may decide any constitutional matter (except one the Constitutional Court has agreed to hear directly or one assigned by an Act to a court of similar status) and any other matter not assigned to another court by an Act of Parliament (Constitution s169(1)), and has inherent power to protect and regulate its own process (Constitution s173). A Division has jurisdiction over all persons residing or being in, and all causes arising and offences triable within, its area, and may hear appeals from and review magistrates' courts in its area (Superior Courts Act s21(1)). Superior Courts Act s19 sets the powers of a court hearing an appeal."
 
   sca_jurisdiction:
-    ref: "Superior Courts Act s21"
+    ref: "Constitution s168(3); Superior Courts Act s16"
     value: "appeal jurisdiction"
     effective_from: "2013-08-23"
     effective_until: null
-    effect: "The Supreme Court of Appeal has jurisdiction to hear and determine an appeal against any decision of a High Court. It is the highest court of appeal except in constitutional matters."
+    effect: "The Supreme Court of Appeal may decide appeals in any matter arising from the High Court or a court of similar status, except labour or competition matters to the extent an Act provides (Constitution s168(3)(a)). With leave, an appeal from a single judge of a Division lies to the SCA or a full court as directed under s17(6); from more than one judge, to the SCA; from a Division sitting on appeal, to the SCA with its special leave (Superior Courts Act s16(1)). The Constitutional Court is the highest court and may hear any matter on leave if it raises an arguable point of law of general public importance (Constitution s167(3))."

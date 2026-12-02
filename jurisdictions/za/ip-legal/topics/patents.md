@@ -30,9 +30,10 @@ Any prior disclosure anywhere in the world before the priority date constitutes 
 - Social media posts describing the invention
 - Patent applications filed by others
 
-**Limited exceptions exist but should not be relied upon:**
-- Disclosures at officially recognised international exhibitions (narrow, rarely applicable)
-- Unlawful third-party disclosure (must prove the disclosure was made without authority)
+**Limited exceptions exist but should not be relied upon (s26):**
+- Disclosure or use made without the applicant's knowledge or consent and derived from the applicant — the applicant must prove this and, if it learnt of the disclosure before the priority date, must have applied with all reasonable diligence (s26(a))
+- Working of the invention in South Africa by way of reasonable technical trial or experiment by the applicant (s26(b))
+- There is no exhibition exception
 
 **Operational rule:** Counsel inventors to file before any public disclosure. Once a disclosure has been made, obtain a written opinion on novelty impact before advising the client that SA patent rights are available.
 
@@ -67,9 +68,9 @@ SA follows a **European-style technical effect test**:
 
 | Exclusion | Statutory basis | Effect |
 |---|---|---|
-| Methods of treatment of the human or animal body by surgery, therapy, or diagnosis | s25(4)(a) | Excluded from patentability. **Products** (e.g., pharmaceutical compounds, medical devices, diagnostics) for use in such methods CAN be patented. |
-| Plant or animal varieties (essentially biological processes) | s25(4)(b) | Excluded |
-| Perpetual motion machines (no useful purpose, contrary to physical laws) | s25(4)(c) | Excluded |
+| Methods of treatment of the human or animal body by surgery, therapy, or diagnosis | s25(11)-(12) | Deemed not capable of industrial application. **Products** (e.g., pharmaceutical compounds, medical devices, diagnostics) for use in such methods CAN be patented. |
+| Plant or animal varieties (essentially biological processes) | s25(4)(b) | Excluded (micro-biological processes and their products are not) |
+| Inventions whose publication or exploitation would generally be expected to encourage offensive or immoral behaviour | s25(4)(a) | Excluded |
 
 ---
 
@@ -102,11 +103,11 @@ SA follows a **European-style technical effect test**:
 
 ---
 
-## 7. Infringement (Patents Act s65-66)
+## 7. Infringement (Patents Act s45, s65)
 
 ### Product patents
 
-Infringement occurs where any person, without authority, makes, uses, exercises, disposes of, offers to dispose of, imports, or stocks the patented product in South Africa.
+Infringement occurs where any person, without authority, makes, uses, exercises, disposes of, offers to dispose of, or imports the patented product in South Africa (s45(1)).
 
 ### Process patents
 
@@ -139,20 +140,20 @@ The Commissioner of Patents may grant a compulsory licence on application by any
 
 ---
 
-## 9. Civil remedies (Patents Act s67)
+## 9. Civil remedies (Patents Act s65(3), (6); s66)
 
 | Remedy | Notes |
 |---|---|
 | **Interdict** | Primary remedy — prevents continued infringement. Interim and final interdicts available. |
-| **Damages** | Compensatory only. No treble or enhanced damages available. Calculation: lost profits, price erosion, or reasonable royalty. |
-| **Reasonable royalty** | In lieu of or in addition to proven damages — the notional licence fee a willing licensor and willing licensee would have agreed at the time infringement began. |
-| **Delivery up** | Infringing articles or implements used in infringement may be delivered up or destroyed. |
+| **Damages** | Compensatory only. No treble or enhanced damages available. Calculation: lost profits, price erosion, or reasonable royalty. Not recoverable from a defendant who proves it was not aware, and had no reasonable means of becoming aware, of the patent (s66(1)). |
+| **Reasonable royalty** | At the plaintiff's option, **in lieu of** damages (s65(6)) — the notional licence fee a willing licensor and willing licensee would have agreed at the time infringement began. |
+| **Delivery up** | Of any infringing product, or any article or product of which the infringing product forms an inseparable part (s65(3)(b)). |
 
 ---
 
-## 10. Declaration of non-infringement (Patents Act s68)
+## 10. Declaration of non-infringement (Patents Act s69)
 
-Any person may apply to the Commissioner for a **declaration that a process or article does not infringe a patent**. Prerequisite: the applicant must first request — and be refused or not receive within a reasonable time — a written acknowledgement of non-infringement from the patentee.
+Any person may apply to the Commissioner for a **declaration that a process or article does not infringe a patent**. Prerequisite: the applicant must first apply in writing to the patentee for a written acknowledgement of non-infringement, with full particulars of the process or article, and the patentee must have failed to give it (s69(1)).
 
 This is a useful freedom-to-operate mechanism distinct from litigation. It places the burden on the patentee to defend the patent's scope.
 

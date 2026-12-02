@@ -27,7 +27,7 @@ Classification categories:
 
 ### Online content amendments (2019)
 
-The Films and Publications Amendment Act 11 of 2019 extended the classification framework to online content:
+The Films and Publications Amendment Act 11 of 2019 (in force 1 March 2022) extended the classification framework to online content:
 
 - **Online distributors** must register with the FPB if they distribute or exhibit content to the public in South Africa.
 - **Content that must be classified** includes films, games, and certain user-generated content that contains classifiable elements (violence, sexual content, language, drug use).

@@ -99,7 +99,7 @@ Under EEA s1, an employer with **50 or more employees** is a designated employer
 
 ### Sectoral numerical targets (EEA s15A)
 
-Section 15A (inserted by EEAA 4/2022) empowers the Minister to set **five-year numerical targets per national economic sector**. The Sectoral Numerical Targets and General Administrative Regulations were published on **15 April 2025** (GG 52515), setting targets for equitable representation of designated groups at the upper occupational levels across **18 sectors**, with a horizon to **31 August 2030**. Designated employers must prepare EE plans aligned to the applicable sectoral targets (obligation running from **1 September 2025**). A legal challenge by NEASA and Sakeliga was dismissed (Gauteng High Court, 28 August 2025; SCA petition dismissed early 2026), so the targets are in force. Compliance is also a condition for the EEA13 certificate required to contract with organs of state. See `statutes/eea.yaml` → `sectoral_numerical_targets_2025`, `ee_plan_obligation_2025`, `ee_targets_challenge_status`.
+Section 15A (inserted by EEAA 4/2022) empowers the Minister to set **five-year numerical targets per national economic sector**. The Minister determined the sectoral numerical targets on **15 April 2025** (GN 6124, GG 52514), setting targets for equitable representation of designated groups at the upper occupational levels across **18 sectors**; the Employment Equity Regulations, 2025 (GG 52515, same date) set the plan period to **31 August 2030**. Designated employers must prepare EE plans aligned to the applicable sectoral targets (obligation running from **1 September 2025**). A legal challenge by NEASA and Sakeliga was dismissed (Gauteng High Court, 28 August 2025; SCA petition dismissed early 2026), so the targets are in force. Meeting the targets, or showing a reasonable ground for missing them, is also a condition for the EE compliance certificate under s53 (requested on form EEA15, issued on EEA16A; EEA13 is the EE plan template), which an employer tendering to an organ of state attaches to its offer unless it attaches a verified declaration of compliance instead (s53(1)(b), (6)). See `statutes/eea.yaml` → `sectoral_numerical_targets_2025`, `ee_plan_obligation_2025`, `ee_targets_challenge_status`.
 
 ### EE plan targets inform hiring
 
@@ -121,21 +121,19 @@ Employers must be able to demonstrate that any pre-employment psychometric asses
 
 Medical testing of an employee is prohibited unless:
 
-- **Legislation requires** the testing (e.g., occupational health requirements for specific industries under the Mine Health and Safety Act 29 of 1996 or the Occupational Health and Safety Act 85 of 1993).
-- It is **justifiable** given the inherent requirements of the job (e.g., a pilot's medical fitness).
+- **Legislation permits or requires** the testing (EEA s7(1)(a)) (e.g., occupational health requirements for specific industries under the Mine Health and Safety Act 29 of 1996 or the Occupational Health and Safety Act 85 of 1993).
+- It is **justifiable** in the light of medical facts, employment conditions, social policy, the fair distribution of employee benefits or the inherent requirements of a job (EEA s7(1)(b)) (e.g., a pilot's medical fitness).
 
 Medical testing must be authorised by the employer's own policies and must comply with the requirements of the Act.
 
 ### HIV testing (EEA s7(2))
 
-Testing of an employee for HIV is **prohibited** except where authorised by the **Labour Court** on application. The court must be satisfied that the testing is justifiable, taking into account:
+Testing of an employee to determine HIV status is **prohibited** unless the **Labour Court**, on application, determines the testing to be justifiable under EEA s50(4). When it does, the court may make any appropriate order, including conditions on:
 
-- The employment equity plan.
-- Medical facts.
-- Employment conditions.
-- The inherent requirements of the job.
-- Social policy.
-- The fair distribution of employee benefits.
+- The provision of counselling.
+- The maintenance of confidentiality.
+- The period during which the authorisation applies.
+- The category or categories of jobs or employees to which the authorisation applies.
 
 An employer cannot unilaterally require an HIV test as a condition of employment.
 

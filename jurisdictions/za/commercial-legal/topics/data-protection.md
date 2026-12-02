@@ -47,8 +47,8 @@ Section 21 requires that where a responsible party engages an operator to proces
 
 The operator agreement must, at minimum, address:
 
-1. **Processing only on instruction** — the operator may process personal information only with the knowledge or authorisation of the responsible party (s21(1)(a)).
-2. **Security safeguards** — the operator must treat the personal information as confidential and implement appropriate security measures as required by s19 (s21(1)(b)).
+1. **Processing only on instruction** — the operator may process personal information only with the knowledge or authorisation of the responsible party (s20(a)).
+2. **Security safeguards** — the operator must treat the personal information as confidential (s20(b)), and the contract must ensure the operator establishes and maintains the security measures required by s19 (s21(1)).
 3. **Notification of security compromises** — the operator must notify the responsible party immediately where there are reasonable grounds to believe that personal information has been accessed or acquired by any unauthorised person (s21(2)).
 
 ### Practical requirements beyond the statutory minimum

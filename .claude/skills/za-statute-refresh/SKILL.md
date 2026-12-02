@@ -46,8 +46,8 @@ For each stale statute file:
    from gazetted finals before writing a value.**
 
    **Lesson from this repo:** When competition-act merger thresholds were refreshed,
-   a draft target figure (R175m) differed from the gazetted final (R200m — per
-   GN 7029 GG 54020). The gazetted value shipped; the draft figure was discarded.
+   a draft target figure (R175m, GN 7029 GG 54020) differed from the gazetted final
+   (R200m, GN 7458 GG 54640). The gazetted value shipped; the draft figure was discarded.
    Never accept a Perplexity-sourced draft value as confirmed.
 
 4. Tag every proposed value:

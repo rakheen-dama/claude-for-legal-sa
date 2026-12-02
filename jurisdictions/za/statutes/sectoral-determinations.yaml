@@ -126,31 +126,31 @@ sections:
     gazette_date: "2026-02-03"
 
   expanded_public_works_programme:
-    ref: "National Minimum Wage Act s6(6)"
-    value: 13.97
+    ref: "National Minimum Wage Act Sch 1 item 2(c); National Minimum Wage Amendment 2024, GN R.4331 GG 50073"
+    value: 15.16
     currency: ZAR
     unit: "per hour"
     effective_from: "2024-03-01"
     effective_until: "2025-02-28"
-    effect: "Workers employed in the Expanded Public Works Programme are entitled to a minimum wage of R13.97 per hour, which is a prescribed lower rate under s6(6) of the National Minimum Wage Act."
+    effect: "Workers employed in the Expanded Public Works Programme are entitled to a minimum wage of R15.16 per hour, the rate set for them in Schedule 1 item 2(c) of the National Minimum Wage Act."
     note: "Superseded by expanded_public_works_programme_2025 effective 2025-03-01. Retained for temporal queries."
 
   expanded_public_works_programme_2025:
-    ref: "National Minimum Wage Act s6(6); National Minimum Wage Amendment 2025, GN R.5830 GG 52053"
+    ref: "National Minimum Wage Act Sch 1 item 2(c); National Minimum Wage Amendment 2025, GN R.5830 GG 52053"
     value: 15.83
     currency: ZAR
     unit: "per hour"
     effective_from: "2025-03-01"
     effective_until: "2026-02-28"
-    effect: "Workers employed in the Expanded Public Works Programme are entitled to a minimum wage of R15.83 per hour, a prescribed lower rate under s6(6) of the National Minimum Wage Act."
+    effect: "Workers employed in the Expanded Public Works Programme are entitled to a minimum wage of R15.83 per hour, the rate set for them in Schedule 1 item 2(c) of the National Minimum Wage Act."
     gazette_date: "2025-02-04"
 
   expanded_public_works_programme_2026:
-    ref: "National Minimum Wage Act s6(6); National Minimum Wage Amendment 2026, GN 7083 GG 54075"
+    ref: "National Minimum Wage Act Sch 1 item 2(c); National Minimum Wage Amendment 2026, GN 7083 GG 54075"
     value: 16.62
     currency: ZAR
     unit: "per hour"
     effective_from: "2026-03-01"
     effective_until: null
-    effect: "Workers employed in the Expanded Public Works Programme are entitled to a minimum wage of R16.62 per hour, a prescribed lower rate under s6(6) of the National Minimum Wage Act. This is the current rate."
+    effect: "Workers employed in the Expanded Public Works Programme are entitled to a minimum wage of R16.62 per hour, the rate set for them in Schedule 1 item 2(c) of the National Minimum Wage Act. This is the current rate."
     gazette_date: "2026-02-03"

@@ -280,7 +280,7 @@ After writing, show the tailored capability list:
 >
 > - **Termination review with SA risk flags** — LRA s188 fairness check, Schedule 8 compliance, CCMA referral risk, 11 high-risk flags. Try: `/employment-legal:termination-review`
 > - **Hiring review for SA contracts** — restraint of trade analysis, probation clause review, EEA obligations at hire. Try: `/employment-legal:hiring-review`
-> - **Worker classification (SA tests)** — BCEA s213, s200A presumption, common law control test, TES/labour broker analysis. Try: `/employment-legal:worker-classification`
+> - **Worker classification (SA tests)** — BCEA s1 / LRA s213 employee definition, s200A presumption, common law control test, TES/labour broker analysis. Try: `/employment-legal:worker-classification`
 > - **Wage and hour Q&A** — BCEA working-time rules, overtime, leave entitlements, earnings threshold implications. Try: `/employment-legal:wage-hour-qa`
 > - **Leave tracking** — BCEA statutory leave (annual, sick, family responsibility, maternity), deadline alerts. Try: `/employment-legal:leave-tracker`
 > - **Policy drafting** — disciplinary codes aligned to Schedule 8, grievance procedures, harassment policies per Code of Good Practice. Try: `/employment-legal:policy-drafting`

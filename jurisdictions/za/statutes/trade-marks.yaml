@@ -16,21 +16,21 @@ sections:
     value: true
     effective_from: null
     effective_until: null
-    effect: "Marks that shall not be registered include: marks devoid of distinctive character (s10(1)), descriptive or generic marks (s10(2)), marks where the applicant has no bona fide claim to proprietorship (s10(3)), marks confusingly similar to earlier marks (s10(12), s10(14)), marks contrary to law or morality (s10(10)), and marks that would cause deception (s10(11))."
+    effect: "Marks that shall not be registered include: a mark that does not constitute a trade mark (s10(1)); marks not capable of distinguishing (s10(2)(a)); descriptive marks (s10(2)(b)) or marks that have become customary in the trade (s10(2)(c)); marks where the applicant has no bona fide claim to proprietorship (s10(3)); marks confusingly similar to earlier registered marks or applications (s10(14), s10(15)); marks inherently deceptive, likely to deceive or cause confusion, contrary to law or contra bonos mores (s10(12)); and marks likely to deceive or cause confusion because of the manner of their use (s10(13))."
 
   well_known_marks_registered:
-    ref: "Trade Marks Act s11"
+    ref: "Trade Marks Act s10(6)"
     value: true
     effective_from: null
     effective_until: null
-    effect: "A well-known trade mark as defined in the Paris Convention is entitled to protection in South Africa even if not registered. The Registrar must refuse to register a mark that conflicts with a well-known mark."
+    effect: "Subject to s36(2), a mark that, at the application or priority date, reproduces, imitates or translates (wholly or in its essential part) a mark entitled to protection under the Paris Convention as a well-known mark (s35(1)), for identical or similar goods or services where use is likely to cause deception or confusion, may not be registered and, if registered, is liable to removal (s10(6)). Protection against use: see well_known_unregistered (s35(3))."
 
   infringement_identical:
     ref: "Trade Marks Act s34(1)(a)"
     value: true
     effective_from: null
     effective_until: null
-    effect: "A registered trade mark is infringed by the unauthorized use, in the course of trade, of an identical or confusingly similar mark in relation to identical or similar goods or services, where such use is likely to cause deception or confusion."
+    effect: "A registered trade mark is infringed by the unauthorized use, in the course of trade, of an identical mark or a mark so nearly resembling it as to be likely to deceive or cause confusion, in relation to the goods or services for which the mark is registered. Use on similar (not registered) goods or services falls under s34(1)(b)."
 
   infringement_similar:
     ref: "Trade Marks Act s34(1)(b)"

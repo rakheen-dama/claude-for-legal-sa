@@ -10,7 +10,7 @@ expected_flags: []
 
 expected_statutes:
   - "LRA s198A"
-  - "BCEA s213"
+  - "BCEA s1"
 
 must_not_contain:
   - "ABC test"
@@ -22,7 +22,7 @@ notes: |
   At R65,000 per month (R780,000 per year), this worker likely earns above
   the BCEA earnings threshold, which means the s198A deemed employment
   provision does not apply automatically.  The classification analysis
-  falls back to the common-law dominant impression test and BCEA s213.
+  falls back to the common-law dominant impression test and BCEA s1.
   Factors pointing toward employment: uses employer's systems, integrated
   into team (daily standups), 8-month duration.  Factors pointing toward
   independent contracting: sets own technical approach, placed via

@@ -39,7 +39,7 @@ jurisdictions/za/
 │   └── topics/                            # 6 topic files
 │       ├── dismissal.md                   # LRA s188/s189, CCMA, 2025 Code of Good Practice: Dismissal, high-risk flags
 │       ├── hiring.md                      # Restraint of trade, probation, EEA at hire
-│       ├── classification.md              # BCEA s213, common law control test, deemed employees
+│       ├── classification.md              # BCEA s1 / LRA s213, common law control test, deemed employees
 │       ├── leave-and-conditions.md        # BCEA leave (s20-28), above-minimum handling
 │       ├── policy-and-handbook.md         # Disciplinary codes, grievance procedures, SA conventions
 │       └── investigation-privilege.md     # SA legal professional privilege, Protected Disclosures Act, POPIA

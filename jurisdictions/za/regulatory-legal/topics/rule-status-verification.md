@@ -34,10 +34,11 @@ The Promotion of Administrative Justice Act 3 of 2000 (PAJA) provides the primar
 | Ground | PAJA reference | Description |
 |---|---|---|
 | Lack of authority | s6(2)(a)(i) | The administrator was not authorised by the empowering provision to take the action |
-| Material error of law | s6(2)(b) | The action was materially influenced by an error of law |
+| Mandatory procedure not followed | s6(2)(b) | A mandatory and material procedure or condition prescribed by the empowering provision was not complied with |
+| Material error of law | s6(2)(d) | The action was materially influenced by an error of law |
 | Procedural unfairness | s6(2)(c) | The action was procedurally unfair — includes failure to follow PAJA s4 public participation requirements |
-| Material error of fact | s6(2)(d) | The action was materially influenced by an error of fact |
-| Not rationally connected | s6(2)(e)(iii) | The action is not rationally connected to the purpose of the empowering provision or the purpose for which it was purportedly taken |
+| Material error of fact | s6(2)(e)(iii); also s6(2)(i) | The action was based on an error about a material fact that is established, uncontentious and objectively verifiable (Pepcor 2003 (6) SA 38 (SCA); Dumani v Nair [2012] ZASCA 196 paras 30, 32). The court will not re-weigh contested evidence |
+| Not rationally connected | s6(2)(f)(ii) | The action is not rationally connected to the purpose for which it was taken, the purpose of the empowering provision, the information before the administrator, or the reasons given for it |
 | Unconstitutional or unlawful | s6(2)(f)(i) | The action itself contravenes a law or is not authorised by the empowering provision |
 | Unreasonable | s6(2)(h) | So unreasonable that no reasonable person could have taken that action |
 | Catch-all | s6(2)(i) | Otherwise unconstitutional or unlawful |

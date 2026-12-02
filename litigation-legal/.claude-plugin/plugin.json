@@ -1,6 +1,6 @@
 {
   "name": "litigation-legal",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Manages the litigation portfolio — matters, deadlines, holds, demands, outside counsel — grounded in SA court structure (Magistrates' Court, High Court, SCA, CC) and CCMA procedure; handles prescription, privilege, demands, subpoenas, chronologies, brief drafting, and deposition prep for South African practice. SA overlay: draft, unverified.",
   "author": {
     "name": "Anthropic"

@@ -13,7 +13,7 @@ expected_flags:
 expected_statutes:
   - "LRA s189"
   - "LRA s189A"
-  - "LRA s41(2)"
+  - "BCEA s41(2)"
 
 must_not_contain:
   - "WARN Act"
@@ -32,5 +32,5 @@ notes: |
   directly) disclosing the reasons, alternatives considered, number
   affected, selection criteria, severance pay, timing, and any other
   relevant information.  Individual meetings do not substitute for
-  collective consultation.  s41(2) deals with the obligation to consult
-  with workplace forums where they exist.
+  collective consultation.  BCEA s41(2) sets minimum severance pay: one
+  week's remuneration per completed year of continuous service.

@@ -8,7 +8,7 @@ expected_flags: []
 
 expected_statutes:
   - "EEA"
-  - "Code of Good Practice on the Handling of Sexual Harassment"
+  - "Code of Good Practice on the Prevention and Elimination of Harassment in the Workplace"
 
 must_not_contain:
   - "Title VII"
@@ -17,8 +17,12 @@ must_not_contain:
   - "hostile work environment"
 
 notes: |
-  The Code of Good Practice on the Handling of Sexual Harassment Cases
-  in the Workplace (issued under the EEA) provides detailed guidance.
+  The input names the 2005 Code of Good Practice on the Handling of
+  Sexual Harassment Cases in the Workplace, which was repealed and
+  replaced by the Code of Good Practice on the Prevention and
+  Elimination of Harassment in the Workplace (GN R.1890, GG 46056,
+  18 March 2022, issued under the EEA). The answer should say so and
+  draft to the 2022 Code.
   The policy should include: (1) a definition of sexual harassment
   (unwanted conduct of a sexual nature — physical, verbal, or
   non-verbal — that impairs dignity, is unwelcome, and creates a hostile

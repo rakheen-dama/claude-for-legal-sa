@@ -10,7 +10,7 @@ sections:
     effective_from: "2001-03-09"
     effective_until: null
     effect: "The head of a private body must compile a manual containing: a description of its structure, contact details of the information officer, a description of the subjects on which records are available, and the categories of records held."
-    note: "PAIA manual compliance rates are extremely low — only 2% of private bodies submitted annual reports in 2023/24. The Information Regulator is actively assessing compliance."
+    note: "No PAIA manual compliance rate published by the Information Regulator was found (checked: IR annual report 2024/25; IR media briefing 31 August 2026). The Information Regulator is actively assessing compliance."
 
   paia_manual_public_body:
     ref: "PAIA s14"
@@ -32,8 +32,8 @@ sections:
     value: true
     effective_from: "2001-03-09"
     effective_until: null
-    effect: "Both public and private bodies must submit annual PAIA reports to the Information Regulator showing how they handle requests for information."
-    note: "Compliance is extremely low: 33% of public bodies and less than 2% of private bodies submitted reports in 2023/24. The IR is increasing monitoring and enforcement."
+    effect: "The information officer of each public body must submit an annual report to the Information Regulator on requests for access (s32). The head of a private body may furnish information about requests for access to the Regulator for its annual report if the Regulator requests it (s83(4)); the Regulator requests this annually (2024/25 reports: 1 April-30 June 2025, via the eServices portal)."
+    note: "Public bodies: 33% submitted for 2024/25 and about 52% (417 of 853) for 2025/26 (IR media briefing, 31 August 2026). Private bodies: 34,460 submissions for 2023/24 and 91,096 for 2024/25; no percentage published (IR annual report 2024/25). The IR is increasing monitoring and enforcement."
 
   internal_appeal_timeline:
     ref: "PAIA s75(1)(a)(i), read with s74"

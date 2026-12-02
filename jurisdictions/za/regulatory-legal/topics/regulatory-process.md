@@ -50,11 +50,11 @@ Where administrative action materially and adversely affects the rights of the p
 
 | Option | Mechanism |
 |---|---|
-| s4(1)(a) | Publication of notice with reasonable comment period — notice-and-comment |
-| s4(1)(b) | Public inquiry conducted by a presiding official |
-| s4(1)(c) | Formalised notice-and-comment procedure with specific procedural rules |
-| s4(1)(d) | Advisory committee including representatives of affected persons |
-| s4(1)(e) | Any combination of the above |
+| s4(1)(a) | Public inquiry under s4(2), including a public hearing |
+| s4(1)(b) | Notice-and-comment procedure under s4(3) |
+| s4(1)(c) | Both a public inquiry and notice-and-comment |
+| s4(1)(d) | A fair but different procedure that the empowering provision allows |
+| s4(1)(e) | Another appropriate procedure that gives effect to s3 |
 
 The administrator must select one or more of these procedures. The choice is itself subject to judicial review if unreasonable.
 

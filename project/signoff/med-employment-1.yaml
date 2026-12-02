@@ -1,4 +1,5 @@
 - id: ME01
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: |-
     s189A: more than 50 employees, with 12-month aggregation (one remaining plain-English gloss)
   verdict: confirmed
@@ -28,6 +29,7 @@
     lra.yaml:89 (large_scale_retrenchment_threshold effect) does not mention the 12-month count; not wrong, not changed.
   confidence: high
 - id: ME02
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: Severance pay is BCEA s41, not LRA s41
   verdict: confirmed
   law: |-
@@ -109,6 +111,7 @@
     Eval case-02 was edited by batch 1 E01/E04; these edits touch only line 16 and the last two lines of notes.
   confidence: high
 - id: ME03
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Arbitration request 90 days: s136(1)(b), not s191(5)(a)'
   verdict: confirmed
   law: |-
@@ -153,6 +156,7 @@
   - dismissal.md:172-175 already cite s136(1)(b) and s191(11) correctly (batch 1 E01/E03).
   confidence: high
 - id: ME04
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: Unfair labour practice list omits other disciplinary action and PDA detriment
   verdict: confirmed
   law: |-
@@ -186,6 +190,7 @@
   - No other overlay file lists the s186(2) categories.
   confidence: high
 - id: ME05
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: |-
     Fixed-term dismissal: less favourable renewal and expected indefinite retention (s186(1)(b))
   verdict: confirmed
@@ -254,6 +259,7 @@
   - No other file references the fixed_term_reasonable_expectation key.
   confidence: high
 - id: ME06
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: |-
     Probation under the 2025 Code: reasonable guidance that may include instruction, training or counselling
   verdict: confirmed
@@ -355,6 +361,7 @@
   - practice-profile-template.md:381 'probation without 2025 Code compliance' stays.
   confidence: high
 - id: ME07
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: '2024 earnings threshold: from 1 April 2024, GN 4468 GG 50254 (5 March 2024)'
   verdict: confirmed
   law: |-
@@ -409,6 +416,7 @@
   - The gazette notice is numbered 'NO. 4468' (not R.4468, as the finding had it).
   confidence: high
 - id: ME08
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: EPWP rate 2024 was R15.16; the rate sits in NMWA Schedule 1 item 2(c), not s6(6)
   verdict: confirmed
   law: |-
@@ -503,6 +511,7 @@
     The 2025 rate R15.83 was not re-verified against GG 52053 (only its s6(6) label is changed).
   confidence: high
 - id: ME09
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Severance benefits: first R550 000 tax-free since 1 March 2023'
   verdict: confirmed
   law: |-
@@ -548,6 +557,7 @@
     The sentence 'applies only to retrenchment as defined in the Income Tax Act' is narrower than the 'severance benefit' definition (also age 55, incapacity, employer ceasing trade); not changed.
   confidence: high
 - id: ME10
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: s198A(3)(b) deems the client the employer for the LRA only
   verdict: confirmed
   law: |-
@@ -608,6 +618,7 @@
   - classification.md:93 (s198A(5) equal treatment) and :94 (dismissal protection) stay.
   confidence: high
 - id: ME11
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: The BCEA defines 'employee' in s1, not s213
   verdict: confirmed
   law: |-
@@ -706,6 +717,7 @@
     employment-legal/skills/cold-start-interview/SKILL.md:283 is in the plugin skill, not the overlay, but is ZA-only text.
   confidence: high
 - id: ME12
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'EEA s6(1) grounds are open: ''or on any other arbitrary ground'''
   verdict: confirmed
   law: |-
@@ -744,6 +756,7 @@
   - Commencement of Act 47 of 2013 (1 August 2014) is not in issue; not separately sourced.
   confidence: high
 - id: ME13
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: |-
     Equal pay for work of equal value is EEA s6(4); s27 is the remuneration statement and reduction of differentials
   verdict: confirmed
@@ -796,6 +809,7 @@
   - Key name income_differentials kept so no pointers break.
   confidence: high
 - id: ME14
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: Sectoral targets are GN 6124 in GG 52514; GG 52515 holds the 2025 EE Regulations
   verdict: confirmed
   law: |-

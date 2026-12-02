@@ -83,7 +83,7 @@ Here's what the day-to-day experience looks like for an SA employment lawyer usi
 
 **Other common tasks:**
 - "Review this employment contract" → checks restraint of trade (Basson v Chilwan test), probation clause (2025 Code of Good Practice: Dismissal; formerly Schedule 8 Item 8), EEA obligations
-- "Can we classify this person as a contractor?" → runs BCEA s213, s200A presumption, dominant impression test
+- "Can we classify this person as a contractor?" → runs BCEA s1 / LRA s213, s200A presumption, dominant impression test
 - "Draft a disciplinary code" → produces a code aligned to the 2025 Code of Good Practice: Dismissal with the company's specific offence categories
 - "How much annual leave does this employee have?" → calculates from BCEA s20 entitlements and the company's leave cycle
 
@@ -156,7 +156,7 @@ These are **narrative guides** — the equivalent of a firm's internal know-how 
 |---|---|---|
 | `dismissal.md` | Termination / dismissal | **11 high-risk flags** (the checklist the system runs before concluding a dismissal review). LRA s188 framework, types of dismissal (misconduct, incapacity, operational requirements), CCMA process, notice periods, severance |
 | `hiring.md` | Hiring and onboarding | Restraint of trade (Basson v Chilwan test), probation (2025 Code of Good Practice: Dismissal; formerly Schedule 8 Item 8), EEA obligations at hire (psychometric testing, medical/HIV testing restrictions), employment contract requirements (BCEA s29) |
-| `classification.md` | Worker classification | BCEA s213 employee definition, s200A presumption of employment (7 factors), common law "dominant impression" test, deemed employees under s198A (TES/labour broker rules) |
+| `classification.md` | Worker classification | BCEA s1 / LRA s213 employee definition, s200A presumption of employment (7 factors), common law "dominant impression" test, deemed employees under s198A (TES/labour broker rules) |
 | `leave-and-conditions.md` | Leave and working conditions | BCEA leave entitlements (annual, sick, family responsibility, maternity, parental), working time rules, overtime, Sunday/public holiday pay, notice periods, deductions |
 | `policy-and-handbook.md` | Workplace policies | Disciplinary code requirements (2025 Code of Good Practice: Dismissal alignment), grievance procedure, sexual harassment policy (Code of Good Practice), other recommended policies |
 | `investigation-privilege.md` | Investigations and privilege | SA legal professional privilege (narrower than US), in-house counsel distinction (legal adviser vs. management role), Protected Disclosures Act, POPIA considerations for investigations |

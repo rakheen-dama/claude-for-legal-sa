@@ -10,8 +10,8 @@ This overlay covers SA subpoena mechanics, the registrar-issued model, and diffe
 
 | Type | Purpose | Rule |
 |---|---|---|
-| **Subpoena ad testificandum** | Compel witness attendance to testify at trial or hearing | Uniform Rule 38; Magistrates' Courts Rule 33 |
-| **Subpoena duces tecum** | Compel production of documents at trial or hearing | Uniform Rule 38; Magistrates' Courts Rule 33 |
+| **Subpoena ad testificandum** | Compel witness attendance to testify at trial or hearing | Uniform Rule 38; Magistrates' Courts Rule 26 |
+| **Subpoena duces tecum** | Compel production of documents at trial or hearing | Uniform Rule 38; Magistrates' Courts Rule 26 |
 
 ### Issue and service
 
@@ -21,11 +21,12 @@ This overlay covers SA subpoena mechanics, the registrar-issued model, and diffe
 
 ### Scope
 
-SA subpoenas are primarily for **attendance at trial or hearing** — not for free-standing pre-trial document discovery from non-parties.
+SA subpoenas are issued for **attendance at trial or hearing** — there is no free-standing discovery procedure against non-parties.
 
-For pre-trial non-party document production:
-- Apply to court under **Rule 35(14)** for an order compelling a non-party to produce documents
-- This requires a court application — no self-executing pre-trial subpoena right against non-parties
+For documents held by a non-party:
+- Sue out a subpoena duces tecum under **Rule 38(1)(a)(iii)** (Form 16A); no court application is needed
+- The person subpoenaed must lodge the document with the registrar within **10 days** of receipt, unless privilege is claimed (Rule 38(1)(b)(ii)); within 5 days of lodgement the party who caused the subpoena to issue must tell the other parties it is available for inspection and copying (Rule 38(1)(b)(iv))
+- Rule 35(14) does not apply: it lets a party call on **another party** to produce a specified document for purposes of pleading
 
 ---
 

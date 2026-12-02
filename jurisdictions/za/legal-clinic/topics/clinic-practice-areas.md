@@ -151,9 +151,10 @@ National Credit Act 34 of 2005 (NCA) governs all credit agreements in South Afri
 
 | Schedule | Bail authority | Onus |
 |---|---|---|
-| Schedule 1 (minor offences) | Any court | State to show why bail refused |
-| Schedule 5 (serious offences e.g., GBH, robbery) | Magistrate or judge | Accused must show exceptional circumstances / interests of justice |
-| Schedule 6 (very serious e.g., murder, rape, treason) | Magistrate or judge | Accused must show exceptional circumstances why interests of justice permit release |
+| Offences not in Schedule 5 or 6 | Any court | No reverse onus: the accused is entitled to bail if the court is satisfied that the interests of justice permit (s60(1)(a)). Schedule 1 is not a bail tier; it lists offences for arrest without warrant and includes murder, rape and robbery |
+| Offences against a person in a domestic relationship, or breaching a protection order (s59(1)(a)(ii)-(iii)) | Magistrate or judge | Accused must adduce evidence satisfying the court that the interests of justice permit release (s60(11)(c)) |
+| Schedule 5 (e.g., murder or rape not in Schedule 6, attempted murder involving grievous bodily harm) | Magistrate or judge | Accused must adduce evidence satisfying the court that the interests of justice permit release (s60(11)(b)) |
+| Schedule 6 (e.g., planned or premeditated murder, rape of a child under 16, robbery with a firearm) | Magistrate or judge | Accused must adduce evidence satisfying the court that exceptional circumstances exist which in the interests of justice permit release (s60(11)(a)) |
 
 - CPA s112: plea procedure — if an accused pleads guilty, the court questions the accused to ensure the plea is made freely and voluntarily, that the accused understands the charge, and that the accused admits all elements of the offence; the court may reject the guilty plea if not satisfied
 - Constitution s35(3)(f): every accused has the right to have a legal practitioner assigned at state expense if substantial injustice would otherwise result; application must be made to the Director of Legal Aid (Legal Aid SA)
@@ -173,7 +174,7 @@ Common law clinic delict matters include motor vehicle accidents, assault by SAP
 
 **Notice requirements for state organs — CRITICAL:**
 
-- Institution of Legal Proceedings Against Certain Organs of State Act 40 of 2002 s3: before a summons may be issued against an **organ of state**, written notice of the intention to institute proceedings must be delivered to the organ within **6 months** of the cause of action arising; failure to give notice bars the claim unless the court condones the non-compliance (s3(4), only where debt not prescribed and good cause shown)
+- Institution of Legal Proceedings Against Certain Organs of State Act 40 of 2002 s3: before a summons may be issued against an **organ of state**, written notice of the intention to institute proceedings must be delivered to the organ within **6 months** of the cause of action arising; failure to give notice bars the claim unless the court condones the non-compliance (s3(4)(b): only where the debt has not prescribed, good cause is shown and the organ of state was not unreasonably prejudiced)
 - Organs of state affected: SAPS (police brutality / wrongful arrest), provincial and national government hospitals (medical negligence), municipalities (negligent road maintenance, service delivery failures)
 - Clinic must check: Is the opposing party a State organ? Has the 6-month period passed? If close to expiry, serve notice immediately even if claim details are not fully quantified
 

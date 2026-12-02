@@ -435,7 +435,7 @@ The canonical column maps to the cross-plugin severity floor described in `## Sh
 - Equality Court — unfair discrimination (Equality Act)
 - Competition Tribunal / Competition Appeal Court — competition matters
 - Tax Court — tax disputes
-- Land Claims Court — land reform matters
+- Land Court (Land Claims Court until 5 April 2024) — land restitution and land reform matters (Land Court Act 6 of 2023)
 
 **Forum selection considerations:**
 - Monetary jurisdiction limits (Magistrates' Courts Act s29)
@@ -510,7 +510,7 @@ The canonical column maps to the cross-plugin severity floor described in `## Sh
 - **List-based, not request-based:** Discovery is by way of a discovery affidavit listing all documents relevant to the matter (Uniform Rules Rule 35). There are no US-style "requests for production" targeting specific categories.
 - **No depositions:** South Africa does not have a deposition procedure. Oral evidence is taken at trial. Witness statements may be exchanged before trial under Rule 36 or by agreement, but there is no right to examine a witness under oath before trial.
 - **Hartzenberg rule:** Discovery must be relevant and not a "fishing expedition." The court will not permit overly broad discovery requests. The test from *Hartzenberg v SAR&H* remains that discovery must relate to matters in issue as defined by the pleadings.
-- **Interrogatories are rare:** Written interrogatories (Rule 35(14)) require leave of court and are seldom used.
+- **Interrogatories are rare:** There is no general interrogatory procedure in High Court actions; examination by interrogatories arises where the court orders evidence on commission and so directs (Rule 38(3), (5)). Rule 35(14) is a different tool: a call on another party to produce a specified document for purposes of pleading.
 - **Pre-trial conference (Rule 37):** A mandatory (in practice) conference to narrow issues, agree facts, exchange documents, and set trial parameters. Often more important than discovery in shaping the trial.
 
 **Discovery process:**
@@ -521,7 +521,7 @@ The canonical column maps to the cross-plugin severity floor described in `## Sh
 5. Rule 35(12) notice — compel discovery from a non-compliant party
 6. Pre-trial conference (Rule 37)
 
-**Non-party document production:** No automatic right. Requires a subpoena duces tecum (Rule 38) for trial, or a court application for production orders against third parties in exceptional circumstances (Rule 35(14) read with common-law powers).
+**Non-party document production:** No discovery procedure against non-parties. Use a subpoena duces tecum (Rule 38(1)), which needs no court application: the document must be lodged with the registrar within 10 days of receipt unless privilege is claimed, and the parties may then inspect and copy it (Rule 38(1)(b)). Rule 35(14) applies only between parties.
 
 ---
 

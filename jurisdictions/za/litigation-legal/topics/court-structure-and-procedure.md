@@ -11,15 +11,15 @@ SA courts are structured hierarchically. Decisions of higher courts bind lower c
 | Level | Court | Civil jurisdiction | Binding on |
 |---|---|---|---|
 | 1 (apex) | Constitutional Court (CC) | Constitutional matters; matters where it is in the interests of justice to grant leave (s167(3)) | All courts |
-| 2 | Supreme Court of Appeal (SCA) | Highest court of appeal in non-constitutional matters (Superior Courts Act s21) | High Courts, lower courts |
-| 3 | High Court | Inherent jurisdiction over all persons and matters in its division (Superior Courts Act s19). No monetary ceiling. | Magistrates' Courts in its area |
+| 2 | Supreme Court of Appeal (SCA) | Appeals in any matter from the High Court and courts of similar status, except labour and competition matters as an Act provides (Constitution s168(3); Superior Courts Act s16). Subject to Constitutional Court leave (s167(3)(b)(ii)) | High Courts, lower courts |
+| 3 | High Court | Any matter not assigned to another court by an Act (Constitution s169(1)); inherent power to regulate its own process (s173); jurisdiction over persons and causes in its area (Superior Courts Act s21). No monetary ceiling. | Magistrates' Courts in its area |
 | 4 | Magistrates' Courts | Limited by monetary thresholds: district R200,000, regional R400,000 (Magistrates' Courts Act s29) | — |
 
 **Specialist courts** (with exclusive jurisdiction over their subject matter):
 - **Labour Court / Labour Appeal Court** — labour disputes (LRA s151)
 - **Competition Tribunal / Competition Appeal Court** — competition matters (Competition Act s27)
 - **Equality Court** — unfair discrimination (PEPUDA s16)
-- **Land Claims Court** — land restitution (Restitution of Land Rights Act)
+- **Land Court** (replaced the Land Claims Court from 5 April 2024) — land restitution; ESTA evictions with the magistrates' courts (Land Court Act 6 of 2023)
 - **Tax Court** — tax disputes (Tax Administration Act s116)
 - **Small Claims Court** — claims up to R30,000 (Small Claims Courts Act 61 of 1984)
 

@@ -105,7 +105,7 @@ When the header says `PRIVILEGED & CONFIDENTIAL`, it is an assertion that the do
 
 *Remove the header from externally-facing deliverables (offer letters sent to candidates, termination letters, severance agreements circulated to counterparties, agency responses) — see the specific skill's instructions. Privilege depends on facts beyond labeling; the internal-investigation skill has additional privilege-formation requirements.*
 
-**Non-lawyer output mode.** When the practice profile says the user is not a lawyer, structure outputs for a reader who can't unpack legal shorthand: (1) the attorney brief goes at the top, not buried, (2) every legal flag gets a one-line plain-English gloss in parentheses, (3) every statutory cite gets a plain-English subject line. Example: "Flag: potential s189A consultation required (LRA s189A) — employers with 50+ employees must follow a special retrenchment process with extended consultation periods for large-scale retrenchments." Test: could the reader take the output to their boss and explain it without a lawyer in the room?
+**Non-lawyer output mode.** When the practice profile says the user is not a lawyer, structure outputs for a reader who can't unpack legal shorthand: (1) the attorney brief goes at the top, not buried, (2) every legal flag gets a one-line plain-English gloss in parentheses, (3) every statutory cite gets a plain-English subject line. Example: "Flag: potential s189A consultation required (LRA s189A) — an employer with more than 50 employees that plans to retrench enough employees to reach the s189A(1) thresholds (counting retrenchments in the previous 12 months) must follow a special process with minimum waiting periods before notice of termination." Test: could the reader take the output to their boss and explain it without a lawyer in the room?
 
 ---
 
@@ -350,7 +350,7 @@ When a skill doesn't know which matter is active and workspaces are enabled, it 
 ## Employment equity and BEE
 
 **Designated employer:** [PLACEHOLDER — Yes (50+ employees; turnover-based designation was removed by EEAA 4/2022 from 1 Jan 2025) / No]
-**EE Plan status:** [PLACEHOLDER — current plan aligned to s15A sectoral numerical targets (GG 52515) / plan due for renewal / no plan required]
+**EE Plan status:** [PLACEHOLDER — current plan aligned to s15A sectoral numerical targets (GN 6124, GG 52514) / plan due for renewal / no plan required]
 **EE reporting obligations:** [PLACEHOLDER — annual report filed / overdue / N/A]
 **Sector-specific BEE codes:** [PLACEHOLDER — generic codes / sector code (specify) / exempted micro-enterprise]
 **BEE level:** [PLACEHOLDER — if known]
@@ -373,7 +373,7 @@ When a skill doesn't know which matter is active and workspaces are enabled, it 
 
 **When legal reviews terminations:** [PLACEHOLDER — all / performance only / retrenchments only / exec only]
 
-**Standard severance (retrenchment only):** [PLACEHOLDER — statutory minimum (1 week per completed year of service per LRA s41(2)) / above statutory / formula]
+**Standard severance (retrenchment only):** [PLACEHOLDER — statutory minimum (1 week per completed year of service per BCEA s41(2)) / above statutory / formula]
 **Release required for enhanced severance:** [PLACEHOLDER — Y/N, template location]
 
 **High-risk termination flags (auto-escalate):**

@@ -47,9 +47,11 @@ A party may deliver a notice calling on the other party to make discovery on oat
 
 A party may require the other to produce documents referred to in their pleadings or affidavits.
 
-### Rule 35(14) — Non-party document production
+### Rule 35(14) — Documents for purposes of pleading
 
-A party may apply to court for an order compelling a non-party to produce documents. This requires a court application — there is no equivalent of US FRCP 45 subpoena for pre-trial non-party document discovery as of right.
+After appearance to defend, a party may, for purposes of pleading, require **any other party** to make available for inspection within five days a clearly specified document or tape recording in its possession that is relevant to a reasonably anticipated issue (or, within 10 days, object or state on oath that it does not have it). It applies only between parties.
+
+**Non-parties:** there is no discovery procedure against a non-party. A party may, without any court application, sue out a subpoena duces tecum under Rule 38(1); the person subpoenaed must lodge the document with the registrar within 10 days of receipt unless privilege is claimed, and the parties may then inspect and copy it (Rule 38(1)(b)). It is a registrar-issued trial subpoena, not an equivalent of US FRCP 45.
 
 ### Interrogatories (Rule 35(1)-(5))
 

@@ -48,19 +48,19 @@ sections:
     effect: "An agreement concluded between parties by means of data messages is concluded at the time when and place where the acceptance of the offer was received by the offeror."
 
   schedule_1_exclusions:
-    ref: "ECTA Schedule 1"
+    ref: "ECTA s4(3)-(4), Schedules 1 and 2"
     value: "alienation of land, long leases >20 years, wills, bills of exchange"
     effective_from: "2002-08-30"
     effective_until: null
-    effect: "The provisions of ECTA relating to data messages, electronic signatures, and electronic transactions do not apply to these categories of agreements."
+    effect: "ECTA must not be construed as giving validity to the transactions in Schedule 2: an agreement for the alienation of immovable property, or for the long-term lease of immovable property in excess of 20 years, under the Alienation of Land Act; the execution of a bill of exchange; and the execution, retention and presentation of a will or codicil (s4(4)). Separately, the sections listed in column B of Schedule 1 (for example ss12 and 13 for the Alienation of Land Act and the Bills of Exchange Act, and ss11-16 and 18-20 for the Wills Act) do not apply to the laws in column A (s4(3))."
 
   takedown_notice:
     ref: "ECTA s77"
     value: true
     effective_from: "2002-08-30"
     effective_until: null
-    effect: "A complainant may send a takedown notice to a service provider's designated agent requesting removal of infringing content. The notice must include: full contact details, description and location of the infringing material, statement of ownership or authority, and signature. Service providers that comply with takedown requests benefit from limitations on liability (safe harbour). There is no statutory counter-notice procedure — unlike the US DMCA, there is no mandatory 'put back' mechanism."
-    note: "ECTA takedowns are not limited to copyright — they can apply to any unlawful content. The absence of a counter-notice regime means ISPs often over-comply (quick removal) to preserve safe harbour. Practice varies between ISPs."
+    effect: "A complainant may send a takedown notice to a service provider's designated agent requesting removal of infringing content. The notice must include: full contact details, description and location of the infringing material, statement of ownership or authority, and signature. Service providers that comply with takedown requests benefit from limitations on liability (safe harbour), but only if the provider is a member of an industry representative body recognised by the Minister under s71 and has adopted and implemented its code of conduct (s72); the Internet Service Providers' Association was recognised by GN 588, GG 32252 of 22 May 2009. The hosting limitation also requires a designated agent whose details are published (s75(2)). There is no statutory counter-notice procedure — unlike the US DMCA, there is no mandatory 'put back' mechanism."
+    note: "ECTA takedowns are not limited to copyright — they can apply to any unlawful content. The absence of a counter-notice regime means ISPs often over-comply (quick removal) to preserve safe harbour. Practice varies between ISPs. A provider that is not a member of a recognised body gets no Chapter XI limitation."
 
   cryptography_provider_registration:
     ref: "ECTA s29-30"

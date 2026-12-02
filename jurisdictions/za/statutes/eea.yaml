@@ -15,10 +15,10 @@ sections:
 
   protected_grounds:
     ref: "EEA s6(1)"
-    value: "race, gender, sex, pregnancy, marital status, family responsibility, ethnic or social origin, colour, sexual orientation, age, disability, religion, HIV status, conscience, belief, political opinion, culture, language, and birth"
+    value: "race, gender, sex, pregnancy, marital status, family responsibility, ethnic or social origin, colour, sexual orientation, age, disability, religion, HIV status, conscience, belief, political opinion, culture, language, birth, or any other arbitrary ground"
     effective_from: null
     effective_until: null
-    effect: "No person may unfairly discriminate, directly or indirectly, against an employee in any employment policy or practice on one or more of the listed grounds."
+    effect: "No person may unfairly discriminate, directly or indirectly, against an employee in any employment policy or practice on one or more grounds, including the listed grounds, or on any other arbitrary ground."
 
   ee_plan_requirement:
     ref: "EEA s20(1)"
@@ -35,11 +35,11 @@ sections:
     effect: "A designated employer must submit a report to the Director-General on progress made in implementing its employment equity plan, on an annual basis or as prescribed."
 
   income_differentials:
-    ref: "EEA s27(1)"
-    value: "equal pay for work of equal value"
+    ref: "EEA s27(1)-(2); s6(4)"
+    value: "remuneration statement and progressive reduction of disproportionate income differentials; equal pay for work of equal value is s6(4)"
     effective_from: null
     effective_until: null
-    effect: "A designated employer must take measures to progressively reduce disproportionate income differentials. Differences in terms and conditions of employment of employees performing work of equal value that are directly or indirectly based on a listed ground constitute unfair discrimination."
+    effect: "A designated employer must, when reporting under s21(1), submit a statement on the remuneration and benefits in each occupational level of its workforce (s27(1)). Where the statement reflects disproportionate income differentials, or unfair discrimination by a difference in terms and conditions contemplated in s6(4), the employer must take measures to progressively reduce them (s27(2)). Separately, for all employers, a difference in terms and conditions of employment between employees of the same employer performing the same or substantially the same work or work of equal value that is directly or indirectly based on a listed ground is unfair discrimination (s6(4))."
 
   sector_codes:
     ref: "B-BBEE Act s9(1)"
@@ -58,20 +58,20 @@ sections:
     note: "EEAA 4/2022 was brought into operation on 2025-01-01. Confirm against the commencement proclamation. The headcount figure itself (50) is unchanged — see designated_employer_headcount."
 
   sectoral_numerical_targets_2025:
-    ref: "EEA s15A; Employment Equity Regulations & Sectoral Numerical Targets GG 52515 (15 April 2025)"
+    ref: "EEA s15A; Determination of Sectoral Numerical Targets, GN 6124 GG 52514 (15 April 2025); Employment Equity Regulations, 2025, GG 52515 (15 April 2025)"
     value: "five-year sectoral numerical targets across 18 national economic sectors, to 2030-08-31"
     effective_from: "2025-04-15"
     effective_until: null
-    effect: "Section 15A (inserted by EEAA 4/2022) empowers the Minister to set numerical targets per national economic sector. The Sectoral Numerical Targets and General Administrative Regulations were published on 2025-04-15 (GG 52515), setting five-year targets for equitable representation of designated groups at top and senior management, professional and skilled levels across 18 sectors, with a target horizon to 2030-08-31."
-    note: "GG 52515 (15 April 2025). [Gazette — confirmed] Targets are sector- and occupational-level-specific; consult the sector-specific target tables in the regulations for the applicable figures."
+    effect: "Section 15A (inserted by EEAA 4/2022) empowers the Minister to set numerical targets per national economic sector. The Minister determined the sectoral numerical targets on 2025-04-15 (GN 6124, GG 52514), setting five-year targets for equitable representation of designated groups at top and senior management, professional and skilled levels across 18 sectors. The Employment Equity Regulations, 2025 (GG 52515, same date) set the plan period to 2030-08-31 (reg 9(1))."
+    note: "Targets: GN 6124 GG 52514 (15 April 2025); Regulations: GG 52515 (15 April 2025). Targets are sector- and occupational-level-specific; consult the sector-specific target tables in the regulations for the applicable figures."
 
   ee_plan_obligation_2025:
-    ref: "EEA s20 read with s15A regulations GG 52515"
+    ref: "EEA s20 read with Employment Equity Regulations, 2025, reg 9, GG 52515"
     value: "designated employers must prepare EE plans aligned to sectoral targets from 2025-09-01"
     effective_from: "2025-09-01"
     effective_until: null
     effect: "Following the s15A sectoral numerical targets, designated employers must prepare and implement employment equity plans that set numerical goals aligned to the applicable sectoral targets. The obligation to have compliant plans in place runs from 2025-09-01, feeding the annual EE reporting cycle (EE reports submitted from 1 September to 15 January)."
-    note: "Reporting/plan cycle dates flow from the 2025 regulations; confirm current DEL reporting deadlines each cycle. Compliance with sectoral targets is also a condition for issue of an EEA13 certificate required for state contracts."
+    note: "Reporting/plan cycle dates flow from the 2025 regulations; confirm current DEL reporting deadlines each cycle. The Minister may issue an EE compliance certificate under s53 (requested on form EEA15, issued on EEA16A for designated employers) only if the employer met each applicable sectoral target or raised a reasonable ground for not meeting it, and has met the other s53(6) conditions; an employer tendering to an organ of state must attach this certificate or a verified declaration of compliance (s53(1)(b)). EEA13 is the EE plan template, not the certificate."
 
   ee_targets_challenge_status:
     ref: "NEASA & Sakeliga v Minister of Employment and Labour, GP High Court (28 August 2025); SCA petition dismissed early 2026"

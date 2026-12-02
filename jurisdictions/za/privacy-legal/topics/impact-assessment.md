@@ -297,7 +297,7 @@ When a PIA involves automated decision-making:
 2. **Assess** whether any decision results in legal consequences or substantially affects data subjects
 3. **Document** the human review mechanism — is it meaningful or a rubber stamp?
 4. **Notify** data subjects that automated processing is occurring (s18 openness)
-5. **Provide** the data subject with an opportunity to make representations (s71(2))
+5. **Provide** the data subject with an opportunity to make representations (s71(3)(a))
 6. **Record** the logic involved in the automated decision for transparency
 
 ### Information Regulator focus area

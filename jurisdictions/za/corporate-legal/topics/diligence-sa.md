@@ -220,7 +220,7 @@ Three categories of material assets are unique to SA and must be flagged in ever
 | Director changes | CoR39 | Within **10 BD** of change | CIPC register reflects incorrect directors; third-party reliance risk |
 | Registered address change | CoR21.1 | Within **10 BD** of change | Correspondence may not reach the company |
 | MOI amendment (if needed) | CoR15.2 | Within **10 BD** of special resolution | Amendment not effective until filed |
-| Name change (if applicable) | CoR44 | After special resolution and CIPC approval | Old name remains on register |
+| Name change (if applicable) | CoR15.2 (name reserved on CoR9.1) | Within **10 BD** after the MOI amendment is effected (reg 15(3)) | Old name remains on register |
 
 ### B-BBEE re-scoring
 

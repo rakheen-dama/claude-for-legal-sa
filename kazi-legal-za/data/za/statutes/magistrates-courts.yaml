@@ -5,25 +5,25 @@ source_url: "https://www.gov.za/documents/magistrates-courts-act-19-may-1944-000
 
 sections:
   district_court_monetary_jurisdiction:
-    ref: "Magistrates' Courts Act s29(1)(a)"
+    ref: "Magistrates' Courts Act s29(1) read with s29(1A); GN 217, GG 37477"
     value: 200000
     currency: "ZAR"
     unit: "per claim"
-    effective_from: "2019-07-01"
+    effective_from: "2014-06-01"
     effective_until: null
-    effect: "A district magistrates' court has civil jurisdiction where the claim value does not exceed R200,000."
-    gazette_date: "2019-07-01"
+    effect: "A district magistrates' court has civil jurisdiction where the claim or the value of the matter in dispute does not exceed R200,000 (the amount determined by the Minister for courts for districts under the amount-based paragraphs of s29(1))."
+    gazette_date: "2014-03-27"
     note: "Threshold is periodically amended by Government Gazette. Verify current limit before issuing."
 
   regional_court_monetary_jurisdiction:
-    ref: "Magistrates' Courts Act s29(1)(b)"
+    ref: "Magistrates' Courts Act s29(1) read with s29(1A); GN 216, GG 37477"
     value: 400000
     currency: "ZAR"
     unit: "per claim"
-    effective_from: "2019-07-01"
+    effective_from: "2014-06-01"
     effective_until: null
-    effect: "A regional magistrates' court has civil jurisdiction where the claim value does not exceed R400,000."
-    gazette_date: "2019-07-01"
+    effect: "A regional magistrates' court has civil jurisdiction where the claim or the value of the matter in dispute is above R200,000 and does not exceed R400,000. Regional courts also hear divorce, nullity and customary-marriage matters whatever the value (s29(1B))."
+    gazette_date: "2014-03-27"
     note: "Threshold is periodically amended by Government Gazette. Verify current limit before issuing."
 
   jurisdictional_basis:
@@ -41,11 +41,11 @@ sections:
     effect: "Parties may consent to the jurisdiction of a magistrates' court that would not otherwise have jurisdiction, provided the court has jurisdiction over the subject matter."
 
   execution_against_residential_property:
-    ref: "Magistrates' Courts Act s46A"
+    ref: "Magistrates' Courts Rules rule 43A (substituted by GN R1272, GG 41257); Magistrates' Courts Act s66(1)(a)"
     value: "judicial oversight required"
-    effective_from: null
+    effective_from: "2017-12-22"
     effective_until: null
-    effect: "Execution against a judgment debtor's residential immovable property may only proceed with court authorisation, which requires considering the debtor's circumstances, the availability of alternative means of execution, and proportionality."
+    effect: "The registrar or clerk may not issue a warrant of execution against a judgment debtor's residential immovable property unless a court has ordered execution against it. The court must establish whether the property is the debtor's primary residence and consider alternative means of satisfying the debt, and may not authorise execution against a primary residence unless, having considered all relevant factors, it considers execution warranted (rule 43A(2)). Under the Act, immovable property is executable only if movables are insufficient or the court on good cause so orders (s66(1)(a)). The Act has no s46A; rule 46A is the High Court equivalent."
 
   judgment_debt_enforcement:
     ref: "Magistrates' Courts Act s65A-J"

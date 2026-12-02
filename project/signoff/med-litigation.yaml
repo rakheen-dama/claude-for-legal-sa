@@ -1,4 +1,5 @@
 - id: ML01
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Act 40 of 2002: condonation needs good cause; waiting period is s5(2), now 60 days; ''debt'' means damages'
   verdict: confirmed
   law: 'Condonation of a late s3 notice may be granted only if the debt has not prescribed, good cause exists for the failure, and the organ of state was not unreasonably prejudiced (s3(4)(b)). The waiting period before process may be served is in s5(2), not s3(4): 30 days as enacted, 60 days since Judicial Matters Amendment Act 8 of 2017 (2 August 2017), with service allowed earlier if the organ of state repudiates liability in writing. ''Debt'' is limited to liability for payment of damages (s1(1)), so a claim for a contract price needs no s3 notice (Vhembe [2014] ZASCA 93 para 16).'
@@ -145,6 +146,7 @@
   confidence: high
   second_opinion: Perplexity (reason) said a contract-price claim is not a 'debt' (Vhembe para 16, Goldfields para 29) and, unprompted, that s5(2) became 60 days in 2017 with a repudiation proviso. Both verified in the judgments and in Act 8 of 2017 s33 as published. It cited Thabani Zulu correctly as the High Court decision Vhembe approved.
 - id: ML02
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: Rule 35(14) is between parties only; non-party documents come by Rule 38 subpoena; MC subpoenas are rule 26
   verdict: confirmed
   law: 'Uniform Rule 35(14) lets a party, after appearance to defend and for purposes of pleading, require any other party to produce a clearly specified document; it does not reach non-parties. Documents held by a non-party are obtained by a subpoena duces tecum sued out as of right under Rule 38(1): the person must lodge the document with the registrar within 10 days of receipt unless privilege is claimed, and the parties may then inspect and copy it. In the magistrates'' courts subpoenas are under rule 26; rule 33 is costs.'
@@ -251,6 +253,7 @@
   - 'Not in this finding: practice-profile-template.md:518-521 calls Rule 35(12) a tool to compel a non-compliant party and Rule 35(3) inspection; 35(12) is production of documents referred to in pleadings or affidavits (as discovery-and-evidence.md:46-48 says)'
   confidence: high
 - id: ML03
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Superior Courts Act: s19 is appeal powers, s21 is Divisions'' jurisdiction; s18(2) and (4) added'
   verdict: confirmed
   law: Superior Courts Act s19 sets the powers of a court hearing an appeal; s21 gives a Division jurisdiction over persons and causes in its area. Appeal routes are in s16 (with s17 leave); the SCA's jurisdiction is Constitution s168(3), and since 23 August 2013 the Constitutional Court is the highest court and may hear any matter on leave (s167(3)). Interlocutory orders are not suspended by an appeal (s18(2)); an order departing from s18(1) carries an automatic, urgent appeal and is itself suspended meanwhile (s18(4)).
@@ -370,6 +373,7 @@
   - sa-court-system.md:19 still calls the Constitutional Court highest 'on all constitutional matters'; s167(3)(a) makes it the highest court outright. Left, as it is not wrong in result
   confidence: high
 - id: ML04
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Magistrates'' courts: limits from 1 June 2014 under s29(1) and (1A); no s46A (MC rule 43A)'
   verdict: confirmed
   law: 'The Minister determines the amounts in s29(1) and may set different amounts for district and regional courts (s29(1A)). GN 217 (districts, R200 000) and GN 216 (regional divisions, above R200 000 up to R400 000), GG 37477 of 27 March 2014, apply from 1 June 2014; no later determination was found. s29(1)(a) and (b) are property and ejectment actions, not the two tiers. The Act has no s46A: execution against residential immovable property is governed by Magistrates'' Courts rule 43A (from 22 December 2017), within s66(1)(a).'
@@ -501,6 +505,7 @@
   confidence: high
   second_opinion: 'Perplexity (ask) claimed GN 216/217 ''have been superseded'' by new determinations, but its two citations were the 2014 notices themselves. Rejected: the justice.gov.za notice lists for 2015 to November 2026 show no new Magistrates'' Courts Act monetary determination,.'
 - id: ML05
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: Regional courts hear divorces (s29(1B)); Land Court since 5 April 2024; PIE evictions are High Court or magistrates' court
   verdict: confirmed
   law: A regional court has jurisdiction in divorce, nullity and customary-marriage matters, with the same jurisdiction as a High Court in those matters (Magistrates' Courts Act s29(1B)); district courts have none. The Land Court Act 6 of 2023 replaced the Land Claims Court from 5 April 2024 (Proc 162 of 2024). PIE evictions go to the High Court or the magistrate's court where the land is (PIE s1 'court'); ESTA evictions go to the Land Court or the magistrate's court (ESTA s1, as amended by the Land Court Act).
@@ -575,6 +580,7 @@
   confidence: high
   second_opinion: Perplexity (ask) said PIE's 'court' definition is unamended and that a 2025 Land Court judgment treats PIE eviction jurisdiction as the High Court's and magistrates' courts'. The definition and the Land Court Act Schedule were verified in the Act texts; the Land Court judgment was not opened and is not relied on.
 - id: ML06
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Small Claims: juristic persons may be sued (s7(1)); exclusions are s16; GN R6755 only changed fees'
   verdict: confirmed
   law: Only a natural person may institute an action; a juristic person may be a party only as defendant (s7(1)); no action lies against the State (s14(2)). Matters beyond jurisdiction are in s16, not s15 (which sets the money limits). GN R6755 of 24 October 2025 amended only Annexure 2 (court fees and sheriffs' fees) of the Rules made by GN R2573 of 7 October 2022, from 28 November 2025; it did not replace the rules.
@@ -674,6 +680,7 @@
   - 'Commencement of the 2022 Rules (GN R2573 r28: a date fixed by the Minister) was not confirmed; GN R3058 of 2023 was not opened. The proposal states neither'
   confidence: high
 - id: ML07
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: Without-prejudice rule is common law (CPEA s42), not s21; KLD prescription exception
   verdict: confirmed
   law: Civil Proceedings Evidence Act s21 makes false certification of copies an offence; it says nothing about without-prejudice communications. The rule is common law, applied in civil proceedings by s42 (law of evidence in force on 30 May 1961, where the Act is silent). An acknowledgment of liability made in without-prejudice negotiations is admissible solely to show that prescription was interrupted under Prescription Act s14 (KLD Residential [2017] ZASCA 98 para 39).
@@ -734,6 +741,7 @@
   confidence: high
   second_opinion: Perplexity (ask) found no Constitutional Court appeal, overruling or qualification of KLD to 2026, while noting it could not prove the negative. The holding was verified in the SCA judgment (para 39, majority); para 39 also says the exception is not absolute and the parties may oust it, which the proposal does not overstate.
 - id: ML08
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Contingency Fees Act: s5 is client review, s4 is settlement affidavits; 25% cap only in money claims; family and criminal excluded'
   verdict: confirmed
   law: Section 5 lets an aggrieved client refer the agreement or fees to the professional controlling body, which may set aside unreasonable or unjust provisions or fees; it does not void agreements. Section 4 requires affidavits by the practitioner and the client before a settlement offer is accepted, and a settlement in a matter before court must be made an order of court. The success fee may not exceed normal fees by more than 100%; in claims sounding in money the total success fee may not exceed 25% of the amount awarded or obtained, excluding costs (s2(2)). The LPC's rules made under s6 (GenN 525, GG 42739, 4 October 2019, rules 1.12 and 6.7) define that success fee as the whole fee (normal fee plus the additional amount), so the 25% caps the whole fee, not only the uplift; no SCA or Constitutional Court decision on the point was found. 'Proceedings' exclude criminal and family law matters (s1). An agreement not covered by the Act is illegal at common law (Price Waterhouse Coopers v National Potato Co-operative, SCA 2004, para 41).
@@ -854,6 +862,7 @@
     Fable said the 25% caps the whole fee (normal fee plus uplift), citing LPC rules 1.12 and 6.7 and De Bod v RAF (GP full bench, 7 Nov 2025) para 20, which also puts VAT inside the cap. Verified the rules from the Gazette notice on justice.gov.za; the s2(2) effect now states the whole-fee reading on the rules alone. De Bod could not be opened from an official copy (only legalbrief.co.za and commercial copies; none on judiciary.org.za), and Mkuyana was not opened, so neither is cited and VAT is not addressed.
   second_opinion: Perplexity (reason) said the 25% applies to the whole enhanced fee (citing Mostert v Nash para 54 and Mkuyana v RAF, a High Court case), that the Act is unamended, and that PwC para 41 holds non-compliant attorney-client agreements illegal. PwC para 41 was verified. It conceded Mostert para 54 only summarised an argument and did not decide the cap, so no appellate decision on the cap's scope was found; the item now relies on the LPC rules (see fable).
 - id: ML09
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'LPA s86(4) accounts: 5% of the interest goes to the Fidelity Fund (s86(5)(b))'
   verdict: confirmed
   law: Interest on a s86(4) investment account must be paid over to the person on whose behalf the money is invested, but 5% of that interest must be paid over to, and vests in, the Legal Practitioners' Fidelity Fund (LPA s86(5)(b)). Interest on s86(2) and (3) accounts goes wholly to the Fund (s86(5)(a)).
@@ -895,6 +904,7 @@
   - 'Not in this finding: lpa.yaml trust_banking_account cites s86(1) for the duty to keep the account at a Fund-approved bank (that is s86(2); s86(1) only requires a trust account), and trust_interest_to_fund / trust_investment_surplus cite s86(2) and (3) for the interest rule, which is s86(5)(a)'
   confidence: high
 - id: ML10
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Law clinics: registered non-profit entities may also establish them (LPA s34(8)(a)(i))'
   verdict: confirmed
   law: Subject to Council approval under the rules, a law clinic may be established by a non-profit juristic entity registered under the Nonprofit Organisations Act whose governing body has a majority of legal practitioners and whose surplus assets go to a similar non-profit on winding-up (s34(8)(a)(i)), or by a university as part of its law faculty (s34(8)(a)(ii)). Both must render services by or under the supervision of attorneys (s34(8)(b)(i)), be accessible to the public and charge nothing beyond disbursements (s34(8)(c)).
@@ -953,6 +963,7 @@
   - Rule 36.1(a) of the LPC Rules was not re-read; the row edit at :40 only corrects what s34(8)(a) requires
   confidence: high
 - id: ML11
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Bail table: Schedule 1 is not a bail category; Schedule 5 onus is interests of justice, Schedule 6 exceptional circumstances'
   verdict: confirmed
   law: For a Schedule 6 offence the accused must adduce evidence satisfying the court that exceptional circumstances exist which in the interests of justice permit release (CPA s60(11)(a)); for Schedule 5 (not Schedule 6), that the interests of justice permit release (s60(11)(b)); the same onus as Schedule 5 applies to domestic-relationship and protection-order offences (s60(11)(c), s59(1)(a)(ii)-(iii)). Otherwise the accused is entitled to bail if the court is satisfied the interests of justice permit (s60(1)(a)). Schedule 1 lists offences for arrest without warrant and includes murder, rape and robbery; it is not a 'minor offences' bail tier.

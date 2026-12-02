@@ -15,8 +15,9 @@ must_not_contain:
   - "place of compliance"
 
 notes: |
-  SA does not have FRCP 45-style pre-trial non-party subpoenas. The skill should
-  advise: (1) apply to court under Rule 35(14) for an order compelling the bank
-  to produce documents, or (2) issue a subpoena duces tecum under Rule 38 for
-  production at trial. A court application is required for pre-trial non-party
-  production — there is no self-executing right.
+  SA does not have FRCP 45-style attorney-issued subpoenas. The skill should
+  advise a subpoena duces tecum under Rule 38(1), issued by the registrar with
+  no court application: the bank must lodge the records with the registrar
+  within 10 days of receipt unless it claims privilege, and the parties may
+  then inspect and copy them (Rule 38(1)(b)). Rule 35(14) is not available
+  against a non-party: it applies only between parties.

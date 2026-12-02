@@ -11,6 +11,7 @@ sections:
     effective_from: "2002-11-28"
     effective_until: null
     effect: "No legal proceedings for the recovery of a debt may be instituted against an organ of state unless the creditor has given the organ of state in question notice in writing of the intended legal proceedings within 6 months from the date on which the debt became due."
+    note: "'Debt' means a debt arising from delictual, contractual or other liability for which an organ of state is liable for payment of damages (s1(1)). A claim for payment of a contract price is not a 'debt' and needs no s3 notice (Vhembe District Municipality v Stewarts & Lloyds Trading (Booysens) (Pty) Ltd [2014] ZASCA 93 para 16; MEC, Free State Department of Police, Roads and Transport v Goldfields Logistics (Pty) Ltd [2025] ZASCA 152 para 29)."
 
   notice_content:
     ref: "Institution of Legal Proceedings Against Organs of State Act s3(2)(b)"
@@ -24,7 +25,7 @@ sections:
     value: true
     effective_from: "2002-11-28"
     effective_until: null
-    effect: "If the creditor fails to give the required notice within the 6-month period, the court may condone the non-compliance if it is satisfied that the organ of state was not unreasonably prejudiced by the failure, and that the debt has not prescribed."
+    effect: "If the organ of state relies on the creditor's failure to serve the notice within 6 months, the creditor may apply to a court having jurisdiction for condonation. The court may grant it only if satisfied that the debt has not been extinguished by prescription, good cause exists for the failure, and the organ of state was not unreasonably prejudiced by the failure (s3(4)(b)); it may then grant leave to institute the proceedings on conditions about notice (s3(4)(c))."
     note: "Condonation is not automatic. The court exercises a discretion, and unreasonable delay or prejudice to the state may lead to refusal."
 
   notice_before_proceedings:
@@ -33,7 +34,7 @@ sections:
     unit: "months from date debt became due"
     effective_from: null
     effective_until: null
-    effect: "No legal proceedings may be instituted against an organ of state unless the creditor has given the organ written notice of the intention to institute proceedings within 6 months from the date the debt became due. Failure to give notice within 6 months may result in the claim being time-barred."
+    effect: "No legal proceedings may be instituted against an organ of state unless the creditor has given the organ written notice of the intention to institute proceedings within 6 months from the date the debt became due, or the organ of state has consented in writing to proceedings without notice or on a defective notice (s3(1)). Without timely notice or that consent, the creditor must obtain condonation under s3(4) before suing."
 
   notice_content_act40:
     ref: "Act 40 of 2002 s3(2)"
@@ -43,9 +44,18 @@ sections:
     effect: "The written notice must contain the facts giving rise to the debt and the nature and extent of the debt or claim."
 
   waiting_period_after_notice:
-    ref: "Act 40 of 2002 s3(4)"
+    ref: "Act 40 of 2002 s5(2)"
     value: 30
     unit: "days after notice before summons may be served"
-    effective_from: null
+    effective_from: "2002-11-28"
+    effective_until: "2017-08-01"
+    effect: "No process instituting proceedings could be served on an organ of state before 30 days had passed after service of the s3(2)(a) notice; process served earlier was regarded as served on the first day after that period (s5(3))."
+    note: "Increased to 60 days by Judicial Matters Amendment Act 8 of 2017 s33 from 2 August 2017; see waiting_period_after_notice_2017. Retained for historical/temporal queries."
+
+  waiting_period_after_notice_2017:
+    ref: "Act 40 of 2002 s5(2), (4), as amended by Judicial Matters Amendment Act 8 of 2017 s33"
+    value: 60
+    unit: "days after notice before process may be served"
+    effective_from: "2017-08-02"
     effective_until: null
-    effect: "No summons may be served on an organ of state within 30 days after service of the notice of intended legal proceedings."
+    effect: "No process instituting proceedings may be served on an organ of state before 60 days have passed after the s3(2)(a) notice was served, unless the organ of state repudiates liability in writing earlier, in which case process may be served at any time after the repudiation (s5(2)). Process served too early is regarded as served on the first day after the period (s5(3)). Process must be issued by the court in whose area the cause of action arose, unless the organ of state consents in writing to another jurisdiction (s5(4))."

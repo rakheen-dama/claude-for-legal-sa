@@ -29,103 +29,113 @@ sections:
   administrative_penalty_max:
     ref: "Competition Act s59(2)"
     value: 10
-    unit: "percent of annual turnover in SA"
+    unit: "percent of annual turnover in, and exports from, SA"
     effective_from: "1999-09-01"
     effective_until: null
-    effect: "The Competition Tribunal may impose an administrative penalty not exceeding 10% of the firm's annual turnover in South Africa during its preceding financial year."
+    effect: "The Competition Tribunal may impose an administrative penalty not exceeding 10% of the firm's annual turnover in the Republic and its exports from the Republic during the firm's preceding financial year."
+
+  administrative_penalty_repeat_max:
+    ref: "Competition Act s59(2A)"
+    value: 25
+    unit: "percent of annual turnover in, and exports from, SA"
+    effective_from: "2019-07-12"
+    effective_until: null
+    effect: "Where the conduct is substantially a repeat by the same firm of conduct previously found by the Competition Tribunal to be a prohibited practice, the cap is 25% of the firm's annual turnover in the Republic and its exports from the Republic during its preceding financial year."
+    note: "Inserted by s33(c) of Act 18 of 2018; commenced by Proc 46 GG 42578, 12 July 2019."
 
   intermediate_merger_threshold:
-    ref: "Competition Act s11(1), GN 216 GG 44453"
+    ref: "Competition Act s11(1), GN 1003 GG 41124"
     value: "combined turnover/assets R600m+ and target turnover/assets R100m+"
-    effective_from: "2021-04-01"
+    effective_from: "2017-10-01"
     effective_until: "2026-04-30"
     effect: "Intermediate merger: parties must notify Competition Commission and may not implement until approved — combined turnover or asset value at or above R600 million and target at or above R100 million"
-    note: "Superseded by intermediate_merger_threshold_2026 effective 2026-05-01 (GN 7029 GG 54020). Retained for temporal queries about mergers notified before that date."
+    note: "Superseded by intermediate_merger_threshold_2026 effective 2026-05-01 (GN 7458 GG 54640). Retained for temporal queries about mergers notified before that date."
 
   intermediate_merger_threshold_2026:
-    ref: "Competition Act s11(1), GN 7029 GG 54020"
+    ref: "Competition Act s11(1), GN 7458 GG 54640"
     value: "combined turnover/assets R1bn+ and target turnover/assets R200m+"
     effective_from: "2026-05-01"
     effective_until: null
     effect: "Intermediate merger (current): parties must notify Competition Commission and may not implement until approved — combined turnover or asset value at or above R1 billion and target at or above R200 million."
-    note: "Set by GN 7029 GG 54020, effective 2026-05-01. [Gazette — confirmed] The final gazetted target figure is R200 million (the January 2026 draft had proposed R175 million; the final notice raised it to R200 million). Calculation method per General Notice 1003 of 2017 GG 41124 is unchanged."
+    note: "Set by GN 7458 GG 54640 (8 May 2026), effective 2026-05-01. The January 2026 draft (GN 7029 GG 54020) had proposed a target figure of R175 million; the final notice set R200 million. The method of calculation is unchanged."
 
   large_merger_threshold:
-    ref: "Competition Act s13(1), GN 216 GG 44453"
+    ref: "Competition Act s11(1), GN 1003 GG 41124"
     value: "combined turnover/assets R6.6bn+ and target turnover/assets R190m+"
-    effective_from: "2021-04-01"
+    effective_from: "2017-10-01"
     effective_until: "2026-04-30"
     effect: "Large merger: parties must notify Competition Commission and Competition Tribunal must approve — combined turnover or asset value at or above R6.6 billion and target at or above R190 million"
-    note: "Superseded by large_merger_threshold_2026 effective 2026-05-01 (GN 7029 GG 54020). Retained for temporal queries about mergers notified before that date."
+    note: "Superseded by large_merger_threshold_2026 effective 2026-05-01 (GN 7458 GG 54640). Retained for temporal queries about mergers notified before that date."
 
   large_merger_threshold_2026:
-    ref: "Competition Act s13(1), GN 7029 GG 54020"
+    ref: "Competition Act s11(1), GN 7458 GG 54640"
     value: "combined turnover/assets R9.5bn+ and target turnover/assets R280m+"
     effective_from: "2026-05-01"
     effective_until: null
     effect: "Large merger (current): parties must notify Competition Commission and Competition Tribunal must approve — combined turnover or asset value at or above R9.5 billion and target at or above R280 million."
-    note: "Set by GN 7029 GG 54020, effective 2026-05-01. [Gazette — confirmed]"
+    note: "Set by GN 7458 GG 54640 (8 May 2026), effective 2026-05-01."
 
   investigation_powers:
-    ref: "Competition Act s49A-49D"
+    ref: "Competition Act ss46-49A"
     value: "Commission may summon, search, and seize"
     effective_from: "2009-08-28"
     effective_until: null
-    effect: "Competition Commission may summon persons to appear and produce documents (s49A), enter and search premises with warrant (s49B), and seize documents or electronic records (s49C)"
+    effect: "An inspector may enter and search premises under a warrant issued by a judge or magistrate (s46) or, for premises other than a private dwelling, without a warrant (s47), and may examine, copy, attach and remove anything that has a bearing on the investigation (s48). The Commissioner may summon persons to appear for interrogation or to produce documents (s49A)."
 
   leniency_policy:
-    ref: "Competition Act s49B(2A), Corporate Leniency Policy"
+    ref: "Competition Act s49E, Corporate Leniency Policy"
     value: "immunity or reduced penalty for first cartel member to disclose"
     effective_from: "2008-02-01"
     effective_until: null
     effect: "First member of a cartel to approach the Commission and make full disclosure may receive immunity from prosecution or a recommendation for no or reduced administrative penalty"
+    note: "Section 49E (inserted by Act 18 of 2018, in force 12 July 2019, Proc 46 GG 42578) requires the Commission to publish a leniency policy and allows it to grant leniency under that policy."
 
   intermediate_merger_filing_fee:
-    ref: "Competition Commission Rules"
+    ref: "Competition Commission Rules r10(5), GN 1336 GG 42082"
     value: 165000
     currency: ZAR
     unit: "per filing"
-    effective_from: "2017-10-01"
+    effective_from: "2019-01-01"
     effective_until: "2026-04-30"
     effect: "Filing fee payable for notification of an intermediate merger to the Competition Commission."
-    note: "Superseded by intermediate_merger_filing_fee_2026 (R220,000) effective 2026-05-01 (GN 7029 GG 54020)."
+    note: "Superseded by intermediate_merger_filing_fee_2026 (R220,000) effective 2026-05-01 (GN 7459 GG 54641)."
 
   intermediate_merger_filing_fee_2026:
-    ref: "Competition Commission Rules, GN 7029 GG 54020"
+    ref: "Competition Commission Rules r10(5), GN 7459 GG 54641"
     value: 220000
     currency: ZAR
     unit: "per filing"
     effective_from: "2026-05-01"
     effective_until: null
     effect: "Current filing fee payable for notification of an intermediate merger to the Competition Commission (increased from R165,000)."
-    note: "Set by GN 7029 GG 54020, effective 2026-05-01. [Gazette — confirmed]"
+    note: "Set by GN 7459 GG 54641 (8 May 2026), amending Commission Rule 10(5), effective 2026-05-01."
 
   large_merger_filing_fee:
-    ref: "Competition Commission Rules"
+    ref: "Competition Commission Rules r10(5), GN 1336 GG 42082"
     value: 550000
     currency: ZAR
     unit: "per filing"
-    effective_from: "2017-10-01"
+    effective_from: "2019-01-01"
     effective_until: "2026-04-30"
     effect: "Filing fee payable for notification of a large merger to the Competition Commission."
-    note: "Superseded by large_merger_filing_fee_2026 (R735,000) effective 2026-05-01 (GN 7029 GG 54020)."
+    note: "Superseded by large_merger_filing_fee_2026 (R735,000) effective 2026-05-01 (GN 7459 GG 54641)."
 
   large_merger_filing_fee_2026:
-    ref: "Competition Commission Rules, GN 7029 GG 54020"
+    ref: "Competition Commission Rules r10(5), GN 7459 GG 54641"
     value: 735000
     currency: ZAR
     unit: "per filing"
     effective_from: "2026-05-01"
     effective_until: null
     effect: "Current filing fee payable for notification of a large merger to the Competition Commission (increased from R550,000). Small mergers remain without a statutory filing fee."
-    note: "Set by GN 7029 GG 54020, effective 2026-05-01. [Gazette — confirmed]"
+    note: "Set by GN 7459 GG 54641 (8 May 2026), amending Commission Rule 10(5), effective 2026-05-01."
 
   intermediate_investigation_timeline:
     ref: "Competition Act s14(1)"
-    value: "20 business days initial period; extension once to 40 business days at Commission discretion"
+    value: "20 business days initial period; Commission may extend once by a single period of up to 40 business days"
     effective_from: "1999-09-01"
     effective_until: null
-    effect: "The Competition Commission must make its determination on an intermediate merger within 20 business days of all parties fulfilling notification requirements, extendable once to 40 business days."
+    effect: "The Competition Commission must make its determination on an intermediate merger within 20 business days of all parties fulfilling notification requirements, or extend that period once by a single period not exceeding 40 business days (s14(1)(a)). If it does not issue a certificate in time, the merger is regarded as approved (s14(2))."
 
   large_investigation_timeline:
     ref: "Competition Act s14A(1)"
