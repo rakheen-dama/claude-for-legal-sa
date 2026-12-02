@@ -139,7 +139,7 @@ Once the user has chosen, orient them before the first interview question:
 
 Corollary: the interview's inputs are the user's typed answers and documents they explicitly share. Do not pull from ambient context, prior sessions, or user memory to fill in gaps.
 
-**Quick start path:** ask only Part 0 (role, practice setting, integrations) and the playbook side. Write the config with `[DEFAULT]` markers on everything else. Close with: "Done. You can start using the commands now. I've used sensible defaults for playbook positions, escalation thresholds, and house style. When a skill's output feels off, that's usually a default you should tune — it'll tell you which. Run `/commercial-legal:cold-start-interview --full` anytime to do the whole interview, or `/commercial-legal:cold-start-interview --redo <section>` to re-do one part."
+**Quick start path:** ask only Part 0 (role, practice setting, integrations) and the playbook side. Write the config with `[DEFAULT]` markers on everything else. If the primary jurisdiction is South Africa, use the ZA template and copy its overlay paragraphs whether this is a quick or full setup. Close with: "Done. You can start using the commands now. I've used sensible defaults for playbook positions, escalation thresholds, and house style. When a skill's output feels off, that's usually a default you should tune — it'll tell you which. Run `/commercial-legal:cold-start-interview --full` anytime to do the whole interview, or `/commercial-legal:cold-start-interview --redo <section>` to re-do one part."
 
 **Full setup path:** the existing interview flow below.
 
@@ -241,9 +241,9 @@ Write `## Who's using this` and `## Available integrations` sections immediately
 
 ### Part 0.5 — South African commercial contracts (ZA fork)
 
-**Trigger:** If the company profile's `jurisdiction` field is `ZA`, or the user indicates South African jurisdiction during Part 0, run Part 0.5 before proceeding to Part 1.
+**Trigger:** If the company profile's `Primary jurisdiction` is South Africa (or ZA), or the user indicates South African jurisdiction during Part 0, run Part 0.5 before proceeding to Part 1.
 
-**Purpose:** Capture SA-specific configuration that the commercial-legal overlay needs. The overlay lives in `jurisdictions/za/commercial-legal/` and the practice profile template at `jurisdictions/za/commercial-legal/practice-profile-template.md` requires these fields populated.
+**Purpose:** Capture SA-specific configuration that the commercial-legal overlay needs. The overlay lives in `${CLAUDE_PLUGIN_ROOT}/jurisdictions/za/commercial-legal/` and the practice profile template at `${CLAUDE_PLUGIN_ROOT}/jurisdictions/za/commercial-legal/practice-profile-template.md` requires these fields populated.
 
 **Questions (must-have — ask all 7):**
 
@@ -268,7 +268,7 @@ Write `## Who's using this` and `## Available integrations` sections immediately
 7. "Is your company VAT-registered? Do your foreign SaaS/service providers charge SA VAT, or do you account for imported services VAT under reverse charge?"
    → Writes to: `## SA contract fundamentals` (VAT posture)
 
-**After Part 0.5:** Use `jurisdictions/za/commercial-legal/practice-profile-template.md` instead of the US template when writing `~/.claude/plugins/config/claude-for-legal/commercial-legal/CLAUDE.md`. Proceed to Part 1 (practice setting, role, integrations) as normal.
+**After Part 0.5:** Use `${CLAUDE_PLUGIN_ROOT}/jurisdictions/za/commercial-legal/practice-profile-template.md` instead of the US template when writing `~/.claude/plugins/config/claude-for-legal/commercial-legal/CLAUDE.md`. Proceed to Part 1 (practice setting, role, integrations) as normal. Copy the template's JURISDICTION OVERLAY, OVERLAY LOCATION, IF THE ROUTER CANNOT BE READ and OVERLAY STATUS paragraphs into the written profile unchanged.
 
 **Nice-to-have questions** are folded into Part 2 (playbook interview) where they fit naturally:
 - Q8 (penalty clause posture) during liability discussion

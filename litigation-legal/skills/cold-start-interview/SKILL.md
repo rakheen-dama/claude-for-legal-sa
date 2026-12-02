@@ -76,7 +76,7 @@ Open with the fork-first preamble. Keep it to 3-4 short lines. Ask quick-or-full
 >
 > Quick or full? (Upgrade any time with `/cold-start-interview --full`.)
 
-**Quick start path:** ask only Part 0 (role, practice setting, integrations) and the path branch. Write the config with `[DEFAULT]` markers on everything else. Close with: "Done. You can start using the commands now. I've used sensible defaults for risk calibration, house style, and case-theory scaffolding. When a skill's output feels off, that's usually a default you should tune — it'll tell you which. Run `/litigation-legal:cold-start-interview --full` anytime to do the whole interview, or `/litigation-legal:cold-start-interview --redo <section>` to re-do one part."
+**Quick start path:** ask only Part 0 (role, practice setting, integrations) and the path branch. Write the config with `[DEFAULT]` markers on everything else. If the primary jurisdiction is South Africa, use the ZA template and copy its overlay paragraphs whether this is a quick or full setup. Close with: "Done. You can start using the commands now. I've used sensible defaults for risk calibration, house style, and case-theory scaffolding. When a skill's output feels off, that's usually a default you should tune — it'll tell you which. Run `/litigation-legal:cold-start-interview --full` anytime to do the whole interview, or `/litigation-legal:cold-start-interview --redo <section>` to re-do one part."
 
 **Full setup path:** the existing interview flow below. After the user picks, give the fuller orientation described next, then proceed to Part 0.
 
@@ -226,7 +226,7 @@ Write a `## Role`, `## Who's using this`, and `## Available integrations` sectio
 
 After Part 0, check the company profile's primary jurisdiction:
 - Read `~/.claude/plugins/config/claude-for-legal/company-profile.md`
-- Check the `jurisdiction` or `Core jurisdictions` field
+- Check the `Primary jurisdiction`, `jurisdiction` or `Core jurisdictions` field
 
 **If PRIMARY JURISDICTION = "South Africa" (or "ZA" or matches SA):** fork to the SA interview path below.
 **Otherwise:** continue with the standard interview.
@@ -271,10 +271,10 @@ After Part 0, check the company profile's primary jurisdiction:
 
 ### Part 2: Build the configuration
 
-- Use ZA practice profile template from `jurisdictions/za/litigation-legal/practice-profile-template.md`
+- Use ZA practice profile template from `${CLAUDE_PLUGIN_ROOT}/jurisdictions/za/litigation-legal/practice-profile-template.md`
 - Populate sections from interview answers
 - Write to `~/.claude/plugins/config/claude-for-legal/litigation-legal/CLAUDE.md`
-- Include the overlay loading instruction: "After loading context, read `jurisdictions/za/litigation-legal/router.md` and load the listed overlays for this skill."
+- Copy the template's JURISDICTION OVERLAY, OVERLAY LOCATION, IF THE ROUTER CANNOT BE READ and OVERLAY STATUS paragraphs into the written profile unchanged.
 
 ---
 

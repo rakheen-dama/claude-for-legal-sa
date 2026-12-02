@@ -244,9 +244,10 @@ When all 8 steps are complete:
    3. Skill router
    4. Practice profile template
    5. Cold-start interview fork
-   6. Validation scripts (extend existing validators)
-   7. Scenario eval cases
-   8. Final validation run
+   6. Plugin delivery: the two symlinks in `{plugin}/jurisdictions/za/`, the overlay block in the template, and a version bump in `plugin.json` (ARCHITECTURE.md "Adding a New Practice Area", Step 8)
+   7. Validation scripts (extend existing validators; the delivery validator and install test find the plugin from its `router.md`)
+   8. Scenario eval cases
+   9. Final validation run
 
 ## State management — pause and resume
 

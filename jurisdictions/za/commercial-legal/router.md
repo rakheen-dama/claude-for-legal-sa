@@ -18,6 +18,10 @@ nda-review:
   topics: [contract-fundamentals, data-protection, confidentiality-and-restraint, dispute-resolution]
   statutes: [ecta, popia, prescription]
 
+review:
+  topics: [contract-fundamentals, liability-and-penalties, data-protection, competition-and-bbbee, confidentiality-and-restraint, dispute-resolution]
+  statutes: [cpa, vat, ecta, popia, conventional-penalties, competition, bbbee, prescription, copyright]
+
 cold-start-interview:
   topics: []
   statutes: [cpa, vat, ecta, popia, conventional-penalties, competition, bbbee, prescription, copyright]

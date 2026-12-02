@@ -95,7 +95,7 @@ Once the user has picked, orient them. Cover, in your own voice:
 
 The user picked quick or full in the preamble. Branch:
 
-**Quick start path:** ask only Part 0 (role, practice setting, integrations) and watchlist scope. Write the config with `[DEFAULT]` markers on everything else. Close with: "Done. You can start using the commands now. I've used sensible defaults for materiality threshold, digest cadence, and policy library structure. When a skill's output feels off, that's usually a default you should tune — it'll tell you which. Run `/regulatory-legal:cold-start-interview --full` anytime to do the whole interview, or `/regulatory-legal:cold-start-interview --redo <section>` to re-do one part."
+**Quick start path:** ask only Part 0 (role, practice setting, integrations) and watchlist scope. Write the config with `[DEFAULT]` markers on everything else. If the primary jurisdiction is South Africa, use the ZA template and copy its overlay paragraphs whether this is a quick or full setup. Close with: "Done. You can start using the commands now. I've used sensible defaults for materiality threshold, digest cadence, and policy library structure. When a skill's output feels off, that's usually a default you should tune — it'll tell you which. Run `/regulatory-legal:cold-start-interview --full` anytime to do the whole interview, or `/regulatory-legal:cold-start-interview --redo <section>` to re-do one part."
 
 **Full setup path:** the existing interview flow below.
 
@@ -184,7 +184,7 @@ After writing the Part 0 sections, check the company profile for jurisdiction:
 - Read `~/.claude/plugins/config/claude-for-legal/company-profile.md` → `Primary jurisdiction`
 - If the primary jurisdiction is **South Africa** (or ZA, or the user's company is SA-based based on the company profile answers):
 
-**Fork to the SA interview path.** The rest of this interview (Parts 1-3) uses SA-specific questions. The output writes to the ZA practice profile template at `${CLAUDE_PLUGIN_ROOT}/../../../jurisdictions/za/regulatory-legal/practice-profile-template.md` instead of the US template at `${CLAUDE_PLUGIN_ROOT}/CLAUDE.md`.
+**Fork to the SA interview path.** The rest of this interview (Parts 1-3) uses SA-specific questions. The output writes to the ZA practice profile template at `${CLAUDE_PLUGIN_ROOT}/jurisdictions/za/regulatory-legal/practice-profile-template.md` instead of the US template at `${CLAUDE_PLUGIN_ROOT}/CLAUDE.md`. Copy the template's JURISDICTION OVERLAY, OVERLAY LOCATION, IF THE ROUTER CANNOT BE READ and OVERLAY STATUS paragraphs into the written profile unchanged.
 
 If the primary jurisdiction is NOT South Africa, continue with the US interview path below (Parts 1-3 as written).
 
@@ -216,7 +216,7 @@ If the primary jurisdiction is NOT South Africa, continue with the US interview 
 
 **Regulator watchlist:**
 
-> 2. **Based on your domains, here are the SA regulators I'd put on your watchlist.** [Auto-populate from the domain → regulator mapping in `jurisdictions/za/regulatory-legal/topics/regulators.md`.] Confirm each, and for each one:
+> 2. **Based on your domains, here are the SA regulators I'd put on your watchlist.** [Auto-populate from the domain → regulator mapping in `${CLAUDE_PLUGIN_ROOT}/jurisdictions/za/regulatory-legal/topics/regulators.md`.] Confirm each, and for each one:
 >    - **Leading** (drives policy impact — you want to see everything from this regulator)
 >    - **Monitor** (track but lower priority — only material items surface)
 >    - **Remove** (not relevant)
@@ -383,7 +383,7 @@ If yes: configure as enrichment layer on top of free feeds. If no: free feeds ar
 
 **Step 3: Manual entry fallback**
 
-> If you ever see something in Law360, a newsletter, or from outside counsel that you want to run through the system — just paste it in and I'll diff it against your policies and track any gaps. You don't need a feed subscription for that to work.
+> If you ever see something in a legal news service, a newsletter, or from outside counsel that you want to run through the system — just paste it in and I'll diff it against your policies and track any gaps. You don't need a feed subscription for that to work.
 
 Record in the config that manual entry is enabled.
 

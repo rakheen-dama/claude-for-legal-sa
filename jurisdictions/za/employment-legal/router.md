@@ -30,6 +30,30 @@ policy-drafting:
   topics: [policy-and-handbook, dismissal]
   statutes: [bcea, lra, eea]
 
+internal-investigation:
+  topics: [investigation-privilege]
+  statutes: [lra, popia]
+
+investigation-open:
+  topics: [investigation-privilege]
+  statutes: [lra, popia]
+
+investigation-add:
+  topics: [investigation-privilege]
+  statutes: [lra, popia]
+
+investigation-memo:
+  topics: [investigation-privilege]
+  statutes: [lra, popia]
+
+investigation-query:
+  topics: [investigation-privilege]
+  statutes: [lra, popia]
+
+investigation-summary:
+  topics: [investigation-privilege]
+  statutes: [lra, popia]
+
 cold-start-interview:
   topics: []
   statutes: [bcea, lra, eea]

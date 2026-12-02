@@ -6,11 +6,12 @@ Reads each practice area's router.md, extracts the embedded YAML block, and
 verifies that every skill directory, topic file, and statute file referenced
 in the router actually exists.
 
-Also warns about orphaned topic files (present on disk but not referenced by
-any skill in the router).
+Also fails on orphaned topic files (present on disk but not referenced by
+any skill in the router), and on literal `jurisdictions/za/...` file paths in
+routers, practice-profile templates and topic files that do not exist.
 
-Exits 0 if all references resolve, 1 if any are missing or the router cannot
-be parsed.
+Exits 0 if all references resolve, 1 if any are missing, orphaned, or the
+router cannot be parsed.
 """
 import re
 import sys
@@ -141,26 +142,55 @@ def validate_practice_area(area: dict) -> int:
             if not statute_file.exists():
                 errors.append(f"{skill}: statute file not found: {statute_file.relative_to(REPO_ROOT)}")
 
+    # Orphaned topic files are errors
+    if topics_dir.is_dir():
+        existing_topics = {p.stem for p in topics_dir.glob("*.md")}
+        for orphan in sorted(existing_topics - all_referenced_topics):
+            errors.append(f"orphaned topic file not referenced by any skill: topics/{orphan}.md")
+
     if errors:
         print(f"FAIL: [{name}] router cross-reference errors", file=sys.stderr)
         for err in errors:
             print(f"  [{name}] {err}", file=sys.stderr)
         return 1
 
-    # Warn about orphaned topic files
-    if topics_dir.is_dir():
-        existing_topics = {p.stem for p in topics_dir.glob("*.md")}
-        orphaned = sorted(existing_topics - all_referenced_topics)
-        for orphan in orphaned:
-            print(f"WARN: [{name}] orphaned topic file not referenced by any skill: topics/{orphan}.md")
-
     skill_count = len(router)
     print(f"OK: [{name}] {skill_count} skills, all references resolve")
     return 0
 
 
+PATH_REF = re.compile(r"jurisdictions/za/[^\s`'\"()\[\]>,;|]+")
+
+
+def check_path_refs() -> int:
+    """Every literal jurisdictions/za/ path in overlay docs must exist."""
+    za = REPO_ROOT / "jurisdictions" / "za"
+    files = []
+    for area_dir in sorted(p for p in za.iterdir() if p.is_dir()):
+        files += [area_dir / "router.md", area_dir / "practice-profile-template.md"]
+        files += sorted((area_dir / "topics").glob("*.md"))
+    errors = []
+    for f in files:
+        if not f.exists():
+            continue
+        for lineno, line in enumerate(f.read_text().splitlines(), 1):
+            for m in PATH_REF.finditer(line):
+                ref = m.group(0).rstrip(".:!?*_")
+                if any(c in ref for c in "{<*"):
+                    continue
+                if not (REPO_ROOT / ref).exists():
+                    errors.append(f"{f.relative_to(REPO_ROOT)}:{lineno}: dead path reference: {ref}")
+    if errors:
+        print("FAIL: dead jurisdictions/za path references", file=sys.stderr)
+        for e in errors:
+            print(f"  {e}", file=sys.stderr)
+        return 1
+    print("OK: all literal jurisdictions/za path references resolve")
+    return 0
+
+
 def main() -> int:
-    rc = 0
+    rc = check_path_refs()
     for area in PRACTICE_AREAS:
         if validate_practice_area(area) != 0:
             rc = 1

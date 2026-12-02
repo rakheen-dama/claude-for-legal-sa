@@ -25,6 +25,8 @@ The SA employment law overlay (phase 1) ships without live MCP connections to SA
 - Filter by court (Labour Court, LAC, CC, SCA)
 - Filter by subject matter (employment, labour, discrimination, unfair dismissal)
 
+**AI-use restriction:** SAFLII and LawLibrary signal no AI use in robots.txt; permission or a licence is needed first.
+
 **Source attribution tag:** `[SAFLII]` — used only when citation appears in tool result this session
 
 ### 2. Department of Employment and Labour
