@@ -212,6 +212,15 @@ else
 fi
 echo ""
 
+echo "--- 11. Approved sign-off text still present ---"
+if python3 "$SCRIPT_DIR/check-signoff-integrity.py"; then
+    echo "PASS: approved text present or explained in project/signoff/superseded.yaml"
+else
+    echo "FAIL: approved sign-off text missing (see above)"
+    ERRORS=$((ERRORS + 1))
+fi
+echo ""
+
 echo "=== Results ==="
 if [ "$ERRORS" -eq 0 ]; then
     if [ "$SKIPPED" -gt 0 ]; then
