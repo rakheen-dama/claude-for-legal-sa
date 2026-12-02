@@ -141,11 +141,11 @@ The High Court has jurisdiction where:
 | Stage | Timeline |
 |---|---|
 | Summons / combined summons | Filing |
-| Notice of intention to defend | 10 business days |
+| Notice of intention to defend | 10 court days (at least 20 where the State, a Minister or a State official is sued) |
 | Plea | 20 business days |
 | Discovery | 20 business days after close of pleadings |
 | Pre-trial conference | Set down by Registrar |
-| Trial date allocated | 12-36 months after close of pleadings (varies by division) |
+| Trial date allocated | 12-36 months after close of pleadings (varies by division). Gauteng: only on a mediator's report under the Mediation Directive of 22 April 2025 (as amended); fresh enrolments within 18 months of a compliant request |
 | Trial | 1-10 days (depending on complexity) |
 | Judgment | Reserved; delivered 1-6 months after trial |
 

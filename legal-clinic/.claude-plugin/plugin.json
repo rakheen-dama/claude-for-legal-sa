@@ -1,6 +1,6 @@
 {
   "name": "legal-clinic",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Sets up the clinic under LPC rules and Legal Aid SA frameworks, onboards students, runs structured intake with SA court-system and procedure context, tracks deadlines with malpractice-aware caution, scaffolds research and memo work, and hands off cases at semester end. SA overlay: draft, unverified.",
   "author": {
     "name": "Anthropic"

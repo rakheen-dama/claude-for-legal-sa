@@ -81,7 +81,7 @@ Budget and cost tracking should separate attorney fees from counsel fees. Status
 
 After a costs order, the successful party's bill of costs is **taxed** (assessed) by the taxing master:
 - Disallows items not reasonably necessary for the litigation
-- Applies tariff rates for party-and-party taxation
+- Applies tariff rates for party-and-party taxation (in the High Court, counsel's fees on the scale A, B or C stated in the costs order, or scale A if none is stated: Uniform Rules 67A(3), 69(7))
 - Attorney-and-client taxation allows a wider range of charges
 
 ### Costs as a strategic factor

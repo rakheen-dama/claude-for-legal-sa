@@ -102,7 +102,7 @@ Family responsibility leave that is not taken during the annual leave cycle **la
 > Under the interim regime, for births, adoptions and surrogacy placements **on or after 3 October 2025**:
 > - A **single employed parent** is entitled to **four consecutive months'** parental leave.
 > - Where **both parents are employed**, they share an aggregate of **four months plus ten days**, taken consecutively or concurrently (each parent's portion in a single block); if they cannot agree how to divide it, it is split **as equally as possible**.
-> - The framework is **gender-neutral** and applies to biological, adoptive and commissioning parents alike.
+> - The framework is **gender-neutral** and applies to biological, adoptive and commissioning parents alike. **Adoptive parents:** the interim s25B(1) still limits adoption leave to the parent of a child **below the age of two**. The Court declared that limit invalid but suspended the declaration with the rest and did not read it out (order paras 3-5), so until Parliament acts an employee adopting an older child has no statutory adoption leave: flag it and check for remedial legislation.
 > - A **birth mother retains pregnancy protection**: she may begin leave up to **4 weeks before** the expected birth and **may not work for 6 weeks after** the birth unless certified fit; these periods count towards and are taken from the shared allocation.
 > - **UIF benefits are NOT yet aligned** — the Court did not read in a matching UIF Act amendment, so UIF maternity/parental benefits still follow the old categories pending legislation. This is a known, unsettled mismatch: **verify the current UIF position before advising.**
 >
@@ -240,3 +240,7 @@ Deductions that are not permitted include:
 - Deductions that reduce the employee's remuneration below the minimum wage (if a sectoral determination or bargaining council minimum applies).
 - Fines (unless provided for in a collective agreement).
 - Deductions without written consent.
+
+### Contributions to benefit funds (BCEA s34A)
+
+Amounts deducted for a pension, provident, retirement, medical aid or similar fund must reach the fund within **7 days** of the deduction, and employer contributions within 7 days of the end of the period they cover, unless the fund's rules require sooner (BCEA s34A). Since **13 January 2026** this applies to Pension Funds Act retirement funds too (GN 6994, GG 53951, withdrawing the 2003 exclusion), so labour inspectors can enforce late retirement-fund payments. See `jurisdictions/za/statutes/bcea.yaml` → `benefit_fund_contributions_2026`.

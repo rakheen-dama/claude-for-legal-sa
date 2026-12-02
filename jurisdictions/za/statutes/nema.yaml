@@ -38,5 +38,16 @@ sections:
     ref: "NEMA s24G"
     value: "administrative fine for commencing listed activity without authorisation"
     effective_from: "2014-06-02"
+    effective_until: "2023-06-29"
+    effect: "A person who commenced a listed activity without the required environmental authorisation could apply for rectification under s24G. The applicant had to pay an administrative fine, determined by the competent authority and not exceeding R5 million, before the application was decided (s24G(4)); the competent authority could also direct specified remedial measures."
+    note: "Superseded by administrative_fines_2023 (cap raised to R10 million). Retained for temporal queries."
+
+  administrative_fines_2023:
+    ref: "NEMA s24G(1), (4), as amended by NEMLAA 2 of 2022 s5; Proclamation 125 of 2023 (GG 48869)"
+    value: 10000000
+    currency: ZAR
+    unit: "maximum administrative fine"
+    effective_from: "2023-06-30"
     effective_until: null
-    effect: "A person who commences a listed activity without the required environmental authorisation may apply for rectification under s24G. The competent authority may impose an administrative fine and require the applicant to take specified remedial measures."
+    effect: "A person who started a listed or specified activity without an environmental authorisation, or a waste management activity without a waste management licence, or who controls or is successor in title to land on which another person did so, may apply for rectification under s24G(1). The competent authority must direct the applicant to cease the activity (unless cessation would cause serious environmental harm), assess and remedy its impacts, undertake public participation and compile a report. The applicant must pay an administrative fine, determined by the competent authority and not exceeding R10 million, before the application is decided (s24G(4))."
+    note: "Draft amendments to the s24G fine regulations, to align them with the amended section (GN 7486 GG 54694, 15 May 2026), were published for comment only; apply the existing fine regulations until final amendments are gazetted."

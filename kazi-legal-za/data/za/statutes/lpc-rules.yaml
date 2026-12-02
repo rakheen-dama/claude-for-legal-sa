@@ -42,22 +42,34 @@ sections:
     effect: "The clinic must handle a reasonably wide range of work. The Council may direct the clinic to require candidates to attend approved training courses in areas not adequately covered."
 
   annual_fee_practitioner:
-    ref: "LPC Rule 4.1.1"
-    value: 2500
+    ref: "LPC Rules rule 4.1 (2025 amounts as shown in the 'FEES 2025' column of LPC Notice 3682 of 2025, GG 53814)"
+    value: 4980
     currency: "ZAR"
     unit: "per year"
     effective_from: null
-    effective_until: null
-    effect: "Practising legal practitioners pay R2,500 annual fee to the Council. First-year practitioners pay R1,500."
+    effective_until: "2025-12-31"
+    effect: "Closed historical entry. In 2025 the annual fee payable to the Council (VAT inclusive) was R4,980 for every tier other than practitioners practising for less than 3 years (see annual_fee_first_year)."
+    note: "The earlier R2,500 figure had no traceable source and was replaced. Superseded by annual_fee_2026 from 2026-01-01."
 
   annual_fee_first_year:
-    ref: "LPC Rule 4.1.1 proviso"
-    value: 1500
+    ref: "LPC Rules rule 4.1 (2025 amounts as shown in the 'FEES 2025' column of LPC Notice 3682 of 2025, GG 53814)"
+    value: 2135
     currency: "ZAR"
     unit: "per year"
     effective_from: null
+    effective_until: "2025-12-31"
+    effect: "Closed historical entry. In 2025 legal practitioners practising for less than 3 years paid an annual fee of R2,135 (VAT inclusive)."
+    note: "The earlier R1,500 first-year figure had no traceable source and was replaced. Superseded by annual_fee_2026 from 2026-01-01."
+
+  annual_fee_2026:
+    ref: "LPC Rules rule 4.1; LPC Notice 3682 of 2025 (GG 53814, 12 December 2025), Schedule 1"
+    value: "R2,295 (less than 3 years); R5,355 (over 4-10 years); R5,900 (11-20 years); R6,350 (21 years and above); R6,800 (Senior Counsel)"
+    currency: "ZAR"
+    unit: "per year, VAT inclusive"
+    effective_from: "2026-01-01"
     effective_until: null
-    effect: "Legal practitioners in their first year of practice pay a reduced annual fee of R1,500."
+    effect: "From 1 January 2026 the annual fee payable to the Council by all legal practitioners is tiered by years of practice: R2,295 for less than 3 years, R5,355 for over 4 to 10 years, R5,900 for 11 to 20 years, R6,350 for 21 years and above, and R6,800 for Senior Counsel."
+    note: "As gazetted, Schedule 1 states no tier for practitioners practising between 3 and 4 years; confirm the amount with the LPC."
 
   duty_to_report_dishonest_conduct:
     ref: "LPC Rule 54.36"

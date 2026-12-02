@@ -159,6 +159,14 @@ sections:
     effective_from: "2015-01-01"
     effective_until: null
     effect: "An employee employed on a fixed-term contract is dismissed if the employee reasonably expected the employer (i) to renew the contract on the same or similar terms, but the employer offered to renew it on less favourable terms or did not renew it; or (ii) to retain the employee in employment on an indefinite basis on otherwise the same or similar terms, but the employer offered to retain the employee on less favourable terms or did not offer to retain the employee."
+    note: "A clause saying the employee has no expectation of renewal is relevant but not decisive: the expectation is judged on all the facts, such as the contract's renewal terms, assurances by management, the treatment of comparable employees and the ongoing nature of the work (Naidoo v Tshwane University of Technology, LAC A2025/172473, 27 August 2026, paras 27-33)."
+
+  fixed_term_below_threshold_2015:
+    ref: "LRA s198B, inserted by Labour Relations Amendment Act 6 of 2014"
+    value: "fixed term beyond three months needs a justifiable reason; otherwise deemed indefinite"
+    effective_from: "2015-01-01"
+    effective_until: null
+    effect: "For an employee earning at or below the BCEA s6(3) threshold, an employer may employ the employee on a fixed-term contract, or successive fixed-term contracts, for longer than three months only if the work is of limited or definite duration or the employer can demonstrate another justifiable reason (s198B(3); examples in s198B(4)). A contract concluded or renewed in contravention is deemed to be of indefinite duration (s198B(5)); the deeming operates by law, so the expiry of the term is no defence (Maphosa v New Model Private College, LAC A2025/132542, 28 May 2026, paras 23-25). The offer must be in writing and state the reason (s198B(6)), and the employer must prove the justifiable reason (s198B(7)). Section 198B does not apply to employers with fewer than 10 employees, or fewer than 50 in a business under two years old (with exceptions), or to fixed terms permitted by statute, sectoral determination or collective agreement (s198B(2))."
 
   unfair_labour_practice:
     ref: "LRA s186(2)"
@@ -174,3 +182,4 @@ sections:
     effective_from: null
     effective_until: null
     effect: "An employee retrenched for operational requirements is entitled to severance pay equal to at least one week's remuneration for each completed year of continuous service with the employer."
+    note: "An employee who unreasonably refuses the employer's offer of alternative employment, with that employer or any other employer, is not entitled to severance pay (BCEA s41(4)). This includes a higher amount agreed in the contract, because s41(2) obliges the employer to pay the agreed amount (NUMSA v SCAW South Africa (Pty) Ltd [2026] ZASCA 126 paras 50-52). Reasonableness is judged objectively on the facts (para 61)."

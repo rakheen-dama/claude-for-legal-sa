@@ -220,6 +220,8 @@ The standard VAT rate is **15%** (VAT Act s7(1); see `statutes/vat.yaml` → `st
 
 A foreign supplier of electronic services must register for SA VAT if the value of electronic services supplied to SA recipients exceeds **R1 million** in any consecutive 12-month period (VAT Act s23(1A); Electronic Services Regulations GN 429 GG 42316; see `statutes/vat.yaml` → `electronic_services_registration_threshold`).
 
+> **Pending increase (not yet law).** Bill B34-2026 (introduced 21 October 2026, not yet passed) would raise this threshold, and the general s23(1)(a) threshold, to **R2.3 million**, and the voluntary threshold (s23(3)(b)) from R50 000 to R120 000, deemed effective from 1 April 2026. SARS already processes new registrations on the higher figures from 1 April 2026, although the Act has not been amended (SARS Budget 2026 FAQ). Until the Bill is enacted, state both: the Act says R1 million; SARS administers R2.3 million. Check the Bill's status before advising.
+
 ### B2B exclusion
 
 A foreign supplier is excluded from the obligation to register and charge SA VAT if the supplier supplies electronic services **solely** to SA recipients that are registered VAT vendors. This is the B2B exclusion.

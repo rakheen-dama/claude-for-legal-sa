@@ -1,4 +1,5 @@
 - id: UW01
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Copyright and Performers'' Protection Amendment Bills: still referred to the ConCourt, no corrected Bill'
   verdict: not_yet_law
   law: 'Neither Bill is law. After Ex parte President [2026] ZACC 26 (26 June 2026) struck down s12D(1)-(5), Parliament has not passed a corrected Bill: its Proceedings on Bills of 27 November 2026 still lists B13F-2017 and B24F-2016 as ''Referred to CC''. The Copyright Act 98 of 1978 governs. The entry is right; only the date changes.'
@@ -38,6 +39,7 @@
   - 'None: copyright.yaml already treats the Bills as not law (batch 3).'
   confidence: high
 - id: UW02
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Labour Law Amendment Bill, 2025: a draft for comment, not tabled'
   verdict: not_yet_law
   law: The 'Labour Law Amendment Bill, 2025' (printed as the Employment Laws Amendment Bill, 2025) was published only for public comment (GenN 3801, GG 54220, 26 February 2026; 30 days). The notice says publication 'precedes the formal introduction of the Bill to Parliament'. It is not on Parliament's Proceedings on Bills of 27 November 2026. The Deputy Minister said on 11 November 2026 that it goes back to NEDLAC, then to the State Law Advisers and Parliament, with promulgation expected in 2028. 'Tabled; before Portfolio Committee' is wrong, the bill/3959 link is not a bill page, and the Bill amends the BCEA, EEA, UIA and NMWA, not the LRA.
@@ -112,6 +114,7 @@
   confidence: high
   second_opinion: Perplexity search results (DEL Budget Vote speech, saueo note of 16 November 2026, Hire Resolve 3 November 2026) agree the Bills were gazetted for comment and are pre-parliamentary, expected to be promulgated in 2028. I verified the gazette by OCR and the DEL speech; the 27 November tracker has no such Bill.
 - id: UW03
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Labour Relations Amendment Bill, 2025: a draft for comment, not in committee'
   verdict: not_yet_law
   law: 'The Labour Relations Amendment Bill, 2025 was published for comment in the same Gazette (GG 54220, 26 February 2026) and has not been introduced. Its main proposals: CCMA rules for s189A facilitation; repeal of s189A(13)-(18) so that, after facilitation, the fairness of a large-scale retrenchment is referred to the Labour Court under s191; no s188 protection for new employees in their first three months or a longer reasonable probation; employees earning above a s208A threshold may seek reinstatement only for automatically unfair dismissals (s193(2A)). ''Committee deliberations ongoing'' is wrong; the labour.gov.za link returns 404; the ''fixed-term contract regulations and labour broker provisions under s198'' description is not borne out by the memorandum I read.'
@@ -183,6 +186,7 @@
   - The dependent-contractor proposals in the memorandum (para 2.44) are not summarised; add when a tabled text exists.
   confidence: high
 - id: UW04
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Small Claims Court limit R30 000: closed entry, date only'
   verdict: confirmed
   law: The Small Claims Courts limit is R30 000 from 1 August 2026 (GoN 7717, GG 55038, 20 July 2026, ss15-16), already in small-claims.yaml (monetary_jurisdiction_2026). The closed entry is right; only last_checked changes.
@@ -206,6 +210,7 @@
   - None.
   confidence: high
 - id: UW05
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'POPIA/PAIA amendments: proposals only, nothing published for comment'
   verdict: not_yet_law
   law: No POPIA or PAIA amendment Bill or draft has been published for comment. The Regulator's 2024/25 Annual Report says its PAIA proposals went to DoJ&CD and some were taken into the Judicial Matters Amendment Bill [B8-2025], but not those on enforcement powers; in August 2026 it said it was reviewing PAIA again. The existing status ('published proposed amendments for public comment 2025/26') is unsupported, and the source link is the old justice.gov.za page.
@@ -262,6 +267,7 @@
   confidence: medium
   second_opinion: Perplexity and the audit pointed to Werksmans (Aug 2026) saying proposals were still to be submitted; I verified the Regulator's own annual report and August 2026 address. Neither shows a published draft.
 - id: UW06
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Expropriation Act 13 of 2024: not in operation; challenge pending'
   verdict: not_yet_law
   law: 'The Act was assented to on 20 December 2024 and published in GG 51964 on 24 January 2025 (not ''assented 23 January 2025''). It comes into operation on a date the President fixes by proclamation (s31(1)); none was found at 2 December 2026, so the Expropriation Act 63 of 1975 still applies. Constitutional challenges are pending in the Western Cape High Court (official reference: NA question 4678, 21 August 2026); no judgment found. The gov.za source link returns an HTML page, not the Act.'
@@ -329,6 +335,7 @@
   confidence: medium
   second_opinion: Perplexity results (Citoyen, 11 November 2026; agrisa) say no proclamation and no judgment, with the hearing on 3-7 August 2026. I verified the assent date and s31 in the Act and the pending challenge in a parliamentary question; the hearing dates and parties are from press reports only, so the entry names the parties without dates. The gov.za commencement search is an index, not the Gazette itself.
 - id: UW07
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'FICA: no 1 January 2026 commencement; s30 cash-conveyance reporting commenced 1 July 2026'
   verdict: confirmed
   law: 'No FIC Act commencement on 1 January 2026 was found: the gov.za commencement notices and the Act''s commencement history show Proc 111 (1 February 2023) and then Proc 317, which brought ss30, 54, 55 and 70 into effect on 1 July 2026. GN R7577 (GG 54820, 12 June 2026, effective 1 July 2026) sets the threshold at R100 000. A person conveying cash or bearer negotiable instruments above the prescribed amount into or out of the Republic must report it on demand to an authorised official (SARS Customs), who must send the report to the Centre (s30). The overlay (fica.yaml) does not yet reflect s30, so the entry is not marked ''promoted''.'
@@ -394,6 +401,7 @@
   confidence: high
   second_opinion: Perplexity found no 1 January 2026 FIC Act commencement; LexisNexis-style commencement histories (lawexplorer) list Proc 111 (2023) and Proc 317 (2026) only. I verified Proc 317 and GN R7577 in the Gazette.
 - id: UW08
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Add: Employment Services Amendment Bill [B16-2026]'
   verdict: not_yet_law
   law: The Employment Services Amendment Bill [B16-2026] was introduced on 29 May 2026 and is before the Portfolio Committee on Employment and Labour. On 25 November 2026 the committee was briefed on public submissions; provincial hearings are expected in the first quarter of 2027. It would regulate employment of foreign nationals (quotas by sector, occupation or region, employer obligations, skills transfer, enforcement). Until enacted, ss8-9 of the Employment Services Act 4 of 2014 govern.
@@ -446,6 +454,7 @@
   - No statute YAML for the Employment Services Act; nothing to promote.
   confidence: high
 - id: UW09
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Add: Protected Disclosures Bill, 2026 (draft)'
   verdict: not_yet_law
   law: DoJ&CD published a draft Protected Disclosures Bill, 2026 on 9 April 2026 (comment closed 14 May 2026; no extension). It would repeal and replace the Protected Disclosures Act 26 of 2000. It had not been introduced by 27 November 2026.
@@ -499,6 +508,7 @@
   - No pda.yaml; legal-aid-sa listed because the Bill inserts s22A into the Legal Aid South Africa Act.
   confidence: high
 - id: UW10
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Add: EE s15A sectoral targets litigation (Part B and other challenges pending)'
   verdict: not_yet_law
   law: 'The s15A sectoral numerical targets (GN 6124, GG 52514) and the 2025 EE Regulations are in force: only NEASA and Sakeliga''s interim interdict (Part A) has been decided, dismissed by the High Court (28 August 2025), with leave refused by the SCA (13 March 2026) and the Constitutional Court (22 May 2026, CCT 86/26). Pending: Part B (s15A unconstitutional), DA v Minister (s15A and s75 tagging, heard 6 May 2025), Solidarity''s contempt and review applications, BUSA (including EEA s53) and SASA.'
@@ -557,6 +567,7 @@
   confidence: high
   second_opinion: Perplexity results (CDH case-law book, insignis 22 November 2026) agree only Part A is decided and list the same pending matters. A Labour Court roll for 1 December 2026 lists Solidarity 2025-117598 on the motion roll; I did not treat that as a decision.
 - id: UW11
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Add: draft reviewed EE-plan Code (GN 7719)'
   verdict: not_yet_law
   law: On 24 July 2026 the Minister published a Draft Reviewed Code of Good Practice on the Preparation, Implementation and Monitoring of the EE Plan for 60 days' comment (GN 7719, GG 55046, EEA s55(1)). No final Code had been found by 2 December 2026.
@@ -590,6 +601,7 @@
   - eea.yaml note per unrated-employment UE08.
   confidence: high
 - id: UW12
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Add: 2027 national minimum wage review'
   verdict: not_yet_law
   law: The 2027 national minimum wage is not yet set. The Commission invited representations by 4 September 2026 (GN R7772, GG 55135). Its report recommending CPI plus 1% from 1 March 2027 was reportedly gazetted for comment on 2 December 2026 (comments by 11 January 2027); I could not locate that Gazette. The Minister fixes the rate by notice (NMWA s6(5)). R30.23 an hour applies until then.
@@ -635,6 +647,7 @@
   - When the Gazette notice is found, replace 'reported' with the GN number; unrated-employment UE09 covers bcea/sectoral-determinations refs.
   confidence: medium
 - id: UW13
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Add: UIF and COID Amendment Bills (pre-publication)'
   verdict: not_yet_law
   law: 'Neither Bill has been published for comment or introduced. DEL (19 May 2026): both passed SEIAS; the UIF Bill has Chief State Law Adviser certification and both are in the cluster and Cabinet stages. DEL (1 July 2026): the UIF Bill passed the Economic and Social Clusters and goes to Cabinet before public comment; the COID Bill depends on certification. They support turning the UIF and Compensation Fund into standalone public entities.'
@@ -685,6 +698,7 @@
   confidence: medium
   second_opinion: Perplexity surfaced the DEL speeches and EXCO write-up; I read them. No published draft found; detail of the Bills' content is unknown, so none is stated.
 - id: UW14
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Add: AML/CFT General Laws Amendment Bill [B15B-2026]'
   verdict: not_yet_law
   law: The General Laws (Anti-Money Laundering and Combating Terrorism Financing) Amendment Bill was introduced on 27 May 2026, reported with amendments by the Standing Committee on Finance (B15A, 13 November 2026), passed by the National Assembly on 24 November 2026 as B15B and sent to the NCOP; the NCOP Select Committee held hearings on 2 December 2026. Among other things it extends the FIC Act record-keeping period from five to seven years (s23).
@@ -750,6 +764,7 @@
   - 'unrated-commercial UC03: s30 copy to the Centre gets a prescribed period under this Bill.'
   confidence: high
 - id: UW15
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Add: Conduct of Financial Institutions Bill (COFI)'
   verdict: not_yet_law
   law: National Treasury gave notice of the intended introduction of the Conduct of Financial Institutions Bill, 2026 and published its explanatory summary on 17 April 2026 (Notice 7376, GG 54520). The Bill had not been tabled by 27 November 2026 (not in Parliament's Proceedings on Bills).
@@ -791,6 +806,7 @@
   confidence: high
   second_opinion: Perplexity results (Moonstone 2 November 2026; Bloomberg 13 November 2026) say COFI is certified and about to be tabled but not yet tabled. The 27 November tracker confirms no COFI Bill number.
 - id: UW16
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Add: draft Capital Flow Management Regulations, 2026'
   verdict: not_yet_law
   law: Draft Capital Flow Management Regulations, 2026 (to replace the Exchange Control Regulations, 1961 under the Currency and Exchanges Act 9 of 1933) were published for comment on 17 April 2026 (GN 7375, GG 54520). In the MTBPS (21 October 2026) the Minister said a different approach was needed and a revised second draft would be published. Not in force.
@@ -830,6 +846,7 @@
   - 'unrated-commercial UC04 (exchange control allowance) is unaffected: the 1961 Regulations still apply.'
   confidence: high
 - id: UW17
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Add: draft B-BBEE Codes (Transformation Fund) and draft B-BBEE Regulations'
   verdict: not_yet_law
   law: On 29 January 2026 the Minister published draft amendments to the B-BBEE Codes for 60 days' comment (GG 54032), including Draft Statement 400, under which a measured entity could contribute 3% of NPAT to a Transformation Fund instead of its own enterprise and supplier development. No final Codes were found. On 13 November 2026 draft amended B-BBEE Regulations were published for 30 days' comment (GenN 4259, GG 55718).
@@ -877,6 +894,7 @@
   - 'bbbee.yaml: no change until final.'
   confidence: high
 - id: UW18
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Add: PRECCA Amendment Bill [B19-2026] (private member''s Bill)'
   verdict: not_yet_law
   law: B19-2026 (Ms DE James, MP) was introduced on 16 July 2026 and tagged on 19 August 2026; it is before the Justice committee. It would add minimum sentences and lower the s34 reporting threshold to R30 000. precca.yaml already notes it as a Bill.
@@ -922,6 +940,7 @@
   - precca.yaml reporting_threshold note already says B19-2026 is not enacted; no change.
   confidence: high
 - id: UW19
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Add: Companies Amendment Act 16 of 2024 provisions not in force (ss26, 72(6B), 72(12), 118 etc.)'
   verdict: not_yet_law
   law: 'Act 16 of 2024 commences by proclamation (s25). Only Proc 238 (27 December 2024) and Proc 313 (22 May 2026; ss30A, 30B) have been issued. Not commenced at 2 December 2026 (approved batch-2 analysis): Act 16 ss1(a), 3, 4, 7, 8, 13(b) (as to s72(6B)), 13(f) (as to s72(12)), 16, 22 and 24, which amend Companies Act ss25, 26, 33, 38A, 72(6B), 72(12), 118 and 195. The gov.za commencement index lists no later Companies Amendment Act proclamation.'
@@ -970,6 +989,7 @@
   confidence: medium
   second_opinion: Audit and Perplexity (Strauss Daly, Nov 2026) agree s26 and s118 changes are uncommenced. I relied on the proclamations and the gov.za commencement index; the Gazette index itself was not searched page by page.
 - id: UW20
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Add: Competition Act s18A (foreign mergers, national security) not commenced'
   verdict: not_yet_law
   law: s18A was inserted by s14 of the Competition Amendment Act 18 of 2018, which commences by proclamation. Procs 46 (2019) and 10 (2020) left s14 out; no later proclamation was found (approved batch-2 item). competition.yaml already marks it not in operation.
@@ -1009,6 +1029,7 @@
   - competition.yaml already 'Not in operation' (batch 2); no change.
   confidence: high
 - id: UW21
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Add: Cybercrimes Act provisions not in force (Part VI ss20-23; ss38(1)(d)-(f), 40(3)-(4), 41-44; s54)'
   verdict: not_yet_law
   law: Proc R42 of 2021 brought most of the Cybercrimes Act into force on 1 December 2021 but excluded Part VI of Chapter 2 (ss20-23, protection orders), ss38(1)(d)-(f), 40(3)-(4) and 41-44, s54 (reporting by ECSPs and financial institutions) and some Sexual Offences Act amendments. No later commencement found (DoJ&CD Gazette notice lists to 29 November 2026; gov.za Act page).
@@ -1049,6 +1070,7 @@
   - cybercrimes.yaml already notes s54 and ss41-44 are not in force; Part VI (ss20-23) is not in the YAML, so nothing to change.
   confidence: high
 - id: UW22
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Add: Legal Practice Amendment Bill, 2026 (draft)'
   verdict: not_yet_law
   law: DoJ&CD published a draft Legal Practice Amendment Bill, 2026 for comment (GenN 4088, GG 55166, 7 August 2026; comments by 11 September 2026). Among other things it would let the LPC assess the reasonableness of fees for non-litigious work. Not introduced at 27 November 2026.
@@ -1095,6 +1117,7 @@
   - 'lpa.yaml: no change until enacted.'
   confidence: high
 - id: UW23
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Add: Judicial Matters Amendment Bill [B8-2025]'
   verdict: not_yet_law
   law: B8-2025 was introduced on 12 March 2025 and is before the Justice committee (public hearings 3 June 2026; department response 23 September 2026; CLSO briefing 10 November 2026). As introduced it amends PAIA (manuals, information-officer details, SARS records), PRECCA, the Child Justice Act and the LPA. The audit's 'committee agreed to a PAIA s78(5)' could not be verified from an official text; PMG records only a proposed amended PAIA court rules discussion.
@@ -1145,6 +1168,7 @@
   confidence: medium
   second_opinion: Perplexity and the audit cite an ANIC report that the committee agreed to a PAIA s78(5) on 3 June 2026; I found no official text of that amendment, so the entry does not state it.
 - id: UW24
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Add: PIE Amendment Bill [B6-2023] (private member''s Bill, revived)'
   verdict: not_yet_law
   law: B6-2023 (Ms EL Powell, MP) was introduced on 29 March 2023, lapsed and was revived on 29 October 2024; it is before the Human Settlements committee (PMG; Proceedings on Bills, 27 November 2026). It would criminalise inciting unlawful occupation even without payment, extend the factors a court must consider before eviction and let courts order alternative accommodation for a stated period.
@@ -1190,6 +1214,7 @@
   - No PIE statute file; litigation/clinic eviction text unaffected.
   confidence: high
 - id: UW25
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Add: Children''s Amendment Bill, 2025 (DSD draft, GG 53426)'
   verdict: not_yet_law
   law: 'The Minister of Social Development published a draft Children''s Amendment Bill, 2025 for 30 days'' comment (GoN 6677, GG 53426, 26 September 2025): children''s privacy, unmarried fathers'' rights, a Registrar of the National Child Protection Register, abandoned children, adoption, child abduction and surrogacy. Not introduced (the only 2026 Children''s Bill in Parliament is the DBE''s B36-2026, UW26).'
@@ -1231,6 +1256,7 @@
   - 'childrens-act.yaml: none until enacted.'
   confidence: high
 - id: UW26
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Add: Children''s Amendment Bill [B36-2026] (early childhood development)'
   verdict: not_yet_law
   law: 'The Minister of Basic Education introduced the Children''s Amendment Bill [B36-2026] on 23 November 2026 (explanatory summary GG 55735, 12 November 2026); it is before the Portfolio Committee on Basic Education. It would consolidate ECD regulation under the DBE: ECD strategy, data, funding, norms and standards, registration and conditional registration, organs of state''s duties.'
@@ -1271,6 +1297,7 @@
   - 'childrens-act.yaml: none until enacted.'
   confidence: high
 - id: UW27
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Add: Rules Board proposal on exceptions (Uniform Rule 23(1), MCR 19(1))'
   verdict: not_yet_law
   law: 'The Rules Board invited comment (letter of 6 July 2026, comments by 4 September 2026) on amending Uniform Rule 23(1) to require prior notice for all exceptions, including no-cause-of-action exceptions, and a lapsing mechanism for exceptions not pursued, with consequential MCR 19(1) changes. Not promulgated: at present only vague-and-embarrassing exceptions need prior notice in the High Court.'
@@ -1304,6 +1331,7 @@
   - No Uniform Rules YAML; litigation topics unaffected until promulgated.
   confidence: high
 - id: UW28
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Add: LPC draft rule and Code amendments of 13 November 2026 (succession planning; ADR briefs)'
   verdict: not_yet_law
   law: On 13 November 2026 the LPC published for comment proposed Rules 47.7.3 and 54.37 (sole practitioners with trust accounts must designate an alternative practitioner to take over files on death or incapacity) and Code of Conduct paragraphs 18.23 and 46.6 (succession clause in mandates and fee agreements) and paragraphs 1.2A, 1.20A, 27.3A, 27.3B etc. (briefs from arbitration and mediation bodies). Comments by 14 December 2026 (rules) and 30 November 2026 (code notices).
@@ -1346,6 +1374,7 @@
   - 'lpc-rules.yaml: none until final.'
   confidence: high
 - id: UW29
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Add: national AI policy (draft withdrawn; redraft pending)'
   verdict: not_yet_law
   law: South Africa has no AI statute or adopted AI policy. The draft National AI Policy (GN 3880, GG 54477, 10 April 2026) was withdrawn in its entirety by Notice 3978 (GG 54840, 12 June 2026). DCDT's amended 2026/27 APP plans a redraft by an expert review panel for submission to Cabinet.
@@ -1383,6 +1412,7 @@
   - An ai-governance overlay is an audit GAP item, not a watchlist edit.
   confidence: high
 - id: UW30
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Add: White Paper on Audio and Audiovisual Media Services and Online Safety (draft)'
   verdict: not_yet_law
   law: The third Draft White Paper on Audio and Audiovisual Media Services and Online Safety was published for final comment on 11 July 2025 (GenN 3369, GG 52972). DCDT's amended 2026/27 APP still targets submitting the final White Paper to the Minister; no final policy found.
@@ -1422,6 +1452,7 @@
   - 'The audit''s ''under-16 social media ban'' is a campaign, not a Bill or draft: not added.'
   confidence: medium
 - id: UW31
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Add: DBE v Information Regulator (matric results) appeal to the SCA'
   verdict: not_yet_law
   law: The Gauteng full court set aside the Regulator's enforcement and R5m infringement notices against the DBE on 12 December 2025 and refused leave on 3 June 2026; the Regulator approached the SCA, and a party (AfriForum) announced on 18 September 2026 that leave was granted. No SCA order or hearing date found (batch-3 approved item).
@@ -1461,6 +1492,7 @@
   - Privacy topics already carry 'SCA appeal pending' wording (batch 3).
   confidence: medium
 - id: UW32
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Add: Information Regulator transborder guidance note and gated-access code (drafts)'
   verdict: not_yet_law
   law: The Regulator published a proposed own-initiative Code of Conduct on processing personal information at gated accesses (s61(2) notice, GG 54594, 30 April 2026; comments extended to 29 May 2026); no final code is on its register. A Guidance Note on transborder flows was developed but not consulted on (Annual Report 2024/25) and is planned in its strategic plan.
@@ -1513,6 +1545,7 @@
   - 'The impact-assessment guidance note in the register is not added: see UW39.'
   confidence: medium
 - id: UW33
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Add: CPA opt-out registry: draft compliance guidelines; consumer blocking from May 2027'
   verdict: not_yet_law
   law: Direct marketers had to register with the National Opt-Out Registry from 15 September to December 2026; cleansing runs December 2026 to April 2027; consumers can register pre-emptive blocks from May 2027 (dtic/NCC). The NCC published draft Guidelines for compliance with the Opt-Out Registry Regulations for 15 days' comment (GN 7981, GG 55465, 2 October 2026); no final guidelines found.
@@ -1553,6 +1586,7 @@
   - Topic text on the registry was settled in batch 3; no change.
   confidence: medium
 - id: UW34
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Add: PA intention to withdraw Banks Act Directive 2 of 2019 (cyber incident reporting)'
   verdict: not_yet_law
   law: FSCA-PA Joint Communication 5 of 2026 (31 August 2026) says the PA will initiate the withdrawal of Banks Act Directive 2 of 2019 (reporting of material IT and cyber incidents), now overlapping the Joint Standards notification Determination in force from 1 September 2026. Directive 5 of 2026 (withdrawing other directives, 12 October 2026) does not include it, so Directive 2/2019 still applies.
@@ -1592,6 +1626,7 @@
   - fsr.yaml note (batch 3) already says the PA is to start withdrawing Directive 2/2019; no change.
   confidence: high
 - id: UW35
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Add: online gambling reform (National Gambling Amendment Bill B27D-2018; DTIC policy)'
   verdict: not_yet_law
   law: Online casino-style gambling remains unlawful (National Gambling Act s11; the 2008 Amendment Act never commenced). The National Gambling Amendment Bill [B27D-2018] is revived and on the NA and NCOP order papers (27 November 2026). In October 2026 the NGB told Parliament interactive gambling is prohibited and it had issued a compliance notice to provincial authorities on remote gambling servers. The DTIC reportedly recommended legalising online gambling on 18 November 2026 (policy to go out for comment); not verified from an official text.
@@ -1639,6 +1674,7 @@
   confidence: medium
   second_opinion: Perplexity results (next.io 27 November 2026; betclearly 24 November 2026) report the DTIC slide of 18 November 2026 and say the DA's Remote Gambling Bill B11-2024 lapsed on 21 May 2024. I verified the tracker and the BRRR; the DTIC slide itself was not found, so it is reported only.
 - id: UW36
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Add: prescribed rate of interest: next change possible after the 28 January 2027 MPC'
   verdict: not_yet_law
   law: The prescribed rate is the repo rate plus 3.5 percentage points (Prescribed Rate of Interest Act s1(2)), effective from the first day of the second month after the SARB's determination. The repo rate was held at 7.25% on 19 November 2026, so 10.75% (from 1 November 2026) continues. The next MPC decision is on 28 January 2027; any change would take effect on 1 March 2027.
@@ -1690,6 +1726,7 @@
   - prescribed-rate-of-interest.yaml#prescribed_rate_2026_11 (10.75% from 2026-11-01) stays open; act only after 28 January 2027.
   confidence: high
 - id: UW37
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Add: VAT registration thresholds Bill [B34-2026] (R2.3m / R120 000)'
   verdict: not_yet_law
   law: Clause 21 of the Rates and Monetary Amounts and Amendment of Revenue Laws Bill [B34-2026] would raise the VAT registration thresholds (R1m to R2.3m compulsory, R50 000 to R120 000 voluntary), deemed in operation from 1 April 2026. The Bill was introduced on 21 October 2026 and is before the Finance committee (27 November 2026). SARS already administers new registrations on the new figures. (Watchlist need from unrated-commercial UC01.)
@@ -1735,6 +1772,7 @@
   - vat.yaml change belongs to UC01 on assent.
   confidence: high
 - id: UW38
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Add: draft amendment of the NEMA s24G fine regulations (GN 7486, GG 54694)'
   verdict: not_yet_law
   law: On 15 May 2026 the Minister published for 30 days' comment draft amendments to the regulations on determining s24G administrative fines, following the NEMLAA 2022 changes (cap R10m from 30 June 2023). Not final. (Watchlist need from unrated-commercial UC05.)
@@ -1768,6 +1806,7 @@
   - nema.yaml s24G cap is UC05.
   confidence: medium
 - id: UW39
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Rejected: register leads not added to the watchlist'
   verdict: rejected
   law: 'Not added: (1) Remote Gambling Bill: the DA''s B11-2024 lapsed on 21 May 2024 and no remote gambling Bill is before Parliament (Proceedings on Bills, 27 November 2026); online gambling reform is tracked in UW35. (2) Information Regulator guidance note on impact assessments: no official draft or plan found (the 2024/25 annual report and strategic plan name only the transborder note, UW32). (3) FICA ''further amendment provisions eff 1 Jan 2026'': no such commencement exists; replaced in UW07. (4) Under-16 social media ban (audit note): a campaign, not a Bill or draft. (5) Legal Sector Code reconsideration, revised RAF 1 form, Gauteng mediation directive (litigation agent notes): court- or directive-driven matters already handled in UL01, UL05, UL06, not pending legislation.'

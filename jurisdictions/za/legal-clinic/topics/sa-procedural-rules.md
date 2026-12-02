@@ -67,21 +67,20 @@ Example: Letter posted on Wednesday. The fourth business day after Wednesday is 
 
 **Practical note:** Registered post service is slow and carries the risk of non-delivery without recall. For time-sensitive documents, personal service by the sheriff is strongly preferred.
 
-### 2.5 Address for service (Rule 5)
+### 2.5 Address for service (Rules 5(3), 13(3) and 55(1))
 
-A party who sues or appears in the Magistrates' Court must give an address for service **within 15km of the courthouse** where three or more attorneys practise (Rule 5(1)). In smaller towns where fewer than three attorneys practise, the court may direct an appropriate address. The address for service must be a physical address (not a post office box).
+A summons (rule 5(3)(a)), a notice of intention to defend (rule 13(3)(a)) and an applicant's or opposing respondent's notice (rule 55(1)(e) and (g)) must give a **physical address within the court's jurisdiction or within 25 kilometres of the courthouse**, an email address and a postal address. The old rule (within 15 km where three or more attorneys practise) was removed from 28 November 2025 (GN R6752, corrected by GN R6825). From 3 July 2026 the same 25 km test applies to addresses under rules 18(8) and 43A (GN R7530). Where a party is represented by an attorney, an email address is compulsory and service by email is compulsory in addition to any other preferred method. The address for service must be a physical address (not a post office box).
 
 Failure to give a proper address for service may result in the claim or appearance being set aside or costs being awarded against the defaulting party.
 
 ### 2.6 Electronic service and delivery
 
-Rule 1's definition of "deliver" includes electronic delivery **by agreement between the parties or by court order**. Without such agreement, process must be served by the sheriff in the traditional manner.
+Since 28 November 2025 "deliver" means to serve copies on all parties and file the original with the registrar or clerk, either through the e-justice system or by the conventional (paper) method (rule 2(1), GN R6752). The e-justice system applies only in courts where it is in operation (rule 2A). Documents that are not process of the court may be served at the address for service by hand, registered post, fax or email; where both parties are registered e-justice users, service other than by the sheriff must go through the e-justice system, and service on a party who is not a registered user uses the conventional method, with proof of service filed with the original (rule 9(9)(a)). Process is still served by the sheriff (section 2.1).
 
-Practical steps for electronic service by agreement:
-1. Record the agreement in writing (an email exchange suffices).
-2. Specify the email address to which documents will be delivered.
-3. Specify the time at which emailed documents will be deemed delivered (e.g., if sent before 16:00, same day; after 16:00, next business day).
-4. Keep records of all delivery correspondence.
+Practical steps:
+1. If the client is represented, give an email address in the summons, notice of intention to defend or application: service by email is then compulsory in addition to any other method (rules 5(3)(b), 13(3), 55(1)).
+2. File proof of electronic service: confirmation that service was effected electronically, the email address used and the electronic delivery receipt (rule 9A).
+3. Keep records of all delivery correspondence.
 
 ---
 
@@ -89,7 +88,7 @@ Practical steps for electronic service by agreement:
 
 | Step | Deadline | Rule |
 |---|---|---|
-| Notice of intention to defend | As stated in summons (usually 10 court days) | MCR Rule 11 |
+| Notice of intention to defend | 10 days after service of summons (16 December–15 January not counted); not less than 20 days where the State, a Minister, a provincial administration or a State official in an official capacity is sued, unless the court authorises a shorter period | MCR Rule 13(1)–(2) |
 | Plea | 20 days after delivery of notice of intention to defend | MCR Rule 12(b) |
 | Summary judgment application | Within 15 days after service of the plea; set down not less than 15 days after delivery of the application | MCR Rule 14(1)–(2) |
 | Application notice before hearing | At least 10 days before hearing (20 days if State) | MCR Rule 9(12)(a)–(b) |
@@ -102,7 +101,7 @@ Practical steps for electronic service by agreement:
 ### 3.1 Notice of intention to defend — key notes
 
 The notice of intention to defend must:
-1. State the defendant's address for service (within 15km of the courthouse — Rule 5).
+1. State the defendant's physical address within the court's jurisdiction or within 25 km of the courthouse, email address (compulsory if represented) and postal address, and select the preferred address for service (rule 13(3)(a)).
 2. Be delivered to the plaintiff's attorney of record.
 3. Be filed with the clerk of court.
 
@@ -159,6 +158,10 @@ Administrative decisions by organs of state are subject to review under the Prom
 3. **Supplementary affidavit:** After receiving the record, the applicant may deliver a supplementary founding affidavit addressing the contents of the record.
 4. **Exhaustion of internal remedies (PAJA s7(2)):** A court may not review an administrative action until internal remedies have been exhausted, unless the court, in exceptional circumstances, exempts the applicant.
 
+### 4.6 Mediation notice (Rule 41A)
+
+Every new High Court action or application must be served with a notice stating whether the plaintiff or applicant agrees to or opposes mediation; the defendant or respondent must serve its own notice no later than its plea or answering affidavit (Uniform Rule 41A(2)). In the Gauteng Division, including RAF matters, no civil trial date is allocated without a mediator's report (Mediation Directive of 22 April 2025, as amended).
+
 ---
 
 ## 5. Common clinic document formats
@@ -169,7 +172,7 @@ A combined summons combines the summons (the court's command to appear) with the
 
 Structure:
 1. **Header** — court name, case number (allocated on filing), parties.
-2. **Command to defendant** — the standard command to appear and deliver notice of intention to defend within 10 court days.
+2. **Command to defendant** — the standard command to appear and deliver notice of intention to defend within 10 court days (at least 20 days where the State, a Minister or a State official in an official capacity is sued: rule 13(2)).
 3. **Particulars of claim** — numbered paragraphs setting out:
    - Jurisdiction (why this court has jurisdiction).
    - The defendant's identity and address.
@@ -269,7 +272,7 @@ South African prescription is governed primarily by the Prescription Act 68 of 1
 
 Failure to give notice is not necessarily fatal — the creditor may apply for condonation, which the court may grant only if the debt has not prescribed, good cause exists for the failure, and the organ of state was not unreasonably prejudiced by it (Act 40 of 2002 s3(4)(b)).
 
-**RAF claims:** The distinction between identified and unidentified defendants matters for the prescription period. A claim must be lodged with the RAF on a Form 1 (for injuries) or appropriate form. The lodging of the claim starts the 120-day moratorium clock, during which the RAF must make an offer. Summons may only be issued after the moratorium expires or the RAF rejects the claim.
+**RAF claims:** The distinction between identified and unidentified defendants matters for the prescription period. A claim must be lodged with the RAF on the RAF 1 claim form of the 2008 Regulations: the stricter 2022 RAF 1 form and Board Notice 271 of 2022 were set aside, and substantial compliance with s24 suffices (*Road Accident Fund v Legal Practitioners' Indemnity Insurance Fund NPC* [2026] ZASCA 63, 30 April 2026). The window to resubmit claims turned away under the 2022 form closed on 30 September 2026. The lodging of the claim starts the 120-day moratorium clock, during which the RAF must make an offer. Summons may only be issued after the moratorium expires or the RAF rejects the claim.
 
 ---
 
@@ -285,7 +288,7 @@ Documents are filed at the **Clerk of Court's office** (not a registrar — that
 
 ### 7.2 Filing at the High Court
 
-Documents are filed at the **Registrar's office**. Gauteng and Western Cape have implemented e-filing portals. Hard copy filing is still accepted. Urgent applications are filed with the duty registrar and must be accompanied by a certificate of urgency.
+Documents are filed at the **Registrar's office**. From 30 January 2026 the Uniform Rules provide for an e-justice system (Court Online) in the divisions where it is in operation (rules 1A and 1B, GN R6975). Between registered users, service other than by the sheriff must go through the system; with a party who is not registered, use the conventional method and file proof of service (rule 1B(17)). Documents filed on the system after the rule 3 closing time are deemed filed on the next court day (rule 1B(11)(b)). Whether paper filing is still allowed depends on the division's directive: the North West Division has required all filing and service through the e-justice system since 13 April 2026 (hard copy filing is not regarded as proper filing); in KwaZulu-Natal all new cases from 1 April 2025 must be on Court Online (Directive 1 of 2026). Check the division's current directive before filing. Urgent applications are filed with the duty registrar and must be accompanied by a certificate of urgency.
 
 ### 7.3 Service — proof and returns
 

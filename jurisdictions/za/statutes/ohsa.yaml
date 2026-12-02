@@ -39,3 +39,11 @@ sections:
     effective_from: "1994-01-01"
     effective_until: null
     effect: "An inspector who finds that any article, substance, plant, machinery, or working environment poses an imminent risk to the health or safety of any person may issue a prohibition notice, prohibiting the use of the article, substance, plant, machinery, or workplace until the risk has been eliminated."
+
+  physical_agents_regulations_2024:
+    ref: "Physical Agents Regulations, 2024 (OHSA s43; GN 5952 GG 52226, 6 March 2025), reg 21; amended by GN 7149 GG 54177 (20 February 2026)"
+    value: "Physical Agents Regulations replace the Environmental Regulations for Workplaces, 1987"
+    effective_from: "2026-09-05"
+    effective_until: null
+    effect: "An employer or self-employed person whose work may expose any person to a physical agent (such as heat or cold stress, illumination, indoor air quality, vibration or non-ionising radiation) must comply with the Physical Agents Regulations, 2024, including physical agent exposure risk assessment and monitoring, medical screening and surveillance, control measures and records. Regulation 21 repealed the Environmental Regulations for Workplaces, 1987 (GN R.2281) 18 months after promulgation, so the new Regulations now govern alone. Noise is excluded: the Noise Exposure Regulations apply to it (reg 2(3)); they replaced the Noise-Induced Hearing Loss Regulations, 2003 on the same date."
+    note: "The Department of Employment and Labour gives 5 September 2026 as the date the new regulations come into effect; counting 18 months from publication on 6 March 2025 gives 6 September 2026. Before then the 1987 Environmental Regulations were still enforceable."

@@ -1,6 +1,6 @@
 # Sign-off sheet
 
-Tick one box per item. Nothing is applied until you decide.
+**All 63 items approved by the practitioner on 2026-12-02 and applied** (UE03 cited by case number; UL04 keeps the confirm-with-LPC note; items without edits recorded only). Kept as the record of what was approved and why.
 
 | ID | Item | Finding | Confidence | Question for you |
 |---|---|---|---|---|
@@ -133,7 +133,7 @@ Tick one box per item. Nothing is applied until you decide.
 
 **Second opinions:** Perplexity said the R2.3m/R120k figures (including s23(1A)) are in B34-2026, still at introduction, and that SARS applies them administratively from 1 April 2026. Verified in the Bill text, Parliament's bill page and the 27 November Proceedings on Bills, and SARS's FAQ. It dated Act 3 of 2026's assent 31 March; Parliament's table gives 2 April (immaterial: that Act did not amend s23).
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -261,7 +261,7 @@ Notes:
 
 **Second opinions:** Perplexity said King V took effect for financial years from 1 January 2026 with 13 principles, and that para 5.7(a) of the simplified Requirements replaced para 3.84, in force 13 January / 16 February 2026. Verified in the IoDSA statements and the JSE PDF and announcement. It also noted the old para 3.84 referred to "the King Code" rather than King IV by name; immaterial to the edits.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -333,7 +333,7 @@ Notes:
 
 **Second opinions:** Perplexity said Proclamation 317 commenced FICA ss30, 54, 55 and 70 (principal Act sections, not amending-Act sections) from 1 July 2026 and that reg 23F sets R100 000 or higher, reported on demand to customs. Verified in both Gazettes and the Act text; it also said no FICA provision commenced on 1 January 2026, consistent with what I found (no such notice located).
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -357,7 +357,7 @@ Notes:
 
 **Second opinions:** Perplexity said Circular 6/2026 raised the SDA to R2m and the under-18 allowance to R400 000 from 8 April 2026 and left the R10m foreign capital allowance unchanged. Verified in the circular text. It also listed other 2026 circulars (11/2026 miscellaneous-payment limit R200 000; 14/2026 inward loans) that I did not open; they could affect contract-fundamentals.md s6 and are worth a separate check.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -429,7 +429,7 @@ Notes:
 
 **Second opinions:** Perplexity said NEMLAA commenced on 30 June 2023 by Proclamation 125 of 2023 (GG 48869), save for listed sections excluding s5, and that GG 54694 is a draft for comment. Verified in the proclamation text, the Act's s5 and the 2026 notice; no discrepancy found.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -493,7 +493,7 @@ Notes:
 
 **Second opinions:** Perplexity (reason) gave the same history: Part A refused at every level, Part B pending, DA, Solidarity, BUSA and SASA matters pending, no suspension. Verified in the DEL statement and the CEE report. It added that Solidarity's review (2025-117598) was on the Labour Court roll for 30 November to 4 December 2026; that roll was not opened, so it is not relied on. One commentary (saueo) also reports an earlier ConCourt refusal of direct leave on 10 March 2026; the ConCourt orders list shows CCT 287/25 (NEASA) at 10.03.26, consistent with that; not needed for the edit.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -542,7 +542,7 @@ Notes:
 
 **Second opinions:** Bowmans and Legal500 notes (via Perplexity search) state the same holding. Legal500 frames it narrowly (contracts that do not themselves impose the obligation); paras 50-51 state the wider rule that s41(2) carries any agreed higher amount, and para 52 applies it to the facts. The overlay text follows paras 50-52. Verified in the SCA PDF.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -613,7 +613,7 @@ Notes:
 
 **Question for you:** Cite the two LAC cases by case number (as proposed) or by a neutral citation? The available copies disagree (SAFLII-based notes: ZALAC 22 and 34; lawlibrary-based copies: ZALAC 9 and 20).
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -658,7 +658,7 @@ Notes:
 
 **Second opinions:** Commentary found by Perplexity (mpc.law.za, legalwise) agrees on anticipated intolerability and the grievance point; legalwise adds that the employee must show 'no reasonable alternatives', which overstates it (the Court accepts the test does not require that the employee had no choice, para 119 dissent quoting Strategic Liquor; the majority relies on the grievance route, paras 87-89). Verified in the judgment; the proposed text does not adopt the 'no alternatives' framing.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -711,7 +711,7 @@ Notes:
 
 **Also affects:** No eval covers s34A.; Overlaps with Pension Funds Act s13A (FSCA); not covered by the overlay; not added.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -753,7 +753,7 @@ Notes:
 
 **Second opinions:** Perplexity found no UIF Act amendment or Gazette notice aligning benefits; it cited a DEL report of 1 July 2026 saying an Unemployment Insurance Amendment Bill 2026 (governance and coverage) was heading to Cabinet; not verified and not used. Commentary (recordinglaw.com) also reads the interim text as keeping the under-two limit; verified in the order text.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -809,7 +809,7 @@ Notes:
 
 **Second opinions:** Perplexity search showed commentators split between 5 September (DEL, Tabacks) and 6 September 2026 (grcshop, saueo). Verified reg 21 wording and the DEL advisory. The date difference no longer matters for current advice; the YAML uses DEL's date and notes the other.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -836,7 +836,7 @@ Notes:
 
 **Also affects:** Watchlist (watchlist agent): add 'Draft reviewed EE Plan Code (GN 7719, GG 55046), comment closed about 22 September 2026'.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -883,7 +883,7 @@ Notes:
 
 **Also affects:** Watchlist (watchlist agent): 2027 NMW: Commission recommendation reported 2 December 2026 (CPI + 1%, comments by 11 January 2027); Minister's s6(5) notice expected February 2027.; The same note could be added to the domestic, farm, hospitality and EPWP 2026 entries; left out to keep the change minimal.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -987,7 +987,7 @@ Notes:
 
 **Second opinions:** Perplexity found the 22 April 2025 Directive and Protocol on judiciary.org.za, the 27 October 2025 amendments (Pretoria Attorneys Association copy) and the 25 November 2026 amendments (chambers copy, bizcommunity report). Each was opened and read; the Directive and Protocol texts are official, the two amendment notices are secondary copies, hence medium confidence. One summary (globallegalinsights) said the Directive was "revised 9 June 2025"; no such revision was found.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1098,7 +1098,7 @@ Notes:
 
 **Also affects:** MCR rule 51(4) (appeal security no longer automatic from 3 July 2026) is added in UL03's appeals edit together with Uniform Rule 49(13); statutes/magistrates-courts.yaml (mirrored in kazi-legal-za/data) is not changed: it does not state the address rule
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1188,7 +1188,7 @@ Notes:
 
 **Also affects:** Western Cape and other divisions: the old text said Gauteng and Western Cape had e-filing portals; Gauteng/Western Cape directives were not re-read, so the proposal names only North West and KwaZulu-Natal and tells the user to check the division's directive; URC rule 49(1)(b) (leave to appeal within 15 days) was re-enacted unchanged in substance by GN R6975; court-structure-and-procedure.md:136 stays correct
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1277,7 +1277,7 @@ Notes:
 
 **Question for you:** The gazetted Schedule has a gap between 3 and 4 years of practice (tier 1 "less than 3 yrs", tier 2 "over 4 - 10 yrs *"; the asterisk note is not reproduced). Keep the note telling users to confirm with the LPC, or do you know the LPC's practice for that year?
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1334,7 +1334,7 @@ Notes:
 
 **Also affects:** watchlist: Minister's revised RAF 1 form (full court order (ix)); none found as at 2 Dec 2026; The RAF website claim-forms page still offered the 2022 form (seen in search results, Nov 2026); practitioners should not rely on it
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1350,7 +1350,7 @@ Notes:
 
 **Second opinions:** Perplexity found consistent consultant and law-firm reports (BEE Chamber, MB Law, Transcend, Honeycomb, compliancehub) of the 7 October 2026 order and the gazette details. The judgment itself is published only on SAFLII-derived sites (excluded by the brief) and no official court copy was found, so the verdict is unresolved; it does not affect the overlay.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1403,7 +1403,7 @@ Notes:
 
 **Second opinions:** Perplexity returned the same figures from SAnews, Legal Aid SA's X post and several secondary sites. Only the SAnews article was saved; the Legal Aid Manual amendment implementing the 2026 thresholds was not found on gov.za or legal-aid.co.za, hence medium confidence.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1462,7 +1462,7 @@ Notes:
 
 **Also affects:** Magistrates' Courts costs use their own tariff (MCR Annexure 2) and are not covered by scales A-C; no edit made there
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1520,7 +1520,7 @@ Notes:
 
 **Also affects:** Fixes the LOW pinpoint at sa-procedural-rules.md:92 (MCR rule 11 -> 13) noted in batch 1 L05 knock_on, because the row had to change anyway; Act 40 of 2002 (notice and 60-day wait before service on an organ of state) is separate and already covered (ML01)
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1603,7 +1603,7 @@ Notes:
 
 **Second opinions:** Perplexity quoted reg 3.6 from the Regulator's PDF and cited Eversheds Sutherland, Power Law and Cliffe Dekker Hofmeyr, all describing the period as running from receipt of the outcome; it noted the wording leaves unclear what "receipt of the outcome" means. The regulation text was checked in the saved file; s24(2) "as soon as reasonably practicable" was added from the Act to cover the period before the outcome.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1651,7 +1651,7 @@ Notes:
 
 **Also affects:** None: copyright.yaml already treats the Bills as not law (batch 3).
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1731,7 +1731,7 @@ Notes:
 
 **Second opinions:** Perplexity search results (DEL Budget Vote speech, saueo note of 16 November 2026, Hire Resolve 3 November 2026) agree the Bills were gazetted for comment and are pre-parliamentary, expected to be promulgated in 2028. I verified the gazette by OCR and the DEL speech; the 27 November tracker has no such Bill.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1807,7 +1807,7 @@ Notes:
 
 **Also affects:** unrated-employment UE03 notes that the fixed-term (s198B) proposals belong here: I found no s198B amendment in the memorandum I read, so none is listed; add if a later draft has one.; The dependent-contractor proposals in the memorandum (para 2.44) are not summarised; add when a tabled text exists.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1836,7 +1836,7 @@ Notes:
 
 **Also affects:** None.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1899,7 +1899,7 @@ Notes:
 
 **Second opinions:** Perplexity and the audit pointed to Werksmans (Aug 2026) saying proposals were still to be submitted; I verified the Regulator's own annual report and August 2026 address. Neither shows a published draft.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1973,7 +1973,7 @@ Notes:
 
 **Second opinions:** Perplexity results (Citoyen, 11 November 2026; agrisa) say no proclamation and no judgment, with the hearing on 3-7 August 2026. I verified the assent date and s31 in the Act and the pending challenge in a parliamentary question; the hearing dates and parties are from press reports only, so the entry names the parties without dates. The gov.za commencement search is an index, not the Gazette itself.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2044,7 +2044,7 @@ Notes:
 
 **Second opinions:** Perplexity found no 1 January 2026 FIC Act commencement; LexisNexis-style commencement histories (lawexplorer) list Proc 111 (2023) and Proc 317 (2026) only. I verified Proc 317 and GN R7577 in the Gazette.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2102,7 +2102,7 @@ Notes:
 
 **Also affects:** Insertion point: every addition (UW08-UW38) uses the same anchor and is inserted immediately before the first existing entry (Copyright). Applied in ID order they keep that order. Tested: the combined file validates (scratch run, 2 December 2026).; No statute YAML for the Employment Services Act; nothing to promote.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2162,7 +2162,7 @@ Notes:
 
 **Also affects:** No pda.yaml; legal-aid-sa listed because the Bill inserts s22A into the Legal Aid South Africa Act.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2228,7 +2228,7 @@ Notes:
 
 **Second opinions:** Perplexity results (CDH case-law book, insignis 22 November 2026) agree only Part A is decided and list the same pending matters. A Labour Court roll for 1 December 2026 lists Solidarity 2025-117598 on the motion roll; I did not treat that as a decision.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2268,7 +2268,7 @@ Notes:
 
 **Also affects:** eea.yaml note per unrated-employment UE08.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2320,7 +2320,7 @@ Notes:
 
 **Also affects:** When the Gazette notice is found, replace 'reported' with the GN number; unrated-employment UE09 covers bcea/sectoral-determinations refs.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2378,7 +2378,7 @@ Notes:
 
 **Second opinions:** Perplexity surfaced the DEL speeches and EXCO write-up; I read them. No published draft found; detail of the Bills' content is unknown, so none is stated.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2449,7 +2449,7 @@ Notes:
 
 **Also affects:** fica.yaml record-keeping entries (if any) stay at five years until commencement.; unrated-commercial UC03: s30 copy to the Centre gets a prescribed period under this Bill.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2498,7 +2498,7 @@ Notes:
 
 **Second opinions:** Perplexity results (Moonstone 2 November 2026; Bloomberg 13 November 2026) say COFI is certified and about to be tabled but not yet tabled. The 27 November tracker confirms no COFI Bill number.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2544,7 +2544,7 @@ Notes:
 
 **Also affects:** unrated-commercial UC04 (exchange control allowance) is unaffected: the 1961 Regulations still apply.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2598,7 +2598,7 @@ Notes:
 
 **Also affects:** bbbee.yaml: no change until final.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2650,7 +2650,7 @@ Notes:
 
 **Also affects:** precca.yaml reporting_threshold note already says B19-2026 is not enacted; no change.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2705,7 +2705,7 @@ Notes:
 
 **Second opinions:** Audit and Perplexity (Strauss Daly, Nov 2026) agree s26 and s118 changes are uncommenced. I relied on the proclamations and the gov.za commencement index; the Gazette index itself was not searched page by page.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2751,7 +2751,7 @@ Notes:
 
 **Also affects:** competition.yaml already 'Not in operation' (batch 2); no change.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2798,7 +2798,7 @@ Notes:
 
 **Also affects:** cybercrimes.yaml already notes s54 and ss41-44 are not in force; Part VI (ss20-23) is not in the YAML, so nothing to change.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2851,7 +2851,7 @@ Notes:
 
 **Also affects:** lpa.yaml: no change until enacted.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2909,7 +2909,7 @@ Notes:
 
 **Second opinions:** Perplexity and the audit cite an ANIC report that the committee agreed to a PAIA s78(5) on 3 June 2026; I found no official text of that amendment, so the entry does not state it.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -2961,7 +2961,7 @@ Notes:
 
 **Also affects:** No PIE statute file; litigation/clinic eviction text unaffected.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3009,7 +3009,7 @@ Notes:
 
 **Also affects:** childrens-act.yaml: none until enacted.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3056,7 +3056,7 @@ Notes:
 
 **Also affects:** childrens-act.yaml: none until enacted.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3096,7 +3096,7 @@ Notes:
 
 **Also affects:** No Uniform Rules YAML; litigation topics unaffected until promulgated.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3144,7 +3144,7 @@ Notes:
 
 **Also affects:** SA Legal Academy reports an LPC correction of 18 November 2026 moving the Code deadlines to 14 December 2026; not verified, so the status keeps the gazetted dates.; lpc-rules.yaml: none until final.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3188,7 +3188,7 @@ Notes:
 
 **Also affects:** An ai-governance overlay is an audit GAP item, not a watchlist edit.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3234,7 +3234,7 @@ Notes:
 
 **Also affects:** The audit's 'under-16 social media ban' is a campaign, not a Bill or draft: not added.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3280,7 +3280,7 @@ Notes:
 
 **Also affects:** Privacy topics already carry 'SCA appeal pending' wording (batch 3).
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3339,7 +3339,7 @@ Notes:
 
 **Also affects:** The impact-assessment guidance note in the register is not added: see UW39.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3386,7 +3386,7 @@ Notes:
 
 **Also affects:** Topic text on the registry was settled in batch 3; no change.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3432,7 +3432,7 @@ Notes:
 
 **Also affects:** fsr.yaml note (batch 3) already says the PA is to start withdrawing Directive 2/2019; no change.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3486,7 +3486,7 @@ Notes:
 
 **Second opinions:** Perplexity results (next.io 27 November 2026; betclearly 24 November 2026) report the DTIC slide of 18 November 2026 and say the DA's Remote Gambling Bill B11-2024 lapsed on 21 May 2024. I verified the tracker and the BRRR; the DTIC slide itself was not found, so it is reported only.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3544,7 +3544,7 @@ Notes:
 
 **Also affects:** prescribed-rate-of-interest.yaml#prescribed_rate_2026_11 (10.75% from 2026-11-01) stays open; act only after 28 January 2027.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3596,7 +3596,7 @@ Notes:
 
 **Also affects:** vat.yaml change belongs to UC01 on assent.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3636,7 +3636,7 @@ Notes:
 
 **Also affects:** nema.yaml s24G cap is UC05.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -3656,7 +3656,7 @@ Notes:
 
 **Also affects:** None.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 

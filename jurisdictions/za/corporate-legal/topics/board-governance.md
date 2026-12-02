@@ -31,9 +31,9 @@ A director who purports to bind the company without authority does not bind the 
 
 South African law provides for a **unitary board structure** — there is no supervisory board or dual board structure. All directors (executive and non-executive) sit on a single board and bear the same fiduciary duties and duties of care and skill.
 
-### King IV
+### King Code (King V)
 
-The King IV Report on Corporate Governance for South Africa (2016) applies on an **apply-and-explain** basis. For JSE-listed companies, compliance with King IV is **mandatory** through the JSE Listings Requirements (para 3.84). For all other companies, King IV is voluntary but recommended as best practice.
+King V (released 31 October 2025) replaces King IV for financial years starting on or after 1 January 2026; King IV (2016) governs earlier years. It applies on an **apply-and-explain** basis, and an organisation claiming to apply King V must report using its Disclosure Framework. For JSE main-board issuers, adopting and applying the King Code (defined "as amended") is **mandatory** through the JSE Listings Requirements (para 5.7(a); AltX: Part 5.3 only, para 5.8(a)); the simplified Requirements replaced the former para 3.84 from 13 January 2026 (new applicants) and 16 February 2026 (existing issuers). For all other companies, the King Code is voluntary but recommended as best practice.
 
 ---
 
@@ -351,6 +351,8 @@ A company may apply to the **Companies Tribunal** for an exemption from the requ
 
 ## 10. King IV governance principles
 
+> **King V.** For financial years starting on or after 1 January 2026, King V (released 31 October 2025) replaces King IV in its entirety and consolidates the principles from 17 to 13. The principles and recommendations below are King IV's; check the King V Code before relying on them for those years.
+
 ### Overview
 
 The King IV Report on Corporate Governance for South Africa (2016) replaces King III (2009) and establishes **17 governance principles** organised around four governance outcomes:
@@ -364,7 +366,7 @@ The King IV Report on Corporate Governance for South Africa (2016) replaces King
 
 | Company type | King IV status |
 |---|---|
-| JSE-listed | **Mandatory** via JSE Listings Requirements (para 3.84) |
+| JSE-listed | **Mandatory** via JSE Listings Requirements (main board para 5.7(a); AltX Part 5.3 only, para 5.8(a)) |
 | State-owned companies | **Mandatory** via PFMA and DPE governance framework |
 | Private companies | **Voluntary** but recommended as best practice |
 | Non-profit companies | **Voluntary** — King IV includes sector supplement |
@@ -400,15 +402,15 @@ The King IV Report on Corporate Governance for South Africa (2016) replaces King
 
 ## Committee comparison
 
-| Feature | Audit Committee (s94) | Social & Ethics Committee (s72(4)) | Remuneration Committee (King IV) |
+| Feature | Audit Committee (s94) | Social & Ethics Committee (s72(4)) | Remuneration Committee (King Code / JSE LR) |
 |---|---|---|---|
-| Mandatory for | Public, SOC, MOI-required | Listed public, SOC, PI above 500 | JSE-listed (King IV / JSE LR) |
-| Min members | 3 | 3 | 3 (King IV) |
+| Mandatory for | Public, SOC, MOI-required | Listed public, SOC, PI above 500 | JSE main board (JSE LR para 5.7(g)) |
+| Min members | 3 | 3 | 3 (JSE LR para 5.7(g)(iii)) |
 | Composition | All directors meeting s94(4) | Public/SOC: majority non-exec directors; others: at least 1 (s72(7A)) | Majority non-exec, majority independent |
 | Chair | Independent non-exec | Director or prescribed officer | Independent non-exec |
 | Key function | Auditor nomination, financial oversight | Social/economic/environmental monitoring | Remuneration policy, director pay |
 | Election | By shareholders at AGM | Public/SOC: at AGM (s72(9A)(a)); others: by board annually | By board |
-| Statutory basis | Companies Act s94 | Companies Act s72(4), Reg 43 | King IV (no statutory basis) |
+| Statutory basis | Companies Act s94 | Companies Act s72(4), Reg 43 | King Code; JSE LR para 5.7(g) (no statutory basis) |
 | Reporting | To shareholders at AGM | To shareholders at AGM | Remuneration policy & report now statutory for public/SOC (ss30A/30B) |
 
 > **2026 update — statutory remuneration regime (ss30A, 30B, 30(4)-(6)).** From **22 May 2026** (Companies Amendment Act 16 of 2024, commenced by Proclamation 313 of 2026, GG 54722), remuneration governance for **public and state-owned companies** is no longer a King IV-only, non-binding-vote matter:

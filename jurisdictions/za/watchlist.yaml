@@ -5,9 +5,434 @@
 
 items:
 
+  - item: "Employment Services Amendment Bill [B16-2026]"
+    type: bill
+    status: "Introduced 29 May 2026; before the Portfolio Committee on Employment and Labour (Proceedings on Bills, 27 November 2026). Committee briefed on public submissions 25 November 2026; provincial public hearings expected in the first quarter of 2027"
+    expected_effect: >
+      Would amend the Employment Services Act 4 of 2014 to regulate the employment of foreign
+      nationals: quotas by sector, occupation or region, stronger employer obligations,
+      skills-transfer requirements and enforcement. Until enacted, ss8-9 of the 2014 Act
+      govern employers of foreign nationals.
+    affected_statutes: []
+    affected_topics: []
+    source_url: "https://pmg.org.za/bill/1348/"
+    last_checked: "2026-12-02"
+
+  - item: "Protected Disclosures Bill, 2026 (draft; DoJ&CD, 9 April 2026)"
+    type: bill
+    status: "Draft for comment (closed 14 May 2026; Minister refused an extension on 21 May 2026). Not introduced: absent from Parliament's Proceedings on Bills of 27 November 2026"
+    expected_effect: >
+      Would repeal and replace the Protected Disclosures Act 26 of 2000: protection beyond
+      employees (disclosers and related persons), set procedures and investigation duties, a
+      central database of disclosures, an award for disclosers, and state-funded legal
+      representation by court direction (new s22A, Legal Aid South Africa Act). Until
+      enacted, the 2000 Act as amended governs.
+    affected_statutes:
+      - legal-aid-sa
+    affected_topics: []
+    source_url: "https://www.gov.za/documents/bills/protected-disclosures-bill-comments-invited-09-apr-2026"
+    last_checked: "2026-12-02"
+
+  - item: "Employment Equity Act s15A sectoral targets: pending challenges"
+    type: case
+    status: "Targets (GN 6124, GG 52514) and 2025 EE Regulations in force: only NEASA and Sakeliga's interim interdict (Part A) is decided (dismissed; leave refused by the SCA on 13 March 2026 and the Constitutional Court on 22 May 2026, CCT 86/26). Pending: Part B (s15A unconstitutional); DA v Minister (s15A and s75 tagging, heard 6 May 2025); Solidarity contempt and review (Labour Court); BUSA (including EEA s53); SASA"
+    expected_effect: >
+      A ruling for the applicants could set aside the sectoral targets or the regulations,
+      or (on the DA's tagging point) the EE Amendment Act 4 of 2022 itself. Until then the
+      targets apply to designated employers' EE plans.
+    affected_statutes:
+      - eea
+    affected_topics: []
+    source_url: "https://admin.labour.gov.za/DocumentCenter/Reports/Annual%20Reports/Employment%20Equity/2026/26th%20CEE%20Report.pdf"
+    last_checked: "2026-12-02"
+
+  - item: "Draft reviewed Code of Good Practice on the Preparation, Implementation and Monitoring of the EE Plan (GN 7719, GG 55046)"
+    type: regulation
+    status: "Draft published 24 July 2026 for 60 days' comment (closed about 22 September 2026); no final Code found at 2 December 2026"
+    expected_effect: >
+      Guidance for designated employers on preparing, implementing and monitoring EE plans
+      (EEA13 template, consultation, monitoring indicators, successor plan started at least
+      six months before the current plan expires). Not in force until issued in final form.
+    affected_statutes:
+      - eea
+    affected_topics: []
+    source_url: "https://www.gov.za/sites/default/files/gcis_document/202607/55046gon7719.pdf"
+    last_checked: "2026-12-02"
+
+  - item: "National minimum wage for 2027 (National Minimum Wage Act s6)"
+    type: consultation
+    status: "Not yet set. Commission invited representations by 4 September 2026 (GN R7772, GG 55135); its report recommending CPI plus 1% from 1 March 2027 was reported published for comment on 2 December 2026, comments by 11 January 2027 (Gazette notice not yet located). The Minister fixes the rate by notice under s6(5)"
+    expected_effect: >
+      R30.23 an hour (from 1 March 2026, GN R7083) applies until the Minister's 2027 notice
+      takes effect; then add a national_minimum_wage_2027 entry to
+      sectoral-determinations.yaml.
+    affected_statutes:
+      - sectoral-determinations
+    affected_topics: []
+    source_url: "https://www.gov.za/sites/default/files/gcis_document/202608/55135rg12031gon7772.pdf"
+    last_checked: "2026-12-02"
+
+  - item: "Unemployment Insurance Amendment Bill and COID Amendment Bill (2026, not yet published)"
+    type: bill
+    status: "Not published for comment and not in Parliament. Both passed SEIAS; the UIF Bill is certified by the Chief State Law Adviser and was heading to Cabinet; the COID Bill awaits certification (DEL, 19 May and 1 July 2026)"
+    expected_effect: >
+      Part of the plan to turn the UIF and the Compensation Fund into standalone public
+      entities; content not yet published. The UIA and COIDA as in force govern.
+    affected_statutes: []
+    affected_topics: []
+    source_url: "https://www.labour.gov.za/DocumentCenter/Publications/Writeups/2026/Special%20Executive%20Committee%20Meeting%201%20July%202026.pdf"
+    last_checked: "2026-12-02"
+
+  - item: "General Laws (Anti-Money Laundering and Combating Terrorism Financing) Amendment Bill [B15B-2026]"
+    type: bill
+    status: "Passed by the National Assembly 24 November 2026 (B15B, as amended in committee); before the NCOP Select Committee on Finance, public hearings 2 December 2026"
+    expected_effect: >
+      Would amend the Close Corporations Act, Nonprofit Organisations Act, FIC Act,
+      Companies Act and FSR Act. FIC Act: records kept seven years instead of five (s23),
+      lifestyle audits by the Centre, wider information powers, cash-conveyance reports
+      copied to the Centre within a prescribed period. Companies Act: obliged entities
+      report beneficial-ownership discrepancies to CIPC; CIPC may deregister companies that
+      fail to file securities or beneficial-interest registers and impose administrative
+      fines. Commences by proclamation.
+    affected_statutes:
+      - fica
+      - companies-act
+      - close-corporations
+      - fsr
+    affected_topics: []
+    source_url: "https://www.parliament.gov.za/bill/2330292"
+    last_checked: "2026-12-02"
+
+  - item: "Conduct of Financial Institutions Bill, 2026 (COFI)"
+    type: bill
+    status: "Notice of introduction and explanatory summary published 17 April 2026 (Notice 7376, GG 54520); not tabled: absent from Parliament's Proceedings on Bills of 27 November 2026"
+    expected_effect: >
+      A consolidated conduct framework for licensed financial institutions: compliance
+      arrangements, business principles, governance, fitness and propriety, transformation
+      plans, and requirements for retail and small-enterprise financial customers. Until
+      enacted, the existing sector laws and the FSR Act govern.
+    affected_statutes:
+      - fsr
+    affected_topics: []
+    source_url: "https://www.gov.za/sites/default/files/gcis_document/202604/54520gon7376.pdf"
+    last_checked: "2026-12-02"
+
+  - item: "Draft Capital Flow Management Regulations, 2026 (to replace the Exchange Control Regulations, 1961)"
+    type: regulation
+    status: "Draft published 17 April 2026 (GN 7375, GG 54520). MTBPS, 21 October 2026: a different approach to be taken and a revised second draft published for further input. Not in force"
+    expected_effect: >
+      Would replace the 1961 Exchange Control Regulations (Currency and Exchanges Act 9 of
+      1933), bring crypto assets within exchange control, clarify exemptions and permissions
+      and add administrative sanctions. The 1961 Regulations and the Currency and Exchanges
+      Manuals still apply.
+    affected_statutes: []
+    affected_topics: []
+    source_url: "https://www.gov.za/sites/default/files/gcis_document/202604/54520gon7375.pdf"
+    last_checked: "2026-12-02"
+
+  - item: "Draft amended B-BBEE Codes incl. Transformation Fund (GG 54032, 29 January 2026) and draft amended B-BBEE Regulations (GenN 4259, GG 55718, 13 November 2026)"
+    type: regulation
+    status: "Drafts only. Codes: comment closed about 30 March 2026; no final Codes found at 2 December 2026. Regulations: 30 days' comment from 13 November 2026"
+    expected_effect: >
+      Draft Statement 400 would let a measured entity contribute 3% of net profit after tax
+      to a Transformation Fund instead of its own enterprise and supplier development spend;
+      other drafts revise the generic scorecard, QSE codes, specialised-enterprise
+      scorecards and equity equivalents. Until issued in final form, the current Codes and
+      Regulations apply.
+    affected_statutes:
+      - bbbee
+    affected_topics: []
+    source_url: "https://www.gov.za/sites/default/files/gcis_document/202601/54032gon3743_0.pdf"
+    last_checked: "2026-12-02"
+
+  - item: "Prevention and Combating of Corrupt Activities Amendment Bill [B19-2026] (private member's Bill)"
+    type: bill
+    status: "Introduced 16 July 2026 (Ms DE James, MP); tagged 19 August 2026; before the Portfolio Committee on Justice (Proceedings on Bills, 27 November 2026)"
+    expected_effect: >
+      Would introduce minimum sentences for PRECCA offences and lower the s34 reporting
+      threshold for theft, fraud, extortion, forgery and uttering from R100 000 to R30 000.
+      Until enacted, R100 000 applies.
+    affected_statutes:
+      - precca
+    affected_topics: []
+    source_url: "https://pmg.org.za/bill/1354/"
+    last_checked: "2026-12-02"
+
+  - item: "Companies Amendment Act 16 of 2024: provisions not yet in force (Companies Act ss25, 26, 33, 38A, 72(6B), 72(12), 118, 195)"
+    type: commencement
+    status: "Only part in force: Proc 238 (GG 51837, 27 December 2024) and Proc 313 (GG 54722, 22 May 2026; ss30A, 30B). The amendments to Companies Act ss25, 26, 33, 38A, 72(6B), 72(12), 118 and 195 await proclamation (none found at 2 December 2026)"
+    expected_effect: >
+      When proclaimed: changed access to company records including annual financial
+      statements (s26); social and ethics committee changes (s72(6B), (12)); a new test for
+      when a private company is a regulated company for takeovers (s118). Until then the
+      unamended sections apply.
+    affected_statutes:
+      - companies-act
+    affected_topics: []
+    source_url: "https://www.gov.za/sites/default/files/gcis_document/202605/54722pro313.pdf"
+    last_checked: "2026-12-02"
+
+  - item: "Competition Act s18A national-security merger review (s14 of Act 18 of 2018, not commenced)"
+    type: commencement
+    status: "Not in operation: s14 of Act 18 of 2018 was left out of Proc 46 (GG 42578) and Proc 10 (GG 43018); no later proclamation and no list of national security interests found at 2 December 2026"
+    expected_effect: >
+      When proclaimed: a committee appointed by the President would review mergers by foreign
+      acquiring firms that may affect listed national security interests, and the Minister
+      could permit, condition or prohibit them (s18A). No filing is required under it now.
+    affected_statutes:
+      - competition
+    affected_topics: []
+    source_url: "https://www.compcom.co.za/wp-content/uploads/2021/03/Competition-Act-A6.pdf"
+    last_checked: "2026-12-02"
+
+  - item: "Cybercrimes Act 19 of 2020: provisions not yet in force (Part VI of Chapter 2, ss20-23; ss38(1)(d)-(f), 40(3)-(4), 41-44; s54)"
+    type: commencement
+    status: "Excluded from the 1 December 2021 commencement (Proc R42, GG 45562); no later proclamation found at 2 December 2026"
+    expected_effect: >
+      When proclaimed: court protection orders against harmful disclosures (ss20-23);
+      further police powers and expedited orders (ss38, 40, 41-44); duty on electronic
+      communications service providers and financial institutions to report prescribed
+      offences to SAPS within 72 hours where feasible (s54, also needs a Minister's notice).
+    affected_statutes:
+      - cybercrimes
+    affected_topics: []
+    source_url: "https://www.gov.za/sites/default/files/gcis_document/202112/45562re11363proc42.pdf"
+    last_checked: "2026-12-02"
+
+  - item: "Legal Practice Amendment Bill, 2026 (draft; GenN 4088, GG 55166, 7 August 2026)"
+    type: bill
+    status: "Draft for comment (closed 11 September 2026). Not introduced: absent from Parliament's Proceedings on Bills of 27 November 2026"
+    expected_effect: >
+      Would amend the LPA, including letting the Council assess the reasonableness of fees
+      and disbursements not determinable by a taxing master, protecting Council staff acting
+      in good faith, changing quorum rules and Fidelity Fund appropriations. Until enacted,
+      the LPA as in force governs.
+    affected_statutes:
+      - lpa
+    affected_topics: []
+    source_url: "https://www.justice.gov.za/legislation/invitations/20260807-gg55166gon4088-LPA-Bill-2026.pdf"
+    last_checked: "2026-12-02"
+
+  - item: "Judicial Matters Amendment Bill [B8-2025]"
+    type: bill
+    status: "Introduced 12 March 2025; before the Portfolio Committee on Justice (public hearings 3 June 2026; department response 23 September 2026; CLSO briefing 10 November 2026). Not passed by the National Assembly at 27 November 2026"
+    expected_effect: >
+      As introduced: amends PAIA (manual to link the notice of automatically available
+      records; Regulator to keep information officers' details; mandatory disclosure of
+      certain SARS records in the public interest), PRECCA offences and penalties, the Child
+      Justice Act (cannabis) and the LPA (practical vocational training, right of
+      appearance). Committee amendments not yet published.
+    affected_statutes:
+      - paia
+      - precca
+      - lpa
+    affected_topics: []
+    source_url: "https://pmg.org.za/bill/1268/"
+    last_checked: "2026-12-02"
+
+  - item: "Prevention of Illegal Eviction from and Unlawful Occupation of Land Amendment Bill [B6-2023] (private member's Bill)"
+    type: bill
+    status: "Revived 29 October 2024; before the Portfolio Committee on Human Settlements (Proceedings on Bills, 27 November 2026); no committee report"
+    expected_effect: >
+      Would extend the s3 offence to inciting or organising unlawful occupation without
+      payment (penalty up to five years), add factors a court must consider before an
+      eviction order, and let courts order alternative accommodation or land and state for
+      how long it must be provided. Until enacted, PIE as in force governs.
+    affected_statutes: []
+    affected_topics: []
+    source_url: "https://www.parliament.gov.za/bill/2320316"
+    last_checked: "2026-12-02"
+
+  - item: "Children's Amendment Bill, 2025 (DSD draft; GoN 6677, GG 53426, 26 September 2025)"
+    type: bill
+    status: "Draft for comment (30 days from 26 September 2025). Not introduced at 27 November 2026; distinct from the DBE's ECD Bill [B36-2026]"
+    expected_effect: >
+      Would amend the Children's Act on children's privacy and personal information, rights
+      of unmarried fathers, a Registrar of the National Child Protection Register, abandoned
+      and orphaned children, care and protection proceedings, adoption and inter-country
+      adoption, child abduction hearings and surrogacy. Until enacted, the Act as in force
+      governs.
+    affected_statutes:
+      - childrens-act
+    affected_topics: []
+    source_url: "https://www.gov.za/sites/default/files/gcis_document/202509/53426gon6677.pdf"
+    last_checked: "2026-12-02"
+
+  - item: "Children's Amendment Bill [B36-2026] (early childhood development; Minister of Basic Education)"
+    type: bill
+    status: "Introduced 23 November 2026 and referred to the Portfolio Committee on Basic Education and the Joint Tagging Mechanism"
+    expected_effect: >
+      Would amend the Children's Act on early childhood development: an ECD strategy, data
+      collection, funding of ECD programmes, norms and standards, registration and
+      conditional registration, and duties of organs of state, with the Minister of Basic
+      Education responsible. Until enacted, the current ECD provisions apply.
+    affected_statutes:
+      - childrens-act
+    affected_topics: []
+    source_url: "https://pmg.org.za/bill/1393/"
+    last_checked: "2026-12-02"
+
+  - item: "Rules Board proposal: Uniform Rule 23(1) and Magistrates' Courts Rule 19(1) (exceptions)"
+    type: regulation
+    status: "Proposal circulated for comment (Rules Board letter of 6 July 2026; comments by 4 September 2026). Not promulgated at 2 December 2026"
+    expected_effect: >
+      Would require prior notice for every exception in the High Court (not only vague and
+      embarrassing ones) and make an exception lapse if not pursued in time; consequential
+      changes to MCR 19(1). Until promulgated, Uniform Rule 23(1) as it stands applies.
+    affected_statutes:
+      - magistrates-courts
+    affected_topics: []
+    source_url: "https://www.justice.gov.za/rules_board/invite/20260826-RB-InviteToComment-URC23-1_MCR19-1.pdf"
+    last_checked: "2026-12-02"
+
+  - item: "LPC draft amendments to the Rules (47.7.3, 54.37) and Code of Conduct (18.23, 46.6; ADR briefs) (GenN 4256-4258, GG 55718, 13 November 2026)"
+    type: regulation
+    status: "Proposed for comment: Rules by 14 December 2026; Code notices by 30 November 2026. Not in force"
+    expected_effect: >
+      Sole practitioners and sole directors conducting a trust account practice (and trust
+      account advocates) would have to designate an alternative practitioner to receive
+      their files on death or permanent incapacity, and include a succession clause in
+      mandates and fee agreements; separate changes on briefs from arbitration and
+      mediation bodies. Current Rules and Code apply until amended.
+    affected_statutes:
+      - lpc-rules
+    affected_topics: []
+    source_url: "https://www.gov.za/sites/default/files/gcis_document/202611/55718-gen4256.pdf"
+    last_checked: "2026-12-02"
+
+  - item: "National Artificial Intelligence Policy (draft GN 3880, GG 54477, withdrawn by GenN 3978, GG 54840, 12 June 2026)"
+    type: consultation
+    status: "Draft withdrawn in its entirety on 12 June 2026. DCDT 2026/27 Annual Performance Plan: an expert review panel to re-draft it for submission to Cabinet. No new draft at 2 December 2026"
+    expected_effect: >
+      Policy only; any AI-specific obligations would need later legislation. Until then AI
+      use is governed by existing law (POPIA ss71 and 57, the CPA, the ECTA and sector rules).
+    affected_statutes: []
+    affected_topics: []
+    source_url: "https://www.gov.za/sites/default/files/gcis_document/202606/54840gen3978.pdf"
+    last_checked: "2026-12-02"
+
+  - item: "White Paper on Audio and Audiovisual Media Services and Online Safety (draft, GenN 3369, GG 52972, 11 July 2025)"
+    type: consultation
+    status: "Third draft published for final comment 11 July 2025. Not adopted: DCDT's 2026/27 Annual Performance Plan still targets submitting the final White Paper to the Minister. No final policy found at 2 December 2026"
+    expected_effect: >
+      High-level policy for regulating audio and audiovisual media services and online
+      content, to be followed by legislative amendments. No new obligations until law
+      changes; the Films and Publications Act and ECA apply.
+    affected_statutes:
+      - films-publications
+    affected_topics: []
+    source_url: "https://www.gov.za/sites/default/files/gcis_document/202507/52972gen3369.pdf"
+    last_checked: "2026-12-02"
+
+  - item: "Information Regulator v Department of Basic Education (matric results): appeal to the SCA"
+    type: case
+    status: "Enforcement and R5m infringement notices set aside 12 December 2025 (full court, case 148459/24); leave refused 3 June 2026; SCA leave reportedly granted (party statement, 18 September 2026); no SCA order or hearing date found at 2 December 2026"
+    expected_effect: >
+      Will decide whether publishing matric results by examination number processes
+      personal information under POPIA, and the effect of the notices pending appeal.
+      Until decided, do not cite the R5m fine as final.
+    affected_statutes:
+      - popia
+    affected_topics: []
+    source_url: "https://inforegulator.org.za/wp-content/uploads/2026/08/MEDIA-ADDRESS_INFORMATION-REGULATORS-ENFORCEMENTS-AND-POPIA-PAIA-DEVELOPMENTS-AUGUST-2026.pdf"
+    last_checked: "2026-12-02"
+
+  - item: "Information Regulator: draft Code of Conduct on gated accesses (GG 54594, 30 April 2026) and planned Guidance Note on transborder flows"
+    type: consultation
+    status: "Gated-access code: proposed (s61(2) notice; comments closed 29 May 2026); not issued at 2 December 2026. Transborder Guidance Note: developed but not yet consulted on (Annual Report 2024/25); not published"
+    expected_effect: >
+      A code issued under s60 binds the bodies it covers from 28 days after Gazette notice
+      (s62(2)): it would regulate personal information, CCTV and biometrics at gated access
+      points. The guidance note would explain s72 transfers. Until then POPIA's conditions
+      and s72 apply unaided.
+    affected_statutes:
+      - popia
+    affected_topics: []
+    source_url: "https://www.gov.za/sites/default/files/gcis_document/202605/54594-30gon7415.pdf"
+    last_checked: "2026-12-02"
+
+  - item: "CPA Opt-Out Registry: draft NCC compliance guidelines (GN 7981, GG 55465, 2 October 2026) and consumer blocking from May 2027"
+    type: consultation
+    status: "Marketer registration 15 September to December 2026; cleansing December 2026 to April 2027; consumer pre-emptive blocks from May 2027 (dtic/NCC). Guidelines published as a draft for 15 days' comment; not final at 2 December 2026"
+    expected_effect: >
+      Direct marketers must register and cleanse lists against the registry; from May 2027
+      consumers can register pre-emptive blocks (CPA s11 and the 2026 Amendment
+      Regulations). The guidelines would explain compliance. Update privacy and
+      product-legal direct-marketing text when final.
+    affected_statutes:
+      - cpa
+    affected_topics: []
+    source_url: "https://www.thedtic.gov.za/ncc-launches-the-national-opt-out-registry-to-curb-unwanted-direct-marketing/"
+    last_checked: "2026-12-02"
+
+  - item: "Prudential Authority: intended withdrawal of Banks Act Directive 2 of 2019 (material IT and cyber incident reporting)"
+    type: regulation
+    status: "Intention announced in FSCA-PA Joint Communication 5 of 2026 (31 August 2026). Not withdrawn at 2 December 2026: Directive 5 of 2026 (12 October 2026) withdrew other directives only"
+    expected_effect: >
+      Banks report material IT and cyber incidents under Directive 2/2019 and the Joint
+      Standards notification Determination (from 1 September 2026); once withdrawn, the
+      Determination alone applies.
+    affected_statutes:
+      - fsr
+    affected_topics: []
+    source_url: "https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-public-awareness/communication/2026/joint-communication-5-of-2026/FSCA-PA%20Joint%20Communication%205%20of%202026%20-%20Determination%20of%20the%20Notification%20Template_310826.pdf"
+    last_checked: "2026-12-02"
+
+  - item: "Online gambling reform: National Gambling Amendment Bill [B27D-2018] and DTIC online gambling policy"
+    type: bill
+    status: "B27D-2018 revived; on the NA and NCOP order papers (Proceedings on Bills, 27 November 2026). Interactive gambling still prohibited (NGB to Parliament, October 2026). A DTIC online gambling policy is reported (18 November 2026) but not published"
+    expected_effect: >
+      Any legalisation of online casino games needs national legislation; until then s11 of
+      the National Gambling Act prohibits interactive games (online betting with
+      provincially licensed bookmakers excepted).
+    affected_statutes:
+      - national-gambling
+    affected_topics: []
+    source_url: "https://pmg.org.za/bill/827/"
+    last_checked: "2026-12-02"
+
+  - item: "Prescribed rate of interest: SARB MPC decision of 28 January 2027"
+    type: regulation
+    status: "Repo rate held at 7.25% on 19 November 2026, so 10.75% (from 1 November 2026) continues. Next MPC announcement 28 January 2027; a change would apply from 1 March 2027 (s1(2)(c))"
+    expected_effect: >
+      If the repo rate changes on 28 January 2027, close prescribed_rate_2026_11 at
+      2027-02-28 and add the new rate (repo plus 3.5) from 2027-03-01, with or without a
+      Gazette notice (RAF v Sheriff, Pretoria East [2026] ZASCA 37).
+    affected_statutes:
+      - prescribed-rate-of-interest
+    affected_topics: []
+    source_url: "https://www.resbank.co.za/content/dam/sarb/publications/statements/monetary-policy-statements/2026/november/november-statement.pdf"
+    last_checked: "2026-12-02"
+
+  - item: "Rates and Monetary Amounts and Amendment of Revenue Laws Bill [B34-2026] (VAT registration thresholds)"
+    type: bill
+    status: "Introduced 21 October 2026; before the Standing Committee on Finance (Proceedings on Bills, 27 November 2026). SARS applies the new thresholds administratively from 1 April 2026"
+    expected_effect: >
+      Clause 21 would raise the compulsory VAT registration threshold from R1 million to
+      R2.3 million (s23(1)(a) and (1A)) and the voluntary threshold from R50 000 to
+      R120 000, deemed in operation from 1 April 2026. Promote to vat.yaml on assent.
+    affected_statutes:
+      - vat
+    affected_topics: []
+    source_url: "https://www.parliament.gov.za/bill/2335584"
+    last_checked: "2026-12-02"
+
+  - item: "Draft amendment of the NEMA s24G administrative fine regulations (GN 7486, GG 54694, 15 May 2026)"
+    type: regulation
+    status: "Draft for 30 days' comment from 15 May 2026; not final at 2 December 2026"
+    expected_effect: >
+      Would align the s24G fine-calculation regulations with s24G as amended by NEMLAA 2 of
+      2022 (fine cap R10 million from 30 June 2023). Until final, the current regulations
+      apply within the R10 million cap.
+    affected_statutes:
+      - nema
+    affected_topics: []
+    source_url: "https://www.gov.za/sites/default/files/gcis_document/202605/54694gen7486.pdf"
+    last_checked: "2026-12-02"
+
   - item: "Copyright Amendment Bill [B13F-2017] and Performers' Protection Amendment Bill [B24F-2016]"
     type: bill
-    status: "Not assented to. Constitutional Court (Ex parte President [2026] ZACC 26, 26 June 2026): s12D(1)-(5) unconstitutional; other referred exceptions (including s12A fair use) upheld within the referral; ss6A, 7A, 8A not decided. No corrected Bill found at 1 December 2026"
+    status: "Not assented to. Constitutional Court (Ex parte President [2026] ZACC 26, 26 June 2026): s12D(1)-(5) unconstitutional; other referred exceptions (including s12A fair use) upheld within the referral; ss6A, 7A, 8A not decided. Parliament's Proceedings on Bills (27 November 2026) still lists both Bills as 'Referred to CC'; no corrected Bill found at 2 December 2026"
     expected_effect: >
       Would replace s12 fair dealing with fair use (s12A) plus specific exceptions, add royalty
       provisions (ss6A, 7A, 8A) and amend performers' rights. Until a corrected Bill is passed, assented
@@ -17,33 +442,41 @@ items:
       - copyright
     affected_topics: []
     source_url: "https://www.parliament.gov.za/bill/2291650"
-    last_checked: "2026-12-01"
+    last_checked: "2026-12-02"
 
-  - item: "Labour Law Amendment Bill 2025"
+  - item: "Labour Law Amendment Bill, 2025 (printed as the Employment Laws Amendment Bill; GenN 3801, GG 54220, 26 February 2026)"
     type: bill
-    status: "Tabled; before Portfolio Committee on Employment and Labour"
+    status: "Draft for comment only (comment closed March 2026). Not introduced: absent from Parliament's Proceedings on Bills of 27 November 2026. DEL (11 November 2026): back to NEDLAC, then the State Law Advisers and Parliament; promulgation anticipated in 2028"
     expected_effect: >
-      Amendments to parental leave provisions and extension of protection against
-      unfair labour practices to non-standard workers; exact scope subject to
-      committee amendments.
+      Would amend the BCEA, EEA, UIA and NMWA: minimum conditions for employees required
+      to be available for work (on-call); parental leave and UIF parental benefits made
+      consistent with the Constitution; statutory severance pay raised from one to two
+      weeks per completed year of service; CCMA enforcement of compliance orders; claims
+      about harassment referable to the CCMA; deferred payments excluded from national
+      minimum wage compliance. Until enacted, the Acts as in force govern.
     affected_statutes:
-      - lra
       - bcea
+      - eea
     affected_topics: []
-    source_url: "https://www.parliament.gov.za/bill/3959"
-    last_checked: "2026-07-03"
+    source_url: "https://www.gov.za/documents/notices/labour-law-amendment-bill-draft-comments-invited-26-feb-2026"
+    last_checked: "2026-12-02"
 
-  - item: "LRA Amendment Bill 2025 (public comment closed Mar 2026)"
+  - item: "Labour Relations Amendment Bill, 2025 (draft; published with the Labour Law Amendment Bill in GG 54220, 26 February 2026)"
     type: bill
-    status: "Public comment period closed March 2026; committee deliberations ongoing"
+    status: "Draft for comment only (comment closed March 2026). Not introduced: absent from Parliament's Proceedings on Bills of 27 November 2026. DEL (11 November 2026): back to NEDLAC, then the State Law Advisers and Parliament; promulgation anticipated in 2028"
     expected_effect: >
-      Proposed changes to s189A large-scale retrenchment procedures, fixed-term
-      contract regulations, and labour broker provisions under s198.
+      Would amend the LRA: CCMA rules (not ministerial regulations) for s189A facilitation;
+      s189A(13)-(18) repealed so that, after facilitation, the procedural and substantive
+      fairness of large-scale retrenchments is referred to the Labour Court under s191;
+      s188 protection not to apply to new employees in their first three months or a longer
+      reasonable probation; employees earning above a s208A threshold to seek reinstatement
+      only for automatically unfair dismissals (new s193(2A)). Until enacted, the LRA as in
+      force governs.
     affected_statutes:
       - lra
     affected_topics: []
-    source_url: "https://www.labour.gov.za/DocumentCenter/Pages/LRA-Amendment.aspx"
-    last_checked: "2026-07-03"
+    source_url: "https://www.gov.za/sites/default/files/gcis_document/202602/54220gen3801.pdf"
+    last_checked: "2026-12-02"
 
   - item: "Small Claims Court monetary jurisdiction limit increase to R30 000 (GoN 7717, effective 1 August 2026)"
     type: consultation
@@ -55,42 +488,45 @@ items:
       - small-claims
     affected_topics: []
     source_url: "https://www.justice.gov.za/legislation/rules/rules-small-claims.html"
-    last_checked: "2026-11-30"
+    last_checked: "2026-12-02"
 
-  - item: "POPIA/PAIA amendment plans (Information Regulator 2025/26)"
+  - item: "POPIA/PAIA amendment proposals (Information Regulator)"
     type: consultation
-    status: "Information Regulator published proposed amendments for public comment 2025/26"
+    status: "No amendment Bill or draft published for comment. The Regulator's PAIA proposals went to DoJ&CD; some were taken into the Judicial Matters Amendment Bill [B8-2025], but not those on enforcement powers (Annual Report 2024/25). August 2026: the Regulator is reviewing PAIA again"
     expected_effect: >
-      Proposed clarifications to transborder information flow conditions, expanded
-      direct-marketing consent requirements, and PAIA fee-structure adjustments.
+      The Regulator wants stronger PAIA enforcement powers; no text of POPIA amendments has
+      been published. Until a Bill is enacted, POPIA and PAIA as in force govern.
     affected_statutes:
       - popia
       - paia
     affected_topics: []
-    source_url: "https://www.justice.gov.za/inforeg/"
-    last_checked: "2026-07-03"
+    source_url: "https://inforegulator.org.za/wp-content/uploads/2026/08/MEDIA-ADDRESS_INFORMATION-REGULATORS-ENFORCEMENTS-AND-POPIA-PAIA-DEVELOPMENTS-AUGUST-2026.pdf"
+    last_checked: "2026-12-02"
 
-  - item: "Expropriation Act 13 of 2024 (assented 23 Jan 2025, not commenced)"
+  - item: "Expropriation Act 13 of 2024 (assented 20 December 2024, GG 51964 of 24 January 2025; not in operation)"
     type: commencement
-    status: "Assented to 23 January 2025; commencement date not yet proclaimed"
+    status: "Not in operation: commences on a date fixed by the President by proclamation (s31(1)); none found at 2 December 2026. Constitutional challenges pending in the Western Cape High Court (DA; AfriForum, IRR and others); no judgment found at 2 December 2026"
     expected_effect: >
-      Replaces the Expropriation Act 63 of 1975; introduces nil-compensation
-      expropriation in defined circumstances; significant implications for
-      property transactions, land-use rights, and constitutional litigation.
+      Replaces the Expropriation Act 63 of 1975 (s29); allows nil compensation where just
+      and equitable in the public interest in defined circumstances (s12(3)); significant
+      for property transactions, land-use rights and constitutional litigation. Until it
+      commences, the 1975 Act applies.
     affected_statutes: []
     affected_topics: []
-    source_url: "https://www.gov.za/sites/default/files/gcis_document/202501/51471act13of2024expropriationact.pdf"
-    last_checked: "2026-07-03"
+    source_url: "https://www.parliament.gov.za/storage/app/media/Acts/2024/Act_13_of_2024_Expropriation_Act_2024.pdf"
+    last_checked: "2026-12-02"
 
-  - item: "FICA further amendment provisions eff 1 Jan 2026"
+  - item: "FIC Act s30 cash-conveyance reporting (ss30, 54, 55 and 70 in effect 1 July 2026; Proc 317, GG 54783)"
     type: commencement
-    status: "Further amendment provisions of the Financial Intelligence Centre Amendment Act commenced 1 January 2026"
+    status: "Commenced 1 July 2026 (Proc 317, GG 54783, 5 June 2026; R100 000 threshold in GN R7577, GG 54820). Not yet in fica.yaml: promote (UC03), then mark 'Enacted — promoted to fica.yaml'. Replaces the unsupported 'further amendment provisions eff 1 Jan 2026' entry: no FIC Act commencement on that date was found"
     expected_effect: >
-      Enhanced beneficial ownership reporting obligations, expanded definition of
-      accountable institutions, and strengthened customer due-diligence requirements
-      now in force. Accountable institutions must update onboarding procedures.
+      A person conveying cash or bearer negotiable instruments of R100 000 or more (or the
+      foreign-currency equivalent) into or out of the Republic must report it on demand to
+      an authorised official (SARS Customs), who must send the report to the Centre (s30;
+      regs 21A and 23F). The related offences (ss54, 55) and search, seizure and forfeiture
+      (s70) took effect on the same date.
     affected_statutes:
       - fica
     affected_topics: []
-    source_url: "https://www.fic.gov.za/Resources/Pages/Legislation.aspx"
-    last_checked: "2026-07-03"
+    source_url: "https://www.gov.za/sites/default/files/gcis_document/202606/54783gon317.pdf"
+    last_checked: "2026-12-02"

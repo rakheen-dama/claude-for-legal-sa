@@ -183,7 +183,7 @@ Common law clinic delict matters include motor vehicle accidents, assault by SAP
 - RAF Act 56 of 1996 s23(1): lodgement within 3 years of the cause of action arising where the owner or the driver is identified; prescription does not run against a minor, a detained mental health patient or a person under curatorship (s23(2)). Rescue only, never a planning date: where a mentally incapacitated claimant had no curator, lateness may be excused for as long as compliance was impossible (*Van Zyl NO v RAF* [2021] ZACC 44 paras 118, 126). Where **neither** is identified, lodgement within 2 years irrespective of legal disability, so minority does not help (RAF Regulations 2008 reg 2(1)–(2)); treat the 2 years as absolute, as *Van Zyl* was a s23(1) case and did not decide reg 2
 - Once lodged in time, the claim prescribes 5 years from the date the cause of action arose, not from lodgement (s23(3); reg 2(1)(c)). Issue **and serve** summons within the 5 years; if the last day falls when the court is closed, the period ends on the next working day (*RAF v Masindi* [2018] ZASCA 94)
 - 120-day moratorium: after lodgement, a claimant must allow 120 days for the RAF to investigate before issuing summons (absent acceleration application)
-- Forms: RAF1 (accident report), RAF4 (serious injury assessment by medical practitioner)
+- Forms: RAF 1 (the claim form; use the 2008 Regulations version: the 2022 RAF 1 form and Board Notice 271 of 2022 were set aside and the 2008 form applies until the Minister lawfully prescribes a new one, *Road Accident Fund v Legal Practitioners' Indemnity Insurance Fund NPC* [2026] ZASCA 63), RAF4 (serious injury assessment by medical practitioner)
 
 **Letter of demand — standard elements:**
 

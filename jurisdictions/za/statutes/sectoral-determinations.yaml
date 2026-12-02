@@ -123,6 +123,7 @@ sections:
     effective_from: "2026-03-01"
     effective_until: null
     effect: "Every worker is entitled to a national minimum wage of not less than R30.23 per ordinary hour worked. This is the current rate, reviewed annually by the National Minimum Wage Commission."
+    note: "The 2027 adjustment had not been made at 2 December 2026. The Commission began its review with GN R.7772 (GG 55135, 5 August 2026; representations by 4 September 2026); the Minister fixes any new rate, and its binding date, by notice under s6(5). Check for that notice before relying on this rate after February 2027."
     gazette_date: "2026-02-03"
 
   expanded_public_works_programme:

@@ -1,4 +1,5 @@
 - id: UE01
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'EE sectoral-targets litigation: only the interim interdict (Part A) has failed; the merits challenges are pending'
   verdict: confirmed
   law: |-
@@ -65,6 +66,7 @@
   - practice-profile-template.md:357 and the evals do not mention the litigation; no change.
   confidence: high
 - id: UE02
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: BCEA s41(4) forfeiture also defeats contractual (enhanced) severance (NUMSA v SCAW, SCA 29 Sep 2026)
   verdict: confirmed
   law: |-
@@ -113,6 +115,7 @@
   - practice-profile-template.md:381 ('Release required for enhanced severance') unaffected.
   confidence: high
 - id: UE03
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Fixed-term contracts: s198B(5) deeming is automatic (Maphosa, LAC); a no-expectation clause is not decisive (Naidoo, LAC)'
   verdict: confirmed
   law: |-
@@ -185,6 +188,7 @@
   confidence: medium
   question: 'Cite the two LAC cases by case number (as proposed) or by a neutral citation? The available copies disagree (SAFLII-based notes: ZALAC 22 and 34; lawlibrary-based copies: ZALAC 9 and 20).'
 - id: UE04
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Constructive dismissal: anticipated intolerability is not enough; grievance procedure ordinarily first (Maleka v Boyce, ConCourt)'
   verdict: confirmed
   law: |-
@@ -230,6 +234,7 @@
   - 'Weight: majority reasoning given on prospects when refusing condonation; the overlay text says so.'
   confidence: high
 - id: UE05
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: BCEA s34A now applies to Pension Funds Act funds (exclusion withdrawn, GN 6994, 13 Jan 2026)
   verdict: confirmed
   law: |-
@@ -282,6 +287,7 @@
   - Overlaps with Pension Funds Act s13A (FSCA); not covered by the overlay; not added.
   confidence: high
 - id: UE06
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: Van Wyk interim regime keeps the under-two limit for adoption leave (declared invalid but suspended)
   verdict: confirmed
   law: |-
@@ -322,6 +328,7 @@
   - No leave-tracker eval covers adoption of an older child; none changed.
   confidence: high
 - id: UE07
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'OHSA: Physical Agents Regulations, 2024 replaced the Environmental Regulations for Workplaces from September 2026'
   verdict: confirmed
   law: |-
@@ -378,6 +385,7 @@
   - The Noise Exposure Regulations (GN 5953) are mentioned but not given a YAML entry; add one if the practitioner wants it.
   confidence: high
 - id: UE08
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Draft reviewed Code of Good Practice on EE plans (GN 7719, GG 55046): draft only'
   verdict: not_yet_law
   law: |-
@@ -402,6 +410,7 @@
   - 'Watchlist (watchlist agent): add ''Draft reviewed EE Plan Code (GN 7719, GG 55046), comment closed about 22 September 2026''.'
   confidence: high
 - id: UE09
+  decision: "approved 2026-12-02 (practitioner); applied"
   title: 'Earnings threshold ref: add GN 7384; NMW 2027 not yet set'
   verdict: confirmed
   law: |-
