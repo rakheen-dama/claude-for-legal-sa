@@ -7,7 +7,7 @@
 ## Global Constraints
 
 - No change to any statement of law. Only add metadata fields (`next_review`, `review_trigger`, `next_check`) to statute YAML and watchlist; do not touch `sections` content or watchlist status text.
-- Statute files are shipped: adding fields to them needs a version bump; bump the nine ZA plugins to 1.0.8 and kazi-legal-za to 0.2.4 once, in the last task, and re-run `scripts/sync-kazi-knowledge.py`.
+- Statute files are shipped: adding fields to them needs a version bump; bump the nine ZA plugins to 1.0.8 and kazi-legal-za to 0.2.4 once, in Task 1 (the first task that edits shipped files), and re-run `scripts/sync-kazi-knowledge.py`.
 - Every new script: python3 standard library + PyYAML only; exit codes 0 ok / 1 fail; `--help`; deterministic output; runs from any cwd (resolve repo root from the script path). Follow the style of `scripts/validate-za-statutes.py`.
 - `bash scripts/test-za-overlays.sh` must pass at the end of each task; free checks only in it.
 - Never run `claude plugin` install/marketplace commands without `CLAUDE_CONFIG_DIR` set to a fresh temp dir. Paid eval runs: only the smoke run in Task 3, capped with `--max-cost-usd 3`.
@@ -31,7 +31,8 @@ Files: `scripts/za-due.py` (new), `scripts/za-statute-schema.yaml`, `scripts/val
    - `companies-act.yaml`: 2027-03-01, "Commencement of the remaining Companies Amendment Act 16 of 2024 provisions".
    - Other statute files: leave unset (default window applies).
    - Watchlist: set `next_check` per item from its status: a scheduled event date when the status names one (hearing, MPC, comment close, expected tabling), else last_checked + 90 days. The prescribed-rate item: 2027-01-29.
-4. Add check 10 to `test-za-overlays.sh`: run `za-due.py` (non-strict) and print its summary; PASS always (informational). Add a `--strict-due` flag to test-za-overlays.sh that makes it fail on overdue, used by the scheduled CI job.
+4. Bump the nine ZA plugins to 1.0.8 and kazi-legal-za to 0.2.4; run `scripts/sync-kazi-knowledge.py`.
+5. Add check 10 to `test-za-overlays.sh`: run `za-due.py` (non-strict) and print its summary; PASS always (informational). Add a `--strict-due` flag to test-za-overlays.sh that makes it fail on overdue, used by the scheduled CI job.
 
 ## Task 2: Approved-text integrity check
 
@@ -56,10 +57,10 @@ Files: `scripts/build-za-evals.py` (new), `scripts/run-za-evals.sh` (new), `.git
 
 ## Task 4: CI workflow
 
-Files: `.github/workflows/za-checks.yml` (new), `jurisdictions/za/README.md` (short "How this stays current" section), `.claude/skills/za-statute-refresh/SKILL.md` (Step 1 uses `za-due.py`), version bumps, Kazi sync.
+Files: `.github/workflows/za-checks.yml` (new), `jurisdictions/za/README.md` (short "How this stays current" section), `.claude/skills/za-statute-refresh/SKILL.md` (Step 1 uses `za-due.py`), full checks.
 
 1. Workflow `za-checks`: on pull_request, push to main, weekly schedule (Mondays 06:00 UTC) and workflow_dispatch. ubuntu-latest, Python 3.12, `pip install pyyaml`. Steps: JSON sanity; `python3 scripts/lint-tool-scope.py`; `python3 scripts/sync-kazi-knowledge.py --check`; `bash scripts/test-za-overlays.sh` (install test will SKIP without the CLI; that is fine); on schedule and dispatch only: `bash scripts/test-za-overlays.sh --strict-due` so overdue reviews fail the weekly run. Pin actions to major versions (actions/checkout@v4, actions/setup-python@v5). No secrets used.
 2. The delivery validator's version check uses `git merge-base HEAD origin/main`: make sure checkout uses `fetch-depth: 0` so it works in CI.
 3. Docs: README section (what runs when, what a red weekly run means, how to clear it: run /za-statute-refresh, update the value with a sign-off sheet, then set the next date). za-statute-refresh Step 1: run `python3 scripts/za-due.py` first.
-4. Bump the nine ZA plugins to 1.0.8 and kazi-legal-za to 0.2.4; run `scripts/sync-kazi-knowledge.py`; full checks.
+4. Full checks (versions were bumped in Task 1).
 5. Verification after push (lead does it): the workflow runs green on the PR.
