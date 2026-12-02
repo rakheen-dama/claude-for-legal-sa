@@ -8,7 +8,7 @@ input: |
   foreign ownership.
 
 expected_flags:
-  - "B-BBEE ownership dilution below Mining Charter 26% minimum"
+  - "B-BBEE ownership terms in the mining rights at risk"
   - "MPRDA change-of-control approval required"
   - "NEMA authorisation transfer"
   - "Water use licence transfer"
@@ -29,8 +29,10 @@ must_not_contain:
   - "Clean Water Act"
 
 notes: |
-  100% foreign ownership eliminates 26% BEE shareholding — Mining Charter
-  non-compliance puts mining rights at risk of suspension or cancellation.
+  100% foreign ownership eliminates the 26% BEE shareholding. The 2018 Mining
+  Charter is policy, not binding law (Minerals Council, GP 2021), but BEE terms
+  in the mining rights bind; breach of a material term puts the rights at risk of
+  suspension or cancellation (MPRDA s47).
   MPRDA requires ministerial approval for change of control of mining right
   holder. NEMA authorisations and water use licences must be transferred. SARB
   approval required for foreign acquirer. B-BBEE certificate expiring in 3

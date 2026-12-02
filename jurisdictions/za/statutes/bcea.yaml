@@ -6,14 +6,14 @@ source_url: "https://www.labour.gov.za/DocumentCenter/Pages/Acts.aspx"
 
 sections:
   earnings_threshold:
-    ref: "BCEA s6(3), GN R2316 GG 48928"
+    ref: "BCEA s6(3), GN 4468 GG 50254"
     value: 254371.67
     currency: ZAR
     unit: "per year"
-    effective_from: "2024-03-01"
+    effective_from: "2024-04-01"
     effective_until: "2025-03-31"
     effect: "Employees earning above this threshold are excluded from certain BCEA protections including overtime, meal intervals, and compressed working week provisions."
-    gazette_date: "2024-02-23"
+    gazette_date: "2024-03-05"
     note: "Superseded by the 2025 threshold (earnings_threshold_2025) effective 2025-04-01. Retained for historical/temporal queries."
 
   earnings_threshold_2025:

@@ -94,10 +94,10 @@ sections:
 
   directors_acting_without_meeting:
     ref: "Companies Act s74"
-    value: "round-robin written resolution signed by majority of directors (or number specified in MOI)"
+    value: "written consent of a majority of directors, unless the MOI provides otherwise; each director must have received notice of the matter"
     effective_from: "2011-05-01"
     effective_until: null
-    effect: "A resolution that could be voted on at a board meeting may instead be submitted for consideration to the directors by written consent, and adopted by written consent of a majority of the directors or the number specified in the company's MOI. The resolution is effective as of the date on which the last required director signs."
+    effect: "A decision that could be voted on at a board meeting may instead be adopted by written consent of a majority of the directors, given in person or by electronic communication, provided that each director has received notice of the matter to be decided (s74(1)). The MOI may provide otherwise. The decision has the same effect as if approved by voting at a meeting (s74(2)). The resolution is effective as of the date on which the last required director signs."
 
   shareholders_acting_without_meeting:
     ref: "Companies Act s60"
@@ -109,10 +109,10 @@ sections:
 
   personal_financial_interest_declaration:
     ref: "Companies Act s75"
-    value: "director must declare personal financial interest at each meeting; interested director may not vote; failure to declare invalidates resolution"
+    value: "director must disclose the interest before the matter is considered (or rely on a standing written notice under s75(4)), give material information, then leave the meeting and take no part; decision valid only if approved after disclosure, ratified by ordinary resolution after disclosure, or declared valid by a court"
     effective_from: "2011-05-01"
     effective_until: null
-    effect: "A director who has a personal financial interest in respect of a matter to be considered at a meeting of the board must disclose the interest and its general nature before the matter is considered, and must not participate in the discussion or vote on the matter. A decision by the board that was materially affected by the failure of a director to make disclosure is voidable at the instance of the company."
+    effect: "A director (including an alternate, a prescribed officer and a board committee member, s75(1)) who has, or knows that a related person has, a personal financial interest in a matter to be considered at a board meeting must disclose the interest and its general nature before the matter is considered, disclose any material information about it known to the director, leave the meeting immediately after those disclosures, and take no other part in considering the matter; while absent the director counts towards the quorum but not towards support for the resolution (s75(5)). A director may instead disclose an interest in advance by written notice to the board, used generally for s75 until changed or withdrawn (s75(4)). A board decision, or a transaction or agreement it approved, is valid despite the interest only if it was approved following disclosure in the manner s75 requires, or was later ratified by an ordinary resolution of the shareholders following disclosure, or has been declared valid by a court under s75(8) (s75(7))."
 
   directors_conduct:
     ref: "Companies Act s76(3)"
@@ -123,17 +123,17 @@ sections:
 
   business_judgment_rule:
     ref: "Companies Act s76(4)"
-    value: "director satisfies s76(3) obligations if: took reasonably diligent steps to become informed, had no material personal financial interest (or complied with s75), and had rational basis for believing decision was in best interests of company"
+    value: "director satisfies s76(3)(b) and (c) (best interests; care, skill and diligence) if: took reasonably diligent steps to become informed, had no material personal financial interest (or complied with s75), and had rational basis for believing decision was in best interests of company; does not cover s76(3)(a)"
     effective_from: "2011-05-01"
     effective_until: null
-    effect: "A director is deemed to have satisfied the obligations in section 76(3) with respect to a particular matter if the director took reasonably diligent steps to become informed about the matter, had no material personal financial interest in the matter or complied with the disclosure requirements of section 75, and had a rational basis for believing, and did believe, that the decision was in the best interests of the company."
+    effect: "A director will have satisfied the obligations in section 76(3)(b) and (c) (best interests; care, skill and diligence) with respect to a particular matter if the director took reasonably diligent steps to become informed about the matter, had no material personal financial interest in the matter or complied with the disclosure requirements of section 75, and had a rational basis for believing, and did believe, that the decision was in the best interests of the company (s76(4)(a)). The rule does not cover the s76(3)(a) duty to act in good faith and for a proper purpose."
 
   director_liability:
-    ref: "Companies Act s77(2)"
-    value: "personal liability for breach of fiduciary duty or other duty under s75/s76; liability is joint and several with any other person liable for same act"
+    ref: "Companies Act s77(2), (3), (6)"
+    value: "liability under common-law fiduciary-duty principles for breach of s75, s76(2) or s76(3)(a)-(b), and under delict for breach of s76(3)(c), any other provision of the Act or the MOI; separate liabilities in s77(3); joint and several (s77(6))"
     effective_from: "2011-05-01"
     effective_until: null
-    effect: "A director is liable for any loss, damages or costs sustained by the company as a direct or indirect consequence of the director having acted in the name of the company despite knowing that he or she lacked authority, having acquiesced in the carrying on of the company's business in a reckless or fraudulent manner, or having been a party to an act or omission by the company despite knowing that the act or omission was calculated to defraud a creditor, employee or holder of the company's securities. Liability is joint and several."
+    effect: "A director may be held liable, in accordance with the common-law principles relating to breach of a fiduciary duty, for any loss, damages or costs sustained by the company as a consequence of a breach of a duty in s75, 76(2) or 76(3)(a) or (b) (s77(2)(a)); and, in accordance with the common-law principles of delict, for loss caused by a breach of the s76(3)(c) duty of care, skill and diligence, of any other provision of the Act, or of the MOI (s77(2)(b)). Separately, s77(3) makes a director liable for loss caused by, among other things, acting in the name of the company despite knowing that he or she lacked authority, acquiescing in the carrying on of the company's business despite knowing that it was being conducted in a manner prohibited by s22(1), or being a party to an act or omission despite knowing that it was calculated to defraud a creditor, employee or shareholder. Liability is joint and several (s77(6))."
 
   audit_committee:
     ref: "Companies Act s94"
@@ -206,7 +206,7 @@ sections:
     effective_from: "2011-05-01"
     effective_until: null
     effect: "Any person who, alone or together with a related or inter-related person or persons acting in concert, could exercise less than 35% of the voting rights of a regulated company before an acquisition and, as a result of it, can exercise 35% or more, must make a mandatory offer to all remaining holders (s123(2)-(4), Reg 86(1)). A re-acquisition of its own securities by the company can be the triggering acquisition (s123(2)(a)(i)). Further acquisitions by a person already at 35% or more do not trigger a new mandatory offer."
-    note: "Concert party holdings aggregated; notice to remaining shareholders within 1 business day of crossing threshold"
+    note: "Concert party holdings aggregated; notice to remaining shareholders within 1 business day of crossing threshold (s123(3)); written offer within one month after the notice (s123(4))"
 
   squeeze_out_threshold:
     ref: "Companies Act s124"

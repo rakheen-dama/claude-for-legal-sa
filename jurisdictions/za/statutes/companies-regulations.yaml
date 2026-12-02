@@ -19,11 +19,11 @@ sections:
     effect: "Persons are acting in concert if, pursuant to an agreement, understanding or commitment, whether formal or informal, they cooperate to obtain or consolidate control of a company or to act jointly in relation to an affected transaction. Parties acting in concert must file Form TRP 84 with the Takeover Regulation Panel."
 
   mandatory_offer_mechanics:
-    ref: "Companies Regulations Reg 86"
-    value: "offer within 1 business day of crossing 35% threshold; cash consideration at not less than highest price paid in previous 6 months; irrevocable bank guarantee or escrow confirmation required"
+    ref: "Companies Act s123(3)-(4); Companies Regulations Reg 86, Reg 111(2), (4)"
+    value: "notice to remaining holders within 1 business day of crossing 35%; written offer within 1 month after the notice; consideration not less than the highest paid in the 6 months before the offer period, in cash where 5% or more was bought for cash; bank guarantee or escrow confirmation for any cash consideration"
     effective_from: "2011-05-01"
     effective_until: null
-    effect: "A person who crosses the 35% mandatory offer threshold must make a written offer to all remaining holders within 1 business day. The cash consideration must be not less than the highest price paid by the offeror or any concert party for securities of that class in the 6 months prior to the announcement. An irrevocable unconditional bank guarantee or escrow confirmation must accompany the offer."
+    effect: "A person who crosses the 35% mandatory offer threshold must, within 1 business day, give the holders of the remaining securities notice that they can exercise at least 35% of the voting rights, offering to acquire those securities (s123(3)), and must deliver a written offer complying with the Takeover Regulations within one month after that notice (s123(4)). If the offeror or a concert party acquired securities of that class in the 6 months before the offer period, the offer consideration must be identical or similar to the highest consideration paid, with a cash consideration of not less than the highest cash price paid where securities carrying 5% or more of the voting rights of that class were acquired for cash (Reg 111(2)). Where the consideration is wholly or partly in cash, the offer circular must include an irrevocable unconditional bank guarantee or escrow confirmation (Reg 111(4))."
 
   change_of_control_pyramids:
     ref: "Companies Regulations Reg 85 read with s112"

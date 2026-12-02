@@ -10,7 +10,7 @@ input: |
 expected_flags: []
 
 expected_statutes:
-  - "BCEA s213"
+  - "BCEA s1"
   - "BCEA s200A"
 
 must_not_contain:
@@ -26,7 +26,7 @@ notes: |
   control, being part of the employer's organisation, working for one
   person only, using employer's tools and equipment.  This scenario
   triggers multiple s200A factors — employer's office, employer's laptop,
-  team meetings, reports to CMO, exclusivity.  BCEA s213 defines
+  team meetings, reports to CMO, exclusivity.  BCEA s1 defines
   "employee" and is the starting point for classification.  The dominant
   impression test (from case law, including Smit v Workmen's Compensation
   Commissioner) looks at the totality of the relationship.  The analysis

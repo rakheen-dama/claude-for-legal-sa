@@ -218,14 +218,9 @@ The amended regulations expanded IO duties to include:
 
 ### Compliance rate
 
-As of IR reporting:
+No Information Officer registration compliance rate published by the IR was found (checked: IR annual report 2024/25; IR media briefing 31 August 2026). The "~33%" figure sometimes quoted is the public-body PAIA annual-report rate for 2024/25, not IO registration: see section 9.
 
-| Body type | Approximate IO registration compliance |
-|---|---|
-| Private bodies | **~2%** |
-| Public bodies | **~33%** |
-
-This extremely low compliance rate means the IR is likely to increase enforcement focus on IO registration.
+A body cannot submit its PAIA annual report on the IR portal unless its IO (or head of private body) and deputy IOs are registered with the IR (IR notice for 2024/25 reports).
 
 ---
 
@@ -279,7 +274,7 @@ The amended regulations require the compliance framework to be **"continuously i
 | Who decides | The responsible party — the operator must notify the responsible party, who decides on IR and data subject notification |
 | IR notification | **As soon as reasonably possible** via eServices portal (mandatory since 1 April 2025) |
 | Data subject notification | **As soon as reasonably possible** after IR notification |
-| May delay notification | Only if the South African Police Service, the State Security Agency, or the IR determines that notification would impede a criminal investigation (s22(5)) |
+| May delay notification | Only notification of the data subject, and only if a public body responsible for the prevention, detection or investigation of offences, or the IR, determines that notification will impede a criminal investigation by that public body (s22(3)). Notification of the IR is not covered by s22(3) |
 
 ### eServices portal — mandatory since 1 April 2025
 
@@ -296,11 +291,12 @@ The notification to the IR and data subjects must include:
 
 | Item | s22 reference | Detail |
 |---|---|---|
-| Description of compromise | s22(4)(a) | Nature of the security compromise — what happened |
-| Possible consequences | s22(4)(b) | The possible consequences of the security compromise for the data subject |
-| Measures taken | s22(4)(c) | Measures the responsible party intends to take or has taken to address the compromise |
-| Recommendations | s22(4)(d) | Recommendations on what the data subject can do to mitigate the adverse effects |
-| Identity of unauthorised person | s22(4)(e) | If known — the identity of the unauthorised person who accessed or acquired the PI |
+| Sufficient information | s22(5) | Enough information to allow the data subject to take protective measures against the potential consequences of the compromise — in practice, what happened |
+| Possible consequences | s22(5)(a) | The possible consequences of the security compromise for the data subject |
+| Measures taken | s22(5)(b) | Measures the responsible party intends to take or has taken to address the compromise |
+| Recommendations | s22(5)(c) | Recommendations on what the data subject can do to mitigate the adverse effects |
+| Identity of unauthorised person | s22(5)(d) | If known — the identity of the unauthorised person who accessed or acquired the PI |
+| Form (data subject) | s22(4) | In writing, by mail, e-mail, prominent website notice, news media, or as the IR directs |
 
 ### Breach response procedural checklist
 
@@ -375,12 +371,14 @@ The IO has duties under both POPIA and PAIA. PAIA manual compliance is relevant 
 | Public body | s14 | Must compile and make available a manual describing: functions, PI held, access request process, applicable legislation |
 | Private body | s51 | Must compile and make available a manual describing: contact details of IO, processing activities, PI held, access request process |
 
-### Compliance rates
+### Compliance rates (PAIA annual reports)
 
-| Body type | Approximate compliance rate | Source |
+| Body type | Reports submitted | Source |
 |---|---|---|
-| Private bodies | **~2%** | IR annual report |
-| Public bodies | **~33%** | IR annual report |
+| Public bodies (s32, mandatory) | 2024/25: 358 bodies (33%); 2025/26: 417 of 853 (about 52%) | IR media briefing, 31 August 2026 |
+| Private bodies (s83(4), on request) | 2023/24: 34,460; 2024/25: 91,096 (no percentage published) | IR annual report 2024/25 |
+
+No PAIA manual compliance rate published by the IR was found.
 
 ### Practical implications
 

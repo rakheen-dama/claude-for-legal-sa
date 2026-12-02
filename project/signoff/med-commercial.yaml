@@ -1,0 +1,1628 @@
+- id: MC01
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: |-
+    Board meetings: chair's deciding vote (s73(5)(e)); conflicted director must leave but counts for quorum (s75(5))
+  verdict: confirmed
+  law: |-
+    Unless the MOI provides otherwise, on a tied board vote the chair may cast a deciding vote only if the chair did not initially have or cast a vote; otherwise the matter fails (s73(5)(e)). A director with a personal financial interest must disclose it and any material information, leave the meeting, and take no part in the matter; while absent the director counts towards the quorum but not towards support for the resolution (s75(5)(a)-(g)).
+  edits:
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 56
+    current: |-
+      - In the event of a tied vote, the chairperson does **not** have a casting vote unless the MOI specifically provides for one.
+    proposed: |-
+      - In the event of a tied vote, unless the MOI provides otherwise, the chair may cast a deciding vote only if the chair did not initially have or cast a vote; in any other case the matter fails (s73(5)(e)).
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 188
+    current: |-
+      An interested director:
+
+      - May **not attend** the portion of the meeting during which the matter is considered (unless required to constitute a quorum, in which case the director may attend but may **not vote**).
+      - May **not vote** on the matter under any circumstances.
+    proposed: |-
+      An interested director (s75(5)):
+
+      - Must disclose to the meeting any material information about the matter known to the director, and may give observations or insights if the other directors ask (s75(5)(b)-(c)).
+      - If present, must **leave the meeting** immediately after those disclosures and take no other part in considering the matter (s75(5)(d)-(e)).
+      - While absent, is **counted as present for the quorum**, but not when deciding whether the resolution has enough support to be adopted (s75(5)(f)).
+      - May **not vote** on the matter, and may not sign documents for the company in relation to it unless the board specifically asks (s75(5)(e), (g)).
+  sources:
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s73(5) opening words
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      (5) Except to the extent that the company's Memorandum of Incorporation provides otherwise-
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision. Act 16 of 2024 does not amend ss73-76, 82, 85 or 123; Act 17 of 2024 amends only ss77(7) and 162.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s73(5)(e)(i)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      the chair may cast a deciding vote, if the chair did not initially have or cast a vote; or
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision. Act 16 of 2024 does not amend ss73-76, 82, 85 or 123; Act 17 of 2024 amends only ss77(7) and 162.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s73(5)(e)(ii)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: the matter being voted on fails, in any other case.
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision. Act 16 of 2024 does not amend ss73-76, 82, 85 or 123; Act 17 of 2024 amends only ss77(7) and 162.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s75(5)(d)-(e)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      (d)   if present at the meeting, must leave the meeting immediately after making any disclosure contemplated in
+      paragraph (b) or (c);
+         (e)   must not take part in the consideration of the matter, except to the extent contemplated in paragraphs (b) and
+      (c);
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision. Act 16 of 2024 does not amend ss73-76, 82, 85 or 123; Act 17 of 2024 amends only ss77(7) and 162.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s75(5)(f)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      (i)   is to be regarded as being present at the meeting for the purpose of determining whether sufficient
+      directors are present to constitute the meeting; and
+          (ii)   is not to be regarded as being present at the meeting for the purpose of determining whether a resolution
+      has sufficient support to be adopted; and
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision. Act 16 of 2024 does not amend ss73-76, 82, 85 or 123; Act 17 of 2024 amends only ss77(7) and 162.
+  knock_on:
+  - |-
+    board-governance.md:45 says any director may call a meeting (s73(1)); s73(1)(a) gives that power to a director authorised by the board. Outside this item; not changed.
+  - |-
+    board-governance.md:50 says the MOI quorum may not be less than enough to ensure one director is present; that limit is not in s73(5)(b). Outside this item; not changed.
+  - |-
+    MC03 rewrites the s75 disclosure lines (board-governance.md:183, 205, 211; companies-act.yaml:112-115) consistently with this item.
+  confidence: high
+- id: MC02
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: 'Round-robin board decisions (s74(1)): every director must have received notice'
+  verdict: confirmed
+  law: |-
+    Unless the MOI provides otherwise, a decision that could be voted on at a board meeting may be adopted by written consent of a majority of the directors, given in person or electronically, provided each director has received notice of the matter to be decided (s74(1)). It has the same effect as a decision at a meeting (s74(2)). The MOI carve-out is in s74(1), not s74(2).
+  edits:
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 83
+    current: |-
+      1. **Signed by a majority** of directors (or the number specified in the MOI if different) — s74(1).
+    proposed: |-
+      1. **Written consent of a majority** of directors (unless the MOI provides otherwise), given in person or by electronic communication, **provided each director has received notice** of the matter to be decided — s74(1).
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 91
+    current: |-
+      The MOI may **restrict or prohibit** the use of round-robin resolutions (s74(2)). Where the MOI imposes restrictions (e.g., requiring unanimity instead of a majority, or prohibiting round-robins for specific types of decisions), those restrictions must be observed.
+    proposed: |-
+      The MOI may **restrict or prohibit** the use of round-robin resolutions (s74(1)). Where the MOI imposes restrictions (e.g., requiring unanimity instead of a majority, or prohibiting round-robins for specific types of decisions), those restrictions must be observed.
+  - path: jurisdictions/za/statutes/companies-act.yaml
+    line: 97
+    current: |2-
+          value: "round-robin written resolution signed by majority of directors (or number specified in MOI)"
+    proposed: |2-
+          value: "written consent of a majority of directors, unless the MOI provides otherwise; each director must have received notice of the matter"
+  - path: jurisdictions/za/statutes/companies-act.yaml
+    line: 100
+    current: |2-
+          effect: "A resolution that could be voted on at a board meeting may instead be submitted for consideration to the directors by written consent, and adopted by written consent of a majority of the directors or the number specified in the company's MOI. The resolution is effective as of the date on which the last required director signs."
+    proposed: |2-
+          effect: "A decision that could be voted on at a board meeting may instead be adopted by written consent of a majority of the directors, given in person or by electronic communication, provided that each director has received notice of the matter to be decided (s74(1)). The MOI may provide otherwise. The decision has the same effect as if approved by voting at a meeting (s74(2)). The resolution is effective as of the date on which the last required director signs."
+  - path: jurisdictions/za/corporate-legal/practice-profile-template.md
+    line: 502
+    current: |-
+      - Notice: written notice of the proposed resolution must be given to all directors entitled to vote (s74(1))
+      - Threshold: resolution adopted when directors holding a majority of votes (or higher threshold if MOI requires) have voted in favour (s74(1)(b))
+    proposed: |-
+      - Notice: each director must have received notice of the matter to be decided (s74(1))
+      - Threshold: adopted by written consent of a majority of the directors, given in person or by electronic communication, unless the MOI provides otherwise (s74(1))
+  sources:
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s74(1)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      (1) Except to the extent that the Memorandum of Incorporation of a company provides otherwise, a decision that could be
+      voted on at a meeting of the board of that company may instead be adopted by written consent of a majority of the directors,
+      given in person, or by electronic communication, provided that each director has received notice of the matter to be decided.
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision. Act 16 of 2024 does not amend ss73-76, 82, 85 or 123; Act 17 of 2024 amends only ss77(7) and 162.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s74(2)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      (2) A decision made in the manner contemplated in this section is of the same effect as if it had been approved by voting at
+      a meeting.
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision. Act 16 of 2024 does not amend ss73-76, 82, 85 or 123; Act 17 of 2024 amends only ss77(7) and 162.
+  knock_on:
+  - |-
+    board-governance.md:84 and companies-act.yaml:100 say the decision is effective when the last required director signs; s74 is silent and s73(7)(b) makes board resolutions effective from their date unless they state otherwise. Kept as is (not wrong enough to change under this item).
+  - |-
+    Eval written-consent/case-02 already expects notice to each director (line 35); case-01 notes 'signed by majority' without the notice condition. Left as is.
+  confidence: high
+- id: MC03
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: |-
+    Directors' interests, business judgment rule, s77 liability and the 2024 time-bar amendments
+  verdict: confirmed
+  law: |-
+    A board decision, or a transaction or agreement it approved, is valid despite a director's personal financial interest only if approved after disclosure as s75 requires, later ratified by ordinary resolution after disclosure, or declared valid by a court (s75(7)-(8)). A director may give a standing written notice of an interest, used generally until changed or withdrawn (s75(4)). The business judgment rule satisfies only s76(3)(b) (best interests) and (c) (care, skill and diligence), not (3)(a) (s76(4)(a)). Section 77(2) is liability under fiduciary-duty principles for ss75, 76(2), 76(3)(a)-(b) and under delict for 76(3)(c), other provisions and the MOI; s77(3) is a separate list. The 2024 time-bar changes (s77(7); s162 60 months, court may extend) were made by the Companies Second Amendment Act 17 of 2024, in force 27 December 2024 (Proc 237, GG 51837), not by Act 16.
+  edits:
+  - path: jurisdictions/za/statutes/companies-act.yaml
+    line: 112
+    current: |2-
+          value: "director must declare personal financial interest at each meeting; interested director may not vote; failure to declare invalidates resolution"
+    proposed: |2-
+          value: "director must disclose the interest before the matter is considered (or rely on a standing written notice under s75(4)), give material information, then leave the meeting and take no part; decision valid only if approved after disclosure, ratified by ordinary resolution after disclosure, or declared valid by a court"
+  - path: jurisdictions/za/statutes/companies-act.yaml
+    line: 115
+    current: |2-
+          effect: "A director who has a personal financial interest in respect of a matter to be considered at a meeting of the board must disclose the interest and its general nature before the matter is considered, and must not participate in the discussion or vote on the matter. A decision by the board that was materially affected by the failure of a director to make disclosure is voidable at the instance of the company."
+    proposed: |2-
+          effect: "A director (including an alternate, a prescribed officer and a board committee member, s75(1)) who has, or knows that a related person has, a personal financial interest in a matter to be considered at a board meeting must disclose the interest and its general nature before the matter is considered, disclose any material information about it known to the director, leave the meeting immediately after those disclosures, and take no other part in considering the matter; while absent the director counts towards the quorum but not towards support for the resolution (s75(5)). A director may instead disclose an interest in advance by written notice to the board, used generally for s75 until changed or withdrawn (s75(4)). A board decision, or a transaction or agreement it approved, is valid despite the interest only if it was approved following disclosure in the manner s75 requires, or was later ratified by an ordinary resolution of the shareholders following disclosure, or has been declared valid by a court under s75(8) (s75(7))."
+  - path: jurisdictions/za/statutes/companies-act.yaml
+    line: 126
+    current: |2-
+          value: "director satisfies s76(3) obligations if: took reasonably diligent steps to become informed, had no material personal financial interest (or complied with s75), and had rational basis for believing decision was in best interests of company"
+    proposed: |2-
+          value: "director satisfies s76(3)(b) and (c) (best interests; care, skill and diligence) if: took reasonably diligent steps to become informed, had no material personal financial interest (or complied with s75), and had rational basis for believing decision was in best interests of company; does not cover s76(3)(a)"
+  - path: jurisdictions/za/statutes/companies-act.yaml
+    line: 129
+    current: |2-
+          effect: "A director is deemed to have satisfied the obligations in section 76(3) with respect to a particular matter if the director took reasonably diligent steps to become informed about the matter, had no material personal financial interest in the matter or complied with the disclosure requirements of section 75, and had a rational basis for believing, and did believe, that the decision was in the best interests of the company."
+    proposed: |2-
+          effect: "A director will have satisfied the obligations in section 76(3)(b) and (c) (best interests; care, skill and diligence) with respect to a particular matter if the director took reasonably diligent steps to become informed about the matter, had no material personal financial interest in the matter or complied with the disclosure requirements of section 75, and had a rational basis for believing, and did believe, that the decision was in the best interests of the company (s76(4)(a)). The rule does not cover the s76(3)(a) duty to act in good faith and for a proper purpose."
+  - path: jurisdictions/za/statutes/companies-act.yaml
+    line: 132
+    current: |2-
+          ref: "Companies Act s77(2)"
+          value: "personal liability for breach of fiduciary duty or other duty under s75/s76; liability is joint and several with any other person liable for same act"
+          effective_from: "2011-05-01"
+          effective_until: null
+          effect: "A director is liable for any loss, damages or costs sustained by the company as a direct or indirect consequence of the director having acted in the name of the company despite knowing that he or she lacked authority, having acquiesced in the carrying on of the company's business in a reckless or fraudulent manner, or having been a party to an act or omission by the company despite knowing that the act or omission was calculated to defraud a creditor, employee or holder of the company's securities. Liability is joint and several."
+    proposed: |2-
+          ref: "Companies Act s77(2), (3), (6)"
+          value: "liability under common-law fiduciary-duty principles for breach of s75, s76(2) or s76(3)(a)-(b), and under delict for breach of s76(3)(c), any other provision of the Act or the MOI; separate liabilities in s77(3); joint and several (s77(6))"
+          effective_from: "2011-05-01"
+          effective_until: null
+          effect: "A director may be held liable, in accordance with the common-law principles relating to breach of a fiduciary duty, for any loss, damages or costs sustained by the company as a consequence of a breach of a duty in s75, 76(2) or 76(3)(a) or (b) (s77(2)(a)); and, in accordance with the common-law principles of delict, for loss caused by a breach of the s76(3)(c) duty of care, skill and diligence, of any other provision of the Act, or of the MOI (s77(2)(b)). Separately, s77(3) makes a director liable for loss caused by, among other things, acting in the name of the company despite knowing that he or she lacked authority, acquiescing in the carrying on of the company's business despite knowing that it was being conducted in a manner prohibited by s22(1), or being a party to an act or omission despite knowing that it was calculated to defraud a creditor, employee or shareholder. Liability is joint and several (s77(6))."
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 152
+    current: |-
+      | (a) Good faith | Act in good faith and for a proper purpose |
+      | (b) Proper purpose | Exercise powers for the purpose for which they were conferred |
+      | (c) Best interests | Act in the best interests of the company |
+      | (d) Care, skill, and diligence | Exercise the degree of care, skill, and diligence that may reasonably be expected of a person carrying out the same functions, having the general knowledge, skill, and experience of that director |
+    proposed: |-
+      | (a) Good faith and proper purpose | Act in good faith and for a proper purpose (powers used for the purpose for which they were conferred) |
+      | (b) Best interests | Act in the best interests of the company |
+      | (c) Care, skill, and diligence | Exercise the degree of care, skill, and diligence that may reasonably be expected of a person carrying out the same functions, having the general knowledge, skill, and experience of that director |
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 157
+    current: |-
+      The standard in s76(3)(d) is both **objective** (reasonable person carrying out the same functions) and **subjective** (having the knowledge, skill, and experience of that particular director). A director with specialist knowledge (e.g., an accountant or lawyer) is held to a higher standard in relation to their area of expertise.
+    proposed: |-
+      The standard in s76(3)(c) is both **objective** (reasonable person carrying out the same functions) and **subjective** (having the knowledge, skill, and experience of that particular director). A director with specialist knowledge (e.g., an accountant or lawyer) is held to a higher standard in relation to their area of expertise.
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 161
+    current: 'A director satisfies the obligations of s76(3)(b) and (c) if the director:'
+    proposed: |-
+      A director satisfies the obligations of s76(3)(b) (best interests) and (c) (care, skill and diligence) if the director (s76(4)(a)); the rule does not cover the s76(3)(a) duty of good faith and proper purpose:
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 183
+    current: |-
+      1. **Declare** the nature and extent of the interest **at each meeting** at which the matter is to be considered, **before** the matter is considered.
+    proposed: |-
+      1. **Disclose** the interest and its general nature **before** the matter is considered at the meeting (s75(5)(a)), unless the director has given the board a standing written notice of the interest under s75(4).
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 205
+    current: |-
+      | Void resolution | Board resolution may be declared void or voidable if an interested director voted and the vote was material to the outcome |
+    proposed: |-
+      | Validity | A decision, or a transaction or agreement approved by the board, is valid despite the interest only if it was approved after proper disclosure, later ratified by an ordinary resolution of shareholders after disclosure, or declared valid by a court (s75(7)-(8)) |
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 211
+    current: |-
+      The duty to declare a personal financial interest is an **ongoing duty** — it is not discharged by a single declaration. If the matter comes before the board at a subsequent meeting, the director must declare the interest again at that meeting.
+    proposed: |-
+      A director may give the board a standing written notice of the nature and extent of a personal financial interest, which applies generally for s75 until changed or withdrawn by further written notice (s75(4)). Without one, the interest must be disclosed before the matter is considered at each meeting (s75(5)(a)). Material information about the matter must still be disclosed to the meeting (s75(5)(b)), and an interest acquired after the company has approved the matter must be disclosed promptly (s75(6)).
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 219
+    current: |-
+      **Section 77(2)** — a director is liable to the company for any loss, damages, or costs sustained by the company as a consequence of:
+
+      - A **breach of a fiduciary duty** arising from s75 (personal financial interests), s76 (standards of conduct), or any other provision of the Act.
+      - A breach of any provision of the Act.
+      - Any act or omission that amounts to a breach of the director's fiduciary duties at common law.
+    proposed: |-
+      **Section 77(2)** — a director may be held liable to the company for any loss, damages, or costs sustained by the company as a consequence of:
+
+      - A breach of a duty in s75, s76(2) or s76(3)(a) or (b), under the common-law principles of **breach of fiduciary duty** (s77(2)(a)).
+      - A breach of the s76(3)(c) duty of care, skill and diligence, of any other provision of the Act, or of the MOI, under the common-law principles of **delict** (s77(2)(b)).
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 237
+    current: |-
+      The Companies Amendment Act 16 of 2024 introduced two significant changes (effective 27 December 2024):
+
+      1. **Extended prescription** — a court may extend the 3-year prescription period for claims against directors on good cause shown.
+      2. **Delinquency period** — the period for bringing a delinquency application under s162 has been extended to **5 years** after the person ceases to be a director (previously 2 years). This extension applies **retrospectively**.
+    proposed: |-
+      The Companies Second Amendment Act 17 of 2024 made two changes (in force 27 December 2024, Proc 237, GG 51837):
+
+      1. **Time bar for s77 claims** — the Prescription Act does not apply; proceedings may not be commenced more than 3 years after the act or omission, but a court may extend that period on good cause shown, whether or not it has expired and even where the act or omission occurred before the 2024 Act (s77(7)).
+      2. **Delinquency and probation** — an application may be brought against a person who was a director within the **60 months** (previously 24 months) before the application, and a court may extend that period on good cause shown, whether or not it has expired and even where the circumstances occurred before the 2024 Act (s162(2)(a), (2A), (3)(a), (3A)).
+  - path: jurisdictions/za/corporate-legal/practice-profile-template.md
+    line: 275
+    current: |-
+      **Business judgment rule (s76(4)):** Director satisfies duties if: informed, no conflict (or s75 complied), rational basis for believing decision in best interests.
+    proposed: |-
+      **Business judgment rule (s76(4)):** Director satisfies the s76(3)(b) best-interests and (c) care, skill and diligence duties if: informed, no conflict (or s75 complied), rational basis for believing decision in best interests. It does not cover good faith and proper purpose (s76(3)(a)).
+  sources:
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s75(4)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      (4) At any time, a director may disclose any personal financial interest in advance, by delivering to the board, or
+      shareholders in the case of a company contemplated in subsection (3), a notice in writing setting out the nature and extent of
+      that interest, to be used generally for the purposes of this section until changed or withdrawn by further written notice from
+      that director.
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision. Act 16 of 2024 does not amend ss73-76, 82, 85 or 123; Act 17 of 2024 amends only ss77(7) and 162.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s75(7)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      (7) A decision by the board, or a transaction or agreement approved by the board, or by a company as contemplated in
+      subsection (3), is valid despite any personal financial interest of a director or person related to the director, only if-
+         (a)   it was approved following disclosure of that interest in the manner contemplated in this section; or
+         (b)   despite having been approved without disclosure of that interest, it-
+           (i)   has subsequently been ratified by an ordinary resolution of the shareholders following disclosure of that
+      interest; or
+          (ii)   has been declared to be valid by a court in terms of subsection (8).
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision. Act 16 of 2024 does not amend ss73-76, 82, 85 or 123; Act 17 of 2024 amends only ss77(7) and 162.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s76(3)(a)-(c)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      (a)   in good faith and for a proper purpose;
+         (b)   in the best interests of the company; and
+         (c)   with the degree of care, skill and diligence that may reasonably be expected of a person-
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision. Act 16 of 2024 does not amend ss73-76, 82, 85 or 123; Act 17 of 2024 amends only ss77(7) and 162.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s76(4)(a)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: (a)   will have satisfied the obligations of subsection (3) (b) and (c) if-
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision. Act 16 of 2024 does not amend ss73-76, 82, 85 or 123; Act 17 of 2024 amends only ss77(7) and 162.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s77(2)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      (a)   in accordance with the principles of the common law relating to breach of a fiduciary duty, for any loss, damages
+      or costs sustained by the company as a consequence of any breach by the director of a duty contemplated in
+      section 75, 76 (2) or 76 (3) (a) or (b); or
+         (b)   in accordance with the principles of the common law relating to delict for any loss, damages or costs sustained by
+      the company as a consequence of any breach by the director of-
+           (i)   a duty contemplated in section 76 (3) (c);
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision. Act 16 of 2024 does not amend ss73-76, 82, 85 or 123; Act 17 of 2024 amends only ss77(7) and 162.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s77(7)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      (c)   the court may, on good cause shown, extend the period referred to in paragraph (b) regardless of whether-
+           (i)   such period has expired or not; or
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision. Act 16 of 2024 does not amend ss73-76, 82, 85 or 123; Act 17 of 2024 amends only ss77(7) and 162.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s77(7) amendment note
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: '[Sub-s. (7) substituted by s. 1 of Act 17 of 2024 (wef 27 December 2024).]'
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision. Act 16 of 2024 does not amend ss73-76, 82, 85 or 123; Act 17 of 2024 amends only ss77(7) and 162.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s162(2)(a)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      (a)   the person is a director of that company or, subject to subsection (2A), within the 60 months immediately
+      preceding the application, was a director of that company; and
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision. Act 16 of 2024 does not amend ss73-76, 82, 85 or 123; Act 17 of 2024 amends only ss77(7) and 162.
+  - title: Companies Second Amendment Act 17 of 2024 (LawCodex as-enacted text)
+    locator: s2(a) (s162(2)(a))
+    url: |-
+      https://github.com/LawCodex/za/blob/main/acts/2024/2024-17-companies-second-amendment.md
+    file: b2c/lc_2024-17-companies-second-amendment.txt
+    quote: |-
+      within the [24] 60 months immediately preceding the application, was a director of that company; and
+    currency: |-
+      As-enacted amending Act; the 24-to-60 change shows the previous period. Consolidation above shows it in force.
+  - title: Proc 237 of 2024, GG 51837, 27 December 2024
+    locator: commencement of Act 17 of 2024
+    url: https://www.gov.za/sites/default/files/gcis_document/202412/51837pro237.pdf
+    file: b2c/pro237.txt
+    quote: |-
+      hereby determine that the Act shall come into effect upon publication in the Gazette.
+    currency: Commencement proclamation (saved by batch 2). Gazette dated 27 December 2024.
+  knock_on:
+  - |-
+    Overlaps MC01 (board-governance.md:188-191 recusal); the two items' text is consistent.
+  - |-
+    board-governance.md:164 says 'no personal financial interest'; s76(4)(a)(ii)(aa) says 'no material personal financial interest'. Minor; not changed.
+  - |-
+    board-governance.md:225-229 paraphrase s77(3) loosely ('reckless manner') but cite it as s77(3); not changed.
+  confidence: high
+  second_opinion: |-
+    Perplexity said a s75(4) standing notice ordinarily satisfies s75(5)(a) but not the s75(5)(b) duty to give material information, and that no case squarely decides it; that matches the s75(4) text ('to be used generally for the purposes of this section'), which is what the proposal relies on. It said courts differ on whether non-compliance makes a transaction void or voidable (citing Omar, Atlas Park, Dimension Data, De Wit); none of these was opened, so the proposal states only the s75(7) test and drops the 'voidable at the instance of the company' label.
+- id: MC04
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: |-
+    Mandatory offer: notice within 1 business day, written offer within 1 month (s123(3)-(4))
+  verdict: confirmed
+  law: |-
+    Within one business day after the acquisition that takes a person to 35% or more, the acquirer must give notice to the remaining holders stating its position and offering to acquire their securities (s123(3)); within one month after that notice it must deliver a written offer that complies with the Takeover Regulations (s123(4)). Pricing: if the offeror or a concert party bought within the six months before the offer period, the consideration must match the highest paid, with a cash consideration only where 5% or more of the class's voting rights was bought for cash (reg 111(2)); cash offers need a bank guarantee or escrow confirmation (reg 111(4)).
+  edits:
+  - path: jurisdictions/za/statutes/companies-regulations.yaml
+    line: 22
+    current: |2-
+          ref: "Companies Regulations Reg 86"
+          value: "offer within 1 business day of crossing 35% threshold; cash consideration at not less than highest price paid in previous 6 months; irrevocable bank guarantee or escrow confirmation required"
+          effective_from: "2011-05-01"
+          effective_until: null
+          effect: "A person who crosses the 35% mandatory offer threshold must make a written offer to all remaining holders within 1 business day. The cash consideration must be not less than the highest price paid by the offeror or any concert party for securities of that class in the 6 months prior to the announcement. An irrevocable unconditional bank guarantee or escrow confirmation must accompany the offer."
+    proposed: |2-
+          ref: "Companies Act s123(3)-(4); Companies Regulations Reg 86, Reg 111(2), (4)"
+          value: "notice to remaining holders within 1 business day of crossing 35%; written offer within 1 month after the notice; consideration not less than the highest paid in the 6 months before the offer period, in cash where 5% or more was bought for cash; bank guarantee or escrow confirmation for any cash consideration"
+          effective_from: "2011-05-01"
+          effective_until: null
+          effect: "A person who crosses the 35% mandatory offer threshold must, within 1 business day, give the holders of the remaining securities notice that they can exercise at least 35% of the voting rights, offering to acquire those securities (s123(3)), and must deliver a written offer complying with the Takeover Regulations within one month after that notice (s123(4)). If the offeror or a concert party acquired securities of that class in the 6 months before the offer period, the offer consideration must be identical or similar to the highest consideration paid, with a cash consideration of not less than the highest cash price paid where securities carrying 5% or more of the voting rights of that class were acquired for cash (Reg 111(2)). Where the consideration is wholly or partly in cash, the offer circular must include an irrevocable unconditional bank guarantee or escrow confirmation (Reg 111(4))."
+  - path: jurisdictions/za/statutes/companies-act.yaml
+    line: 209
+    current: |2-
+          note: "Concert party holdings aggregated; notice to remaining shareholders within 1 business day of crossing threshold"
+    proposed: |2-
+          note: "Concert party holdings aggregated; notice to remaining shareholders within 1 business day of crossing threshold (s123(3)); written offer within one month after the notice (s123(4))"
+  - path: jurisdictions/za/corporate-legal/topics/takeover-regulation.md
+    line: 94
+    current: |-
+      Within **1 business day** of crossing the 35% threshold, the acquiring party must notify all remaining holders of voting securities and make an offer to acquire all of their remaining securities.
+    proposed: |-
+      Within **1 business day** of crossing the 35% threshold, the acquiring party must give notice to all remaining holders of voting securities, stating its position and offering to acquire their remaining securities (s123(3)). Within **one month** after that notice it must deliver a written offer complying with the Takeover Regulations (s123(4)).
+  - path: jurisdictions/za/corporate-legal/topics/takeover-regulation.md
+    line: 98
+    current: |-
+      - The cash consideration must be at or above the **highest price paid** by the offeror (or concert parties) for securities of the same class during the **previous 6 months**.
+    proposed: |-
+      - If the offeror (or a concert party) acquired securities of the same class in the **6 months** before the offer period, the consideration must be identical or similar to the **highest price paid**, and must include cash at not less than the highest cash price where securities carrying **5% or more** of the class's voting rights were bought for cash (Reg 111(2)).
+  - path: |-
+      jurisdictions/za/evals/corporate-legal/closing-checklist/case-03-mandatory-offer-trigger.yaml
+    line: 32
+    current: |2-
+        Concert party holdings aggregated (Reg 84). 30% + 6% = 36% crosses 35%
+        threshold. Mandatory offer to all remaining shareholders within 1 BD. Cash
+        at highest price in previous 6 months. Bank guarantee required. Multiple
+    proposed: |2-
+        Concert party holdings aggregated (Reg 84). 30% + 6% = 36% crosses 35%
+        threshold. Notice to all remaining shareholders within 1 BD (s123(3)); written
+        offer within 1 month after the notice (s123(4)). The 6% was bought for cash
+        (over 5%), so cash at the highest price in the previous 6 months (Reg 111(2)).
+        Bank guarantee required. Multiple
+  sources:
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s123(3)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      (3) Within one business day after the date of an acquisition contemplated in subsection (2), the person or persons in whom
+      the prescribed percentage, or more, of the voting rights beneficially vests must give notice in the prescribed manner to the
+      holders of the remaining securities, including in that notice-
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision. Act 16 of 2024 does not amend ss73-76, 82, 85 or 123; Act 17 of 2024 amends only ss77(7) and 162.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s123(4)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      (4) Within one month after giving notice in terms of subsection (3), the person or persons contemplated in subsection (2)
+      must deliver a written offer, in compliance with the Takeover Regulations, to the holders of the remaining securities of that
+      company, to acquire those securities on the terms contemplated in subsection (3) (b).
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision. Act 16 of 2024 does not amend ss73-76, 82, 85 or 123; Act 17 of 2024 amends only ss77(7) and 162.
+  - title: Companies Regulations, 2011 (DoJ consolidation)
+    locator: reg 111(2)
+    url: https://www.justice.gov.za/legislation/acts/2008-071-reg.pdf
+    file: b2c/justice_2008-071-reg.txt
+    quote: |-
+      (a)    identical to, or where appropriate, similar to, the highest consideration paid, excluding commission, tax and duty,
+      for those acquisitions; and
+         (b)    accompanied by a cash consideration, at not less than the highest cash consideration paid per security, excluding
+      commission, tax and duty, if securities that carry 5% or more of the voting rights currently exercisable at a class
+      meeting of that class were acquired for cash.
+    currency: |-
+      GN R351 of 2011 as amended to GN R3444 of 24 May 2023, downloaded 29 May 2025. The gov.za "Trade and industry: Companies" gazette list (1 May to 1 December 2026) shows no amendment of these Regulations; gazettes between 29 May 2025 and 30 April 2026 were checked only by web search, which found none (reused from approved batch 2 record C10).
+  - title: Companies Regulations, 2011 (DoJ consolidation)
+    locator: reg 111(4)
+    url: https://www.justice.gov.za/legislation/acts/2008-071-reg.pdf
+    file: b2c/justice_2008-071-reg.txt
+    quote: |-
+      (4) When an offer consideration is wholly or partly in cash, the offeror offer circular must include a statement, a copy of
+    currency: |-
+      GN R351 of 2011 as amended to GN R3444 of 24 May 2023, downloaded 29 May 2025. The gov.za "Trade and industry: Companies" gazette list (1 May to 1 December 2026) shows no amendment of these Regulations; gazettes between 29 May 2025 and 30 April 2026 were checked only by web search, which found none (reused from approved batch 2 record C10).
+  knock_on:
+  - |-
+    Eval closing-checklist/case-03 expected_flags line 12 already says 'Notice ... within 1 business day'; kept. Only the notes are changed.
+  confidence: high
+- id: MC05
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: |-
+    Merger thresholds and filing fees: cite the final notices (GN 7458 GG 54640; GN 7459 GG 54641), not the January draft
+  verdict: confirmed
+  law: |-
+    GN 7029 GG 54020 (27 January 2026) was a draft for comment (it proposed a R175 million target figure). The final thresholds (R1bn/R200m; R9.5bn/R280m) were set by GN 7458, GG 54640, 8 May 2026, effective 1 May 2026; the fees (R220 000; R735 000) by GN 7459, GG 54641, 8 May 2026, effective 1 May 2026. The previous thresholds (R600m/R100m; R6.6bn/R190m) ran from 1 October 2017 (GN 1003, GG 41124), not 1 April 2021, and the previous fees (R165 000; R550 000) from 1 January 2019 (GN 1336, GG 42082), not 1 October 2017.
+  edits:
+  - path: jurisdictions/za/statutes/competition.yaml
+    line: 38
+    current: |2-
+          ref: "Competition Act s11(1), GN 216 GG 44453"
+          value: "combined turnover/assets R600m+ and target turnover/assets R100m+"
+          effective_from: "2021-04-01"
+          effective_until: "2026-04-30"
+          effect: "Intermediate merger: parties must notify Competition Commission and may not implement until approved — combined turnover or asset value at or above R600 million and target at or above R100 million"
+          note: "Superseded by intermediate_merger_threshold_2026 effective 2026-05-01 (GN 7029 GG 54020). Retained for temporal queries about mergers notified before that date."
+    proposed: |2-
+          ref: "Competition Act s11(1), GN 1003 GG 41124"
+          value: "combined turnover/assets R600m+ and target turnover/assets R100m+"
+          effective_from: "2017-10-01"
+          effective_until: "2026-04-30"
+          effect: "Intermediate merger: parties must notify Competition Commission and may not implement until approved — combined turnover or asset value at or above R600 million and target at or above R100 million"
+          note: "Superseded by intermediate_merger_threshold_2026 effective 2026-05-01 (GN 7458 GG 54640). Retained for temporal queries about mergers notified before that date."
+  - path: jurisdictions/za/statutes/competition.yaml
+    line: 46
+    current: '    ref: "Competition Act s11(1), GN 7029 GG 54020"'
+    proposed: '    ref: "Competition Act s11(1), GN 7458 GG 54640"'
+  - path: jurisdictions/za/statutes/competition.yaml
+    line: 51
+    current: |2-
+          note: "Set by GN 7029 GG 54020, effective 2026-05-01. [Gazette — confirmed] The final gazetted target figure is R200 million (the January 2026 draft had proposed R175 million; the final notice raised it to R200 million). Calculation method per General Notice 1003 of 2017 GG 41124 is unchanged."
+    proposed: |2-
+          note: "Set by GN 7458 GG 54640 (8 May 2026), effective 2026-05-01. The January 2026 draft (GN 7029 GG 54020) had proposed a target figure of R175 million; the final notice set R200 million. The method of calculation is unchanged."
+  - path: jurisdictions/za/statutes/competition.yaml
+    line: 54
+    current: |2-
+          ref: "Competition Act s13(1), GN 216 GG 44453"
+          value: "combined turnover/assets R6.6bn+ and target turnover/assets R190m+"
+          effective_from: "2021-04-01"
+          effective_until: "2026-04-30"
+          effect: "Large merger: parties must notify Competition Commission and Competition Tribunal must approve — combined turnover or asset value at or above R6.6 billion and target at or above R190 million"
+          note: "Superseded by large_merger_threshold_2026 effective 2026-05-01 (GN 7029 GG 54020). Retained for temporal queries about mergers notified before that date."
+    proposed: |2-
+          ref: "Competition Act s11(1), GN 1003 GG 41124"
+          value: "combined turnover/assets R6.6bn+ and target turnover/assets R190m+"
+          effective_from: "2017-10-01"
+          effective_until: "2026-04-30"
+          effect: "Large merger: parties must notify Competition Commission and Competition Tribunal must approve — combined turnover or asset value at or above R6.6 billion and target at or above R190 million"
+          note: "Superseded by large_merger_threshold_2026 effective 2026-05-01 (GN 7458 GG 54640). Retained for temporal queries about mergers notified before that date."
+  - path: jurisdictions/za/statutes/competition.yaml
+    line: 62
+    current: |2-
+          ref: "Competition Act s13(1), GN 7029 GG 54020"
+          value: "combined turnover/assets R9.5bn+ and target turnover/assets R280m+"
+          effective_from: "2026-05-01"
+          effective_until: null
+          effect: "Large merger (current): parties must notify Competition Commission and Competition Tribunal must approve — combined turnover or asset value at or above R9.5 billion and target at or above R280 million."
+          note: "Set by GN 7029 GG 54020, effective 2026-05-01. [Gazette — confirmed]"
+    proposed: |2-
+          ref: "Competition Act s11(1), GN 7458 GG 54640"
+          value: "combined turnover/assets R9.5bn+ and target turnover/assets R280m+"
+          effective_from: "2026-05-01"
+          effective_until: null
+          effect: "Large merger (current): parties must notify Competition Commission and Competition Tribunal must approve — combined turnover or asset value at or above R9.5 billion and target at or above R280 million."
+          note: "Set by GN 7458 GG 54640 (8 May 2026), effective 2026-05-01."
+  - path: jurisdictions/za/statutes/competition.yaml
+    line: 84
+    current: |2-
+          ref: "Competition Commission Rules"
+          value: 165000
+          currency: ZAR
+          unit: "per filing"
+          effective_from: "2017-10-01"
+          effective_until: "2026-04-30"
+          effect: "Filing fee payable for notification of an intermediate merger to the Competition Commission."
+          note: "Superseded by intermediate_merger_filing_fee_2026 (R220,000) effective 2026-05-01 (GN 7029 GG 54020)."
+    proposed: |2-
+          ref: "Competition Commission Rules r10(5), GN 1336 GG 42082"
+          value: 165000
+          currency: ZAR
+          unit: "per filing"
+          effective_from: "2019-01-01"
+          effective_until: "2026-04-30"
+          effect: "Filing fee payable for notification of an intermediate merger to the Competition Commission."
+          note: "Superseded by intermediate_merger_filing_fee_2026 (R220,000) effective 2026-05-01 (GN 7459 GG 54641)."
+  - path: jurisdictions/za/statutes/competition.yaml
+    line: 94
+    current: |2-
+          ref: "Competition Commission Rules, GN 7029 GG 54020"
+          value: 220000
+          currency: ZAR
+          unit: "per filing"
+          effective_from: "2026-05-01"
+          effective_until: null
+          effect: "Current filing fee payable for notification of an intermediate merger to the Competition Commission (increased from R165,000)."
+          note: "Set by GN 7029 GG 54020, effective 2026-05-01. [Gazette — confirmed]"
+    proposed: |2-
+          ref: "Competition Commission Rules r10(5), GN 7459 GG 54641"
+          value: 220000
+          currency: ZAR
+          unit: "per filing"
+          effective_from: "2026-05-01"
+          effective_until: null
+          effect: "Current filing fee payable for notification of an intermediate merger to the Competition Commission (increased from R165,000)."
+          note: "Set by GN 7459 GG 54641 (8 May 2026), amending Commission Rule 10(5), effective 2026-05-01."
+  - path: jurisdictions/za/statutes/competition.yaml
+    line: 104
+    current: |2-
+          ref: "Competition Commission Rules"
+          value: 550000
+          currency: ZAR
+          unit: "per filing"
+          effective_from: "2017-10-01"
+          effective_until: "2026-04-30"
+          effect: "Filing fee payable for notification of a large merger to the Competition Commission."
+          note: "Superseded by large_merger_filing_fee_2026 (R735,000) effective 2026-05-01 (GN 7029 GG 54020)."
+    proposed: |2-
+          ref: "Competition Commission Rules r10(5), GN 1336 GG 42082"
+          value: 550000
+          currency: ZAR
+          unit: "per filing"
+          effective_from: "2019-01-01"
+          effective_until: "2026-04-30"
+          effect: "Filing fee payable for notification of a large merger to the Competition Commission."
+          note: "Superseded by large_merger_filing_fee_2026 (R735,000) effective 2026-05-01 (GN 7459 GG 54641)."
+  - path: jurisdictions/za/statutes/competition.yaml
+    line: 114
+    current: |2-
+          ref: "Competition Commission Rules, GN 7029 GG 54020"
+          value: 735000
+          currency: ZAR
+          unit: "per filing"
+          effective_from: "2026-05-01"
+          effective_until: null
+          effect: "Current filing fee payable for notification of a large merger to the Competition Commission (increased from R550,000). Small mergers remain without a statutory filing fee."
+          note: "Set by GN 7029 GG 54020, effective 2026-05-01. [Gazette — confirmed]"
+    proposed: |2-
+          ref: "Competition Commission Rules r10(5), GN 7459 GG 54641"
+          value: 735000
+          currency: ZAR
+          unit: "per filing"
+          effective_from: "2026-05-01"
+          effective_until: null
+          effect: "Current filing fee payable for notification of a large merger to the Competition Commission (increased from R550,000). Small mergers remain without a statutory filing fee."
+          note: "Set by GN 7459 GG 54641 (8 May 2026), amending Commission Rule 10(5), effective 2026-05-01."
+  - path: jurisdictions/za/corporate-legal/practice-profile-template.md
+    line: 258
+    current: |2-
+        (thresholds/fees from 1 May 2026, GN 7029 GG 54020; see `statutes/competition.yaml`)
+    proposed: |2-
+        (thresholds/fees from 1 May 2026, thresholds GN 7458 GG 54640, fees GN 7459 GG 54641; see `statutes/competition.yaml`)
+  - path: jurisdictions/za/corporate-legal/practice-profile-template.md
+    line: 416
+    current: |2-
+        (thresholds from 1 May 2026, GN 7029 GG 54020; see `statutes/competition.yaml`)
+    proposed: |2-
+        (thresholds from 1 May 2026, GN 7458 GG 54640; see `statutes/competition.yaml`)
+  - path: jurisdictions/za/corporate-legal/topics/fundamental-transactions.md
+    line: 213
+    current: |-
+      South African merger control operates under the Competition Act 89 of 1998 with three tiers based on combined annual turnover and asset values. The thresholds and filing fees below took effect on **1 May 2026** (GN 7029 GG 54020). For the authoritative current figures and the pre-1-May-2026 values (for transactions notified earlier), see `statutes/competition.yaml` → `intermediate_merger_threshold_2026`, `large_merger_threshold_2026`, and the corresponding `*_filing_fee_2026` keys.
+    proposed: |-
+      South African merger control operates under the Competition Act 89 of 1998 with three tiers based on combined annual turnover and asset values. The thresholds and filing fees below took effect on **1 May 2026** (thresholds GN 7458 GG 54640; fees GN 7459 GG 54641). For the authoritative current figures and the pre-1-May-2026 values (for transactions notified earlier), see `statutes/competition.yaml` → `intermediate_merger_threshold_2026`, `large_merger_threshold_2026`, and the corresponding `*_filing_fee_2026` keys.
+  - path: |-
+      jurisdictions/za/evals/corporate-legal/closing-checklist/case-01-intermediate-merger-private.yaml
+    line: 31
+    current: '  (thresholds from 1 May 2026, GN 7029 GG 54020; R250m is below the R280m large'
+    proposed: '  (thresholds from 1 May 2026, GN 7458 GG 54640; R250m is below the R280m large'
+  - path: |-
+      jurisdictions/za/evals/corporate-legal/closing-checklist/case-02-scheme-of-arrangement-public.yaml
+    line: 37
+    current: '  threshold (thresholds from 1 May 2026, GN 7029 GG 54020) = large merger'
+    proposed: '  threshold (thresholds from 1 May 2026, GN 7458 GG 54640) = large merger'
+  - path: corporate-legal/skills/cold-start-interview/SKILL.md
+    line: 220
+    current: |-
+      4. **Deal size relative to Competition thresholds:** "What's the typical deal size relative to Competition Act merger thresholds? Below lower threshold (small), intermediate (combined R1bn+ and target R200m+), or large (combined R9.5bn+ and target R280m+)? (Thresholds from 1 May 2026, GN 7029 GG 54020.)"
+    proposed: |-
+      4. **Deal size relative to Competition thresholds:** "What's the typical deal size relative to Competition Act merger thresholds? Below lower threshold (small), intermediate (combined R1bn+ and target R200m+), or large (combined R9.5bn+ and target R280m+)? (Thresholds from 1 May 2026, GN 7458 GG 54640.)"
+  - path: .claude/skills/za-statute-refresh/SKILL.md
+    line: 49
+    current: |2-
+         a draft target figure (R175m) differed from the gazetted final (R200m — per
+         GN 7029 GG 54020). The gazetted value shipped; the draft figure was discarded.
+    proposed: |2-
+         a draft target figure (R175m, GN 7029 GG 54020) differed from the gazetted final
+         (R200m, GN 7458 GG 54640). The gazetted value shipped; the draft figure was discarded.
+  sources:
+  - title: GN 7029, GG 54020, 27 January 2026 (draft, for comment)
+    locator: notice heading; Schedule item 2(2)
+    url: https://www.gov.za/sites/default/files/gcis_document/202601/54020gon7029.pdf
+    file: med-c/gg54020.txt
+    quote: DRAFT AMENDMENT OF THE DETERMINATION OF MERGER THRESHOLDS
+    currency: Superseded draft; shown to prove the overlay's citation is the draft.
+  - title: GN 7029, GG 54020, 27 January 2026 (draft, for comment)
+    locator: Schedule item 2(2)(a)
+    url: https://www.gov.za/sites/default/files/gcis_document/202601/54020gon7029.pdf
+    file: med-c/gg54020.txt
+    quote: R175 million (one hundred and seventy-five million Rand)
+    currency: Superseded draft.
+  - title: GN 7458, GG 54640, 8 May 2026 (final Determination of Merger Thresholds)
+    locator: notice
+    url: https://www.gov.za/sites/default/files/gcis_document/202605/54640gon7458.pdf
+    file: med-c/gg54640.txt
+    quote: The new Determination of Merger Thresholds shall come into effect on 1 May 2026.
+    currency: |-
+      Final Gazette notice (scanned; my OCR of the saved PDF). No later amendment found: web search returned the Commission's merger-thresholds page and its August 2026 draft small-merger guideline, both still giving these figures (snippets only, not saved).
+  - title: GN 7458, GG 54640, 8 May 2026 (final Determination of Merger Thresholds)
+    locator: Schedule item 2(2)(a)
+    url: https://www.gov.za/sites/default/files/gcis_document/202605/54640gon7458.pdf
+    file: med-c/gg54640.txt
+    quote: |-
+      than [R100 million (one hundred million Rand)] R200 million (two hundred
+
+      million Rand); or
+    currency: |-
+      Final Gazette notice (scanned; my OCR of the saved PDF). No later amendment found: web search returned the Commission's merger-thresholds page and its August 2026 draft small-merger guideline, both still giving these figures (snippets only, not saved).
+  - title: GN 7458, GG 54640, 8 May 2026 (final Determination of Merger Thresholds)
+    locator: Schedule item 3(1)(a)
+    url: https://www.gov.za/sites/default/files/gcis_document/202605/54640gon7458.pdf
+    file: med-c/gg54640.txt
+    quote: |-
+      hundred million Rand)] R 9.5 billion (nine billion five hundred million Rand); or
+    currency: |-
+      Final Gazette notice (scanned; my OCR of the saved PDF). No later amendment found: web search returned the Commission's merger-thresholds page and its August 2026 draft small-merger guideline, both still giving these figures (snippets only, not saved).
+  - title: GN 7458, GG 54640, 8 May 2026 (final Determination of Merger Thresholds)
+    locator: Schedule item 3(2)(a)
+    url: https://www.gov.za/sites/default/files/gcis_document/202605/54640gon7458.pdf
+    file: med-c/gg54640.txt
+    quote: at or above [R190 million (one hundred and ninety million Rand)] R 280 million
+    currency: |-
+      Final Gazette notice (scanned; my OCR of the saved PDF). No later amendment found: web search returned the Commission's merger-thresholds page and its August 2026 draft small-merger guideline, both still giving these figures (snippets only, not saved).
+  - title: |-
+      GN 7459, GG 54641, 8 May 2026 (Competition Commission Rule 10(5), merger filing fees)
+    locator: notice
+    url: |-
+      https://www.gazettefinder.co.za/gazettes/government-gazette/2026/54641/government-gazette-54641-2026-05-08.pdf
+    file: med-c/gg54641-ocr.txt
+    quote: |-
+      The new filing fees for intermediate and large mergers shall be effective from 1 May
+      2026.
+    currency: |-
+      Final Gazette notice (scanned; my OCR of the saved PDF). No later amendment found: web search returned the Commission's merger-thresholds page and its August 2026 draft small-merger guideline, both still giving these figures (snippets only, not saved).
+  - title: |-
+      GN 7459, GG 54641, 8 May 2026 (Competition Commission Rule 10(5), merger filing fees)
+    locator: Rule 10(5)(a)
+    url: |-
+      https://www.gazettefinder.co.za/gazettes/government-gazette/2026/54641/government-gazette-54641-2026-05-08.pdf
+    file: med-c/gg54641-ocr.txt
+    quote: a) [R165 000 (one hundred sixty five thousand Rand)] R220 000
+    currency: |-
+      Final Gazette notice (scanned; my OCR of the saved PDF). No later amendment found: web search returned the Commission's merger-thresholds page and its August 2026 draft small-merger guideline, both still giving these figures (snippets only, not saved).
+  - title: |-
+      GN 7459, GG 54641, 8 May 2026 (Competition Commission Rule 10(5), merger filing fees)
+    locator: Rule 10(5)(b)
+    url: |-
+      https://www.gazettefinder.co.za/gazettes/government-gazette/2026/54641/government-gazette-54641-2026-05-08.pdf
+    file: med-c/gg54641-ocr.txt
+    quote: b) [R550 000 (five hundred fifty thousand rand)] R735 000 (seven
+    currency: |-
+      Final Gazette notice (scanned; my OCR of the saved PDF). No later amendment found: web search returned the Commission's merger-thresholds page and its August 2026 draft small-merger guideline, both still giving these figures (snippets only, not saved).
+  - title: GN 1003, GG 41124, 15 September 2017 (previous thresholds)
+    locator: notice
+    url: https://www.gov.za/sites/default/files/gcis_document/201709/41124gon1003.pdf
+    file: med-c/gg41124-1003.txt
+    quote: |-
+      The new Determination of Merger Thresholds shall be effective from 1 October 2017.
+    currency: |-
+      Amended by GN 7458 of 2026, which names GN 1003 of 2017 as the determination it amends.
+  - title: GN 1336, GG 42082, 4 December 2018 (previous filing fees)
+    locator: notice
+    url: https://www.gov.za/sites/default/files/gcis_document/201812/42082gon1336.pdf
+    file: med-c/gg42082.txt
+    quote: |-
+      The new filing fees for intermediate and large mergers shall be effective from 1
+       January 2019.
+    currency: Fees R165 000 / R550 000; replaced by GN 7459 of 2026 from 1 May 2026.
+  knock_on:
+  - |-
+    Batch 4 or earlier approved text is not touched except the GN references and the two old effective_from dates, which this item requires.
+  - |-
+    competition.yaml:51 previously said the calculation method is per GN 1003 of 2017; GN 7458 itself refers to both GN 1254 of 2017 (Part B) and GN 1003 of 2017 for the method, so the proposal just says 'unchanged'.
+  - |-
+    Old small-merger, thresholds and fee entries keep effective_until 2026-04-30 (unchanged).
+  - |-
+    docs/superpowers/plans/2026-05-20-za-regulatory-legal-overlay.md:538,546 (historical plan) carry the old GN 216 GG 44453 reference; not changed.
+  confidence: high
+  second_opinion: |-
+    Perplexity search found the final notices (GN 7458 GG 54640 on gov.za; GN 7459 GG 54641 listed on Gazette Finder) and a Commission newsletter saying the thresholds were gazetted on 8 May 2026 with effect from 1 May 2026. Both gazettes were downloaded and read (OCR of the scanned pages): figures and effective dates confirmed. The fee gazette was not on gov.za under the usual file name, so the Gazette Finder copy of the GPW gazette was used.
+- id: MC06
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: |-
+    Competition Act: penalty base includes exports and 25% repeat cap; search powers ss46-48; leniency s49E; extension 'by' 40 BD; gun-jumping is administrative
+  verdict: confirmed
+  law: |-
+    An administrative penalty may not exceed 10% of the firm's annual turnover in the Republic and its exports from the Republic in the preceding financial year (s59(2)), or 25% for a substantial repeat of conduct previously found to be a prohibited practice (s59(2A), in force 12 July 2019). Entry and search are under ss46-48, summons under s49A; s49B is initiating a complaint and s49C interim relief. Leniency is s49E (in force 12 July 2019). The Commission may extend an intermediate-merger review by a single period not exceeding 40 business days (s14(1)(a)). Failing to notify or implementing before approval attracts an administrative penalty (s59(1)(d)(i), (iv)); it is not an offence under s73.
+  edits:
+  - path: jurisdictions/za/statutes/competition.yaml
+    line: 29
+    current: |2-
+        administrative_penalty_max:
+          ref: "Competition Act s59(2)"
+          value: 10
+          unit: "percent of annual turnover in SA"
+          effective_from: "1999-09-01"
+          effective_until: null
+          effect: "The Competition Tribunal may impose an administrative penalty not exceeding 10% of the firm's annual turnover in South Africa during its preceding financial year."
+    proposed: |2-
+        administrative_penalty_max:
+          ref: "Competition Act s59(2)"
+          value: 10
+          unit: "percent of annual turnover in, and exports from, SA"
+          effective_from: "1999-09-01"
+          effective_until: null
+          effect: "The Competition Tribunal may impose an administrative penalty not exceeding 10% of the firm's annual turnover in the Republic and its exports from the Republic during the firm's preceding financial year."
+
+        administrative_penalty_repeat_max:
+          ref: "Competition Act s59(2A)"
+          value: 25
+          unit: "percent of annual turnover in, and exports from, SA"
+          effective_from: "2019-07-12"
+          effective_until: null
+          effect: "Where the conduct is substantially a repeat by the same firm of conduct previously found by the Competition Tribunal to be a prohibited practice, the cap is 25% of the firm's annual turnover in the Republic and its exports from the Republic during its preceding financial year."
+          note: "Inserted by s33(c) of Act 18 of 2018; commenced by Proc 46 GG 42578, 12 July 2019."
+  - path: jurisdictions/za/statutes/competition.yaml
+    line: 70
+    current: '    ref: "Competition Act s49A-49D"'
+    proposed: '    ref: "Competition Act ss46-49A"'
+  - path: jurisdictions/za/statutes/competition.yaml
+    line: 74
+    current: |2-
+          effect: "Competition Commission may summon persons to appear and produce documents (s49A), enter and search premises with warrant (s49B), and seize documents or electronic records (s49C)"
+    proposed: |2-
+          effect: "An inspector may enter and search premises under a warrant issued by a judge or magistrate (s46) or, for premises other than a private dwelling, without a warrant (s47), and may examine, copy, attach and remove anything that has a bearing on the investigation (s48). The Commissioner may summon persons to appear for interrogation or to produce documents (s49A)."
+  - path: jurisdictions/za/statutes/competition.yaml
+    line: 77
+    current: '    ref: "Competition Act s49B(2A), Corporate Leniency Policy"'
+    proposed: '    ref: "Competition Act s49E, Corporate Leniency Policy"'
+  - path: jurisdictions/za/statutes/competition.yaml
+    line: 81
+    current: |2-
+          effect: "First member of a cartel to approach the Commission and make full disclosure may receive immunity from prosecution or a recommendation for no or reduced administrative penalty"
+    proposed: |2-
+          effect: "First member of a cartel to approach the Commission and make full disclosure may receive immunity from prosecution or a recommendation for no or reduced administrative penalty"
+          note: "Section 49E (inserted by Act 18 of 2018, in force 12 July 2019, Proc 46 GG 42578) requires the Commission to publish a leniency policy and allows it to grant leniency under that policy."
+  - path: jurisdictions/za/statutes/competition.yaml
+    line: 125
+    current: |2-
+          value: "20 business days initial period; extension once to 40 business days at Commission discretion"
+          effective_from: "1999-09-01"
+          effective_until: null
+          effect: "The Competition Commission must make its determination on an intermediate merger within 20 business days of all parties fulfilling notification requirements, extendable once to 40 business days."
+    proposed: |2-
+          value: "20 business days initial period; Commission may extend once by a single period of up to 40 business days"
+          effective_from: "1999-09-01"
+          effective_until: null
+          effect: "The Competition Commission must make its determination on an intermediate merger within 20 business days of all parties fulfilling notification requirements, or extend that period once by a single period not exceeding 40 business days (s14(1)(a)). If it does not issue a certificate in time, the merger is regarded as approved (s14(2))."
+  - path: jurisdictions/za/corporate-legal/topics/fundamental-transactions.md
+    line: 225
+    current: |-
+      1. **Suspensory** — intermediate and large mergers may not be implemented before approval. Implementation before approval ("gun-jumping") is a criminal offence carrying fines up to 10% of the merged entity's annual turnover.
+      2. **Mandatory notification** — intermediate and large mergers must be notified. Failure to notify is a separate offence.
+    proposed: |-
+      1. **Suspensory** — intermediate and large mergers may not be implemented before approval (s13A(3)). Implementation before approval ("gun-jumping") is not a criminal offence: the Competition Tribunal may impose an administrative penalty of up to 10% of each firm's annual turnover in, and exports from, South Africa (s59(1)(d)(iv), (2)).
+      2. **Mandatory notification** — intermediate and large mergers must be notified (s13A(1)). Failure to notify is a separate ground for an administrative penalty (s59(1)(d)(i)).
+  - path: jurisdictions/za/commercial-legal/topics/competition-and-bbbee.md
+    line: 40
+    current: |-
+      The Competition Tribunal may impose an administrative penalty of up to **10% of the firm's annual turnover in the Republic** for a first contravention of s4(1)(b) (per se horizontal) or s5(2) (minimum RPM). Repeat offences attract penalties up to **25% of turnover**.
+    proposed: |-
+      The Competition Tribunal may impose an administrative penalty of up to **10% of the firm's annual turnover in, and exports from, the Republic** in its preceding financial year (s59(2)) for, among others, a contravention of s4(1)(b) (per se horizontal) or s5(2) (minimum RPM). Where the conduct substantially repeats conduct previously found to be a prohibited practice, the cap is **25%** (s59(2A)).
+  sources:
+  - title: |-
+      Competition Act 89 of 1998 (Competition Commission copy, updated to 13 February 2020)
+    locator: s59(2)
+    url: https://www.compcom.co.za/wp-content/uploads/2021/03/Competition-Act-A6.pdf
+    file: b2b/compact/compact.txt
+    quote: |-
+      (2)   An administrative penalty imposed in terms of subsection
+      (1) may not exceed 10 per cent of the firm's annual
+      turnover in the Republic and its exports from the Republic
+      during the firm's preceding financial year.
+    currency: |-
+      The regulator's current published copy, updated to 13 February 2020 (Proc 10 of 2020). The LawCodex Act list (to 2026) shows no Competition Act amendment after Act 18 of 2018; the only part of Act 18 not commenced is s14 (s18A).
+  - title: |-
+      Competition Act 89 of 1998 (Competition Commission copy, updated to 13 February 2020)
+    locator: s59(2A)
+    url: https://www.compcom.co.za/wp-content/uploads/2021/03/Competition-Act-A6.pdf
+    file: b2b/compact/compact.txt
+    quote: |-
+      is substantially a repeat by the same firm of conduct
+      previously found by the Competition Tribunal to be a
+      prohibited practice.
+    currency: |-
+      The regulator's current published copy, updated to 13 February 2020 (Proc 10 of 2020). The LawCodex Act list (to 2026) shows no Competition Act amendment after Act 18 of 2018; the only part of Act 18 not commenced is s14 (s18A).
+  - title: |-
+      Competition Act 89 of 1998 (Competition Commission copy, updated to 13 February 2020)
+    locator: s59(1)(d)(i), (iv)
+    url: https://www.compcom.co.za/wp-content/uploads/2021/03/Competition-Act-A6.pdf
+    file: b2b/compact/compact.txt
+    quote: |-
+      (i) failed to give notice of the merger as
+      required by Chapter 3;
+    currency: |-
+      The regulator's current published copy, updated to 13 February 2020 (Proc 10 of 2020). The LawCodex Act list (to 2026) shows no Competition Act amendment after Act 18 of 2018; the only part of Act 18 not commenced is s14 (s18A).
+  - title: |-
+      Competition Act 89 of 1998 (Competition Commission copy, updated to 13 February 2020)
+    locator: s59(1)(d)(iv)
+    url: https://www.compcom.co.za/wp-content/uploads/2021/03/Competition-Act-A6.pdf
+    file: b2b/compact/compact.txt
+    quote: |-
+      (iv) proceeded to implement the merger
+      without the approval of the Competition
+      Commission or Competition Tribunal, as
+      required by this Act.
+    currency: |-
+      The regulator's current published copy, updated to 13 February 2020 (Proc 10 of 2020). The LawCodex Act list (to 2026) shows no Competition Act amendment after Act 18 of 2018; the only part of Act 18 not commenced is s14 (s18A).
+  - title: |-
+      Competition Act 89 of 1998 (Competition Commission copy, updated to 13 February 2020)
+    locator: s73(1)
+    url: https://www.compcom.co.za/wp-content/uploads/2021/03/Competition-Act-A6.pdf
+    file: b2b/compact/compact.txt
+    quote: "(1)   A person commits an offence who contravenes or fails to \ncomply with an interim or final order of the Competition \nTribunal or the Competition Appeal Court."
+    currency: |-
+      The regulator's current published copy, updated to 13 February 2020 (Proc 10 of 2020). The LawCodex Act list (to 2026) shows no Competition Act amendment after Act 18 of 2018; the only part of Act 18 not commenced is s14 (s18A).
+  - title: |-
+      Competition Act 89 of 1998 (Competition Commission copy, updated to 13 February 2020)
+    locator: s14(1)(a)
+    url: https://www.compcom.co.za/wp-content/uploads/2021/03/Competition-Act-A6.pdf
+    file: b2b/compact/compact.txt
+    quote: "(a) may extend the period in which it has to consider \nthe proposed merger by a single period not \nexceeding 40 business days"
+    currency: |-
+      The regulator's current published copy, updated to 13 February 2020 (Proc 10 of 2020). The LawCodex Act list (to 2026) shows no Competition Act amendment after Act 18 of 2018; the only part of Act 18 not commenced is s14 (s18A).
+  - title: |-
+      Competition Act 89 of 1998 (Competition Commission copy, updated to 13 February 2020)
+    locator: s46-s48 headings
+    url: https://www.compcom.co.za/wp-content/uploads/2021/03/Competition-Act-A6.pdf
+    file: b2b/compact/compact.txt
+    quote: 46. Authority to enter and search under warrant
+    currency: |-
+      The regulator's current published copy, updated to 13 February 2020 (Proc 10 of 2020). The LawCodex Act list (to 2026) shows no Competition Act amendment after Act 18 of 2018; the only part of Act 18 not commenced is s14 (s18A).
+  - title: |-
+      Competition Act 89 of 1998 (Competition Commission copy, updated to 13 February 2020)
+    locator: s48(1)(h)
+    url: https://www.compcom.co.za/wp-content/uploads/2021/03/Competition-Act-A6.pdf
+    file: b2b/compact/compact.txt
+    quote: "(h) attach and, if necessary, remove from the premises \nfor examination and safekeeping, anything that \nhas a bearing on the investigation."
+    currency: |-
+      The regulator's current published copy, updated to 13 February 2020 (Proc 10 of 2020). The LawCodex Act list (to 2026) shows no Competition Act amendment after Act 18 of 2018; the only part of Act 18 not commenced is s14 (s18A).
+  - title: |-
+      Competition Act 89 of 1998 (Competition Commission copy, updated to 13 February 2020)
+    locator: s49B heading; s49C heading
+    url: https://www.compcom.co.za/wp-content/uploads/2021/03/Competition-Act-A6.pdf
+    file: b2b/compact/compact.txt
+    quote: 49B. Initiating complaint
+    currency: |-
+      The regulator's current published copy, updated to 13 February 2020 (Proc 10 of 2020). The LawCodex Act list (to 2026) shows no Competition Act amendment after Act 18 of 2018; the only part of Act 18 not commenced is s14 (s18A).
+  - title: |-
+      Competition Act 89 of 1998 (Competition Commission copy, updated to 13 February 2020)
+    locator: s49E(2)
+    url: https://www.compcom.co.za/wp-content/uploads/2021/03/Competition-Act-A6.pdf
+    file: b2b/compact/compact.txt
+    quote: "(2)   The Competition Commission may grant leniency, with or \nwithout conditions, in terms of its leniency policy."
+    currency: |-
+      The regulator's current published copy, updated to 13 February 2020 (Proc 10 of 2020). The LawCodex Act list (to 2026) shows no Competition Act amendment after Act 18 of 2018; the only part of Act 18 not commenced is s14 (s18A).
+  - title: Competition Act 89 of 1998 as enacted (LawCodex)
+    locator: s59(2) as enacted
+    url: https://github.com/LawCodex/za/blob/main/acts/1998/1998-89-competition.md
+    file: med-c/lc_1998-89-competition.txt
+    quote: |-
+      turnover in the Republic and its exports from the Republic during the jirm k preceding financial year.
+    currency: |-
+      As-enacted text (OCR); shows exports were always in the base, so s59(2) is corrected in place.
+  - title: Proc 46 of 2019, GG 42578, 12 July 2019 (OCR saved by batch 2)
+    locator: Schedule
+    url: https://www.thedtic.gov.za/wp-content/uploads/42578.pdf
+    file: b2b/proc46/p5.txt
+    quote: '| Sections 29 to 32 |'
+    currency: |-
+      Commences s30 of Act 18 of 2018 (s49E) and s33 other than s33(a) as it relates to ss8(4), 9(1A), so s33(c) (s59(2A)) from 12 July 2019.
+  knock_on:
+  - |-
+    fundamental-transactions.md:323 says 'gun-jumping penalties up to 10% turnover'; consistent, not changed.
+  - |-
+    sector-regulatory-map.md:156 ('Up to 10% of annual turnover', s59) omits exports; minor, not changed.
+  - |-
+    competition.yaml investigation_powers effective_from '2009-08-28' is doubtful (ss46-49A date from the original Act and Act 39 of 2000); not changed.
+  confidence: high
+- id: MC07
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: |-
+    Mining Charter 2018 is policy; existing-right 26% is a recognition rule; 30% for duration set aside
+  verdict: partly
+  law: |-
+    The 2018 Mining Charter is an instrument of policy, not binding subordinate legislation (Minerals Council, GP, 21 September 2021, para 59; not appealed). Clause 2.1.1.1 recognises an existing holder that achieved 26% as compliant for the duration of the right; it does not impose a duty to maintain 26%. Clause 2.1.3.1 (30% for a new right) was not set aside and is applied through MPRDA s23(1)(h), but clause 2.1.5.2 (30% for the duration of the right) and 2.1.3.2 were set aside. Charter terms bind a holder when incorporated in its mining right; breach of a material term may lead to suspension or cancellation (MPRDA s47(1)(b)).
+  edits:
+  - path: jurisdictions/za/statutes/bbbee.yaml
+    line: 116
+    current: |2-
+          ref: "Mining Charter 2018, clause 2.1"
+          value: 26
+          unit: "percent minimum BEE shareholding"
+          effective_from: "2018-09-27"
+          effective_until: null
+          effect: "Existing holders of mining rights must maintain a minimum 26% BEE shareholding for the duration of the mining right. Failure to maintain this level puts the mining right at risk of suspension or cancellation by the Department of Mineral Resources."
+    proposed: |2-
+          ref: "Mining Charter 2018, clause 2.1.1.1"
+          value: 26
+          unit: "percent BEE shareholding achieved (recognised as compliant for the duration of the right)"
+          effective_from: "2018-09-27"
+          effective_until: null
+          effect: "An existing mining right holder that achieved at least 26% BEE shareholding is recognised as compliant for the duration of the mining right (clause 2.1.1.1). The Charter is an instrument of policy, not binding subordinate legislation (Minerals Council of South Africa v Minister of Mineral Resources and Energy, GP case 20341/19, 21 September 2021, para 59; not appealed). The court set aside, among others, clause 2.1.1.4 (recognition lapses on transfer of the right) and clauses 2.1.1.2, 2.1.1.5 and 2.1.1.6 insofar as they apply to renewal (para 68). BEE terms bind a holder when they are incorporated in its mining right, and breach of a material term may lead to suspension or cancellation of the right (MPRDA s47(1)(b))."
+  - path: jurisdictions/za/statutes/bbbee.yaml
+    line: 124
+    current: |2-
+          ref: "Mining Charter 2018, clause 2.1"
+          value: 30
+          unit: "percent minimum BEE shareholding"
+          effective_from: "2018-09-27"
+          effective_until: null
+          effect: "New applicants for a mining or prospecting right must have a minimum 30% BEE shareholding at the time of application."
+    proposed: |2-
+          ref: "Mining Charter 2018, clause 2.1.3.1; MPRDA s23(1)(h)"
+          value: 30
+          unit: "percent minimum BEE shareholding for a new mining right"
+          effective_from: "2018-09-27"
+          effective_until: null
+          effect: "A new mining right must have a minimum 30% BEE shareholding, including economic interest and corresponding voting rights (clause 2.1.3.1). This clause was not set aside, but the Charter is policy, applied when the Minister decides whether granting the right accords with the charter (MPRDA s23(1)(h)). The clauses prescribing how the 30% is distributed (2.1.3.2) and applying the 30% target for the duration of the right (2.1.5.2) were set aside (Minerals Council, GP, 21 September 2021, para 68)."
+  - path: jurisdictions/za/corporate-legal/topics/fundamental-transactions.md
+    line: 253
+    current: |-
+      3. **Sector-specific non-compliance** — breach of sector charter minimum ownership thresholds (e.g., Mining Charter: 26% for existing rights holders, 30% for new mining right applicants).
+    proposed: |-
+      3. **Sector-specific non-compliance** — loss of BEE ownership required by the terms of a licence or right (e.g., a mining right granted on Mining Charter terms). The 2018 Mining Charter itself is policy, not binding law: an existing holder that achieved 26% is recognised as compliant for the duration of its right, and 30% applies when a new right is granted (see `statutes/bbbee.yaml`).
+  - path: |-
+      jurisdictions/za/evals/corporate-legal/diligence-issue-extraction/case-02-bbbee-mining-rights.yaml
+    line: 11
+    current: '  - "B-BBEE ownership dilution below Mining Charter 26% minimum"'
+    proposed: '  - "B-BBEE ownership terms in the mining rights at risk"'
+  - path: |-
+      jurisdictions/za/evals/corporate-legal/diligence-issue-extraction/case-02-bbbee-mining-rights.yaml
+    line: 32
+    current: |2-
+        100% foreign ownership eliminates 26% BEE shareholding — Mining Charter
+        non-compliance puts mining rights at risk of suspension or cancellation.
+    proposed: |2-
+        100% foreign ownership eliminates the 26% BEE shareholding. The 2018 Mining
+        Charter is policy, not binding law (Minerals Council, GP 2021), but BEE terms
+        in the mining rights bind; breach of a material term puts the rights at risk of
+        suspension or cancellation (MPRDA s47).
+  sources:
+  - title: |-
+      Minerals Council of South Africa v Minister of Mineral Resources and Energy, GP case 20341/19, 21 September 2021
+    url: |-
+      https://cer.org.za/wp-content/uploads/2021/10/Minerals-Council-SA-v-Minister-Mineral-Resources-and-Energy-Mining-Charter-Case-Gauteng-High-Court-2021.pdf
+    file: med-c/mcsa.txt
+    currency: |-
+      Not appealed: the department told the Portfolio Committee on 23 November 2021 that it would not appeal (PMG source below). No later Mining Charter or enacted MPRDA amendment found (LawCodex Act list to 2026 has no MPRDA amendment after Act 49 of 2008).
+    locator: para 59
+    quote: |-
+      does not empower the Minister to make law. In other words, the 2018 Charter
+       is not binding subordinate legislation but an instrument of policy.
+  - title: |-
+      Minerals Council of South Africa v Minister of Mineral Resources and Energy, GP case 20341/19, 21 September 2021
+    url: |-
+      https://cer.org.za/wp-content/uploads/2021/10/Minerals-Council-SA-v-Minister-Mineral-Resources-and-Energy-Mining-Charter-Case-Gauteng-High-Court-2021.pdf
+    file: med-c/mcsa.txt
+    currency: |-
+      Not appealed: the department told the Portfolio Committee on 23 November 2021 that it would not appeal (PMG source below). No later Mining Charter or enacted MPRDA amendment found (LawCodex Act list to 2026 has no MPRDA amendment after Act 49 of 2008).
+    locator: para 68(1.2)-(1.5)
+    quote: |-
+      1.2. clause 2.1.1.2, 2.1.1.5, 2.1.1.6 and 2.1.6.2, insofar as they apply to
+       the renewal of a mining right;
+       1.3. clause 2.1.1.4;
+       1.4. clauses 2.1.3.2 and 2.1.4;
+       1.5. clauses 2.1.5.2 and 7.2;
+  - title: |-
+      Minerals Council of South Africa v Minister of Mineral Resources and Energy, GP case 20341/19, 21 September 2021
+    url: |-
+      https://cer.org.za/wp-content/uploads/2021/10/Minerals-Council-SA-v-Minister-Mineral-Resources-and-Energy-Mining-Charter-Case-Gauteng-High-Court-2021.pdf
+    file: med-c/mcsa.txt
+    currency: |-
+      Not appealed: the department told the Portfolio Committee on 23 November 2021 that it would not appeal (PMG source below). No later Mining Charter or enacted MPRDA amendment found (LawCodex Act list to 2026 has no MPRDA amendment after Act 49 of 2008).
+    locator: para 40
+    quote: |-
+      Section 47(1)(b) entitles the
+       Minister to suspend or cancel a mining right if the holder thereof
+       breaches any material term of such right. This would include any
+       terms incorporated in the right to give effect to the charter.
+  - title: Mining Charter, 2018, GN 1002, GG 41934, 27 September 2018
+    url: https://www.gov.za/sites/default/files/gcis_document/201809/41934gon1002.pdf
+    file: med-c/gg41934.txt
+    currency: |-
+      The 2018 Charter remains the current charter; clauses quoted here were not set aside (para 68 of the judgment), except as stated.
+    locator: clause 2.1.1.1
+    quote: |-
+      2.1.1.1 An existing mining right holder who has achieved a minimum of 26% BEE
+       shareholding shall be recognised as compliant for the duration of the mining
+       right.
+  - title: Mining Charter, 2018, GN 1002, GG 41934, 27 September 2018
+    url: https://www.gov.za/sites/default/files/gcis_document/201809/41934gon1002.pdf
+    file: med-c/gg41934.txt
+    currency: |-
+      The 2018 Charter remains the current charter; clauses quoted here were not set aside (para 68 of the judgment), except as stated.
+    locator: clause 2.1.3.1
+    quote: 2.1.3.1 A new mining right must have a minimum of 30% BEE shareholding, which
+  - title: Mining Charter, 2018, GN 1002, GG 41934, 27 September 2018
+    url: https://www.gov.za/sites/default/files/gcis_document/201809/41934gon1002.pdf
+    file: med-c/gg41934.txt
+    currency: |-
+      The 2018 Charter remains the current charter; clauses quoted here were not set aside (para 68 of the judgment), except as stated.
+    locator: clause 2.1.5.2
+    quote: |-
+      2.1.5.2 The prescribed minimum 30% target shall apply for the duration of a mining
+  - title: MPRDA 28 of 2002 as enacted (LawCodex)
+    locator: s23(1)(h)
+    url: |-
+      https://github.com/LawCodex/za/blob/main/acts/2002/2002-28-mineral-and-petroleum-resources-development.md
+    file: med-c/lc_2002-28-mineral-and-petroleum-resources-development.txt
+    quote: |-
+      in accordance with the charter contemplated in section 100 and the prescribed social and Jabour plan.
+    currency: |-
+      Act 49 of 2008 s19 amended s23(1)(d), (e), (2A) and (3) only (read in LawCodex); para (h) unchanged. No later MPRDA amending Act in the LawCodex list to 2026.
+  - title: PMG, Portfolio Committee on Mineral Resources and Energy, 23 November 2021
+    locator: summary
+    url: https://pmg.org.za/committee-meeting/33889/
+    file: med-c/pmg33889.txt
+    quote: The Department explained why it had decided not to appeal the judgment.
+    currency: Parliamentary record of the department's decision; support for finality only.
+  knock_on:
+  - |-
+    Partly: the finding said 'duration/top-up clauses set aside'. The duration clause for new rights (2.1.5.2) was set aside, but the existing-right 26% clause (2.1.1.1) and the pending-application top-up to 30% (2.1.2.2) were not; 2.1.1.1 is a recognition rule, not a maintenance duty.
+  - |-
+    Eval corporate-legal/integration-management/case-01 mentions a 26% B-BBEE holding for scorecard purposes (Codes, not the Charter); not changed.
+  confidence: high
+  second_opinion: |-
+    Perplexity said the court held the Charter is policy (para 59), listed the set-aside clauses in para 68, said 2.1.3.1 (30% new rights) and 2.1.1.1 survived while 2.1.5.2 fell, and that the department did not appeal. All of that was checked in the judgment (CER copy), the Charter Gazette and the PMG minutes. It gave the case number as 20341/19, not the 50635/2018 I asked about; the judgment confirms 20341/19. It said a 2025 draft MPRDA replacement Bill (GN 6210, GG 52704) is not enacted; not opened, but no MPRDA amending Act appears in LawCodex to 2026.
+- id: MC08
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: |-
+    Drax v Wipro is an English case (single aggregate cap, no contra proferentem); Webster v Mitchell is a 1948 (W) prima facie right case, not an SCA urgency case
+  verdict: confirmed
+  law: |-
+    Drax Energy Solutions Ltd v Wipro Ltd [2023] EWHC 1342 (TCC) is an English High Court decision (persuasive only in SA); it held the clause imposed a single aggregate cap and found the language not ambiguous, so it was not decided against the party relying on the cap. Webster v Mitchell 1948 (1) SA 1186 (W) refined the Setlogelo test (prima facie right, though open to some doubt). Urgency is governed by Uniform Rule 6(12)(b): the applicant must set out explicitly why the matter is urgent and why it could not obtain substantial redress at a hearing in due course.
+  edits:
+  - path: jurisdictions/za/commercial-legal/topics/liability-and-penalties.md
+    line: 85
+    current: |-
+      ### Drax Energy — per-claim vs aggregate cap
+
+      In the **Drax Energy** matter (Cliffe Dekker Hofmeyr, March 2024), the court addressed the interpretation of liability caps in commercial contracts. The key takeaway:
+
+      - A cap expressed as "aggregate liability" applies to all claims combined
+      - A cap expressed as "liability per claim" or "per event" applies separately to each breach
+      - Ambiguous drafting (cap without specifying per-claim or aggregate) is construed against the party seeking to rely on the cap (contra proferentem)
+
+      Draft liability caps with explicit per-claim and aggregate mechanics to avoid this ambiguity.
+    proposed: |-
+      ### Per-claim vs aggregate cap (English example: Drax v Wipro)
+
+      In **Drax Energy Solutions Ltd v Wipro Ltd** [2023] EWHC 1342 (TCC), an English High Court decision (persuasive only in SA courts), the court held that a clause limiting the supplier's "total liability" to 150% of the preceding twelve months' charges imposed a **single aggregate cap** for all claims, not a separate cap per claim. The court found the language not ambiguous, so it did not resolve the point against the party relying on the cap. The key takeaway:
+
+      - A cap expressed as "aggregate" or "total" liability is likely to apply to all claims combined
+      - A cap expressed as "liability per claim" or "per event" applies separately to each breach
+      - Do not rely on ambiguity being resolved in your client's favour
+
+      Draft liability caps with explicit per-claim and aggregate mechanics to avoid this ambiguity.
+  - path: jurisdictions/za/commercial-legal/topics/confidentiality-and-restraint.md
+    line: 143
+    current: |-
+      1. **Prima facie right** — a right that, though open to some doubt, is not frivolous. In restraint/NDA cases, the contract itself is usually sufficient.
+    proposed: |-
+      1. **Prima facie right** — a right that, though open to some doubt, is not frivolous (Setlogelo v Setlogelo 1914 AD 221, as refined in Webster v Mitchell 1948 (1) SA 1186 (W)). In restraint/NDA cases, the contract itself is usually sufficient.
+  - path: jurisdictions/za/commercial-legal/topics/confidentiality-and-restraint.md
+    line: 148
+    current: |-
+      ### Urgency (Webster v Mitchell)
+
+      The Supreme Court of Appeal in **Webster v Mitchell** established that an applicant seeking an urgent interdict must demonstrate:
+
+      - The matter cannot wait for the normal court process
+      - The applicant has not been dilatory — delay in bringing the application undermines the claim of urgency
+      - The consequences of not granting urgent relief are serious and irreversible
+    proposed: |-
+      ### Urgency (Uniform Rule 6(12))
+
+      In urgent applications the court may dispense with the ordinary forms and service (Uniform Rule 6(12)(a)). The founding affidavit must set out explicitly the circumstances that make the matter urgent and why the applicant could not be afforded substantial redress at a hearing in due course (Rule 6(12)(b)). In practice:
+
+      - The matter cannot wait for the normal court process
+      - The applicant has not been dilatory — delay in bringing the application undermines the claim of urgency
+      - The applicant could not obtain substantial redress at a hearing in due course
+  sources:
+  - title: |-
+      Drax Energy Solutions Ltd v Wipro Ltd [2023] EWHC 1342 (TCC), 9 June 2023 (National Archives)
+    locator: para 79
+    url: https://caselaw.nationalarchives.gov.uk/ewhc/tcc/2023/1342
+    file: med-c/drax.txt
+    quote: |-
+      the correct interpretation is that there is a single cap in the Clause, as Wipro contends, and not separate caps for each claim.
+    currency: English first-instance judgment; persuasive only.
+  - title: Drax Energy Solutions Ltd v Wipro Ltd [2023] EWHC 1342 (TCC)
+    locator: para 80
+    url: https://caselaw.nationalarchives.gov.uk/ewhc/tcc/2023/1342
+    file: med-c/drax.txt
+    quote: I do not consider that the language is, ultimately, ambiguous, however.
+    currency: As above.
+  - title: Drax Energy Solutions Ltd v Wipro Ltd [2023] EWHC 1342 (TCC)
+    locator: clause 33.2 as quoted
+    url: https://caselaw.nationalarchives.gov.uk/ewhc/tcc/2023/1342
+    file: med-c/drax.txt
+    quote: the Supplier’s total liability to the Customer
+    currency: As above.
+  - title: |-
+      Minister of Police v Premier of the Western Cape, WCC case 21600/12 (judgment in the Constitutional Court record)
+    locator: para 8
+    url: |-
+      https://collections.concourt.org.za/server/api/core/bitstreams/e98f94fa-cfc3-40b9-a8f7-2d4ac55e9a46/content
+    file: med-c/wchc-21600-12.txt
+    quote: "Setlagelo v Setlagelo 1914 AD 221 and Webster v Mitchell 1948 (1) SA 1186 \n \n(W) which held that an applicant who claims an interim interdict must establish \n(a) a prima facie right even if it is open to some doubt;"
+    currency: |-
+      High Court judgment describing Webster's holding and citation; Webster itself was not opened (only on barred sites).
+  - title: Uniform Rules of Court (justice.gov.za consolidation)
+    locator: rule 6(12)(b)
+    url: |-
+      https://www.justice.gov.za/legislation/rules/Uniform-Rules-of-Court-GG999-GNR48-19650112-SAFLII.pdf
+    file: lit/urc.txt
+    quote: |-
+      (b) In every affidavit filed in support of any application under paragraph (a) of this subrule,
+      the applicant shall set forth explicitly the circumstances which it is averred render the
+      matter urgent and the reasons why the applicant claims that applicant could not be
+      afforded substantial redress at a hearing in due course.
+    currency: |-
+      Consolidation updated to 4 July 2025. GN R6975 (rules in force 30 January 2026) amended only rule 6(12)(c) in rule 6 (read in lit/urc-gon6975.txt).
+  knock_on:
+  - |-
+    liability-and-penalties.md:123 checklist row says ambiguity creates 'Drax Energy risk'; still sensible after the change, not edited.
+  confidence: high
+  second_opinion: |-
+    Perplexity listed ConCourt judgments citing Webster for the prima facie right test (OUTA para 34 among them). The OUTA link it gave was counsel's written submissions in Public Protector v Gordhan, not a judgment, so it was discarded; the Western Cape judgment in the ConCourt record (para 8) was used instead. Drax was read in full text from the National Archives.
+- id: MC09
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: |-
+    CPA s5(2)(b) turns on the consumer's size only; s14 never applies between juristic persons; VAT on imported services only for non-taxable use
+  verdict: confirmed
+  law: |-
+    The CPA does not apply to a transaction in which the consumer is a juristic person whose asset value or turnover equals or exceeds the threshold (s5(2)(b)); the supplier's size is irrelevant. Section 14 does not apply to transactions between juristic persons regardless of their turnover or assets (s14(1)). VAT on imported services is payable by the recipient only to the extent the services are used or consumed in South Africa otherwise than for making taxable supplies (s1 'imported services'; s7(1)(c)); a fully taxable vendor using them for taxable supplies does not account for it.
+  edits:
+  - path: jurisdictions/za/commercial-legal/topics/contract-fundamentals.md
+    line: 101
+    current: |-
+      **Critical rule:** Section 5(2)(b) exempts transactions between juristic persons where neither party falls below the R2m threshold. Most B2B transactions between established companies fall outside the CPA.
+    proposed: |-
+      **Critical rule:** Section 5(2)(b) excludes a transaction in which the **consumer** is a juristic person whose asset value or annual turnover, at the time of the transaction, equals or exceeds the R2m threshold. Only the consumer's size counts; the supplier's is irrelevant. Most B2B transactions in which the buyer is an established company fall outside the CPA.
+  - path: jurisdictions/za/commercial-legal/topics/contract-fundamentals.md
+    line: 112
+    current: |-
+      **Section 14 does NOT apply between two juristic persons above the R2m threshold.** This is a common misapplication.
+    proposed: |-
+      **Section 14 does NOT apply to transactions between juristic persons, regardless of their annual turnover or asset value (s14(1)).** A juristic buyer below the R2m threshold gets other CPA protections, but not s14. This is a common misapplication.
+  - path: jurisdictions/za/commercial-legal/topics/contract-fundamentals.md
+    line: 231
+    current: |-
+      Where the foreign supplier is not registered for SA VAT and the SA recipient is a registered VAT vendor, the SA recipient must self-assess and account for VAT on the imported services under the reverse charge mechanism. The SA recipient claims the input tax deduction in the same period (net zero effect for fully taxable supplies).
+    proposed: |-
+      Where the foreign supplier is not registered for SA VAT, the SA resident recipient must declare and pay VAT on "imported services" (s7(1)(c)), but only to the extent the services are used or consumed in South Africa otherwise than for making taxable supplies (s1 definition). A registered vendor that uses the services wholly to make taxable supplies has no VAT to pay on them; one that uses them for exempt supplies or private purposes must account for VAT on that portion (VAT 404 Guide, 12.3.1).
+  - path: jurisdictions/za/commercial-legal/topics/contract-fundamentals.md
+    line: 236
+    current: |-
+      - SA companies purchasing imported electronic services from unregistered foreign vendors must account for reverse charge VAT
+    proposed: |-
+      - SA companies purchasing services from unregistered foreign vendors must account for VAT on imported services to the extent the services are not used for taxable supplies
+  - path: jurisdictions/za/commercial-legal/topics/contract-fundamentals.md
+    line: 245
+    current: |-
+      | SA VAT registration status | Is the foreign vendor registered for SA VAT? If not, reverse charge applies |
+    proposed: |-
+      | SA VAT registration status | Is the foreign vendor registered for SA VAT? If not, the SA recipient accounts for VAT on imported services to the extent they are not used for taxable supplies |
+  - path: |-
+      jurisdictions/za/evals/commercial-legal/vendor-agreement-review/case-01-happy-path.yaml
+    line: 31
+    current: |2-
+        Both parties exceed the CPA R2m juristic-person threshold, so the CPA does
+        not apply.  The penalty clause with an express right to damages in lieu is
+    proposed: |2-
+        The customer is a juristic person above the CPA R2m threshold, so the CPA
+        does not apply (s5(2)(b)).  The penalty clause with an express right to damages in lieu is
+  sources:
+  - title: Consumer Protection Act 68 of 2008, GG 32186
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/321864670.pdf
+    file: b3b/cpa/cpa.txt
+    currency: |-
+      Act as gazetted. gov.za lists one amending Act, the National Credit Amendment Act 19 of 2014, which amends only CPA s71 (checked in the LawCodex text of Act 19 of 2014, saved). No later CPA amending Act in the LawCodex list to 2026.
+    locator: s5(2)(b)
+    quote: |-
+      (b) in terms of which the consumer is a juristic person whose asset value or annual
+      turnover, at the time of the transaction, equals or exceeds the threshold value
+      determined by the Minister in terms of section 6;
+  - title: Consumer Protection Act 68 of 2008, GG 32186
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/321864670.pdf
+    file: b3b/cpa/cpa.txt
+    currency: |-
+      Act as gazetted. gov.za lists one amending Act, the National Credit Amendment Act 19 of 2014, which amends only CPA s71 (checked in the LawCodex text of Act 19 of 2014, saved). No later CPA amending Act in the LawCodex list to 2026.
+    locator: s14(1)
+    quote: |-
+      14. (1) This section does not apply to transactions between juristic persons regardless
+      of their annual turnover or asset value.
+  - title: Value-Added Tax Act 89 of 1991 as enacted (LawCodex)
+    locator: s1 'imported services'
+    url: https://github.com/LawCodex/za/blob/main/acts/1991/1991-89-value-added-tax.md
+    file: med-c/lc_1991-89-vat.txt
+    quote: "\"imported services\" means a supply of services that is made by a supplier  \nwho is resident or carries on business outside the Republic to a recipient  \nwho is a resident of the Republic to the extent that such services are  \nutilized or consumed in the Republic otherwise than for the purpose of  \nmaking taxable supplies;"
+    currency: |-
+      As-enacted text. SARS's current VAT 404 Guide (Issue 15) states the same definition (next source), so the limb is unchanged in substance.
+  - title: SARS VAT 404 Guide for Vendors, Issue 15
+    locator: 12.3.1 and Example 35
+    url: |-
+      https://www.sars.gov.za/wp-content/uploads/Ops/Guides/Legal-Pub-Guide-VAT404-VAT-404-Guide-for-Vendors.pdf
+    file: med-c/vat404.txt
+    quote: "the services are not \n \"imported services\" as defined in the Act. VAT would not be payable by ABC on the services \n supplied by the non-resident."
+    currency: |-
+      Current SARS guide on its site (fetched 2 December 2026); covers amendments to 2024.
+  - title: SARS VAT 404 Guide for Vendors, Issue 15
+    locator: 12.3.1
+    url: |-
+      https://www.sars.gov.za/wp-content/uploads/Ops/Guides/Legal-Pub-Guide-VAT404-VAT-404-Guide-for-Vendors.pdf
+    file: med-c/vat404.txt
+    quote: "• is a vendor, but the services are wholly or partly for making exempt supplies; or \n • is a vendor, but the services are applied for private purposes."
+    currency: As above.
+  knock_on:
+  - |-
+    product-legal/topics/consumer-protection.md:19 already asks only whether the juristic contracting party exceeds R2m; consistent.
+  - |-
+    contract-fundamentals.md:250 refers to the recipient's 'reverse charge obligation'; acceptable shorthand once line 231 is fixed, not changed.
+  - |-
+    commercial-legal cold-start SKILL.md:268 asks about 'reverse charge' for imported services; a question, not a statement of law; not changed.
+  - |-
+    The register's reference to 'Consol ZASCA 175' was not needed; the statutory text settles the point.
+  confidence: high
+- id: MC10
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: PAJA s4(1) options and s6(2) grounds mis-lettered
+  verdict: confirmed
+  law: |-
+    Under PAJA s4(1) the administrator must decide whether to hold a public inquiry (a), follow notice and comment (b), do both (c), follow a fair but different procedure the empowering provision allows (d), or follow another appropriate procedure that gives effect to s3 (e). In s6(2), (b) is non-compliance with a mandatory and material procedure, (d) is a material error of law, and rationality is (f)(ii). Material error of fact has no letter of its own but is a recognised ground: the SCA places it under s6(2)(e)(iii) and says it fits equally under s6(2)(i) (Dumani v Nair [2012] ZASCA 196 para 30; Polokwane Local Municipality v Granor Passi [2019] ZASCA 5 para 14). It is confined to a material fact that is established, uncontentious and objectively verifiable, and does not let the court reconsider the facts afresh (Dumani para 32; South Durban Community Environmental Alliance v MEC [2020] ZASCA 39 paras 22-23).
+  edits:
+  - path: jurisdictions/za/regulatory-legal/topics/regulatory-process.md
+    line: 53
+    current: |-
+      | s4(1)(a) | Publication of notice with reasonable comment period — notice-and-comment |
+      | s4(1)(b) | Public inquiry conducted by a presiding official |
+      | s4(1)(c) | Formalised notice-and-comment procedure with specific procedural rules |
+      | s4(1)(d) | Advisory committee including representatives of affected persons |
+      | s4(1)(e) | Any combination of the above |
+    proposed: |-
+      | s4(1)(a) | Public inquiry under s4(2), including a public hearing |
+      | s4(1)(b) | Notice-and-comment procedure under s4(3) |
+      | s4(1)(c) | Both a public inquiry and notice-and-comment |
+      | s4(1)(d) | A fair but different procedure that the empowering provision allows |
+      | s4(1)(e) | Another appropriate procedure that gives effect to s3 |
+  - path: jurisdictions/za/regulatory-legal/topics/rule-status-verification.md
+    line: 37
+    current: |-
+      | Material error of law | s6(2)(b) | The action was materially influenced by an error of law |
+    proposed: |-
+      | Mandatory procedure not followed | s6(2)(b) | A mandatory and material procedure or condition prescribed by the empowering provision was not complied with |
+      | Material error of law | s6(2)(d) | The action was materially influenced by an error of law |
+  - path: jurisdictions/za/regulatory-legal/topics/rule-status-verification.md
+    line: 39
+    current: |-
+      | Material error of fact | s6(2)(d) | The action was materially influenced by an error of fact |
+      | Not rationally connected | s6(2)(e)(iii) | The action is not rationally connected to the purpose of the empowering provision or the purpose for which it was purportedly taken |
+    proposed: |-
+      | Material error of fact | s6(2)(e)(iii); also s6(2)(i) | The action was based on an error about a material fact that is established, uncontentious and objectively verifiable (Pepcor 2003 (6) SA 38 (SCA); Dumani v Nair [2012] ZASCA 196 paras 30, 32). The court will not re-weigh contested evidence |
+      | Not rationally connected | s6(2)(f)(ii) | The action is not rationally connected to the purpose for which it was taken, the purpose of the empowering provision, the information before the administrator, or the reasons given for it |
+  sources:
+  - title: Promotion of Administrative Justice Act 3 of 2000 (Lexifina consolidation)
+    url: https://www.justice.gov.za/legislation/acts/2000-003.pdf
+    currency: |-
+      Lexifina consolidation (about May 2025). PAJA was last amended by Act 8 of 2017, in s9A only (approved batch 1 record); ss4 and 6 are as enacted.
+    locator: s4(1)
+    file: med-c/lx-paja-s4.txt
+    quote: |-
+      (a) to hold a public inquiry in terms of subsection (2);
+      (b) to follow a notice and comment procedure in terms of subsection (3);
+      (c) to follow the procedures in both subsections (2) and (3);
+      (d) where the administrator is empowered by any empowering provision to follow a procedure which is fair but different, to follow that procedure; or
+      (e) to follow another appropriate procedure which gives effect to section 3.
+  - title: Promotion of Administrative Justice Act 3 of 2000 (Lexifina consolidation)
+    url: https://www.justice.gov.za/legislation/acts/2000-003.pdf
+    currency: |-
+      Lexifina consolidation (about May 2025). PAJA was last amended by Act 8 of 2017, in s9A only (approved batch 1 record); ss4 and 6 are as enacted.
+    locator: s6(2)(b)-(d)
+    file: med-c/lx-paja-s6.txt
+    quote: |-
+      (b) a mandatory and material procedure or condition prescribed by an empowering provision was not complied with;
+      (c) the action was procedurally unfair;
+      (d) the action was materially influenced by an error of law;
+  - title: Promotion of Administrative Justice Act 3 of 2000 (Lexifina consolidation)
+    url: https://www.justice.gov.za/legislation/acts/2000-003.pdf
+    currency: |-
+      Lexifina consolidation (about May 2025). PAJA was last amended by Act 8 of 2017, in s9A only (approved batch 1 record); ss4 and 6 are as enacted.
+    locator: s6(2)(e)(iii), (f)(ii)
+    file: med-c/lx-paja-s6.txt
+    quote: |-
+      (iii) because irrelevant considerations were taken into account or relevant considerations were not considered;
+  - title: Promotion of Administrative Justice Act 3 of 2000 (Lexifina consolidation)
+    url: https://www.justice.gov.za/legislation/acts/2000-003.pdf
+    currency: |-
+      Lexifina consolidation (about May 2025). PAJA was last amended by Act 8 of 2017, in s9A only (approved batch 1 record); ss4 and 6 are as enacted.
+    locator: s6(2)(f)(ii)
+    file: med-c/lx-paja-s6.txt
+    quote: |-
+      (ii) is not rationally connected to—
+      (aa) the purpose for which it was taken;
+      (bb) the purpose of the empowering provision;
+      (cc) the information before the administrator; or
+      (dd) the reasons given for it by the administrator;
+  - title: Dumani v Nair [2012] ZASCA 196 (Cloete JA, all concurring)
+    url: https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/27-judgments-2012/2881-dumani-v-nair-another-144-12-2012-zasca-196-30-november-2012?Itemid=0
+    currency: SCA, reportable (2013 (2) SA 274 (SCA)); applied by the SCA in Granor Passi (2019) and South Durban (2020), below.
+    locator: para 29, quoting Pepcor Retirement Fund v Financial Services Board 2003 (6) SA 38 (SCA) para 47
+    file: med-rev/dumani/dumani.txt
+    quote: |-
+      In my view, a material mistake of fact should be a basis upon which a Court can review an administrative decision.
+  - title: Dumani v Nair [2012] ZASCA 196 (Cloete JA, all concurring)
+    url: https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/27-judgments-2012/2881-dumani-v-nair-another-144-12-2012-zasca-196-30-november-2012?Itemid=0
+    currency: As above.
+    locator: para 30
+    file: med-rev/dumani/dumani.txt
+    quote: |-
+      the principle of legality still applies under PAJA, s 6(2)(e)(iii) of which provides that administrative action taken because
+  - title: Dumani v Nair [2012] ZASCA 196 (Cloete JA, all concurring)
+    url: https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/27-judgments-2012/2881-dumani-v-nair-another-144-12-2012-zasca-196-30-november-2012?Itemid=0
+    currency: As above.
+    locator: para 30
+    file: med-rev/dumani/dumani.txt
+    quote: |-
+      and went on to point out that this ground could just as easily be accommodated in s 6(2)(i) of PAJA
+  - title: Dumani v Nair [2012] ZASCA 196 (Cloete JA, all concurring)
+    url: https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/27-judgments-2012/2881-dumani-v-nair-another-144-12-2012-zasca-196-30-november-2012?Itemid=0
+    currency: As above.
+    locator: para 32
+    file: med-rev/dumani/dumani.txt
+    quote: |-
+      the material error of fact ground of review does not entitle a reviewing court to reconsider the matter afresh.
+  - title: Dumani v Nair [2012] ZASCA 196 (Cloete JA, all concurring)
+    url: https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/27-judgments-2012/2881-dumani-v-nair-another-144-12-2012-zasca-196-30-november-2012?Itemid=0
+    currency: As above.
+    locator: para 32
+    file: med-rev/dumani/dumani.txt
+    quote: |-
+      The ground must be confined to the situation, as in the English law as set out in E para 66, to a fact that is established in the sense that it is uncontentious and
+  - title: Dumani v Nair [2012] ZASCA 196 (Cloete JA, all concurring)
+    url: https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/27-judgments-2012/2881-dumani-v-nair-another-144-12-2012-zasca-196-30-november-2012?Itemid=0
+    currency: As above.
+    locator: para 32 (continued after page 18 break)
+    file: med-rev/dumani/dumani.txt
+    quote: |-
+      objectively verifiable. Examples appear from the cases decided in this court
+  - title: Polokwane Local Municipality v Granor Passi (Pty) Ltd [2019] ZASCA 5 (Wallis JA)
+    url: https://www.supremecourtofappeal.org.za/index.php/judgements/send/21-judgments-2019/1570-polokwane-local-municipality-v-granor-passi-pty-ltd-289-2018-2019-zasca-5-1-march-2019
+    currency: SCA, reportable; set aside a decision for material error of fact.
+    locator: para 14
+    file: med-rev/granor/granor.txt
+    quote: |-
+      factual error by a decision maker vested with the power to determine the facts would only constitute reviewable error if the error were one in regard to a material fact, where the facts were uncontentious and objectively verifiable.
+  - title: South Durban Community Environmental Alliance v MEC, KwaZulu-Natal [2020] ZASCA 39
+    url: https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/33-judgments-2020/3355-south-durban-community-environmental-alliance-v-mec-for-economic-development-tourism-and-environmental-affairs-kwazulu-natal-provincial-government-case-no-231-19-2020-zasca-39-17-april-2020?Itemid=0
+    currency: SCA, 17 April 2020; most recent SCA statement opened here.
+    locator: para 23
+    file: med-rev/sdcea/sdcea.txt
+    quote: |-
+      provided the facts are material, were established, and meet a threshold of objective verifiability. That is to say, an error as to material facts that are not objectively contestable is a reviewable error.
+  knock_on:
+  - |-
+    rule-status-verification.md:38 already cites s6(2)(c) for procedural unfairness; correct, unchanged.
+  - |-
+    The earlier draft of this item said there was no separate 'error of fact' ground; the row now states the SCA's location of the ground (s6(2)(e)(iii), also s6(2)(i)) and its limits. Pepcor itself was not opened; it is cited through its para 47 as quoted in Dumani para 29 (SCA copy).
+  confidence: high
+  fable: |-
+    Fable said material error of fact is a recognised ground located in s6(2)(e)(iii) (also s6(2)(i)), confined to material, uncontentious, objectively verifiable facts. Verified from the SCA's own copies of Dumani (paras 29, 30, 32), Granor Passi (para 14) and South Durban (paras 22-23); the 'no separate ground' row was replaced and the question dropped. Note Dumani paras 26-33 are Cloete JA's concurring judgment, with all members concurring.
+- id: MC11
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: |-
+    CIPC form numbers: CoR39 directors only; CoR44 auditor/secretary; CoR25 year-end; CoR40.1 solvent winding-up; name change is CoR15.2
+  verdict: confirmed
+  law: |-
+    CoR39 is for director appointments, departures and changed particulars, within 10 business days (reg 39). CoR44 is for appointing an auditor or company secretary or either ceasing to act (reg 44; s85(3), 10 business days). CoR25 notifies a change of financial year end (reg 25(1)). CoR40.1 files a solvent company's resolution to wind up (reg 40(1)); voluntary deregistration is a request under s82(3)(b)(ii) with no CoR number in the Regulations. A name change is an MOI amendment filed on CoR15.2 within 10 business days (reg 15(3)), after reserving the name.
+  edits:
+  - path: jurisdictions/za/corporate-legal/topics/entity-compliance-cipc.md
+    line: 278
+    current: '| CoR39 | Change of directors or auditor | Within **10 BD** of the change |'
+    proposed: |-
+      | CoR39 | Change of directors (appointment, ceasing to act, or changed particulars) | Within **10 BD** of the change (reg 39) |
+  - path: jurisdictions/za/corporate-legal/topics/entity-compliance-cipc.md
+    line: 284
+    current: |-
+      | CoR25 | Restoration of company to register | After court order directing restoration |
+    proposed: '| CoR25 | Change of financial year end | When the change is made (reg 25(1)) |'
+  - path: jurisdictions/za/corporate-legal/topics/entity-compliance-cipc.md
+    line: 286
+    current: |-
+      | CoR44 | Change of company name | After special resolution and CIPC approval of new name |
+      | CoR40.1 | Voluntary deregistration | Company has no assets, no liabilities, not carrying on business |
+    proposed: |-
+      | CoR44 | Appointment of auditor or company secretary, or either ceasing to act | Within **10 BD** of the appointment or termination (s85(3), reg 44) |
+      | CoR15.2 | Change of company name (an MOI amendment; reserve the name first on CoR9.1) | Within **10 BD** after the MOI amendment is effected (reg 15(3)) |
+      | CoR40.1 | Special resolution to wind up a solvent company | Filed with the resolution (reg 40(1)) |
+      | No CoR number (CIPC deregistration request) | Voluntary deregistration (s82(3)(b)(ii)) | Company has ceased to carry on business and has no assets, or too few for liquidation to be likely |
+  - path: jurisdictions/za/corporate-legal/topics/diligence-sa.md
+    line: 223
+    current: |-
+      | Name change (if applicable) | CoR44 | After special resolution and CIPC approval | Old name remains on register |
+    proposed: |-
+      | Name change (if applicable) | CoR15.2 (name reserved on CoR9.1) | Within **10 BD** after the MOI amendment is effected (reg 15(3)) | Old name remains on register |
+  sources:
+  - title: Companies Regulations, 2011 (DoJ consolidation)
+    locator: reg 39(1)-(2)
+    url: https://www.justice.gov.za/legislation/acts/2008-071-reg.pdf
+    file: b2c/justice_2008-071-reg.txt
+    quote: |-
+      (1) A notice that a person has become a director of a company, as required by section 70(6) must be filed in Form CoR 39,
+      within 10 business days after appointment.
+    currency: |-
+      GN R351 of 2011 as amended to GN R3444 of 24 May 2023, downloaded 29 May 2025. The gov.za "Trade and industry: Companies" gazette list (1 May to 1 December 2026) shows no amendment of these Regulations; gazettes between 29 May 2025 and 30 April 2026 were checked only by web search, which found none (reused from approved batch 2 record C10).
+  - title: Companies Regulations, 2011 (DoJ consolidation)
+    locator: reg 44(1)
+    url: https://www.justice.gov.za/legislation/acts/2008-071-reg.pdf
+    file: b2c/justice_2008-071-reg.txt
+    quote: |-
+      (1) A notice of appointment of auditor, or company secretary, or of person ceasing to act in such capacity, as
+      contemplated in section 85(3), must be in Form CoR 44.
+    currency: |-
+      GN R351 of 2011 as amended to GN R3444 of 24 May 2023, downloaded 29 May 2025. The gov.za "Trade and industry: Companies" gazette list (1 May to 1 December 2026) shows no amendment of these Regulations; gazettes between 29 May 2025 and 30 April 2026 were checked only by web search, which found none (reused from approved batch 2 record C10).
+  - title: Companies Regulations, 2011 (DoJ consolidation)
+    locator: reg 25(1)
+    url: https://www.justice.gov.za/legislation/acts/2008-071-reg.pdf
+    file: b2c/justice_2008-071-reg.txt
+    quote: |-
+      (1) A company must notify the Commission of a change in its financial year end by filing Form CoR 25.
+    currency: |-
+      GN R351 of 2011 as amended to GN R3444 of 24 May 2023, downloaded 29 May 2025. The gov.za "Trade and industry: Companies" gazette list (1 May to 1 December 2026) shows no amendment of these Regulations; gazettes between 29 May 2025 and 30 April 2026 were checked only by web search, which found none (reused from approved batch 2 record C10).
+  - title: Companies Regulations, 2011 (DoJ consolidation)
+    locator: reg 40(1)
+    url: https://www.justice.gov.za/legislation/acts/2008-071-reg.pdf
+    file: b2c/justice_2008-071-reg.txt
+    quote: |-
+      (1) A resolution by a solvent company to wind up must be filed with Form CoR 40.1.
+    currency: |-
+      GN R351 of 2011 as amended to GN R3444 of 24 May 2023, downloaded 29 May 2025. The gov.za "Trade and industry: Companies" gazette list (1 May to 1 December 2026) shows no amendment of these Regulations; gazettes between 29 May 2025 and 30 April 2026 were checked only by web search, which found none (reused from approved batch 2 record C10).
+  - title: Companies Regulations, 2011 (DoJ consolidation)
+    locator: reg 15(3)
+    url: https://www.justice.gov.za/legislation/acts/2008-071-reg.pdf
+    file: b2c/justice_2008-071-reg.txt
+    quote: |-
+      (3) Within 10 business days after an amendment to a company's Memorandum of Incorporation has been effected in any
+      manner contemplated in section 16(1), the company must file a Notice of Amendment in Form CoR 15.2, together with-
+    currency: |-
+      GN R351 of 2011 as amended to GN R3444 of 24 May 2023, downloaded 29 May 2025. The gov.za "Trade and industry: Companies" gazette list (1 May to 1 December 2026) shows no amendment of these Regulations; gazettes between 29 May 2025 and 30 April 2026 were checked only by web search, which found none (reused from approved batch 2 record C10).
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s85(3)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      (3) Within 10 business days after making an appointment contemplated in subsection (1), or after the termination of service
+      of such an appointment, a company must file a notice of the appointment or termination
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision. Act 16 of 2024 does not amend ss73-76, 82, 85 or 123; Act 17 of 2024 amends only ss77(7) and 162.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s82(3)(b)(ii)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      (ii)   has received a request in the prescribed manner and form and has determined that the company-
+         (aa)   has ceased to carry on business; and
+         (bb)   has no assets or, because of the inadequacy of its assets, there is no reasonable probability of the
+      company being liquidated.
+    currency: |-
+      DoJ consolidation downloaded from Juta 29 May 2025, so it includes the 27 December 2024 commencements. The only later commencement found, Proc 313 of 2026 (GG 54722), brings in Act 16 of 2024 ss5, 6 and 19 (principal Act ss30, 30A, 30B, 166) and does not touch this provision. Act 16 of 2024 does not amend ss73-76, 82, 85 or 123; Act 17 of 2024 amends only ss77(7) and 162.
+  - title: CIPC, Company forms and fees page
+    url: https://www.cipc.co.za/?page_id=3804
+    file: med-c/cipc3804.txt
+    currency: Regulator's page, fetched 2 December 2026.
+    locator: CoR40.1; name change
+    quote: MOI amendments on company name change (CoR15.2)
+  - title: CIPC, Company forms and fees page
+    url: https://www.cipc.co.za/?page_id=3804
+    file: med-c/cipc3804.txt
+    currency: Regulator's page, fetched 2 December 2026.
+    locator: voluntary deregistration
+    quote: |-
+      Company and close corporation voluntary deregistration as well as objections to voluntary deregistration.
+  knock_on:
+  - |-
+    The old CoR40.1 row also said deregistration requires 'no liabilities'; s82(3)(b)(ii) does not say that, and the proposed row follows the section.
+  - entity-compliance-cipc.md:297 (late CoR39 filing) is consistent; unchanged.
+  - |-
+    Evals entity-compliance/case-03 (CoR40.5 reinstatement) and integration-management/case-01 (CoR39 directors) are consistent; unchanged.
+  confidence: high
+- id: MC12
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: |-
+    Public interest score uses average employees; audit thresholds 350 / 100 (reg 26(2), 28)
+  verdict: confirmed
+  law: |-
+    The public interest score counts the average number of employees during the financial year, plus 1 point per R1m of third-party liability at year end, 1 per R1m of turnover, and 1 per individual beneficial holder at year end (reg 26(2)). Audit is mandatory for a company whose score is 350 or more, or at least 100 where its statements were internally compiled (reg 28(2)(c)), and for a company holding over R5m in assets in a fiduciary capacity for unrelated persons (reg 28(2)(a)).
+  edits:
+  - path: jurisdictions/za/corporate-legal/topics/entity-compliance-cipc.md
+    line: 129
+    current: |-
+      | Private company in fiduciary capacity | **Mandatory** audited AFS (Reg 29) |
+      | Private company with PI score > threshold | **Mandatory** audited AFS (Reg 28) |
+    proposed: |-
+      | Company holding assets in a fiduciary capacity for unrelated persons above R5m | **Mandatory** audited AFS (Reg 28(2)(a)) |
+      | Company with PI score of 350 or more, or at least 100 with internally compiled AFS | **Mandatory** audited AFS (Reg 28(2)(c)) |
+  - path: jurisdictions/za/corporate-legal/topics/entity-compliance-cipc.md
+    line: 138
+    current: '- Number of employees at year-end, **plus**'
+    proposed: '- Average number of employees during the financial year, **plus**'
+  - path: jurisdictions/za/corporate-legal/topics/entity-compliance-cipc.md
+    line: 347
+    current: '    notes: "PI score > 350 — mandatory independent review or audit"'
+    proposed: '    notes: "PI score 350 or more — audit mandatory (reg 28(2)(c)(i))"'
+  sources:
+  - title: Companies Regulations, 2011 (DoJ consolidation)
+    locator: reg 26(2)(a)
+    url: https://www.justice.gov.za/legislation/acts/2008-071-reg.pdf
+    file: b2c/justice_2008-071-reg.txt
+    quote: |-
+      (a)    a number of points equal to the average number of employees of the company during the financial year;
+    currency: |-
+      GN R351 of 2011 as amended to GN R3444 of 24 May 2023, downloaded 29 May 2025. The gov.za "Trade and industry: Companies" gazette list (1 May to 1 December 2026) shows no amendment of these Regulations; gazettes between 29 May 2025 and 30 April 2026 were checked only by web search, which found none (reused from approved batch 2 record C10).
+  - title: Companies Regulations, 2011 (DoJ consolidation)
+    locator: reg 28(2)(c)
+    url: https://www.justice.gov.za/legislation/acts/2008-071-reg.pdf
+    file: b2c/justice_2008-071-reg.txt
+    quote: |-
+      (c)    any other company whose public interest score in that financial year, as calculated in accordance with regulation
+      26(2)-
+            (i)   is 350 or more; or
+           (ii)   is at least 100, if its annual financial statements for that year were internally compiled.
+    currency: |-
+      GN R351 of 2011 as amended to GN R3444 of 24 May 2023, downloaded 29 May 2025. The gov.za "Trade and industry: Companies" gazette list (1 May to 1 December 2026) shows no amendment of these Regulations; gazettes between 29 May 2025 and 30 April 2026 were checked only by web search, which found none (reused from approved batch 2 record C10).
+  - title: Companies Regulations, 2011 (DoJ consolidation)
+    locator: reg 28(2)(a)
+    url: https://www.justice.gov.za/legislation/acts/2008-071-reg.pdf
+    file: b2c/justice_2008-071-reg.txt
+    quote: |-
+      capacity for persons who are not related to the company, and the aggregate value of such assets held at any time
+      during the financial year exceeds R5 million;
+    currency: |-
+      GN R351 of 2011 as amended to GN R3444 of 24 May 2023, downloaded 29 May 2025. The gov.za "Trade and industry: Companies" gazette list (1 May to 1 December 2026) shows no amendment of these Regulations; gazettes between 29 May 2025 and 30 April 2026 were checked only by web search, which found none (reused from approved batch 2 record C10).
+  knock_on:
+  - |-
+    entity-compliance-cipc.md:131 and :145 treat the FAS (CoR30.2) as the alternative to audited or reviewed AFS; the FAS is filed with the annual return by companies that do not file AFS. Outside this item; not changed.
+  - |-
+    entity-compliance-cipc.md:131 ('PI score ≤ threshold: independently reviewed AFS') omits the owner-managed exemption (s30(2A)); not changed.
+  confidence: high

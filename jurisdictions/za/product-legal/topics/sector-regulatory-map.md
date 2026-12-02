@@ -17,7 +17,7 @@ This overlay maps product verticals to South African regulatory regimes, replaci
 | **Telecom / OTT** | Electronic communications licensing, spectrum, content | Electronic Communications Act 36/2005, ICASA regulations | ICASA |
 | **Insurance / insurtech** | Insurance regulation, financial advice, data protection | Insurance Act 18/2017, FAIS 37/2002, POPIA | FSCA (Prudential Authority) |
 | **Education / ed-tech** | Higher education regulation, children's data, qualifications | Higher Education Act 101/1997, NQF Act 67/2008, Children's Act 38/2005, POPIA s34-35 | DHET, CHE, SAQA, Information Regulator |
-| **Property / proptech** | Estate agency regulation, consumer protection | Estate Agency Affairs Act 112/1976, CPA, FICA | EAAB, NCC |
+| **Property / proptech** | Property practitioner regulation, consumer protection | Property Practitioners Act 22/2019 (from 1 February 2022; repealed the Estate Agency Affairs Act 112/1976), CPA, FICA | PPRA (Property Practitioners Regulatory Authority), NCC |
 
 ### How to use this table
 

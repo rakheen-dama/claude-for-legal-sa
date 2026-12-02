@@ -33,23 +33,23 @@ sections:
     effect: "Legal representation is not permitted in Small Claims Court. Clinics may advise and prepare documents but candidates may not appear on behalf of the client."
 
   natural_persons_only:
-    ref: "Small Claims Courts Act s14(2)"
-    value: "No action may be instituted against the State in a court"
+    ref: "Small Claims Courts Act s7(1), (4), s14(2)"
+    value: "Only a natural person may institute an action; a juristic person may be a party only as defendant; no action may be instituted against the State"
     effective_from: null
     effective_until: null
-    effect: "Only natural persons may bring claims. Companies, close corporations, trusts, and the State are excluded. Claims against the State are not permitted."
+    effect: "Only natural persons may bring claims. Companies, close corporations and other juristic persons may be sued but may not sue (s7(1)); a juristic person is represented by its duly nominated director or other officer (s7(4)). No action may be instituted against the State (s14(2))."
 
   excluded_matters:
-    ref: "Small Claims Courts Act s15"
-    value: "Excluded: divorce, wills, mental capacity, specific performance without damages alternative, defamation, malicious prosecution, wrongful arrest, seduction, breach of promise"
+    ref: "Small Claims Courts Act s16"
+    value: "Excluded: dissolution of a marriage or customary union, wills, mental capacity, specific performance without an alternative claim for damages (save the s16(d) exceptions), perpetual silence, damages for defamation, malicious prosecution, wrongful imprisonment, wrongful arrest, seduction or breach of promise to marry, and interdicts"
     effective_from: null
     effective_until: null
-    effect: "Certain categories of claims are excluded regardless of monetary value, including family law, defamation, and specific performance matters."
+    effect: "Certain categories of claims are excluded regardless of monetary value, including divorce, wills, mental capacity, specific performance, perpetual silence, damages for defamation, malicious prosecution, wrongful imprisonment or arrest, seduction or breach of promise, and interdicts (s16(a)-(g))."
 
-  procedural_rules_2025:
-    ref: "Small Claims Courts Rules, GN R.6755 GG 53572 [Perplexity — verify]"
-    value: "New Small Claims Court procedural rules in force from 28 November 2025, replacing previous rules; service and pleading requirements updated [Perplexity — verify]"
+  rules_fee_amendment_2025:
+    ref: "Rules Regulating Matters in Respect of the Small Claims Court (GN R2573, GG 47254, 7 October 2022), as amended by GN R3058 (2023), GN R5125 (2024) and GN R6755 (GG 53572, 24 October 2025)"
+    value: "GN R6755 substituted Annexure 2 Part I (court fees: R3,00 per photocopied A4 page) and Part II (sheriffs' fees and travelling expenses) only"
     effective_from: "2025-11-28"
     effective_until: null
-    effect: "The new Small Claims Court Rules (GN R.6755, GG 53572) commenced 28 November 2025, replacing the previous procedural rules. Service requirements and pleading format are altered. [Perplexity — verify]"
-    gazette_date: "2025-11-28"
+    effect: "From 28 November 2025 the court-fee and sheriff-fee tariffs in Annexure 2 changed. The procedural rules (summons, service, defence, hearing) remain those of GN R2573 of 2022 as amended; GN R6755 did not replace them."
+    gazette_date: "2025-10-24"

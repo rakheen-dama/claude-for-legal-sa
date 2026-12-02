@@ -262,12 +262,12 @@ South African prescription is governed primarily by the Prescription Act 68 of 1
 
 ### 6.2 Special notice requirements — common pitfalls
 
-**Act 40 of 2002 (State organs):** The 6-month notice requirement applies to delicts and contractual claims against any organ of state. An "organ of state" is broadly defined and includes municipalities, provincial departments, SAPS, and national government departments. The notice must be in writing and must specify:
+**Act 40 of 2002 (State organs):** The 6-month notice requirement applies to claims for damages (in delict, contract or otherwise) against any organ of state; a claim for payment of a contract price is not a "debt" under the Act and needs no notice (s1(1); *Vhembe District Municipality v Stewarts & Lloyds Trading* [2014] ZASCA 93 para 16). An "organ of state" is broadly defined and includes municipalities, provincial departments, SAPS, and national government departments. The notice must be in writing and must specify:
 - The identity of the person delivering the notice.
 - The nature of the debt or claim.
 - The facts from which the debt or claim arose.
 
-Failure to give notice is not necessarily fatal — the court may condone non-compliance if it would be unreasonable to decline condonation and the organ of state was not prejudiced (Act 40 of 2002 s3(4)).
+Failure to give notice is not necessarily fatal — the creditor may apply for condonation, which the court may grant only if the debt has not prescribed, good cause exists for the failure, and the organ of state was not unreasonably prejudiced by it (Act 40 of 2002 s3(4)(b)).
 
 **RAF claims:** The distinction between identified and unidentified defendants matters for the prescription period. A claim must be lodged with the RAF on a Form 1 (for injuries) or appropriate form. The lodging of the claim starts the 120-day moratorium clock, during which the RAF must make an offer. Summons may only be issued after the moratorium expires or the RAF rejects the claim.
 

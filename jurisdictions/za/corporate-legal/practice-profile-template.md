@@ -255,7 +255,7 @@ The log is per-plugin, not per-matter, so a cite verified for one matter doesn't
 **Competition Commission:** [PLACEHOLDER — typical deal tier: small / intermediate / large]
 - Intermediate: combined ≥R1bn AND target ≥R200m → mandatory notification, R220k fee, 20 BD
 - Large: combined ≥R9.5bn AND target ≥R280m → mandatory notification, R735k fee, 40 BD + Tribunal
-  (thresholds/fees from 1 May 2026, GN 7029 GG 54020; see `statutes/competition.yaml`)
+  (thresholds/fees from 1 May 2026, thresholds GN 7458 GG 54640, fees GN 7459 GG 54641; see `statutes/competition.yaml`)
 
 **Takeover Regulation Panel (TRP):** [PLACEHOLDER — company is regulated / not regulated / unknown]
 - Regulated if: public company, SOC, or private with >10% shares transferred in 24 months (or MOI opt-in)
@@ -272,7 +272,7 @@ The log is per-plugin, not per-matter, so a cite verified for one matter doesn't
 ## Board governance framework
 
 **Companies Act governance:** Board authority (s66), meetings (s73), round-robin resolutions (s74), director duties (s76), personal financial interests (s75), director liability (s77).
-**Business judgment rule (s76(4)):** Director satisfies duties if: informed, no conflict (or s75 complied), rational basis for believing decision in best interests.
+**Business judgment rule (s76(4)):** Director satisfies the s76(3)(b) best-interests and (c) care, skill and diligence duties if: informed, no conflict (or s75 complied), rational basis for believing decision in best interests. It does not cover good faith and proper purpose (s76(3)(a)).
 **MOI:** [PLACEHOLDER — standard or customised, key governance provisions]
 
 **Statutory committees:**
@@ -413,7 +413,7 @@ When a skill doesn't know which matter is active and workspaces are enabled, it 
 - Small merger: no mandatory notification (voluntary permitted)
 - Intermediate merger: combined ≥R1bn AND target ≥R200m → Competition Commission, 20 BD
 - Large merger: combined ≥R9.5bn AND target ≥R280m → Competition Commission + Tribunal, 40 BD + hearing
-  (thresholds from 1 May 2026, GN 7029 GG 54020; see `statutes/competition.yaml`)
+  (thresholds from 1 May 2026, GN 7458 GG 54640; see `statutes/competition.yaml`)
 
 **TRP compliance certificate:** [PLACEHOLDER — required / not required / to be assessed per deal]
 - Required for affected transactions involving regulated companies (s117-127)
@@ -499,8 +499,8 @@ When a skill doesn't know which matter is active and workspaces are enabled, it 
 **Written consents (Companies Act s74):**
 - Used for: [PLACEHOLDER — routine director appointments / equity matters / annual actions / broadly]
 - Limits: [PLACEHOLDER — any MOI restrictions on round-robin resolutions, quorum requirements for specific matters]
-- Notice: written notice of the proposed resolution must be given to all directors entitled to vote (s74(1))
-- Threshold: resolution adopted when directors holding a majority of votes (or higher threshold if MOI requires) have voted in favour (s74(1)(b))
+- Notice: each director must have received notice of the matter to be decided (s74(1))
+- Threshold: adopted by written consent of a majority of the directors, given in person or by electronic communication, unless the MOI provides otherwise (s74(1))
 
 **Consents repository:** [PLACEHOLDER — folder path / Google Drive / SharePoint / Box location, or "seed documents only"]
 **Consent format:**

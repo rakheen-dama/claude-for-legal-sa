@@ -67,15 +67,15 @@ The Electronic Communications and Transactions Act 25 of 2002 (ECTA) governs ele
 - **Data messages** have legal recognition (s11). Information is not without legal force solely because it is in electronic form.
 - **Writing requirement** satisfied by a data message that is accessible for subsequent reference (s12).
 - **Electronic signatures** — two tiers:
-  - **Standard electronic signature** (s13(1)) — any data attached to or associated with a data message, intended as a signature. Includes typed names, email signatures, click-wrap acceptances.
-  - **Advanced electronic signature** (s13(3)) — accredited by the South African Accreditation Authority. Required only for transactions listed in ECTA Schedule 2.
+  - **Standard electronic signature** (s13(2)-(3)) — any data attached to or associated with a data message, intended as a signature. Includes typed names, email signatures, click-wrap acceptances.
+  - **Advanced electronic signature** (s13(1), (4)) — accredited by the South African Accreditation Authority. Required where a law requires a person's signature without specifying the type (s13(1)); Schedule 2 does not list transactions that need one.
 
 ### Schedule 1 and 2 exclusions
 
 Certain transactions are excluded from electronic formation:
 
-- **Schedule 1** — agreements excluded from ECTA entirely: wills, bills of exchange, alienation of immovable property.
-- **Schedule 2** — agreements requiring advanced electronic signatures: long-term insurance, alienation of real rights in immovable property.
+- **Schedule 2** — ECTA does not give validity to: agreements for the alienation of immovable property, long-term leases of immovable property over 20 years (Alienation of Land Act), the execution of a bill of exchange, and the execution, retention and presentation of a will or codicil (s4(4)).
+- **Schedule 1** — lists sections of ECTA that do not apply to particular laws (for example ss12 and 13 for the Alienation of Land Act and the Bills of Exchange Act, and ss11-16 and 18-20 for the Wills Act) (s4(3)).
 
 For most commercial contracts (vendor agreements, SaaS MSAs, NDAs), standard electronic signatures suffice.
 
@@ -98,7 +98,7 @@ The CPA applies when:
    - A natural person, OR
    - A juristic person whose **annual turnover or asset value at the time of the transaction** falls below the threshold determined by the Minister (currently **R2 million**).
 
-**Critical rule:** Section 5(2)(b) exempts transactions between juristic persons where neither party falls below the R2m threshold. Most B2B transactions between established companies fall outside the CPA.
+**Critical rule:** Section 5(2)(b) excludes a transaction in which the **consumer** is a juristic person whose asset value or annual turnover, at the time of the transaction, equals or exceeds the R2m threshold. Only the consumer's size counts; the supplier's is irrelevant. Most B2B transactions in which the buyer is an established company fall outside the CPA.
 
 ### CPA s14 — fixed-term agreements
 
@@ -109,7 +109,7 @@ Where the CPA applies, s14 imposes strict requirements on fixed-term agreements:
 3. **Expiry notice** — the supplier must notify the consumer **40 to 80 business days** before the expiry date (s14(2)(d)).
 4. **Continuation after expiry** — if the consumer does not cancel, the agreement continues on a **month-to-month basis** on the same terms (s14(2)(e)).
 
-**Section 14 does NOT apply between two juristic persons above the R2m threshold.** This is a common misapplication.
+**Section 14 does NOT apply to transactions between juristic persons, regardless of their annual turnover or asset value (s14(1)).** A juristic buyer below the R2m threshold gets other CPA protections, but not s14. This is a common misapplication.
 
 ### CPA s48 — unfair contract terms
 
@@ -228,12 +228,12 @@ A foreign supplier is excluded from the obligation to register and charge SA VAT
 
 ### Reverse charge mechanism
 
-Where the foreign supplier is not registered for SA VAT and the SA recipient is a registered VAT vendor, the SA recipient must self-assess and account for VAT on the imported services under the reverse charge mechanism. The SA recipient claims the input tax deduction in the same period (net zero effect for fully taxable supplies).
+Where the foreign supplier is not registered for SA VAT, the SA resident recipient must declare and pay VAT on "imported services" (s7(1)(c)), but only to the extent the services are used or consumed in South Africa otherwise than for making taxable supplies (s1 definition). A registered vendor that uses the services wholly to make taxable supplies has no VAT to pay on them; one that uses them for exempt supplies or private purposes must account for VAT on that portion (VAT 404 Guide, 12.3.1).
 
 ### Practical impact on SaaS and service contracts
 
 - Foreign SaaS vendors supplying to SA above R1m must register and charge SA VAT
-- SA companies purchasing imported electronic services from unregistered foreign vendors must account for reverse charge VAT
+- SA companies purchasing services from unregistered foreign vendors must account for VAT on imported services to the extent the services are not used for taxable supplies
 - Contract pricing should specify whether fees are VAT-inclusive or VAT-exclusive, and which party bears the SA VAT cost
 - Automatic price escalation clauses should be drafted to absorb any future VAT rate change (the rate is a policy variable and has been the subject of announced-then-abandoned increases), rather than hardcoding a specific rate
 
@@ -242,7 +242,7 @@ Where the foreign supplier is not registered for SA VAT and the SA recipient is 
 | Check | What to look for |
 |---|---|
 | Foreign vendor identified | Vendor is a non-SA entity supplying electronic services |
-| SA VAT registration status | Is the foreign vendor registered for SA VAT? If not, reverse charge applies |
+| SA VAT registration status | Is the foreign vendor registered for SA VAT? If not, the SA recipient accounts for VAT on imported services to the extent they are not used for taxable supplies |
 | B2B exclusion validity | Does the vendor supply solely to SA VAT-registered vendors? One non-registered customer invalidates the exclusion |
 | Correct rate applied | Rate matches the current standard rate of 15% (confirm against the latest SARS notice; the announced 2025/2026 increases were abandoned) |
 | Pricing clause addresses VAT | Contract specifies VAT treatment, which party bears VAT cost, and adjusts for rate changes |

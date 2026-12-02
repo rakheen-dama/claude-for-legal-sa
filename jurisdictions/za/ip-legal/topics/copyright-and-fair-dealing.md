@@ -65,13 +65,15 @@ The Copyright Act 98 of 1978 protects **9 categories** of works. Copyright only 
 | Criticism or review | Of the work or another work. Use must be for genuine critical or analytical purpose, not mere commercial extraction. |
 | Reporting current events | News reporting of current events. Commentary on historical events is not "current." |
 
+These are the s12(1) fair-dealing purposes. Section 12 also has specific exceptions with their own conditions, including judicial proceedings (s12(2)), quotation (s12(3)) and use by way of illustration for teaching (s12(4)); and reproduction is permitted as prescribed by regulations under s13.
+
 ### What SA fair dealing does NOT permit
 
 The following are **not** permitted purposes under the s12 closed list:
 
 - Transformative use for creative or commercial purposes
 - Parody (no standalone parody exception in current Act)
-- Educational copying beyond personal study
+- Educational copying beyond personal study, except use by way of illustration in a publication, broadcast or sound or visual record for teaching, to the extent justified and with the source and author named (s12(4)), and reproduction allowed by the s13 regulations
 - Archival or preservation copying beyond specific statutory provisions
 - Use that "adds value" without serving one of the four listed purposes
 
@@ -111,7 +113,7 @@ A complainant must send a notice to the **service provider's designated agent** 
 
 ### Service provider safe harbour
 
-Service providers that receive, act on, and comply with valid takedown notices benefit from **limitations on liability** under ECTA — the safe harbour protects against secondary infringement claims for hosting infringing content if the provider acts expeditiously on notice.
+Service providers that receive, act on, and comply with valid takedown notices benefit from **limitations on liability** under ECTA — the safe harbour protects against secondary infringement claims for hosting infringing content if the provider acts expeditiously on notice (s75(1)(c)). The limitations apply only if the provider is a member of an industry representative body recognised by the Minister under s71 (the Internet Service Providers' Association, GN 588 of 2009) and has adopted and implemented its code of conduct (s72); a hosting provider must also have a designated agent whose details are published (s75(2)).
 
 ### No statutory counter-notice
 

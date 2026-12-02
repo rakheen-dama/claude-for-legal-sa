@@ -1,0 +1,616 @@
+- id: ME15
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: EEA13 is the EE plan template, not the compliance certificate
+  verdict: confirmed
+  law: Under the Employment Equity Regulations, 2025 (GN 6125, GG 52515, 15 April 2025) EEA13 is the template for the s20 employment equity plan. An employer asks for an EE compliance certificate under EEA s53 on form EEA15 and the certificate is issued on EEA16A (designated employers) or EEA16B (non-designated employers) (reg 16). Since 1 January 2025 (s53(6), inserted by Act 4 of 2022) the Minister may issue the certificate only if, among other things, the employer met each applicable s15A sectoral target or raised a reasonable ground (s42(4)) for missing it. A tender to an organ of state must attach either the certificate or a verified declaration of compliance (s53(1)(b)), so the certificate is not the only route.
+  edits:
+    - path: jurisdictions/za/statutes/eea.yaml
+      line: 74
+      current: |-
+        Compliance with sectoral targets is also a condition for issue of an EEA13 certificate required for state contracts.
+      proposed: |-
+        The Minister may issue an EE compliance certificate under s53 (requested on form EEA15, issued on EEA16A for designated employers) only if the employer met each applicable sectoral target or raised a reasonable ground for not meeting it, and has met the other s53(6) conditions; an employer tendering to an organ of state must attach this certificate or a verified declaration of compliance (s53(1)(b)). EEA13 is the EE plan template, not the certificate.
+    - path: jurisdictions/za/employment-legal/topics/hiring.md
+      line: 102
+      current: |-
+        Compliance is also a condition for the EEA13 certificate required to contract with organs of state.
+      proposed: |-
+        Meeting the targets, or showing a reasonable ground for missing them, is also a condition for the EE compliance certificate under s53 (requested on form EEA15, issued on EEA16A; EEA13 is the EE plan template), which an employer tendering to an organ of state attaches to its offer unless it attaches a verified declaration of compliance instead (s53(1)(b), (6)).
+  sources:
+    - title: Employment Equity Regulations, 2025 (GN 6125, GG 52515, 15 April 2025)
+      locator: list of forms
+      url: https://www.gov.za/sites/default/files/gcis_document/202504/52515gon6125.pdf
+      file: med-e2/gg52515.txt
+      quote: |-
+        EEA 13: Template for Employment Equity Plan in terms of Section 20 of the Act
+      currency: Published 15 April 2025, effective on publication, repealing the 2014 regulations (same notice). gov.za lists no later replacement of these regulations (searched gov.za and labour.gov.za, November 2026).
+    - title: Employment Equity Regulations, 2025 (GN 6125, GG 52515, 15 April 2025)
+      locator: reg 16(3)
+      url: https://www.gov.za/sites/default/files/gcis_document/202504/52515gon6125.pdf
+      file: med-e2/gg52515.txt
+      quote: |-
+        53 of the Act must specify that it complies with Chapter II of the Act and that it complies with the National Minimum Wage Act, 2018 using the EEA15 form.
+      currency: As above.
+    - title: Employment Equity Regulations, 2025 (GN 6125, GG 52515, 15 April 2025)
+      locator: reg 16(6)
+      url: https://www.gov.za/sites/default/files/gcis_document/202504/52515gon6125.pdf
+      file: med-e2/gg52515.txt
+      quote: |-
+        (6) An EE Compliance Certificate in terms of section 53 of the Act must be issued to– (a) a designated employer in the form of EEA16A; or (b) an employer, that is not a designated employer, in the form of EEA16B.
+      currency: As above.
+    - title: Employment Equity Amendment Act 4 of 2022 (as enacted)
+      locator: s12 (inserting s53(6))
+      url: https://github.com/LawCodex/za/blob/main/acts/2022/2022-4-employment-equity-amendment.md
+      file: med-e2/lc-2022-4-employment-equity-amendment.txt
+      quote: |-
+        (a) the employer has complied with a numerical target set in terms of section 15A that applies to that employer;
+
+        (b) in respect of any target with which the employer has not complied, the employer has raised a reasonable ground to justify its failure to comply, as contemplated by section 42(4);
+      currency: Section 53 amendment commenced 1 January 2025 by Proclamation Notice 231 of 2024 (next source). No later Act amending s53 found (LawCodex catalogue lists only Acts 47/2013 and 4/2022 as EEA amending Acts after 2003).
+    - title: Proclamation Notice 231 of 2024 (GG 51684, 28 November 2024)
+      locator: commencement of Act 4 of 2022
+      url: https://admin.labour.gov.za/DocumentCenter/Regulations%20and%20Notices/Notices/Employment%20Equity/Proclamation%20Notice_%20Commencement%20of%20the%20Employment%20Equity%20Amendment%20Act%204%20of%202022.pdf
+      file: med-e2/proc231.txt
+      quote: |-
+        determine 1 January 2025 as the date on which sections 1,8, 14, 15A, 16, 20, 21,27, 36, 37, 42, 53, 64A and Schedule 4 of the Employment Equity Amendment Act, No. 4 of 2022 shall come into operation.
+      currency: The commencement proclamation itself.
+    - title: Employment Equity Act 55 of 1998 (as enacted)
+      locator: s53(1)(b)
+      url: https://github.com/LawCodex/za/blob/main/acts/1998/1998-55-employment-equity.md
+      file: med-e2/lc-1998-55-employment-equity.txt
+      quote: |-
+        (i) a certificate in terms of subsection (2) which is conclusive evidence that the employer complies with the relevant Chapters of this Act; or (ii) a declaration by the employer that it complies with the relevant Chapters of this Act, which, when verified by the Director-General, is conclusive evidence of compliance.
+      currency: Act 47 of 2013 s20 only added s53(5) and Act 4 of 2022 s12 only added s53(6) (both read); s53(1) is unchanged.
+  knock_on:
+    - ME14 (other sheet) edits other words in the same hiring.md:102 paragraph and eea.yaml sectoral_numerical_targets_2025 (GG 52514 vs 52515). The two edits here touch only the last sentence of hiring.md:102 and the last sentence of the eea.yaml:74 note, so they do not overlap; apply after ME14 or re-anchor.
+    - No eval, cold-start skill, practice-profile template or kazi mirror names EEA13 (grepped the repo).
+  confidence: high
+
+- id: ME16
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: HIV-testing factors are the s7(1)(b) medical-testing factors; "EE plan" is not one
+  verdict: confirmed
+  law: EEA s7(1) prohibits medical testing unless (a) legislation permits or requires it, or (b) it is justifiable in the light of medical facts, employment conditions, social policy, the fair distribution of employee benefits or the inherent requirements of a job. Under s7(2) HIV testing is prohibited unless the Labour Court determines it to be justifiable under s50(4), which lets the court attach conditions (counselling, confidentiality, the period of the authorisation and the categories of jobs or employees covered). The employment equity plan is not a factor anywhere in s7.
+  edits:
+    - path: jurisdictions/za/employment-legal/topics/hiring.md
+      line: 124
+      current: |-
+        - **Legislation requires** the testing (e.g., occupational health requirements for specific industries under the Mine Health and Safety Act 29 of 1996 or the Occupational Health and Safety Act 85 of 1993).
+        - It is **justifiable** given the inherent requirements of the job (e.g., a pilot's medical fitness).
+      proposed: |-
+        - **Legislation permits or requires** the testing (EEA s7(1)(a)) (e.g., occupational health requirements for specific industries under the Mine Health and Safety Act 29 of 1996 or the Occupational Health and Safety Act 85 of 1993).
+        - It is **justifiable** in the light of medical facts, employment conditions, social policy, the fair distribution of employee benefits or the inherent requirements of a job (EEA s7(1)(b)) (e.g., a pilot's medical fitness).
+    - path: jurisdictions/za/employment-legal/topics/hiring.md
+      line: 131
+      current: |-
+        Testing of an employee for HIV is **prohibited** except where authorised by the **Labour Court** on application. The court must be satisfied that the testing is justifiable, taking into account:
+
+        - The employment equity plan.
+        - Medical facts.
+        - Employment conditions.
+        - The inherent requirements of the job.
+        - Social policy.
+        - The fair distribution of employee benefits.
+      proposed: |-
+        Testing of an employee to determine HIV status is **prohibited** unless the **Labour Court**, on application, determines the testing to be justifiable under EEA s50(4). When it does, the court may make any appropriate order, including conditions on:
+
+        - The provision of counselling.
+        - The maintenance of confidentiality.
+        - The period during which the authorisation applies.
+        - The category or categories of jobs or employees to which the authorisation applies.
+  sources:
+    - title: Employment Equity Act 55 of 1998 (as enacted)
+      locator: s7
+      url: https://github.com/LawCodex/za/blob/main/acts/1998/1998-55-employment-equity.md
+      file: med-e2/lc-1998-55-employment-equity.txt
+      quote: |-
+        (a) legislation permits or requires the testing; or (h) it is justifiable in the light of medical facts, employment conditions, social policy. the fair distribution of employee benefits or the inherent requirements of a job.
+
+        (2) Testing of an employee to determine that employee's HIV status is prohibited unless such testing is determined to be justifiable by the Labour Court in terms of section 50( 4) of this Act.
+      currency: As-enacted text (OCR "(h)" is "(b)"). Neither Act 47 of 2013 nor Act 4 of 2022 amends s7 (both read in full; their section headings list ss1, 2, 6, 8, 10, 11 ... and 1, 8, 14, 15A, 16, 20, 21, 27, 36, 37, 42, 53, 64A); Acts 65/2002, 68/2002 and 52/2003 amended only s1 (per the 2022 Act's long headings).
+    - title: Employment Equity Act 55 of 1998 (as enacted)
+      locator: s50(4)
+      url: https://github.com/LawCodex/za/blob/main/acts/1998/1998-55-employment-equity.md
+      file: med-e2/lc-1998-55-employment-equity.txt
+      quote: |-
+        (4) If the Labour Court declares that the medical testing of an employee as contemplated in section 7 is justifiable, the court may make any order that it considers appropriate in the circumstances, including imposing conditions relating to- ( a) the provision of counselling;
+      currency: Act 47 of 2013 s19 amended only s50(1)(h) and added s50(5); s50(4) is unchanged.
+  knock_on:
+    - hiring.md:127 ("Medical testing must be authorised by the employer's own policies") has no basis in s7; not changed here, flag for review.
+    - evals/employment-legal/hiring-review/case-03-ee-obligations.yaml:23 says "unless legislation requires it" (s7(1)(a) also covers "permits"); and :31-33 still expects HPCSA certification of psychometric tests, but Act 4 of 2022 s2 deleted s8(d). Not part of this item; flag for the item that covers s8.
+  confidence: high
+
+- id: ME17
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: The 2005 Sexual Harassment Code was repealed by the 2022 Harassment Code
+  verdict: confirmed
+  law: The Code of Good Practice on the Prevention and Elimination of Harassment in the Workplace (GN R.1890, GG 46056, 18 March 2022, issued under EEA s54(1)(b)) repealed and replaced the Amended Code of Good Practice on the Handling of Sexual Harassment Cases in the Workplace, 2005, with effect from publication. It covers all forms of harassment, and item 9.1 says employers should adopt a harassment policy guided by the Code.
+  edits:
+    - path: jurisdictions/za/employment-legal/topics/policy-and-handbook.md
+      line: 74
+      current: |-
+        The **Code of Good Practice on the Handling of Sexual Harassment Cases in the Workplace** (issued under the EEA) provides detailed guidance. Employers should adopt a standalone sexual harassment policy that:
+      proposed: |-
+        The **Code of Good Practice on the Prevention and Elimination of Harassment in the Workplace** (GN R.1890, GG 46056, 18 March 2022, issued under EEA s54(1)(b)) provides detailed guidance. It repealed and replaced the 2005 Code of Good Practice on the Handling of Sexual Harassment Cases in the Workplace and covers all forms of harassment, not only sexual harassment. Employers should adopt a harassment policy (Code item 9.1) that, for sexual harassment:
+    - path: jurisdictions/za/evals/employment-legal/policy-drafting/case-03-harassment-policy.yaml
+      line: 11
+      current: |2-
+          - "Code of Good Practice on the Handling of Sexual Harassment"
+      proposed: |2-
+          - "Code of Good Practice on the Prevention and Elimination of Harassment in the Workplace"
+    - path: jurisdictions/za/evals/employment-legal/policy-drafting/case-03-harassment-policy.yaml
+      line: 20
+      current: |2-
+          The Code of Good Practice on the Handling of Sexual Harassment Cases
+          in the Workplace (issued under the EEA) provides detailed guidance.
+      proposed: |2-
+          The input names the 2005 Code of Good Practice on the Handling of
+          Sexual Harassment Cases in the Workplace, which was repealed and
+          replaced by the Code of Good Practice on the Prevention and
+          Elimination of Harassment in the Workplace (GN R.1890, GG 46056,
+          18 March 2022, issued under the EEA). The answer should say so and
+          draft to the 2022 Code.
+  sources:
+    - title: Code of Good Practice on the Prevention and Elimination of Harassment in the Workplace (GN R.1890, GG 46056, 18 March 2022)
+      locator: notice, p14
+      url: https://www.labour.gov.za/DocumentCenter/Code%20of%20Good%20Practice/Employment%20Equity/Code%20of%20Good%20Practice%20on%20the%20Prevention%20and%20Elimination%20of%20Harassment%20in%20the%20Workplace.pdf
+      file: med-e2/gn1890-ocr.txt
+      quote: |-
+        hereby repeal
+        the Amended Code of Good Practice on the Handling of Sexual Harassment Cases
+        in the Workplace, 2005 published under Government Notice No, 1357 in
+        Government Gazette 27865 of 4 August 2005, and replace it with this Code of Good
+        Practice on the Prevention and Elimination of Harassment in the Workplace. This
+        Code will be effective from the date of the publication of this notice.
+      currency: The scan has no text layer; quoted from a tesseract OCR of the Department's copy (kept beside it). labour.gov.za still lists this Code as the current EEA harassment code; no later repeal or replacement found on gov.za or labour.gov.za.
+    - title: Code of Good Practice on the Prevention and Elimination of Harassment in the Workplace (GN R.1890, GG 46056, 18 March 2022)
+      locator: item 9.1
+      url: https://www.labour.gov.za/DocumentCenter/Code%20of%20Good%20Practice/Employment%20Equity/Code%20of%20Good%20Practice%20on%20the%20Prevention%20and%20Elimination%20of%20Harassment%20in%20the%20Workplace.pdf
+      file: med-e2/gn1890-ocr.txt
+      quote: |-
+        9.1 Employers should, subject to any existing collective agreements and
+        applicable statutory provisions in respect of harassment, adopt a
+        harassment policy, which should take cognisance of and be guided by
+        the provisions of this Code.
+      currency: As above.
+  knock_on:
+    - The eval's input (lines 4-5) is left naming the 2005 Code on purpose, so the case tests that the answer flags the repeal; its name line could also be updated if the practitioner prefers.
+    - docs/superpowers plan (historical) repeats the old Code name; not changed.
+  confidence: high
+
+- id: ME18
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: Cite the 2012 HIV and AIDS Code, not the 2000 Key Aspects Code
+  verdict: confirmed
+  law: The Code of Good Practice on HIV and AIDS and the World of Work (GN 451, GG 35435, 15 June 2012), issued under EEA s54(1)(a), is the revised version of the 2000 Code of Good Practice on Key Aspects of HIV/AIDS and Employment. Item 7.2.1 says mandatory HIV testing may be authorised only by the Labour Court under EEA s7(2). The 2012 notice does not expressly repeal the 2000 Code; it describes itself as the review that replaces it in substance.
+  edits:
+    - path: jurisdictions/za/employment-legal/topics/policy-and-handbook.md
+      line: 92
+      current: |-
+        | **HIV/AIDS** | Code of Good Practice on Key Aspects of HIV/AIDS and Employment (EEA) |
+      proposed: |-
+        | **HIV/AIDS** | Code of Good Practice on HIV and AIDS and the World of Work (GN 451, GG 35435, 15 June 2012, EEA s54(1)(a); the revised version of the 2000 Key Aspects Code) |
+  sources:
+    - title: Code of Good Practice on HIV and AIDS and the World of Work (GN 451, GG 35435, 15 June 2012)
+      locator: notice
+      url: https://www.gov.za/sites/default/files/gcis_document/201409/35435gon451.pdf
+      file: med-e2/gn451.txt
+      quote: |-
+        Code of Good Practice on HIV and AIDS and the World of Work
+      currency: gov.za still hosts this as the current EEA HIV code; no later code found on gov.za or labour.gov.za.
+    - title: Code of Good Practice on HIV and AIDS and the World of Work (GN 451, GG 35435, 15 June 2012)
+      locator: preamble
+      url: https://www.gov.za/sites/default/files/gcis_document/201409/35435gon451.pdf
+      file: med-e2/gn451.txt
+      quote: |-
+        South Africa as a member state took a decision to review its Code and align it to the ILO Recommendation. The revised Code seeks to assist employers,
+      currency: As above.
+    - title: Code of Good Practice on HIV and AIDS and the World of Work (GN 451, GG 35435, 15 June 2012)
+      locator: item 7.2.1
+      url: https://www.gov.za/sites/default/files/gcis_document/201409/35435gon451.pdf
+      file: med-e2/gn451.txt
+      quote: |-
+        7.2.1 Authorisation for mandatory HIV testing of workers may only be obtained from the
+        Labour Court in terms of Section 7(2) of the Employment Equity Act.
+      currency: As above.
+  knock_on:
+    - No eval, template or kazi mirror names the 2000 Code (grepped the repo).
+  confidence: high
+
+- id: ME19
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: 'RICA: consent is s5, s6 is the business exception, and employers cannot get a court order'
+  verdict: confirmed
+  law: RICA s2 prohibits interception unless an exception applies. A party to a communication may intercept it (s4(1)); anyone may intercept with the prior written consent of one of the parties (s5(1)); and in the course of business anyone may intercept indirect communications on a system provided for the business, with the system controller's consent, for the listed purposes, if the system controller made all reasonable efforts to inform users in advance or the user consented (s6). Interception directions are issued by a designated judge only on application by an "applicant" as defined (police, defence, intelligence and other state investigators), so an employer cannot obtain a court order to intercept (s16(1), s1).
+  edits:
+    - path: jurisdictions/za/employment-legal/topics/policy-and-handbook.md
+      line: 94
+      current: |-
+        monitoring disclosure (RICA s6 requires consent for interception)
+      proposed: |-
+        monitoring disclosure (RICA allows an employer to intercept only with a party's prior written consent (s5) or, for business communications on its own system, under s6, which needs the system controller's consent, a listed business purpose, and reasonable advance notice to users or their consent)
+    - path: jurisdictions/za/employment-legal/topics/investigation-privilege.md
+      line: 176
+      current: |-
+        a party to a communication may record it, but interception of a communication to which you are not a party requires a court order. |
+      proposed: |-
+        a party to a communication may record it (s4), but an employer that is not a party may intercept only with the prior written consent of a party (s5) or under the s6 business exception (its own system, listed business purposes, users told in advance or consenting). Interception directions from a designated judge (s16) are available only to state law-enforcement and intelligence applicants, not to employers. |
+  sources:
+    - title: Regulation of Interception of Communications and Provision of Communication-Related Information Act 70 of 2002 (Justice consolidation)
+      locator: s4(1)
+      url: https://www.justice.gov.za/legislation/acts/2002-070.pdf
+      file: med-e2/jus-rica.txt
+      quote: |-
+        (1) Any person, other than a law enforcement officer, may intercept any communication if he or she is a party to the
+        communication, unless such communication is intercepted by such person for purposes of committing an offence.
+      currency: Justice/Juta consolidation downloaded 29 May 2025, listing amendments to 19 August 2024 (NPA Amendment Act 10 of 2024) and the unproclaimed General Intelligence Laws Amendment Act 37 of 2024; none of these touches ss4-6 or s16(1) apart from s4(3) added by the Cybercrimes Act. LawCodex lists no later RICA amending Act. The 2021 amaBhungane judgment concerned surveillance directions and notification, not ss4-6.
+    - title: Regulation of Interception of Communications and Provision of Communication-Related Information Act 70 of 2002 (Justice consolidation)
+      locator: s5(1)
+      url: https://www.justice.gov.za/legislation/acts/2002-070.pdf
+      file: med-e2/jus-rica.txt
+      quote: |-
+        (1) Any person, other than a law enforcement officer, may intercept any communication if one of the parties to the
+        communication has given prior consent in writing to such interception
+      currency: As above.
+    - title: Regulation of Interception of Communications and Provision of Communication-Related Information Act 70 of 2002 (Justice consolidation)
+      locator: s6(2)(a), (d)
+      url: https://www.justice.gov.za/legislation/acts/2002-070.pdf
+      file: med-e2/jus-rica.txt
+      quote: |-
+        (a) if such interception is effected by, or with the express or implied consent of, the system controller;
+      currency: As above.
+    - title: Regulation of Interception of Communications and Provision of Communication-Related Information Act 70 of 2002 (Justice consolidation)
+      locator: s6(2)(d)
+      url: https://www.justice.gov.za/legislation/acts/2002-070.pdf
+      file: med-e2/jus-rica.txt
+      quote: |-
+        (d) if the system controller has made all reasonable efforts to inform in advance a person, who intends to use the
+        telecommunication system concerned, that indirect communications transmitted by means thereof may be
+        intercepted or if such indirect communication is intercepted with the express or implied consent of the person who
+        uses that telecommunication system.
+      currency: As above.
+    - title: Regulation of Interception of Communications and Provision of Communication-Related Information Act 70 of 2002 (Justice consolidation)
+      locator: s16(1) and s1 "applicant"
+      url: https://www.justice.gov.za/legislation/acts/2002-070.pdf
+      file: med-e2/jus-rica.txt
+      quote: |-
+        (1) An applicant may apply to a designated judge for the issuing of an interception direction.
+      currency: As above; the s1 definition of "applicant" lists only police, defence, intelligence, Directorate, NPA and IPID officers.
+  knock_on:
+    - No other overlay, eval, template or kazi file states the RICA rule (grepped "RICA").
+  confidence: high
+
+- id: ME20
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: POPIA s11(1)(b) is the contract ground, not "compliance with the law"
+  verdict: confirmed
+  law: POPIA s11(1)(b) permits processing necessary to carry out actions for the conclusion or performance of a contract to which the data subject is party; s11(1)(c) covers processing that complies with an obligation imposed by law on the responsible party. The overlay's row calling (b) "compliance with the law" duplicates (c) under the wrong letter.
+  edits:
+    - path: jurisdictions/za/employment-legal/topics/investigation-privilege.md
+      line: 130
+      current: |-
+        | **Compliance with the law** | POPIA s11(1)(b) | Processing necessary for compliance with an obligation imposed by law (broader than a specific legal duty). |
+      proposed: |-
+        | **Contract** | POPIA s11(1)(b) | Processing necessary to carry out actions for the performance of a contract to which the employee is party (e.g., applying a disciplinary code that forms part of the employment contract). Narrow: only what performing the contract requires; (f) and (c) remain the primary bases. |
+  sources:
+    - title: Protection of Personal Information Act 4 of 2013 (Lexifina consolidation)
+      locator: s11(1)(b), (c)
+      url: https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013popi.pdf
+      file: med-e2/lx-popia-s11-s18.txt
+      quote: |-
+        (b) processing is necessary to carry out actions for the conclusion or performance of a contract to which the data subject is party;
+        (c) processing complies with an obligation imposed by law on the responsible party;
+      currency: Lexifina consolidation, latest in force 2022-02-01; s11 unchanged since it commenced on 1 July 2020. No POPIA amending Act found (LawCodex catalogue, gov.za).
+  knock_on:
+    - Matches jurisdictions/za/privacy-legal/topics/lawful-processing.md:89-90, which already has (b) as contract and (c) as legal obligation.
+  confidence: high
+  fable: |-
+    Fable agreed to replace the row rather than delete it, adding that the contract ground is narrow. Re-checked the s11(1)(b) and (c) wording in the saved POPIA text; the proposed row now says (b) covers only what performing the contract requires and that (f) and (c) remain primary. Question removed.
+
+- id: ME21
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: 'POPIA s18(4)(b) is "no prejudice to the data subject"; the investigation grounds are (c) and (d)'
+  verdict: confirmed
+  law: POPIA s18(4) excuses notification where (a) the data subject consented, (b) non-compliance would not prejudice the data subject's legitimate interests, (c) non-compliance is necessary for, among others, (i) maintenance of the law by any public body or (iii) proceedings in a court or tribunal commenced or reasonably contemplated, (d) compliance would prejudice a lawful purpose of the collection, or (e) compliance is not reasonably practicable. For a private employer's investigation the fitting grounds are (d) and, where CCMA or court proceedings are contemplated, (c)(iii); (c)(i) is limited to a public body.
+  edits:
+    - path: jurisdictions/za/employment-legal/topics/investigation-privilege.md
+      line: 140
+      current: |-
+        (POPIA s18(4)(b): processing is necessary for the enforcement of the law, or it would prejudice a lawful purpose of the collection)
+      proposed: |-
+        (POPIA s18(4)(d): compliance would prejudice a lawful purpose of the collection; or s18(4)(c)(iii): non-compliance is necessary for the conduct of proceedings in a court or tribunal, such as the CCMA, that have been commenced or are reasonably contemplated. The law-enforcement ground in s18(4)(c)(i) applies only to maintenance of the law by a public body)
+    - path: jurisdictions/za/employment-legal/topics/investigation-privilege.md
+      line: 144
+      current: |-
+        ### Investigation exemption for notification (POPIA s18(4)(b))
+      proposed: |-
+        ### Investigation exemption for notification (POPIA s18(4)(c)(iii), (d))
+  sources:
+    - title: Protection of Personal Information Act 4 of 2013 (Lexifina consolidation)
+      locator: s18(4)
+      url: https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013popi.pdf
+      file: med-e2/lx-popia-s11-s18.txt
+      quote: |-
+        (b) non-compliance would not prejudice the legitimate interests of the data subject as set out in terms of this Act;
+        (c) non-compliance is necessary—
+        (i) to avoid prejudice to the maintenance of the law by any public body, including the prevention, detection, investigation, prosecution and punishment of offences;
+      currency: Lexifina consolidation, latest in force 2022-02-01; s18 unchanged since it commenced on 1 July 2020. No POPIA amending Act found.
+    - title: Protection of Personal Information Act 4 of 2013 (Lexifina consolidation)
+      locator: s18(4)(c)(iii), (d)
+      url: https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013popi.pdf
+      file: med-e2/lx-popia-s11-s18.txt
+      quote: |-
+        (iii) for the conduct of proceedings in any court or tribunal that have been commenced or are reasonably contemplated; or
+        (iv) in the interests of national security;
+        (d) compliance would prejudice a lawful purpose of the collection;
+      currency: As above.
+  knock_on:
+    - Whether the CCMA is a "tribunal" for s18(4)(c)(iii) is not decided in the text; the proposal names it as an example. Drop "such as the CCMA" if the practitioner prefers not to assert it.
+  confidence: high
+
+- id: ME22
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: Euroshipping is not an in-house counsel case
+  verdict: confirmed
+  law: Euroshipping Corporation of Monrovia v Minister of Agricultural Economics and Marketing 1979 (1) SA 637 (C) concerned litigation privilege (information gathered for pending or contemplated litigation, insured-insurer communications), "once privileged always privileged", and when disclosure loses privilege. It did not decide whether a salaried legal adviser's advice is privileged. That rule comes from Van der Heever v Die Meester 1997 (3) SA 93 (T), Kommissaris van Binnelandse Inkomste v Van der Heever 1999 (3) SA 1051 (SCA) and Mohamed v President, RSA 2001 (2) SA 1145 (C), as summarised in South African Airways SOC Ltd v BDFM Publishers (GJ case 2015/33205, 17 December 2015), which also treats advice given "in her capacity as legal advisor" as the condition.
+  edits:
+    - path: jurisdictions/za/employment-legal/topics/investigation-privilege.md
+      line: 58
+      current: |-
+        ### The Euroshipping principle
+
+        The South African position on in-house counsel privilege is informed by *Euroshipping Corporation of Monrovia v Minister of Agricultural Economics and Marketing* (1979) 1 SA 637 (C), which drew a distinction between an in-house legal adviser acting **as a legal adviser** and the same person acting **as a member of the management team**.
+      proposed: |-
+        ### Employed (in-house) legal advisers
+
+        South African law recognises that an attorney employed by an organisation, rather than in private practice, can be a "legal adviser" for legal advice privilege: *Van der Heever v Die Meester* 1997 (3) SA 93 (T), *Kommissaris van Binnelandse Inkomste v Van der Heever* 1999 (3) SA 1051 (SCA) and *Mohamed v President, RSA* 2001 (2) SA 1145 (C), as summarised in *South African Airways SOC Ltd v BDFM Publishers (Pty) Ltd* (GJ case 2015/33205, 17 December 2015) fn 2. The privilege attaches only where the in-house lawyer gives the advice in confidence and **in the capacity of legal adviser**, not when acting **as a member of the management team**. (*Euroshipping Corporation of Monrovia v Minister of Agricultural Economics and Marketing* 1979 (1) SA 637 (C), sometimes cited here, is a litigation-privilege and waiver case, not an in-house counsel case.)
+  sources:
+    - title: Euroshipping Corporation of Monrovia v Minister of Agricultural Economics and Marketing 1979 (1) SA 637 (C) (SALR headnote and judgment, vLex copy)
+      locator: headnote, 637F-638C
+      url: https://za.vlex.com/vid/euroshipping-corporation-of-monrovia-850972555
+      file: med-e2/vlex-euro.txt
+      quote: |-
+        Communications passing between an insured and his insurer after a stage has been reached when litigation is probable in regard to an occurrence in respect of which the insurer is on lisk to indemnify the insured are privileged in any litigation which in fact results, if such communications
+      currency: A 1978 judgment; cited for what it decided, not for current law. The court sites do not host it and saflii/lawlibrary are excluded, so this is a publisher copy of the law-report headnote and the opening of Friedman J's reasons.
+    - title: Euroshipping Corporation of Monrovia v Minister of Agricultural Economics and Marketing 1979 (1) SA 637 (C) (SALR headnote and judgment, vLex copy)
+      locator: headnote, 637G-H
+      url: https://za.vlex.com/vid/euroshipping-corporation-of-monrovia-850972555
+      file: med-e2/vlex-euro.txt
+      quote: |-
+        it must be obtained for the purpose of obtaining that advice with reference to actually pending or contemplated litigation.
+      currency: As above.
+    - title: South African Airways SOC Ltd v BDFM Publishers (Pty) Ltd (GJ case 2015/33205, 17 December 2015, Sutherland J)
+      locator: para 6 and fn 2
+      url: https://globalfreedomofexpression.columbia.edu/wp-content/uploads/2016/01/SAA-v-BDFM.pdf
+      file: med-e2/saa-bdfm.txt
+      quote: |-
+        The notion that an attorney who is not in private and independent practice but who is an employee of
+        an entity, is a person who is contemplated as an appropriate 'legal advisor' for the purposes of the
+        legal professional privilege is recognised in our law. See: Van der Heever v Die Meester 1997 (3) SA
+        93 (T) & Kommissaris van Binnelandse Inkomste v Van der Heever 1999 (3) SA 1051 (SCA) and
+        Mohamed v President, RSA 2001 (2) SA 1145 (C )
+      currency: Reportable High Court judgment (copy of the signed judgment, hosted by Columbia's Global Freedom of Expression project because the court sites do not host it). The SCA's Van der Heever decision it relies on has not been overruled on this point as far as found.
+    - title: South African Airways SOC Ltd v BDFM Publishers (Pty) Ltd (GJ case 2015/33205, 17 December 2015, Sutherland J)
+      locator: para 6
+      url: https://globalfreedomofexpression.columbia.edu/wp-content/uploads/2016/01/SAA-v-BDFM.pdf
+      file: med-e2/saa-bdfm.txt
+      quote: |-
+        demonstrates that the information was obtained in confidence and was given by her in her
+        capacity as legal advisor.
+      currency: As above.
+  second_opinion: |-
+    Perplexity said Euroshipping was a waiver case and Mohamed the salaried-adviser case. The Euroshipping headnote and judgment opening confirm it is about litigation privilege, insured-insurer communications and loss of privilege by disclosure (so "waiver only" is incomplete), and SAA v BDFM fn 2 confirms Mohamed (with both Van der Heever decisions) as the in-house authority. I could not open Mohamed or the SCA Van der Heever judgment itself, so their holdings are taken from the SAA judgment's summary.
+  knock_on:
+    - The "management team" contrast is kept from the current text; the cases above state the positive condition (advice in the capacity of legal adviser), not that exact contrast.
+    - No eval, template or kazi file cites Euroshipping (grepped).
+  confidence: medium
+
+- id: ME23
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: OHSA s16 - assigning duties does not relieve the CEO
+  verdict: confirmed
+  law: Every chief executive officer must, as far as reasonably practicable, ensure that the employer's duties under the Act are properly discharged (s16(1)). The CEO may assign any of those duties to a person under his or her control, who acts under the CEO's control and directions, but the assignment does not derogate from the CEO's own responsibility or liability (s16(2)). Section 16(1) does not relieve the employer of its own responsibility or liability (s16(3)).
+  edits:
+    - path: jurisdictions/za/statutes/ohsa.yaml
+      line: 15
+      current: |2-
+            ref: "OHSA s16(1)"
+            value: "CEO personally liable to ensure compliance with the Act"
+            effective_from: "1994-01-01"
+            effective_until: null
+            effect: "Every chief executive officer is personally responsible for ensuring compliance with the Act in the workplace, unless the responsibility has been assigned in writing to a management representative. Personal liability of the CEO is not excluded by delegation."
+      proposed: |2-
+            ref: "OHSA s16"
+            value: "CEO must, as far as reasonably practicable, ensure the employer's duties under the Act are properly discharged"
+            effective_from: "1994-01-01"
+            effective_until: null
+            effect: "Every chief executive officer must, as far as reasonably practicable, ensure that the duties of the employer under the Act are properly discharged (s16(1)). The CEO may assign any of those duties to a person under his or her control, who acts subject to the CEO's control and directions, but the assignment does not derogate from the CEO's own responsibility or liability (s16(2)). Section 16(1) does not relieve the employer of any responsibility or liability under the Act (s16(3))."
+  sources:
+    - title: Occupational Health and Safety Act 85 of 1993 (as enacted, GG 14918)
+      locator: s16(1)-(3)
+      url: https://github.com/LawCodex/za/blob/main/acts/1993/1993-85-occupational-health-and-safety.md
+      file: med-e2/lc-1993-85-occupational-health-and-safety.txt
+      quote: |-
+        (2) Without derogating from his responsibility or liability in terms of subsection (1), a chief executive, officer may assign any duty contemplated in the said subsection, to any person under his control, which person shall act subject to the .• control and directions of the chief executive officer.
+      currency: The only amending Act, OHS Amendment Act 181 of 1993 (read in full), amends ss1, 4, 15, 17(2)-(3), 18(2), 23, 25 and 26, not s16. No later amending Act found (LawCodex catalogue; Perplexity reports the later OHS Amendment Bill as not enacted).
+    - title: Occupational Health and Safety Amendment Act 181 of 1993
+      locator: section headings
+      url: https://github.com/LawCodex/za/blob/main/acts/1993/1993-181-occupational-health-and-safety-amendment.md
+      file: med-e2/lc-1993-181-occupational-health-and-safety-amendment.txt
+      quote: |-
+        Amendment of section 17 of Act 85 of 1993
+      currency: The amending Act itself; its headings show it does not touch ss16, 19 or 24.
+  knock_on:
+    - No overlay topic, eval or template repeats the "unless assigned" rule (grepped "chief executive" and "s16(1)").
+  confidence: high
+
+- id: ME24
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: OHSA s24 reporting is wider, and the 7-day notice is GAR reg 8, not reg 9
+  verdict: confirmed
+  law: Section 24(1) requires the employer (or user of plant or machinery) to report to an inspector, within the prescribed period and manner, every work incident in which any person dies, becomes unconscious, loses a limb or part of a limb, or is injured or ill to a degree likely to cause death, a permanent physical defect or inability to work for at least 14 days; any major incident; and listed dangerous occurrences (spills, uncontrolled release under pressure, machinery failure with flying objects, runaway machinery). Under General Administrative Regulations, 2003 (GN R.929) reg 8(1), notice of a s24(1)(a) incident goes to the provincial director within seven days on WCL 1 or WCL 2, and deaths, serious injuries and s24(1)(b) and (c) incidents must also be reported forthwith by telephone, fax or similar means. Regulation 9 covers recording (Annexure 1) and investigation, not reporting.
+  edits:
+    - path: jurisdictions/za/statutes/ohsa.yaml
+      line: 26
+      current: |2-
+            effect: "An employer must report to an inspector any incident that results in the death, unconsciousness, or serious injury or illness of an employee, or the serious injury or illness of a person not in the employer's employment that occurred at the workplace."
+      proposed: |2-
+            effect: "The employer, or the user of the plant or machinery, must report to an inspector, within the prescribed period and manner, each incident at work or connected with the use of plant or machinery in which any person (employee or not) dies, becomes unconscious, loses a limb or part of a limb, or is injured or becomes ill to a degree likely to cause death, a permanent physical defect, or inability to work for at least 14 days (s24(1)(a)); any major incident (s24(1)(b)); and any incident endangering health or safety in which a dangerous substance was spilled, a substance under pressure was released uncontrolled, machinery fractured or failed causing flying, falling or uncontrolled moving objects, or machinery ran out of control (s24(1)(c))."
+    - path: jurisdictions/za/statutes/ohsa.yaml
+      line: 29
+      current: |2-
+            ref: "OHSA General Administrative Regulations reg 9"
+            value: 7
+            unit: "days"
+            effective_from: "1994-01-01"
+            effective_until: null
+            effect: "An employer must, in addition to the immediate notification of an inspector, submit a written report to the inspector within 7 days of an incident referred to in s24 of the Act, using the prescribed form."
+      proposed: |2-
+            ref: "OHSA General Administrative Regulations, 2003 (GN R.929) reg 8(1)"
+            value: 7
+            unit: "days"
+            effective_from: "1994-01-01"
+            effective_until: null
+            effect: "An employer or user must, within seven days of an incident referred to in s24(1)(a), give notice to the provincial director on form WCL 1 or WCL 2 (reg 8(1)(a)). Where a person dies, becomes unconscious, loses a limb or part of a limb, or is injured or ill to a degree likely to cause death or a permanent physical defect, that incident, and any incident under s24(1)(b) or (c), must also be reported forthwith to the provincial director by telephone, fax or similar means (reg 8(1)(b)). Regulation 9 separately requires a record of reportable incidents (Annexure 1) and an investigation within 7 days."
+  sources:
+    - title: Occupational Health and Safety Act 85 of 1993 (as enacted, GG 14918)
+      locator: s24(1)
+      url: https://github.com/LawCodex/za/blob/main/acts/1993/1993-85-occupational-health-and-safety.md
+      file: med-e2/lc-1993-85-occupational-health-and-safety.txt
+      quote: |-
+        (a) any person dies, becomes unconscious, suffers the loss of a limb or part of a limb or is otherwise injured or becomes ill to such a degree that he is likely either to die or to suffer a permanent physical defect or likely to be unable for a period of at least 14 days either to work or to continue with the activity for which he was employed or is usually employed;
+
+        (b) a major incident occurred; or .40
+      currency: Act 181 of 1993 does not amend s24 (see ME23); no later amending Act found.
+    - title: Occupational Health and Safety Act 85 of 1993 (as enacted, GG 14918)
+      locator: s24(1), closing words
+      url: https://github.com/LawCodex/za/blob/main/acts/1993/1993-85-occupational-health-and-safety.md
+      file: med-e2/lc-1993-85-occupational-health-and-safety.txt
+      quote: |-
+        shall, within the prescribed period and in the prescribed manner, be reported to an inspector by the employer or the user of the plant or machinery concerned, as the case may be.
+      currency: As above.
+    - title: General Administrative Regulations, 2003 (GN R.929, GG 25129, 25 June 2003)
+      locator: reg 8(1)
+      url: https://www.gov.za/sites/default/files/gcis_document/201409/251290.pdf
+      file: med-e2/gar929.txt
+      quote: |-
+        (a) within seven days of any incident referred to in section 24(l)(a) of the Act, give
+        notice thereof to the provincial director in the form of WCLl or WCL 2; and
+      currency: Gazette text (OCR "24(l)(a)" is 24(1)(a), "WCLl" is WCL1). The Department still publishes R.929 as the current General Administrative Regulations (labour.gov.za regulations list); no amendment of reg 8 found (Perplexity check, then gov.za).
+    - title: General Administrative Regulations, 2003 (GN R.929, GG 25129, 25 June 2003)
+      locator: reg 8(1)(b)
+      url: https://www.gov.za/sites/default/files/gcis_document/201409/251290.pdf
+      file: med-e2/gar929.txt
+      quote: |-
+        reported to the provincial director by telephone, facsimile or similar means of
+        communication.
+      currency: As above.
+    - title: General Administrative Regulations, 2003 (GN R.929, GG 25129, 25 June 2003)
+      locator: reg 9 heading and 9(2)
+      url: https://www.gov.za/sites/default/files/gcis_document/201409/251290.pdf
+      file: med-e2/gar929.txt
+      quote: |-
+        Recording and investigation of incidents
+      currency: As above.
+  second_opinion: |-
+    Perplexity said R.929 is still current, reg 8's seven-day WCL1/WCL2 notice is unchanged, and ss16, 17, 19 and 24 have not been amended since Act 181 of 1993 (a later OHS Amendment Bill not enacted). The reg 8 and reg 9 wording was checked in the Gazette copy and the s24 wording in the as-enacted Act; Act 181 was read to confirm it does not touch s24. I could not extract the labour.gov.za consolidated Act (font-encoded PDF), so currency rests on the amending-Act check.
+  knock_on:
+    - incident_report_deadline keeps effective_from 1994-01-01 although the cited regulations date from 25 June 2003 (an earlier set of regulations was in force before); left as is.
+    - No overlay topic, eval or template cites "reg 9" for reporting (grepped).
+  confidence: high
+
+- id: ME25
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: OHSA - representatives above 20 employees; committees where two or more representatives
+  verdict: confirmed
+  law: An employer with more than 20 employees at a workplace must designate health and safety representatives (s17(1)), at least one per 100 employees in shops and offices and one per 50 elsewhere (s17(5)). A health and safety committee is required at each workplace where two or more representatives have been designated (s19(1)), not at a 20-employee headcount.
+  edits:
+    - path: jurisdictions/za/employment-legal/topics/policy-and-handbook.md
+      line: 91
+      current: |-
+        Mandatory H&S representatives (20+ employees), H&S committees (20+ employees at one site)
+      proposed: |-
+        Mandatory H&S representatives where more than 20 employees work at a workplace (s17(1)), H&S committees at each workplace where two or more representatives have been designated (s19(1))
+  sources:
+    - title: Occupational Health and Safety Act 85 of 1993 (as enacted, GG 14918)
+      locator: s17(1)
+      url: https://github.com/LawCodex/za/blob/main/acts/1993/1993-85-occupational-health-and-safety.md
+      file: med-e2/lc-1993-85-occupational-health-and-safety.txt
+      quote: |-
+        every employer who has more than 20 employees in his employment at any workplace
+      currency: Act 181 of 1993 amends only s17(2)-(3); no later amending Act found (see ME23).
+    - title: Occupational Health and Safety Act 85 of 1993 (as enacted, GG 14918)
+      locator: s19(1)
+      url: https://github.com/LawCodex/za/blob/main/acts/1993/1993-85-occupational-health-and-safety.md
+      file: med-e2/lc-1993-85-occupational-health-and-safety.txt
+      quote: |-
+        19\. (1) An employer shall in respect of each workplace where two or more health and safety representatives have been designated, establish one or more health and safety committees
+      currency: Act 181 of 1993 does not amend s19; no later amending Act found.
+  knock_on:
+    - No other overlay, eval or template states the 20-employee rule (grepped "safety committee", "H&S rep").
+  confidence: high
+
+- id: ME26
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: BCEA s23(2) does not name traditional health practitioners
+  verdict: confirmed
+  law: Under BCEA s23(2) the medical certificate must be issued and signed by a medical practitioner or any other person who is certified to diagnose and treat patients and who is registered with a professional council established by an Act of Parliament. Traditional health practitioners are not named; a certificate from one qualifies only if both requirements are met.
+  edits:
+    - path: jurisdictions/za/employment-legal/topics/leave-and-conditions.md
+      line: 52
+      current: |-
+        The medical certificate must be issued by a **medical practitioner, traditional health practitioner, or any other person who is certified to diagnose and treat patients** and who is registered with a professional council established by an Act of Parliament (BCEA s23(2)).
+      proposed: |-
+        The medical certificate must be issued and signed by a **medical practitioner or any other person who is certified to diagnose and treat patients** and who is registered with a professional council established by an Act of Parliament (BCEA s23(2)). Traditional health practitioners are not named in s23(2); a certificate from one qualifies only if he or she meets both of those requirements.
+  sources:
+    - title: Basic Conditions of Employment Act 75 of 1997 (as enacted)
+      locator: s23(2)
+      url: https://github.com/LawCodex/za/blob/main/acts/1997/1997-75-basic-conditions-of-employment.md
+      file: med-e2/lc-1997-75-basic-conditions-of-employment.txt
+      quote: |-
+        (2) The medical certificate must be issued and signed by a medical practitioner or any other person who is certified to diagnose and treat patients and who is registered with a professional counci~ established by an Act of Parliament.
+      currency: The amending Acts 11 of 2002, 20 of 2013, 7 of 2018 and the Labour Laws Amendment Act 10 of 2018 (all saved in .sources/b2a and searched) do not amend s23.
+  second_opinion: |-
+    Perplexity agreed s23(2) does not name traditional health practitioners and said a healer's note can qualify only if the practitioner is registered with the statutory council, but that it could not confirm whether registration under s21 of the Traditional Health Practitioners Act 22 of 2007 is operational. The s23(2) wording was checked in the Act; I did not verify the commencement of that Act's registration provisions, so the proposal does not say that registration is available.
+  knock_on:
+    - Whether any traditional health practitioner can currently be "registered with a professional council" depends on the commencement and operation of registration under the Traditional Health Practitioners Act 22 of 2007; not verified here.
+  confidence: high
+
+- id: ME27
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: Threshold exclusion covers ss9-12, 14-16, 17(2), 18(3) only, plus the s6(1) exclusions
+  verdict: confirmed
+  law: The s6(3) earnings-threshold determination (currently GN 7384, GG 54544, from 1 May 2026) excludes employees earning in excess of the threshold from BCEA ss9, 10, 11, 12, 14, 15, 16, 17(2) and 18(3) only; s13 and the rest of Chapter Two still apply to them. Separately, s6(1) excludes senior managerial employees, sales staff who travel to customers' premises and regulate their own hours, and employees who work less than 24 hours a month for an employer from all of Chapter Two except s7, whatever they earn.
+  edits:
+    - path: jurisdictions/za/employment-legal/topics/leave-and-conditions.md
+      line: 160
+      current: |-
+        Working time provisions in BCEA ss9-16 apply **only to employees earning below the BCEA earnings threshold** (read `jurisdictions/za/statutes/bcea.yaml` → the `earnings_threshold*` entry whose `effective_from`–`effective_until` dates span the relevant date (`null` = open-ended)). Employees earning above the threshold are excluded from these provisions, though employers may contractually agree to apply them.
+      proposed: |-
+        Employees earning **in excess of** the BCEA earnings threshold (read `jurisdictions/za/statutes/bcea.yaml` → the `earnings_threshold*` entry whose `effective_from`–`effective_until` dates span the relevant date (`null` = open-ended)) are excluded from BCEA ss9, 10, 11, 12, 14, 15, 16, 17(2) and 18(3) by the s6(3) determination; s13 and the rest of Chapter Two still apply to them. Separately, Chapter Two (except s7) does not apply at all to senior managerial employees, sales staff who travel to customers' premises and regulate their own hours, or employees who work less than 24 hours a month for an employer, whatever they earn (s6(1)). Employers may contractually agree to apply the excluded provisions.
+  sources:
+    - title: 'Determination: Earnings Threshold, GN 7384, GG 54544, 17 April 2026'
+      locator: notice (scanned page, transcribed)
+      url: https://www.labour.gov.za/DocumentCenter/Regulations%20and%20Notices/Notices/Basic%20Conditions%20of%20Employment/Basic%20Conditions%20of%20Employment%20Act_Determination%20Earnings%20Threshold2026.pdf
+      file: med-e2/gn7384-transcript.txt
+      quote: |-
+        determine that all employees earning in excess of R269 600.90 (Two hundred and sixty-nine thousand, and six hundred rand, ninety cents) per annum be excluded from sections 9, 10, 11, 12, 14, 15, 16, 17(2) and 18(3) of this Act with effect from 1 May 2026.
+      currency: Transcription reused from batch 2 item E08 (approved); no later determination found then. The section list is the same as in the earlier determinations.
+    - title: Basic Conditions of Employment Act 75 of 1997 (as enacted)
+      locator: s6(1)
+      url: https://github.com/LawCodex/za/blob/main/acts/1997/1997-75-basic-conditions-of-employment.md
+      file: med-e2/lc-1997-75-basic-conditions-of-employment.txt
+      quote: |-
+        6\. (1) This Chapter. except section 7, does not apply to-
+
+        (a) senior managerial employees;
+
+        (b) employees engaged as sales staff who travel to the premises of customers and who regulate their own hours of work;
+
+        (c) employees who work less than 24 hours a month for an employer.
+      currency: None of the amending Acts 11 of 2002, 20 of 2013, 7 of 2018 or 10 of 2018 amends s6 (their section headings and text searched in .sources/b2a).
+  knock_on:
+    - This edits the same line as batch 2 E08 (approved), keeping E08's pointer wording unchanged.
+    - policy-and-handbook.md:90 ("BCEA ss9-16 | Applicable to employees below the earnings threshold") and the section heading leave-and-conditions.md:156 use the same shorthand; not changed, flag if the practitioner wants them aligned.
+    - jurisdictions/za/ARCHITECTURE.md:170,181 illustrate the YAML pattern with "excluded from ss9-16, 17(2), 18(3)"; illustration only.
+  confidence: high

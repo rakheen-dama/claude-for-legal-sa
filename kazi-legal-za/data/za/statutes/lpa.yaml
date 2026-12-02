@@ -6,10 +6,10 @@ source_url: "https://www.saflii.org/za/legis/consol_act/lpa2014120.pdf"
 sections:
   law_clinic_definition:
     ref: "LPA s34(8)"
-    value: "A law clinic attached to a university faculty of law that renders legal services under supervision of attorneys, accessible to the public, free of charge except disbursements"
+    value: "A law clinic established, with Council approval, by a registered non-profit entity whose governing body has a majority of legal practitioners, or by a university as part of its faculty of law; renders legal services by or under the supervision of attorneys, accessible to the public, free of charge except disbursements"
     effective_from: null
     effective_until: null
-    effect: "Law clinics must be attached to a university, render services under attorney supervision, be publicly accessible, and provide services free of charge (may recover disbursements only)."
+    effect: "Subject to Council approval under the rules, a law clinic may be established by a non-profit juristic entity registered under the Nonprofit Organisations Act whose founding documents give legal practitioners a majority of its governing body and send remaining assets on winding-up to a non-profit with similar objectives (s34(8)(a)(i)), or by a university as part of its faculty of law (s34(8)(a)(ii)). Either kind must render services by or under the supervision of attorneys, be publicly accessible, and provide services free of charge (may recover disbursements only) (s34(8)(b)-(c))."
 
   law_clinic_supervision:
     ref: "LPA s34(8)(b)(i)"
@@ -87,11 +87,11 @@ sections:
     note: "Web-sourced 2026-06-20. Pending attorney confirmation."
 
   trust_investment_client_instruction:
-    ref: "LPA s86(4)"
-    value: "on a client's instruction, open a separate interest-bearing trust account for that client, with interest accruing to the client"
+    ref: "LPA s86(4), (5)(b)"
+    value: "on a client's instruction, open a separate interest-bearing trust account for that client; interest goes to the client, less 5% paid to the Fund"
     effective_from: null
     effective_until: null
-    effect: "On the instruction of a person for whom money is held, a trust account practice may open a separate trust savings or interest-bearing account (a 'section 86(4) account') for that person; the interest accrues to that person (the client), not the Fund. This replaces section 78(2A) of the former Attorneys Act."
+    effect: "On the instruction of a person for whom money is held, a trust account practice may open a separate trust savings or other interest-bearing account (a 'section 86(4) account') for investing money held for that person. The interest must be paid over to that person, except that 5% of it must be paid over to, and vests in, the Legal Practitioners' Fidelity Fund (s86(5)(b)). This replaces section 78(2A) of the former Attorneys Act."
     note: "Web-sourced 2026-06-20. Pending attorney confirmation."
 
   trust_accounting_records:

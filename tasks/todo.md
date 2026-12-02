@@ -21,7 +21,8 @@ Status: Phase 0 done on branch `fix/za-overlay-delivery` except the open items b
 - [x] `earnings_threshold` pointers, written-consent eval, Kazi mirrors re-synced.
 - [x] Batch 4: consistency follow-ups (18 items), signed off and applied 2026-12-02.
 - [ ] Changes not rated HIGH in the audit: VAT R2.3m, King V, EE litigation, watchlist statuses, Gauteng mediation.
-- [ ] 63 MED rows and the knock-on notes in the sign-off sheets.
+- [x] 63 MED rows, signed off and applied 2026-12-02 (`project/signoff/med-sheet.md`).
+- [ ] LOW rows and the knock-on notes in the sign-off sheets.
 
 ## Phase 2: Evidence-based verification
 - [ ] Schema: each section needs `verified_against: {source, locator, quote, date, kind}`; `[Gazette — confirmed]` only with a quote.

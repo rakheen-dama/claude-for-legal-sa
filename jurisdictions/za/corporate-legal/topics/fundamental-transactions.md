@@ -210,7 +210,7 @@ Appraisal rights are available to shareholders who dissent from:
 
 ### Three-tier notification system
 
-South African merger control operates under the Competition Act 89 of 1998 with three tiers based on combined annual turnover and asset values. The thresholds and filing fees below took effect on **1 May 2026** (GN 7029 GG 54020). For the authoritative current figures and the pre-1-May-2026 values (for transactions notified earlier), see `statutes/competition.yaml` → `intermediate_merger_threshold_2026`, `large_merger_threshold_2026`, and the corresponding `*_filing_fee_2026` keys.
+South African merger control operates under the Competition Act 89 of 1998 with three tiers based on combined annual turnover and asset values. The thresholds and filing fees below took effect on **1 May 2026** (thresholds GN 7458 GG 54640; fees GN 7459 GG 54641). For the authoritative current figures and the pre-1-May-2026 values (for transactions notified earlier), see `statutes/competition.yaml` → `intermediate_merger_threshold_2026`, `large_merger_threshold_2026`, and the corresponding `*_filing_fee_2026` keys.
 
 | Tier | Combined turnover/assets | Target turnover/assets | Filing fee | Timeline |
 |---|---|---|---|---|
@@ -222,8 +222,8 @@ The pre-1-May-2026 thresholds and fees are preserved as closed entries in `statu
 
 ### Key principles
 
-1. **Suspensory** — intermediate and large mergers may not be implemented before approval. Implementation before approval ("gun-jumping") is a criminal offence carrying fines up to 10% of the merged entity's annual turnover.
-2. **Mandatory notification** — intermediate and large mergers must be notified. Failure to notify is a separate offence.
+1. **Suspensory** — intermediate and large mergers may not be implemented before approval (s13A(3)). Implementation before approval ("gun-jumping") is not a criminal offence: the Competition Tribunal may impose an administrative penalty of up to 10% of each firm's annual turnover in, and exports from, South Africa (s59(1)(d)(iv), (2)).
+2. **Mandatory notification** — intermediate and large mergers must be notified (s13A(1)). Failure to notify is a separate ground for an administrative penalty (s59(1)(d)(i)).
 3. **Small merger call-in** — the Commission may require notification of a small merger within 6 months of implementation if the merger may substantially prevent or lessen competition.
 
 ### Public interest assessment
@@ -250,7 +250,7 @@ When a BEE shareholder exits as part of a fundamental transaction, the following
 
 1. **B-BBEE scorecard impact** — loss of ownership element points, which flow through to overall B-BBEE level.
 2. **Government contract risk** — loss of preferred supplier status if B-BBEE level drops below the minimum required for the relevant contract.
-3. **Sector-specific non-compliance** — breach of sector charter minimum ownership thresholds (e.g., Mining Charter: 26% for existing rights holders, 30% for new mining right applicants).
+3. **Sector-specific non-compliance** — loss of BEE ownership required by the terms of a licence or right (e.g., a mining right granted on Mining Charter terms). The 2018 Mining Charter itself is policy, not binding law: an existing holder that achieved 26% is recognised as compliant for the duration of its right, and 30% applies when a new right is granted (see `statutes/bbbee.yaml`).
 
 ### Competition Commission "greater spread of ownership"
 

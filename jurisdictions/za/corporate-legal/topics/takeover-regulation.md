@@ -91,11 +91,11 @@ A mandatory offer is triggered when a person, alone or together with any **conce
 
 ### Obligation
 
-Within **1 business day** of crossing the 35% threshold, the acquiring party must notify all remaining holders of voting securities and make an offer to acquire all of their remaining securities.
+Within **1 business day** of crossing the 35% threshold, the acquiring party must give notice to all remaining holders of voting securities, stating its position and offering to acquire their remaining securities (s123(3)). Within **one month** after that notice it must deliver a written offer complying with the Takeover Regulations (s123(4)).
 
 ### Consideration
 
-- The cash consideration must be at or above the **highest price paid** by the offeror (or concert parties) for securities of the same class during the **previous 6 months**.
+- If the offeror (or a concert party) acquired securities of the same class in the **6 months** before the offer period, the consideration must be identical or similar to the **highest price paid**, and must include cash at not less than the highest cash price where securities carrying **5% or more** of the class's voting rights were bought for cash (Reg 111(2)).
 - A **bank guarantee or escrow** is required to demonstrate the offeror's ability to pay (Reg 111(4)).
 
 ### No creeping threshold above 35%

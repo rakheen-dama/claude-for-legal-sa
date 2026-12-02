@@ -10,7 +10,7 @@ sections:
     unit: "percent of amount awarded"
     effective_from: "1999-04-23"
     effective_until: null
-    effect: "The total of any fees payable to the legal practitioner in the event of success may not exceed 25% of the total amount awarded or any amount obtained by the client in consequence of the proceedings, excluding costs."
+    effect: "In claims sounding in money, the total of any success fee may not exceed 25% of the total amount awarded or any amount obtained by the client in consequence of the proceedings, excluding costs. The success fee is the whole fee charged under an s2(1)(b) agreement (the normal fee plus the additional amount), not only the uplift, and the cap applies to the total fee of all practitioners in the claim (LPC rules under Contingency Fees Act s6, GenN 525, GG 42739, 4 October 2019, rules 1.12, 6.7 and 6.8). No SCA or Constitutional Court decision on this reading was found. The 25% cap does not apply to claims not sounding in money."
 
   fee_cap_multiple:
     ref: "Contingency Fees Act s2(2)"
@@ -18,7 +18,7 @@ sections:
     unit: "times normal fee"
     effective_from: "1999-04-23"
     effective_until: null
-    effect: "The total of any fees payable to the legal practitioner in the event of success may not exceed double the fee which that practitioner would normally be entitled to if the matter were not on a contingency basis. The lower of the two caps (25% or double) applies."
+    effect: "The success fee may not exceed the practitioner's normal fees by more than 100%, that is, double the fee the practitioner would normally be entitled to. In claims sounding in money the 25% cap also applies, and the lower of the two governs."
 
   formal_requirements:
     ref: "Contingency Fees Act s3"
@@ -28,15 +28,29 @@ sections:
     effect: "A contingency fee agreement must be in writing and signed by both the legal practitioner and the client. It must set out the practitioner's normal fees, the contingency fees payable on success, the reasons for believing a reasonable prospect of success exists, and the client's right to a cooling-off period."
 
   void_agreements:
+    ref: "Contingency Fees Act s2(1); Price Waterhouse Coopers Inc v National Potato Co-operative Ltd (SCA 448/02, 1 June 2004) para 41"
+    value: true
+    effective_from: "1999-04-23"
+    effective_until: null
+    effect: "The Act legitimises contingency fee agreements that would otherwise be prohibited by the common law; an agreement between a legal practitioner and client that is not covered by the Act is illegal. The Act itself states no consequence for fees under a non-compliant agreement."
+
+  excluded_proceedings:
+    ref: "Contingency Fees Act s1 ('proceedings')"
+    value: "criminal proceedings and family law matters excluded"
+    effective_from: "1999-04-23"
+    effective_until: null
+    effect: "A contingency fee agreement may be made for proceedings in courts, tribunals and licensing functionaries, including arbitration, but not for criminal proceedings or proceedings in respect of any family law matter."
+
+  client_review:
     ref: "Contingency Fees Act s5"
     value: true
     effective_from: "1999-04-23"
     effective_until: null
-    effect: "An agreement that does not comply with the requirements of s2 and s3 is void. A legal practitioner who entered into a void contingency fee agreement may recover only normal fees, or no fees at all depending on the circumstances."
+    effect: "A client aggrieved by any provision of a contingency fee agreement or any fees chargeable under it may refer the agreement or fees to the professional controlling body (or a body or person designated by the Minister), which may review the agreement and set aside any provision or fees it considers unreasonable or unjust."
 
   court_oversight_settlement:
     ref: "Contingency Fees Act s4"
     value: true
     effective_from: "1999-04-23"
     effective_until: null
-    effect: "Where proceedings subject to a contingency fee agreement are settled, the court must be satisfied the settlement is fair and reasonable having regard to the contingency fee agreement. The court may call for information about the agreement and may review its terms."
+    effect: "A settlement offer to a party to a contingency fee agreement may be accepted only after the legal practitioner files an affidavit (with the court if the matter is before court, otherwise with the professional controlling body) stating the full settlement terms, an estimate of what trial may yield and of the chances of success, an outline of the practitioner's fees on settlement compared with trial, the reasons for recommending settlement, and that these were explained to and accepted by the client (s4(1)). It must be accompanied by the client's affidavit (s4(2)). A settlement in a matter before court must be made an order of court (s4(3))."

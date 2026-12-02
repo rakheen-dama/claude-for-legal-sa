@@ -81,17 +81,17 @@ The procedure mirrors the misconduct hearing in general terms, but the focus is 
 
 ### 2.3 Probation (2025 Code; formerly Schedule 8 Item 8)
 
-Probation is **not** a free pass to dismiss without process. The 2025 Code (see `jurisdictions/za/statutes/lra.yaml` → `probation_2025`) frames probation around both **performance and suitability for employment** and requires:
+Probation is **not** a free pass to dismiss without process. The 2025 Code (see `jurisdictions/za/statutes/lra.yaml` → `probation_2025`; Part E, items 14–18) frames probation around both **performance and suitability for employment**:
 
-1. **Purpose of probation** — probation is a trial period to allow the employer to assess whether the employee is suitable for the position, on both performance and broader suitability grounds.
-2. **Evaluation** — the employer must evaluate the employee's performance during probation.
-3. **Guidance and counselling** — the employer must provide reasonable guidance, instruction, training, and counselling to assist the employee in meeting the required standard.
-4. **Consider extension** — before dismissing, the employer should consider extending the probationary period if there is a reasonable prospect that the employee will improve.
+1. **Purpose of probation** — probation gives the employer an opportunity to evaluate the employee's performance and suitability for employment before confirming the appointment (item 15(1)). It may not be used to deprive employees of permanent status, e.g. by dismissing employees at the end of probation for unrelated reasons and replacing them with new hires (item 15(2)).
+2. **Period** — determined in advance and of reasonable duration, having regard to the nature of the job (item 16).
+3. **Reasonable guidance** — the employer should give reasonable guidance, appropriate to the nature and size of the employer and the job, which may include instruction, training or counselling, so that the employee has an opportunity to render a satisfactory service (item 17).
+4. **Representations first** — the employer may decide to dismiss or to extend probation only after giving the employee an opportunity to make representations and considering them (item 18(1)).
 
-The procedure for dismissal during probation may be less formal than for a permanent employee, but it must still be fair. The employer must:
-- Inform the employee of the performance shortfall
-- Give the employee an opportunity to respond
-- Consider alternatives to dismissal (extension, transfer)
+Reasons for dismissal during or at the end of probation may be less compelling than after probation (item 18(2)). The fuller duty to give appropriate evaluation, instruction, training, guidance or counselling and a reasonable period to improve applies after probation (item 19(1)). The procedure for dismissal during probation may be less formal than for a permanent employee, but it must still be fair. In practice the employer should:
+- Inform the employee of the performance or suitability concern
+- Give the employee an opportunity to respond, and consider the response
+- Consider alternatives such as extending probation
 - Communicate the decision
 
 ### 2.4 Incapacity — ill health or injury and incompatibility (2025 Code; formerly Schedule 8 Items 10–11)
@@ -126,7 +126,7 @@ The employer must engage in a meaningful joint consensus-seeking process:
    - Any assistance the employer proposes (e.g., outplacement)
 3. **Meaningful consultation** — the employer must allow the consulting party an opportunity to make representations about any of the disclosed matters, and must consider and respond to those representations. This is not a tick-box exercise — the consultation must be genuine and substantive.
 4. **Selection criteria** — must be fair and objective. Last In, First Out (LIFO) is common and generally accepted, but not mandatory. Criteria may include length of service, skills, qualifications, and performance, but must not discriminate on prohibited grounds.
-5. **Severance pay** — at least 1 week's remuneration for each completed year of continuous service (LRA s41(2)).
+5. **Severance pay** — at least 1 week's remuneration for each completed year of continuous service (BCEA s41(2)).
 
 #### s189A large-scale retrenchments
 
@@ -192,8 +192,8 @@ The following table identifies 11 high-risk indicators that should be assessed i
 | 4 | Protected disclosure | Protected Disclosures Act 26 of 2000 — dismissal of an employee who made a protected disclosure is automatically unfair (LRA s187(1)(h)) | Has the employee made a protected disclosure to the employer, a legal adviser, a regulatory body, or the media in accordance with the Act? |
 | 5 | Recent CCMA/union activity | LRA s187(1)(d) — dismissal for participating in lawful union activities or exercising rights under the LRA is automatically unfair | Has the employee recently referred a dispute to the CCMA, participated in union activity, acted as a shop steward, or participated in a lawful strike? |
 | 6 | Operational requirements without s189 process | LRA s189 imposes mandatory consultation procedures; failure to follow them renders the dismissal procedurally unfair | Has the full s189 consultation process been followed? **Sub-check:** does the employer fall into s189A territory (more than 50 employees and at or above the applicable threshold)? |
-| 7 | Probation without Code compliance | 2025 Code of Good Practice: Dismissal (probation item; formerly Schedule 8 Item 8) — probation does not remove the requirement for fair process | Is the employee on probation? Was evaluation, guidance, and counselling provided? Was extension of probation considered before dismissal? |
-| 8 | Fixed-term — reasonable expectation | LRA s186(1)(b) — failure to renew a fixed-term contract where the employee had a reasonable expectation of renewal is treated as a dismissal | Is the employee on a fixed-term contract? Do prior renewals, employer conduct, or representations create a reasonable expectation of renewal? |
+| 7 | Probation without Code compliance | 2025 Code of Good Practice: Dismissal (probation item; formerly Schedule 8 Item 8) — probation does not remove the requirement for fair process | Is the employee on probation? Was reasonable guidance given (which may include instruction, training or counselling, item 17)? Was the employee heard before the decision to dismiss or extend probation (item 18(1))? |
+| 8 | Fixed-term — reasonable expectation | LRA s186(1)(b) — failure to renew a fixed-term contract (or renewal on less favourable terms) where the employee reasonably expected renewal, or failure to retain the employee indefinitely where the employee reasonably expected that, is a dismissal | Is the employee on a fixed-term contract? Do prior renewals, employer conduct, or representations create a reasonable expectation of renewal or of permanent (indefinite) employment? |
 | 9 | Earnings below BCEA threshold | Employees below the BCEA earnings threshold (read `jurisdictions/za/statutes/bcea.yaml` → the `earnings_threshold*` entry whose `effective_from`–`effective_until` dates span the relevant date (`null` = open-ended)) receive full BCEA protections; adverse employment actions attract higher scrutiny | Does the employee earn below the threshold? Are full working-time protections (ordinary hours, overtime, meal intervals) being observed? |
 | 10 | Thin documentation | The "why now?" problem — absence of a progressive discipline trail makes the employer's case difficult to sustain at the CCMA | Is there a progressive discipline record? Written warnings? Performance improvement plan? Was the employee given an opportunity to improve before dismissal? |
 | 11 | Comparator problem / inconsistent discipline | Inconsistent application of disciplinary standards undermines the employer's substantive fairness case at the CCMA | Has another employee committed the same or similar misconduct and not been dismissed? Has the disciplinary code been applied consistently across the workforce? |
@@ -221,13 +221,13 @@ Additional rules:
 
 ## 6. Severance pay
 
-Severance pay is prescribed for **operational requirements dismissals only** (LRA s41(2)):
+Severance pay is prescribed for **operational requirements dismissals only** (BCEA s41(2)):
 
 - **Amount:** at least 1 week's remuneration for each completed year of continuous service with the employer.
-- **Forfeiture:** an employee who unreasonably refuses alternative employment offered by the employer or any other employer is not entitled to severance pay (LRA s41(4)).
+- **Forfeiture:** an employee who unreasonably refuses alternative employment offered by the employer or any other employer is not entitled to severance pay (BCEA s41(4)).
 
 Severance pay is **not** customarily payable for dismissals based on misconduct or incapacity. However, the contract of employment or a collective agreement may provide for additional payments.
 
 ### Tax treatment
 
-Severance pay received on retrenchment qualifies for favourable tax treatment under the Income Tax Act. The first R500,000 (subject to a cumulative lifetime cap) is tax-free, with the balance taxed on a sliding scale. This applies only to retrenchment as defined in the Income Tax Act — not to resignation or dismissal for misconduct.
+Severance pay received on retrenchment qualifies for favourable tax treatment under the Income Tax Act. The first R550,000 (for years of assessment from 1 March 2023; a once-off amount, reduced by earlier retirement fund lump sums and severance benefits) is tax-free, with the balance taxed on a sliding scale. This applies only to retrenchment as defined in the Income Tax Act — not to resignation or dismissal for misconduct.

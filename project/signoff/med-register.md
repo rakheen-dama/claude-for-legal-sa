@@ -1,0 +1,67 @@
+# MED register (from project/za-audit-2026-11-30.md, error tables, rows rated MED)
+
+IDs: M + area letter + number in file order within the area. Paths in rows are relative to jurisdictions/za/ (P=privacy-legal/topics, I=ip-legal/topics, D=product-legal/topics, S=statutes, lit=litigation-legal/topics, clin=legal-clinic/topics).
+
+- ME01 (Employment): | MED | dismissal:133,137 | "50 or more" | "More than 50"; 12-month aggregation omitted | [LRA] s189A(1) |
+- ME02 (Employment): | MED | lra.yaml:139; dismissal:129,222,225 | LRA s41 | BCEA s41 | [BCEA] |
+- ME03 (Employment): | MED | lra.yaml:53 | s191(5)(a), 90 days | s136(1)(b); LC 90 days = s191(11) | [LRA] |
+- ME04 (Employment): | MED | lra.yaml:131-136 | ULP list | Omits other disciplinary action short of dismissal and PDA detriment | [LRA] s186(2)(b), (d) |
+- ME05 (Employment): | MED | lra.yaml:129 | Renewal only | Adds expectation of indefinite retention | [LRA] s186(1)(b)(ii) |
+- ME06 (Employment): | MED | lra.yaml:112 | Probation: evaluation + training etc. required | Item 17: reasonable guidance, which "may include" these; item 18(2): "less compelling" reasons. Evaluation duty is item 19, post-probation | Code text, Studocu copy of GenN 3470 (medium) |
+- ME07 (Employment): | MED | bcea.yaml:9-13 | Threshold 2024-03-01, GN R2316 GG 48928 | 1 Apr 2024; GN R.4468 GG 50254, 5 Mar 2024 | ccma.org.za snippet; ddyn.com index |
+- ME08 (Employment): | MED | sectoral-det. EPWP 2024 | R13.97; s6(6) | R15.16; Sch 1 item 2(c) | labour.gov.za 3 Feb 2024; GG 54075 |
+- ME09 (Employment): | MED | dismissal:231 | R500,000 | R550,000 | SARS, 2027 tax year |
+- ME10 (Employment): | MED | classification:91 | Deemed employer for LRA and BCEA | "For the purposes of this Act" (LRA); sole employer, Assign [2018] ZACC 22 | [LRA] s198A(3); worklaw |
+- ME11 (Employment): | MED | classification:11; policy:109 | BCEA s213 | BCEA s1 | Assign heads, ConCourt |
+- ME12 (Employment): | MED | eea.yaml:17 | Closed list | Adds "any other arbitrary ground" | EEA s6(1), EEA3 |
+- ME13 (Employment): | MED | eea.yaml:38 | Equal pay s27(1) | s6(4); s27 = statement and reduction | fedsas EEA |
+- ME14 (Employment): | MED | eea.yaml:61; hiring:102 | Targets GG 52515 | GN 6124 GG **52514**; 52515 = regulations | gov.za |
+- ME15 (Employment): | MED | eea.yaml ee_plan note; hiring:102 | EEA13 certificate | EEA13 = plan; EEA15 request; EEA16A/B certificate | GG 52515 |
+- ME16 (Employment): | MED | hiring:131-138 | HIV-test factors | s7(1)(b) medical-testing factors; "EE plan" is not in s7 | EEA s7 |
+- ME17 (Employment): | MED | policy:74 | Sexual-harassment Code | Repealed; 2022 Harassment Code, GN R.1890 GG 46056 | gov.za |
+- ME18 (Employment): | MED | policy:92 | Key Aspects HIV Code | 2012 revised Code, GN 451 GG 35435 | gov.za |
+- ME19 (Employment): | MED | policy:94; investigation:176 | RICA s6 = consent; otherwise court order | s5 consent; s6 business exception | justice.gov.za |
+- ME20 (Employment): | MED | investigation:130 | POPIA s11(1)(b) legal obligation | (b) = contract; (c) = obligation | Lexifina |
+- ME21 (Employment): | MED | investigation:140,144 | s18(4)(b) | s18(4)(c)/(d) | Lexifina |
+- ME22 (Employment): | MED | investigation:60 | Euroshipping: in-house distinction | Mohamed v President 2001 (2) SA 1145 (C); Euroshipping is litigation privilege/waiver | vLex headnotes |
+- ME23 (Employment): | MED | ohsa.yaml:19 | CEO duty "unless assigned" | Assignment does not derogate | OHSA s16(2) |
+- ME24 (Employment): | MED | ohsa.yaml:22-34 | Narrow trigger; GAR 9 | Adds limb loss, 14-day incapacity, major incidents; reg **8** (9 = recording) | labour.gov.za GAR; grcshop |
+- ME25 (Employment): | MED | policy:91 | H&S reps/committees at 20+ | More than 20; committee where ≥2 reps | OHSA ss17, 19 |
+- ME26 (Employment): | MED | leave:52 | s23(2) names traditional practitioners | Not in text; must be registered with statutory council | [BCEA] |
+- ME27 (Employment): | MED | leave:159 | Only ss9-16, only earnings | Also 17(2), 18(3), not 13; excludes senior managers, travelling sales staff, <24h/month | GG 52232; s6(1) |
+- MC01 (Commercial, corporate, regulatory): | MED | board-governance.md:56,185 | Chair no casting vote; conflicted director may stay for quorum | Chair may cast (MOI default); must leave, counted present | s73(5)(e); s75(5)(d),(f) |
+- MC02 (Commercial, corporate, regulatory): | MED | board-governance.md:83; companies-act.yaml:97 | Majority signature suffices | Notice to each director required | s74(1) |
+- MC03 (Commercial, corporate, regulatory): | MED | companies-act.yaml:114,125,135; board-governance.md:206,232-235 | Voidable; BJR covers all s76(3); s77(2)=s77(3) text; re-declare each time; Act 16 | Valid only if disclosed/ratified/court; BJR covers (3)(b)-(c); general notice allowed; **Act 17** (ss77(7),162) | s75(4),(7); s76(4) |
+- MC04 (Commercial, corporate, regulatory): | MED | statutes/companies-regulations.yaml:23 | Written offer in 1 BD | Notice 1 BD; offer 1 month | s123(3)-(4) |
+- MC05 (Commercial, corporate, regulatory): | MED | statutes/competition.yaml:46-121 (and template) | GN 7029 GG 54020 "Gazette — confirmed" | That is the 27 Jan **draft**. Figures/date right; final gazetted 8 May (number not found) | gov.za 54020gon7029.pdf; compcom |
+- MC06 (Commercial, corporate, regulatory): | MED | competition.yaml:30-35,70-77,125; fundamental-transactions.md:225 | 10%; ss49B-C search; s49B(2A); extend "to 40"; gun-jumping criminal | Includes exports; repeat 25% (s59(2A)); search s46; leniency s49E; extend *by* ≤40; administrative s59(1)(d) | comptrib consolidated Act |
+- MC07 (Commercial, corporate, regulatory): | MED | statutes/bbbee.yaml:94-107 | 26%/30% binding | Charter is policy; duration/top-up clauses set aside 21 Sep 2021 | Fasken; PMG |
+- MC08 (Commercial, corporate, regulatory): | MED | liability-and-penalties.md:84-90; confidentiality-and-restraint.md:148-154 | Drax as SA law; Webster = SCA, urgency | English [2023] EWHC 1342; 1948 (1) SA 1186 (W), prima facie right | CDH; vLex |
+- MC09 (Commercial, corporate, regulatory): | MED | contract-fundamentals.md:101,112,231 | s14 turns on R2m; both-party test; vendor reverse charge | s14 excludes all juristic–juristic; only consumer's size counts; imported services only if *not* for taxable supplies | lex 2008/68 ss5(2)(b),14(1); Consol ZASCA 175 |
+- MC10 (Commercial, corporate, regulatory): | MED | regulatory-process.md:53-57; rule-status-verification.md:37-40 | s4(1) list; law error (b); rationality (e)(iii) | s4(1)(a) inquiry, (b) notice-comment; (d); (f)(ii) | lex PAJA |
+- MC11 (Commercial, corporate, regulatory): | MED | entity-compliance-cipc.md:277-288; diligence-sa.md:223 | CoR44 name; CoR39 auditor; CoR25 restoration; CoR40.1 deregistration | Auditor/secretary; directors only; year-end; solvent winding-up | CIPC p3804 |
+- MC12 (Commercial, corporate, regulatory): | MED | entity-compliance-cipc.md:138 | Employees at year-end | Average; thresholds 350/100 omitted | reg 26(2), 28 |
+- ML01 (Litigation, clinic, courts): | MED | state-liability:27,46 | Condonation without good cause; 30 days = s3(4) | Good cause required, s3(4)(b)(ii); 30 days = s5(2). "Debt" = damages only | [j] Act 40/2002 |
+- ML02 (Litigation, clinic, courts): | MED | lit/discovery:50; subpoenas:13,27 | r35(14) reaches non-parties; MCR r33 | Parties only. Non-party: r38, lodge within 10 days. MCR **r26** | [j] URC, MCR |
+- ML03 (Litigation, clinic, courts): | MED | superior-courts:36-48 | s19 = HC, s21 = SCA jurisdiction | s21 = Divisions; s16 = appeals. s18(2) and s18(4) omitted | [L] |
+- ML04 (Litigation, clinic, courts): | MED | magistrates:12,23,43; s29 refs | 2019-07-01; s46A; s29(1)(a)/(b) tiers | 1 June 2014 (GN 216/217, via Caseo); no s46A (use MCR 43A, s66); tiers from s29(1A) | [L] |
+- ML05 (Litigation, clinic, courts): | MED | sa-court-system:57,125,290 | Divorce only in High Court; Land Claims Court handles PIE | Regional courts too, s29(1B). Land Court since 5 Apr 2024 | [L]; Proc 162/2024 |
+- ML06 (Litigation, clinic, courts): | MED | small-claims:24-43 | Natural persons s14(2); exclusions s15; "new rules" R.6755 | s7(1); juristic persons may be **sued**; s16; R.6755 is only a sheriff-tariff amendment | [j] Act 61/1984; GN R6755 |
+- ML07 (Litigation, clinic, courts): | MED | civil-evidence:14; demands:54 | Without prejudice in CPEA s21 | Common law via s42. Exception: WP acknowledgement admissible to interrupt prescription | *KLD* [2017] ZASCA 98 |
+- ML08 (Litigation, clinic, courts): | MED | contingency:30-42 | s5 voids agreements | s5 = review. 25% caps success fee, money claims only; s4 affidavits; excludes family/criminal | [L] as enacted |
+- ML09 (Litigation, clinic, courts): | MED | lpa:89-95 | s86(4) interest all to client | 5% to Fund, s86(5)(b) | [L] |
+- ML10 (Litigation, clinic, courts): | MED | lpa:6-12 | Clinics university-only | NPO clinics also, s34(8)(a)(i) | [L] |
+- ML11 (Litigation, clinic, courts): | MED | practice-areas:152-156 | Sch 1 "minor"; Sch 5 exceptional circumstances | Sch 1 includes murder; Sch 5 = interests of justice | [L] s60(11) |
+- MP01 (Privacy, IP, product, AI): | MED | S popia:186,193,200,207 | s73, s74, s60, s65 | s89, s95, s61(1)(b), ss60-62 |
+- MP02 (Privacy, IP, product, AI): | MED | P passim | One-message s69(3); customer s69(4); s71(1)(a)-(b); s21(2) instruction | s69(2); s69(3); s71(2)-(3); s20 |
+- MP03 (Privacy, IP, product, AI): | MED | P enforcement:269,286-290 | s22(5) delay; s22(4)(a)-(e) content | s22(3); s22(5)(a)-(d) |
+- MP04 (Privacy, IP, product, AI): | MED | P enforcement:206-215 | 2%/33% = Information Officer registration | 33% is PAIA annual reporting, 2024/25; now 52% (IR, 31 Aug 2026) |
+- MP05 (Privacy, IP, product, AI): | MED | S paia:35 | Private bodies must report annually | s83(4): "if so requested… may" |
+- MP06 (Privacy, IP, product, AI): | MED | S ecta:50,88,57 | Sch 1; 7-day right unqualified; safe harbour open | Transactions are in Sch 2; s42(2) exclusions; services run from conclusion; s72 membership required |
+- MP07 (Privacy, IP, product, AI): | MED | I copyright:74 | No teaching exception | s12(4) |
+- MP08 (Privacy, IP, product, AI): | MED | S trade-marks:19,22,33,57 | s10(1),(10)-(11); s11; s34(1)(a) similar goods; s36 defences | s10(2)(a), (12); s35; (a) covers registered goods only; s34(2) |
+- MP09 (Privacy, IP, product, AI): | MED | S patents:31,54,61,68; I patents:34,71-72 | s25(4)(a), s65-67, s68; exhibitions; s25(4)(c) | s25(11); s45, s65(3); s69; s26 = non-consensual disclosure, technical trial |
+- MP10 (Privacy, IP, product, AI): | MED | S films:17,38 | Effective 1 Oct 2019 | 1 March 2022 (GG 45959) |
+- MP11 (Privacy, IP, product, AI): | MED | S merchandise-marks:8 | s2(1) | Offence s6; s7 sale; s15A ambush omitted |
+- MP12 (Privacy, IP, product, AI): | MED | S lotteries:15,22 | s54 | Repealed by CPA; ss56-57 |
+- MP13 (Privacy, IP, product, AI): | MED | D sector-map:20 | EAAB/1976 Act | Property Practitioners Act, 1 Feb 2022 |

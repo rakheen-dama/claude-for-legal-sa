@@ -12,26 +12,26 @@ sections:
     effect: "Every employer must, as far as reasonably practicable, provide and maintain a working environment that is safe and without risk to the health of employees. This includes providing safe systems of work, hazard identification, risk assessment, and appropriate safety equipment."
 
   ceo_duty:
-    ref: "OHSA s16(1)"
-    value: "CEO personally liable to ensure compliance with the Act"
+    ref: "OHSA s16"
+    value: "CEO must, as far as reasonably practicable, ensure the employer's duties under the Act are properly discharged"
     effective_from: "1994-01-01"
     effective_until: null
-    effect: "Every chief executive officer is personally responsible for ensuring compliance with the Act in the workplace, unless the responsibility has been assigned in writing to a management representative. Personal liability of the CEO is not excluded by delegation."
+    effect: "Every chief executive officer must, as far as reasonably practicable, ensure that the duties of the employer under the Act are properly discharged (s16(1)). The CEO may assign any of those duties to a person under his or her control, who acts subject to the CEO's control and directions, but the assignment does not derogate from the CEO's own responsibility or liability (s16(2)). Section 16(1) does not relieve the employer of any responsibility or liability under the Act (s16(3))."
 
   incident_reporting:
     ref: "OHSA s24"
     value: "serious incidents and injuries must be reported to the inspector"
     effective_from: "1994-01-01"
     effective_until: null
-    effect: "An employer must report to an inspector any incident that results in the death, unconsciousness, or serious injury or illness of an employee, or the serious injury or illness of a person not in the employer's employment that occurred at the workplace."
+    effect: "The employer, or the user of the plant or machinery, must report to an inspector, within the prescribed period and manner, each incident at work or connected with the use of plant or machinery in which any person (employee or not) dies, becomes unconscious, loses a limb or part of a limb, or is injured or becomes ill to a degree likely to cause death, a permanent physical defect, or inability to work for at least 14 days (s24(1)(a)); any major incident (s24(1)(b)); and any incident endangering health or safety in which a dangerous substance was spilled, a substance under pressure was released uncontrolled, machinery fractured or failed causing flying, falling or uncontrolled moving objects, or machinery ran out of control (s24(1)(c))."
 
   incident_report_deadline:
-    ref: "OHSA General Administrative Regulations reg 9"
+    ref: "OHSA General Administrative Regulations, 2003 (GN R.929) reg 8(1)"
     value: 7
     unit: "days"
     effective_from: "1994-01-01"
     effective_until: null
-    effect: "An employer must, in addition to the immediate notification of an inspector, submit a written report to the inspector within 7 days of an incident referred to in s24 of the Act, using the prescribed form."
+    effect: "An employer or user must, within seven days of an incident referred to in s24(1)(a), give notice to the provincial director on form WCL 1 or WCL 2 (reg 8(1)(a)). Where a person dies, becomes unconscious, loses a limb or part of a limb, or is injured or ill to a degree likely to cause death or a permanent physical defect, that incident, and any incident under s24(1)(b) or (c), must also be reported forthwith to the provincial director by telephone, fax or similar means (reg 8(1)(b)). Regulation 9 separately requires a record of reportable incidents (Annexure 1) and an investigation within 7 days."
 
   prohibition_notice:
     ref: "OHSA s30"

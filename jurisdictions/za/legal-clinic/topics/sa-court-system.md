@@ -24,11 +24,11 @@ The Constitutional Court is the highest court in the Republic on all constitutio
 
 The Constitutional Court consists of the Chief Justice, the Deputy Chief Justice, and nine other judges. It sits in Johannesburg (Constitution Square). Leave to appeal to the Constitutional Court is required for all matters except those coming directly from the High Court or Supreme Court of Appeal where the Constitution so requires.
 
-A matter is a **constitutional matter** if it involves the interpretation, protection, or enforcement of the Constitution. Disputes purely about common law or statute with no constitutional dimension are not constitutional matters and may not be heard in the Constitutional Court.
+A matter is a **constitutional matter** if it involves the interpretation, protection, or enforcement of the Constitution. Since 23 August 2013 the Constitutional Court may also hear any other matter if it grants leave on an arguable point of law of general public importance (Constitution s167(3)(b)(ii)).
 
 ### 2.2 Supreme Court of Appeal (SCA) (Constitution s168)
 
-The Supreme Court of Appeal is the highest court of appeal in South Africa on all matters **other than constitutional matters**. It hears appeals from the High Court (including the Full Bench) and may, in appropriate cases, hear appeals on constitutional matters not reserved for the Constitutional Court alone.
+The Supreme Court of Appeal may decide appeals in any matter arising from the High Court or a court of similar status, except labour or competition matters to the extent an Act provides (Constitution s168(3)). Its decisions are subject to appeal to the Constitutional Court with leave, in constitutional matters and in other matters raising an arguable point of law of general public importance (s167(3)). It hears appeals from the High Court (including the Full Bench).
 
 The SCA sits in Bloemfontein. Appeal to the SCA requires leave, which may be granted by the SCA itself or the High Court.
 
@@ -48,13 +48,13 @@ The High Court consists of nine divisions, each serving one or more provinces:
 | North West Division | Mahikeng | North West |
 | Northern Cape Division | Kimberley | Northern Cape |
 
-The High Court has **unlimited civil jurisdiction** and hears matters involving amounts above the Magistrates' Court jurisdiction ceiling (currently R400,000 for Regional Courts) and matters that Magistrates' Courts are prohibited from hearing (e.g., divorces, wills, mental capacity declarations, rehabilitation orders).
+The High Court has **unlimited civil jurisdiction** and hears matters involving amounts above the Magistrates' Court jurisdiction ceiling (currently R400,000 for Regional Courts) and matters that Magistrates' Courts may not hear (e.g., wills, mental capacity declarations (MCA s46(2)), rehabilitation orders). District courts cannot hear divorces; regional courts can (MCA s29(1B)).
 
 The High Court also has **appeal jurisdiction** over Magistrates' Court decisions. A Full Bench of the High Court (typically three judges) hears appeals from a single High Court judge.
 
 #### High Court original jurisdiction — notable matters
 
-1. **Divorce** — all divorce matters are heard in the High Court, regardless of the quantum of assets (Divorce Act 70 of 1979).
+1. **Divorce** — heard in the High Court or a regional magistrates' court, whatever the value of the assets; in divorce, nullity and customary-marriage matters a regional court has the same jurisdiction as a High Court (Magistrates' Courts Act s29(1B)). District courts have no divorce jurisdiction.
 2. **Mental capacity / curator bonis** — applications to declare a person mentally incapacitated and to appoint a curator.
 3. **Insolvency sequestration** — voluntary and compulsory sequestration applications (Insolvency Act 24 of 1936).
 4. **Winding-up of companies** — compulsory winding-up under the Companies Act 71 of 2008 s81.
@@ -70,7 +70,7 @@ Two tiers exist:
 
 #### District Magistrates' Court
 
-- **Civil jurisdiction:** Claims up to R200,000 (increased from 27 March 2014 by Government Gazette 37477).
+- **Civil jurisdiction:** Claims up to R200,000 from 1 June 2014: GN 217, Government Gazette 37477 of 27 March 2014.
 - **Prohibited matters:** Cannot hear divorces, matters concerning the validity of wills, matters concerning the status of mentally ill persons, or matters concerning rehabilitation of insolvents.
 - **Criminal jurisdiction:** Regional courts handle serious crimes. District courts handle summary offences and lesser crimes.
 
@@ -100,7 +100,7 @@ South Africa has a range of specialist courts that exercise exclusive or concurr
 |---|---|---|
 | Labour Court | Labour Relations Act 66 of 1995 s151 | Automatically unfair, operational-requirements, unprotected-strike and closed-shop dismissals (LRA s191(5)(b); no earnings threshold), unfair labour practices only where a protected-disclosure detriment is alleged (s191(13)) or the CCMA director refers (s191(6)), strikes, interdicts |
 | Labour Appeal Court | LRA s167 | Appeals from Labour Court |
-| Land Claims Court | Restitution of Land Rights Act 22 of 1994 | Land restitution claims, evictions (PIE Act), land reform |
+| Land Court (Land Claims Court until 5 April 2024) | Land Court Act 6 of 2023 (from 5 April 2024, Proc 162 of 2024) | Land restitution claims, ESTA evictions (with the magistrates' courts), land reform. PIE evictions go to the High Court or magistrates' court (PIE s1) |
 | Equality Court | Promotion of Equality and Prevention of Unfair Discrimination Act 4 of 2000 s16 | Unfair discrimination, hate speech, harassment — sits at every Magistrates' Court |
 | Competition Tribunal | Competition Act 89 of 1998 s26 | Prohibited practices, mergers, exemptions |
 | Competition Appeal Court | Competition Act s36 | Appeals from Competition Tribunal |
@@ -122,9 +122,9 @@ South Africa has a range of specialist courts that exercise exclusive or concurr
 | Small Claims Court | Up to R30,000 | Natural persons only; no legal representation (Small Claims Courts Act s7) |
 | District Magistrates' Court | Up to R200,000 | Cannot hear divorces, wills, mental capacity |
 | Regional Magistrates' Court | R200,001–R400,000 | Can hear divorces, maintenance, customary marriage dissolution |
-| High Court | Unlimited | Original and appeal jurisdiction; exclusive on divorce, wills, insolvency |
+| High Court | Unlimited | Original and appeal jurisdiction; exclusive on wills, insolvency; divorce shared with regional courts (MCA s29(1B)) |
 | Labour Court | — (specialist) | Exclusive jurisdiction over LRA matters |
-| Land Claims Court | — (specialist) | Exclusive jurisdiction over restitution and PIE evictions |
+| Land Court | — (specialist) | Restitution claims; ESTA evictions with the magistrates' courts; not PIE evictions |
 | Children's Court | As per Magistrates' Court | Every Magistrates' Court is a Children's Court (Children's Act s45) |
 | Equality Court | As per Magistrates' Court | Every Magistrates' Court is an Equality Court (PEPUDA s16) |
 
@@ -287,7 +287,7 @@ The following situations require jurisdiction awareness and should be identified
 | Flag | Issue | Action |
 |---|---|---|
 | Claim just above R30,000 | Small Claims Court unavailable | Advise Magistrates' Court or negotiate reduction |
-| Divorce instruction | Cannot go to Magistrates' Court (District) | High Court only; Legal Aid Board covers basic divorces |
+| Divorce instruction | District court has no divorce jurisdiction | Regional court or High Court (MCA s29(1B)); Legal Aid Board covers basic divorces |
 | Will validity dispute | Magistrates' Court has no jurisdiction | High Court required |
 | Labour dismissal | CCMA referral first, not court | 30-day referral deadline from dismissal — check urgency |
 | State organ as defendant | Government Institutions Protection Act and/or PAJA review | Summons must be served on the State Attorney; 6-month notice under Act 40 of 2002 |

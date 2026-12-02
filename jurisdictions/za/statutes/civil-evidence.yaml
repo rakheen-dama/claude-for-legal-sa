@@ -12,12 +12,12 @@ sections:
     effect: "All persons are competent and compellable to give evidence in civil proceedings, subject to the rules on privilege. A spouse is competent and compellable to give evidence for or against the other spouse."
 
   without_prejudice_privilege:
-    ref: "Civil Proceedings Evidence Act s21"
+    ref: "Common law, applied by Civil Proceedings Evidence Act s42"
     value: true
     effective_from: null
     effective_until: null
-    effect: "Communications made without prejudice for the purpose of settling a dispute are privileged and may not be tendered in evidence to prove admissions, unless both parties consent or the court determines the privilege does not apply."
-    note: "This is a statutory confirmation of the common-law without-prejudice rule. The label 'without prejudice' creates a rebuttable presumption of settlement intent, but the court examines substance over form."
+    effect: "Communications made without prejudice for the purpose of settling a dispute are privileged and may not be tendered in evidence to prove admissions, unless both parties consent or the court determines the privilege does not apply. Exception: an acknowledgment of liability made in without-prejudice negotiations is admissible solely to prove that prescription was interrupted under Prescription Act s14, not to prove the debt or its amount (KLD Residential CC v Empire Earth Investments 17 (Pty) Ltd [2017] ZASCA 98 para 39)."
+    note: "This is a common-law rule, applied in civil proceedings through s42 (the law of evidence in force on 30 May 1961 applies where the Act and other laws are silent). Section 21 is unrelated (false certification of copies). The label 'without prejudice' creates a rebuttable presumption of settlement intent, but the court examines substance over form."
 
   documentary_evidence:
     ref: "Civil Proceedings Evidence Act s34-36"

@@ -51,11 +51,11 @@ Communications genuinely aimed at settlement are privileged from being tendered 
 
 | Principle | SA position |
 |---|---|
-| Source | Common law (confirmed in Civil Proceedings Evidence Act s21) |
+| Source | Common law (applied in civil proceedings by Civil Proceedings Evidence Act s42) |
 | Label | "Without prejudice" label creates a **rebuttable presumption** of settlement intent, but is not decisive — court examines purpose and context |
 | Scope | Covers communications genuinely aimed at settlement — not communications that merely carry the label |
 | Waiver | Can be waived by agreement; may be waived impliedly by conduct |
-| Exceptions | Without-prejudice communications may be used to prove that a settlement was concluded, or on the issue of costs |
+| Exceptions | Without-prejudice communications may be used to prove that a settlement was concluded, or on the issue of costs. An acknowledgment of liability in a without-prejudice communication is admissible solely to show interruption of prescription (Prescription Act s14; *KLD Residential v Empire Earth* [2017] ZASCA 98 para 39) |
 
 ### Open vs without-prejudice
 

@@ -126,8 +126,8 @@ The audit requirement depends on the entity type and its **public interest score
 |---|---|
 | Public company (Ltd) | **Mandatory** audited AFS |
 | State-owned company (SOC Ltd) | **Mandatory** audited AFS |
-| Private company in fiduciary capacity | **Mandatory** audited AFS (Reg 29) |
-| Private company with PI score > threshold | **Mandatory** audited AFS (Reg 28) |
+| Company holding assets in a fiduciary capacity for unrelated persons above R5m | **Mandatory** audited AFS (Reg 28(2)(a)) |
+| Company with PI score of 350 or more, or at least 100 with internally compiled AFS | **Mandatory** audited AFS (Reg 28(2)(c)) |
 | Private company with PI score ≤ threshold | Independently reviewed AFS **or** FAS (CoR30.2) |
 | Close corporation | Depends on turnover and Reg 28 |
 
@@ -135,7 +135,7 @@ The audit requirement depends on the entity type and its **public interest score
 
 The PI score is calculated as:
 
-- Number of employees at year-end, **plus**
+- Average number of employees during the financial year, **plus**
 - Third-party liability at year-end (in ZAR millions), **plus**
 - Annual turnover (in ZAR millions), **plus**
 - Number of individual persons with a beneficial interest in securities at year-end.
@@ -275,16 +275,18 @@ Reinstatement is **discretionary** — CIPC is not obligated to approve the appl
 
 | Form | Purpose | When required |
 |---|---|---|
-| CoR39 | Change of directors or auditor | Within **10 BD** of the change |
+| CoR39 | Change of directors (appointment, ceasing to act, or changed particulars) | Within **10 BD** of the change (reg 39) |
 | CoR21.1 | Change of registered office address | Within **10 BD** of the change |
 | CoR15.2 | Amendment of MOI | After special resolution (≥75%) — filed within **10 BD** |
 | CoR15.1A | New MOI (standard form) | Adoption of new standard-form MOI |
 | CoR15.1B | New MOI (custom) | Adoption of new custom MOI |
 | CoR18.1 | Conversion of CC to company | Voluntary — filed with CIPC |
-| CoR25 | Restoration of company to register | After court order directing restoration |
+| CoR25 | Change of financial year end | When the change is made (reg 25(1)) |
 | CoR40.5 | Reinstatement of deregistered entity | Voluntary application after deregistration |
-| CoR44 | Change of company name | After special resolution and CIPC approval of new name |
-| CoR40.1 | Voluntary deregistration | Company has no assets, no liabilities, not carrying on business |
+| CoR44 | Appointment of auditor or company secretary, or either ceasing to act | Within **10 BD** of the appointment or termination (s85(3), reg 44) |
+| CoR15.2 | Change of company name (an MOI amendment; reserve the name first on CoR9.1) | Within **10 BD** after the MOI amendment is effected (reg 15(3)) |
+| CoR40.1 | Special resolution to wind up a solvent company | Filed with the resolution (reg 40(1)) |
+| No CoR number (CIPC deregistration request) | Voluntary deregistration (s82(3)(b)(ii)) | Company has ceased to carry on business and has no assets, or too few for liquidation to be likely |
 | CoR14.1 | Notice of incorporation | New company registration |
 | CoR14.1A | Notice of incorporation (short standard) | New company using short standard MOI |
 
@@ -344,7 +346,7 @@ entities:
         id_type: "SA ID"
       - name: "B. van der Merwe"
         id_type: "SA ID"
-    notes: "PI score > 350 — mandatory independent review or audit"
+    notes: "PI score 350 or more — audit mandatory (reg 28(2)(c)(i))"
 
   - name: "Legacy Services CC"
     registration: "CK1999/012345/23"

@@ -1,0 +1,1121 @@
+- id: MP01
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: 'POPIA pinpoints in popia.yaml: assessment s89, enforcement notice s95, codes of conduct ss60-62'
+  verdict: confirmed
+  law: The Regulator's assessment of whether processing complies with the Act is s89 (s73 defines 'interference', s74 is complaints). Enforcement notices are s95, served after considering the Enforcement Committee's recommendation (s93). Codes of conduct are issued by the Regulator (s60), on its own initiative after consultation or on application by a sufficiently representative body (s61(1)); notice for comment in the Gazette (s61(2)), decision on an application within 13 weeks (s61(4)), in force 28 days after Gazette notification (s62(2)). s65 is guidelines about codes.
+  edits:
+  - path: jurisdictions/za/statutes/popia.yaml
+    line: 201
+    current: |2-
+        enforcement_powers_assessment:
+          ref: "POPIA s73"
+          value: "Regulator may conduct assessment of compliance by responsible party"
+          effective_from: "2021-07-01"
+          effective_until: null
+          effect: "Information Regulator may conduct an assessment of processing of personal information by a responsible party to determine compliance with conditions for lawful processing"
+    proposed: |2-
+        enforcement_powers_assessment:
+          ref: "POPIA s89"
+          value: "Regulator must assess compliance on its own initiative or on request"
+          effective_from: "2021-07-01"
+          effective_until: null
+          effect: "The Regulator, on its own initiative or at the request of the responsible party, a data subject or any other person, must make an assessment in the prescribed manner of whether an instance of processing complies with the Act, if it appears appropriate (s89(1)-(3)). A requester must be told whether an assessment was made (s89(4))."
+  - path: jurisdictions/za/statutes/popia.yaml
+    line: 208
+    current: |2-
+        enforcement_notice:
+          ref: "POPIA s74"
+          value: "enforcement notice requiring responsible party to take or cease steps"
+          effective_from: "2021-07-01"
+          effective_until: null
+          effect: "Information Regulator may serve enforcement notice on a responsible party requiring it to take specified steps or cease specified processing within a specified period"
+    proposed: |2-
+        enforcement_notice:
+          ref: "POPIA s95"
+          value: "enforcement notice requiring responsible party to take or cease steps"
+          effective_from: "2021-07-01"
+          effective_until: null
+          effect: "After considering the Enforcement Committee's recommendation (s93), if satisfied that a responsible party has interfered or is interfering with the protection of personal information (s73), the Regulator may serve an enforcement notice requiring it to take or refrain from specified steps, or to stop specified processing, within a specified period (s95(1))"
+  - path: jurisdictions/za/statutes/popia.yaml
+    line: 215
+    current: |2-
+        code_of_conduct_submission:
+          ref: "POPIA s60"
+          value: "responsible party or industry body may submit code of conduct to Regulator"
+          effective_from: "2021-07-01"
+          effective_until: null
+          effect: "Any responsible party or body representing a category of responsible parties may submit a code of conduct to the Information Regulator for approval — code must apply the conditions for lawful processing to the specific sector"
+
+        code_of_conduct_approval:
+          ref: "POPIA s65"
+          value: "Regulator may issue or approve code of conduct"
+          effective_from: "2021-07-01"
+          effective_until: null
+          effect: "Information Regulator may approve a submitted code of conduct after public comment process, or may itself issue a code of conduct for a sector if no adequate code has been submitted"
+    proposed: |2-
+        code_of_conduct_submission:
+          ref: "POPIA s61(1)(b)"
+          value: "a sufficiently representative body may apply for a code of conduct to be issued"
+          effective_from: "2021-07-01"
+          effective_until: null
+          effect: "A body which, in the Regulator's opinion, is sufficiently representative of a class of bodies or of an industry, profession or vocation may apply in the prescribed form for the Regulator to issue a code of conduct (s61(1)(b)). An individual responsible party cannot apply. The code must incorporate all the conditions for lawful processing (or a functional equivalent) and prescribe how they apply in the sector (s60(2)). The decision on an application must be made within a reasonable period not exceeding 13 weeks (s61(4))."
+
+        code_of_conduct_approval:
+          ref: "POPIA ss60-62"
+          value: "Regulator issues codes of conduct"
+          effective_from: "2021-07-01"
+          effective_until: null
+          effect: "The Regulator issues codes of conduct (s60(1)), on its own initiative after consultation with affected stakeholders, or on application by a representative body (s61(1)). It must first give notice in the Gazette inviting written submissions and consider them (s61(2)-(3)). A code comes into force on the 28th day after notification in the Gazette, or a later date in the code, and binds the classes of body, industry, profession or vocation it names (s62(2)). Guidelines about codes are s65."
+  sources:
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s89(1)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      The Regulator, on its own initiative, or at the request by or on behalf of the responsible party, data subject or any other
+      person must make an assessment in the prescribed manner of whether an instance of processing of personal information
+      complies with the provisions of this Act.
+    currency: Justice Department (Juta) consolidation downloaded 29 May 2025, reused from approved batch 3 items. No later amending Act found (batch 3 check of the LawCodex 2025-2026 Act list and the Regulator's Gazettes page; the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s95(1)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (1) If the Regulator, after having considered the recommendation of the Enforcement Committee in terms of section 93, is
+      satisfied that a responsible party has interfered or is interfering with the protection of the personal information of a data
+      subject as referred to in section 73, the Regulator may serve the responsible party with an enforcement notice
+    currency: Justice Department (Juta) consolidation downloaded 29 May 2025, reused from approved batch 3 items. No later amending Act found (batch 3 check of the LawCodex 2025-2026 Act list and the Regulator's Gazettes page; the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s73, s74(1)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      73 Interference with protection of personal information of data subject
+      For the purposes of this Chapter, interference with the protection of the personal information of a data subject consists, in
+      relation to that data subject, of-
+    currency: Justice Department (Juta) consolidation downloaded 29 May 2025, reused from approved batch 3 items. No later amending Act found (batch 3 check of the LawCodex 2025-2026 Act list and the Regulator's Gazettes page; the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s60(1)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: (1) The Regulator may from time to time issue codes of conduct.
+    currency: Justice Department (Juta) consolidation downloaded 29 May 2025, reused from approved batch 3 items. No later amending Act found (batch 3 check of the LawCodex 2025-2026 Act list and the Regulator's Gazettes page; the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s61(1)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (1) The Regulator may issue a code of conduct under section 60-
+      (a) on the Regulator's own initiative, but after consultation with affected stakeholders or a body representing such
+      stakeholders; or
+      (b) on the application, in the prescribed form, by a body which is, in the opinion of the Regulator, sufficiently
+      representative of any class of bodies, or of any industry, profession, or vocation
+    currency: Justice Department (Juta) consolidation downloaded 29 May 2025, reused from approved batch 3 items. No later amending Act found (batch 3 check of the LawCodex 2025-2026 Act list and the Regulator's Gazettes page; the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s61(4)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (4) The decision as to whether an application for the issuing of a code has been successful must be made within a
+      reasonable period which must not exceed 13 weeks.
+    currency: Justice Department (Juta) consolidation downloaded 29 May 2025, reused from approved batch 3 items. No later amending Act found (batch 3 check of the LawCodex 2025-2026 Act list and the Regulator's Gazettes page; the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s62(2)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (2) A code of conduct issued under section 60 comes into force on the 28th day after the date of its notification in the
+      Gazette or on such later date as may be specified in the code
+    currency: Justice Department (Juta) consolidation downloaded 29 May 2025, reused from approved batch 3 items. No later amending Act found (batch 3 check of the LawCodex 2025-2026 Act list and the Regulator's Gazettes page; the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s65(1)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      65 Guidelines about codes of conduct
+      (1) The Regulator may provide written guidelines-
+    currency: Justice Department (Juta) consolidation downloaded 29 May 2025, reused from approved batch 3 items. No later amending Act found (batch 3 check of the LawCodex 2025-2026 Act list and the Regulator's Gazettes page; the 2025 change was to the Regulations only).
+  knock_on:
+  - 'privacy-legal/topics/enforcement-and-compliance.md:46-68 already cites s89, s95, s74 and s60 correctly: no change'
+  - 'regulatory-legal eval reg-feed-watcher/case-02 expects ''POPIA s60-65'' (codes are ss60-68): acceptable, not changed'
+  - kazi-legal-za mirror holds no popia.yaml
+  - the s89 value line is reworded because the Act says 'must' (if appropriate), not 'may'
+  confidence: high
+- id: MP02
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: 'Remaining POPIA pinpoints: s71 exceptions are s71(2), safeguards s71(3); operator acts on authority under s20, not s21'
+  verdict: confirmed
+  law: 'The s69 pinpoints (request for consent s69(2), customer exception s69(3)) were fixed by approved item X07. Still wrong: the s71(1) prohibition is lifted by s71(2): (a) a decision taken in connection with concluding or executing a contract where the data subject''s request under it has been met or appropriate measures protect their legitimate interests, or (b) a decision governed by a law or code of conduct specifying such measures. The ''appropriate measures'' must give an opportunity to make representations and sufficient information about the underlying logic (s71(3)). s71 has no separate duty to notify. An operator may process only with the responsible party''s knowledge or authorisation and must keep the information confidential (s20(a)-(b)); s21(1) is the written-contract security duty and s21(2) the operator''s breach notice; s21(1) has no paragraphs.'
+  edits:
+  - path: jurisdictions/za/privacy-legal/topics/lawful-processing.md
+    line: 347
+    current: |-
+      ### s71 exceptions
+
+      The s71 prohibition does not apply where:
+
+      1. The decision was taken in connection with the conclusion or performance of a contract, and the data subject's request was satisfied (s71(1)(a))
+      2. The decision is authorised or required by law and appropriate measures have been taken to protect the data subject's legitimate interests (s71(1)(b))
+
+      ### s71 procedural safeguards
+
+      Where a data subject is affected by an automated decision:
+
+      1. The responsible party must notify the data subject that the decision was taken on the basis of automated processing (s71(2))
+      2. The data subject must be given an opportunity to make representations about the decision (s71(2))
+      3. The responsible party must provide sufficient information about the logic involved in the automated decision (s71(3))
+    proposed: |-
+      ### s71 exceptions
+
+      The s71(1) prohibition does not apply where the decision (s71(2)):
+
+      1. Was taken in connection with the conclusion or execution of a contract, and either the data subject's request under the contract has been met, or appropriate measures have been taken to protect the data subject's legitimate interests (s71(2)(a)); or
+      2. Is governed by a law or code of conduct in which appropriate measures are specified for protecting the legitimate interests of data subjects (s71(2)(b))
+
+      ### s71 procedural safeguards
+
+      The "appropriate measures" relied on under s71(2)(a)(ii) must (s71(3)):
+
+      1. Give the data subject an opportunity to make representations about the decision (s71(3)(a))
+      2. Require the responsible party to provide sufficient information about the underlying logic of the automated processing to enable those representations (s71(3)(b))
+
+      s71 does not separately require notice that a decision was automated, but the s71(3) measures cannot work unless the data subject is told.
+  - path: jurisdictions/za/privacy-legal/topics/impact-assessment.md
+    line: 300
+    current: 5. **Provide** the data subject with an opportunity to make representations (s71(2))
+    proposed: 5. **Provide** the data subject with an opportunity to make representations (s71(3)(a))
+  - path: jurisdictions/za/privacy-legal/topics/lawful-processing.md
+    line: 245
+    current: |-
+      #### s20 — Safeguards regarding information processed by operators
+
+      When PI is processed by an operator:
+
+      1. The responsible party must ensure the operator establishes and maintains security measures (s21(1))
+      2. The operator must notify the responsible party immediately where there are reasonable grounds to believe that PI has been accessed or acquired by an unauthorised person (s21(2))
+      3. The operator must treat the PI with the same level of security as if it were the responsible party
+    proposed: |-
+      #### s20–s21 — Information processed by operators
+
+      When PI is processed by an operator:
+
+      1. The responsible party must ensure, by written contract, that the operator establishes and maintains the s19 security measures (s21(1))
+      2. The operator must notify the responsible party immediately where there are reasonable grounds to believe that PI has been accessed or acquired by an unauthorised person (s21(2))
+      3. The operator (and anyone processing on behalf of the responsible party or operator) may process the PI only with the knowledge or authorisation of the responsible party, and must treat it as confidential and not disclose it unless required by law or in the proper performance of their duties (s20)
+  - path: jurisdictions/za/privacy-legal/topics/operator-agreements.md
+    line: 32
+    current: '| Processing on instruction only | POPIA s21(2) | The operator may process PI only with the knowledge or authorisation of the responsible party |'
+    proposed: '| Processing on instruction only | POPIA s20(a) | The operator may process PI only with the knowledge or authorisation of the responsible party |'
+  - path: jurisdictions/za/privacy-legal/topics/operator-agreements.md
+    line: 217
+    current: '| **Obligations of the processor** | Operator processes only on instruction (s21(2)) | **Yes — s21(2)** | Mandatory |'
+    proposed: '| **Obligations of the processor** | Operator processes only with the responsible party''s knowledge or authorisation (s20(a)) | **Yes — s20(a)** | Mandatory |'
+  - path: jurisdictions/za/privacy-legal/topics/operator-agreements.md
+    line: 252
+    current: '| 2 | Are instructions from the responsible party documented in writing? | s21(2) | Processing without authorisation may constitute unlawful processing |'
+    proposed: '| 2 | Are instructions from the responsible party documented in writing? | s20(a) | Processing without authorisation may constitute unlawful processing |'
+  - path: jurisdictions/za/commercial-legal/topics/data-protection.md
+    line: 50
+    current: |-
+      1. **Processing only on instruction** — the operator may process personal information only with the knowledge or authorisation of the responsible party (s21(1)(a)).
+      2. **Security safeguards** — the operator must treat the personal information as confidential and implement appropriate security measures as required by s19 (s21(1)(b)).
+    proposed: |-
+      1. **Processing only on instruction** — the operator may process personal information only with the knowledge or authorisation of the responsible party (s20(a)).
+      2. **Security safeguards** — the operator must treat the personal information as confidential (s20(b)), and the contract must ensure the operator establishes and maintains the security measures required by s19 (s21(1)).
+  sources:
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s71(2)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (2) The provisions of subsection (1) do not apply if the decision-
+      (a) has been taken in connection with the conclusion or execution of a contract, and-
+      (i) the request of the data subject in terms of the contract has been met; or
+      (ii) appropriate measures have been taken to protect the data subject's legitimate interests; or
+      (b) is governed by a law or code of conduct in which appropriate measures are specified for protecting the legitimate
+      interests of data subjects.
+    currency: Justice Department (Juta) consolidation downloaded 29 May 2025, reused from approved batch 3 items. No later amending Act found (batch 3 check of the LawCodex 2025-2026 Act list and the Regulator's Gazettes page; the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s71(3)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (3) The appropriate measures, referred to in subsection (2) (a) (ii), must-
+      (a) provide an opportunity for a data subject to make representations about a decision referred to in subsection (1);
+      and
+      (b) require a responsible party to provide a data subject with sufficient information about the underlying logic of the
+      automated processing of the information relating to him or her
+    currency: Justice Department (Juta) consolidation downloaded 29 May 2025, reused from approved batch 3 items. No later amending Act found (batch 3 check of the LawCodex 2025-2026 Act list and the Regulator's Gazettes page; the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s20
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      An operator or anyone processing personal information on behalf of a responsible party or an operator, must-
+      (a) process such information only with the knowledge or authorisation of the responsible party; and
+      (b) treat personal information which comes to their knowledge as confidential and must not disclose it,
+      unless required by law or in the course of the proper performance of their duties.
+    currency: Justice Department (Juta) consolidation downloaded 29 May 2025, reused from approved batch 3 items. No later amending Act found (batch 3 check of the LawCodex 2025-2026 Act list and the Regulator's Gazettes page; the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s21(1)-(2)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (1) A responsible party must, in terms of a written contract between the responsible party and the operator, ensure that
+      the operator which processes personal information for the responsible party establishes and maintains the security measures
+      referred to in section 19.
+      (2) The operator must notify the responsible party immediately
+    currency: Justice Department (Juta) consolidation downloaded 29 May 2025, reused from approved batch 3 items. No later amending Act found (batch 3 check of the LawCodex 2025-2026 Act list and the Regulator's Gazettes page; the 2025 change was to the Regulations only).
+  knock_on:
+  - 's69 part already fixed by approved item X07 (batch 4): no edit'
+  - commercial-legal/topics/data-protection.md is a commercial-area file; it carries the same s21(1)(a)/(b) misattribution, so it is included here. If the commercial MED sheet also edits lines 50-51, apply one
+  - lawful-processing.md old item 3 ('same level of security as if it were the responsible party') is not in s20 or s21; replaced by the s20 duties
+  - operator-agreements.md:33 ('Operator treated as responsible party for security | s21(1) read with s19') is a loose paraphrase of s21(1); not changed
+  - 'privacy-legal/topics/impact-assessment.md:301 (''Record the logic'') and the s71 evals are consistent: no change'
+  confidence: high
+- id: MP03
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: 's22 breach notice: delay is s22(3) (data subject only); content is s22(5)(a)-(d)'
+  verdict: confirmed
+  law: 'A responsible party may delay notifying the data subject only if a public body responsible for preventing, detecting or investigating offences, or the Regulator, determines that notification will impede a criminal investigation by that public body (s22(3)); s22(3) does not cover notice to the Regulator. Section 22(4) sets the means of notifying a data subject (in writing: mail, e-mail, website, news media or as the Regulator directs). Section 22(5) requires enough information for the data subject to take protective measures, including (a) possible consequences, (b) the responsible party''s measures, (c) a recommendation for the data subject, and (d) the identity of the unauthorised person if known.'
+  edits:
+  - path: jurisdictions/za/privacy-legal/topics/enforcement-and-compliance.md
+    line: 282
+    current: '| May delay notification | Only if the South African Police Service, the State Security Agency, or the IR determines that notification would impede a criminal investigation (s22(5)) |'
+    proposed: '| May delay notification | Only notification of the data subject, and only if a public body responsible for the prevention, detection or investigation of offences, or the IR, determines that notification will impede a criminal investigation by that public body (s22(3)). Notification of the IR is not covered by s22(3) |'
+  - path: jurisdictions/za/privacy-legal/topics/enforcement-and-compliance.md
+    line: 297
+    current: |-
+      | Item | s22 reference | Detail |
+      |---|---|---|
+      | Description of compromise | s22(4)(a) | Nature of the security compromise — what happened |
+      | Possible consequences | s22(4)(b) | The possible consequences of the security compromise for the data subject |
+      | Measures taken | s22(4)(c) | Measures the responsible party intends to take or has taken to address the compromise |
+      | Recommendations | s22(4)(d) | Recommendations on what the data subject can do to mitigate the adverse effects |
+      | Identity of unauthorised person | s22(4)(e) | If known — the identity of the unauthorised person who accessed or acquired the PI |
+    proposed: |-
+      | Item | s22 reference | Detail |
+      |---|---|---|
+      | Sufficient information | s22(5) | Enough information to allow the data subject to take protective measures against the potential consequences of the compromise — in practice, what happened |
+      | Possible consequences | s22(5)(a) | The possible consequences of the security compromise for the data subject |
+      | Measures taken | s22(5)(b) | Measures the responsible party intends to take or has taken to address the compromise |
+      | Recommendations | s22(5)(c) | Recommendations on what the data subject can do to mitigate the adverse effects |
+      | Identity of unauthorised person | s22(5)(d) | If known — the identity of the unauthorised person who accessed or acquired the PI |
+      | Form (data subject) | s22(4) | In writing, by mail, e-mail, prominent website notice, news media, or as the IR directs |
+  sources:
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s22(3)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (3) The responsible party may only delay notification of the data subject if a public body responsible for the prevention,
+      detection or investigation of offences or the Regulator determines that notification will impede a criminal investigation by the
+      public body concerned.
+    currency: Justice Department (Juta) consolidation downloaded 29 May 2025, reused from approved batch 3 items. No later amending Act found (batch 3 check of the LawCodex 2025-2026 Act list and the Regulator's Gazettes page; the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s22(4)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (4) The notification to a data subject referred to in subsection (1) must be in writing and communicated to the data subject
+      in at least one of the following ways:
+    currency: Justice Department (Juta) consolidation downloaded 29 May 2025, reused from approved batch 3 items. No later amending Act found (batch 3 check of the LawCodex 2025-2026 Act list and the Regulator's Gazettes page; the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s22(5)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (5) The notification referred to in subsection (1) must provide sufficient information to allow the data subject to take
+      protective measures against the potential consequences of the compromise, including-
+    currency: Justice Department (Juta) consolidation downloaded 29 May 2025, reused from approved batch 3 items. No later amending Act found (batch 3 check of the LawCodex 2025-2026 Act list and the Regulator's Gazettes page; the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation)
+    locator: s22(5)(c)-(d)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: b3a/popia-justice-2013-004.txt
+    quote: |-
+      (c) a recommendation with regard to the measures to be taken by the data subject to mitigate the possible adverse
+      effects of the security compromise; and
+      (d) if known to the responsible party, the identity of the unauthorised person who may have accessed or acquired the
+      personal information.
+    currency: Justice Department (Juta) consolidation downloaded 29 May 2025, reused from approved batch 3 items. No later amending Act found (batch 3 check of the LawCodex 2025-2026 Act list and the Regulator's Gazettes page; the 2025 change was to the Regulations only).
+  knock_on:
+  - enforcement-and-compliance.md:281 and step 6 at :312 say data subjects are notified 'after IR notification'; s22(2) sets the same 'as soon as reasonably possible after the discovery' standard for both. Not in this finding; not changed
+  - 'line 295 heading (''to the IR and data subjects must include'') kept: s22(5) applies to ''the notification referred to in subsection (1)'', which covers both'
+  confidence: high
+- id: MP04
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: The 2%/33% figures are not Information Officer registration rates; 33% was public-body PAIA annual reporting in 2024/25 (52% in 2025/26)
+  verdict: confirmed
+  law: The Regulator's 31 August 2026 briefing reports that 417 of 853 public bodies (about 52%) submitted PAIA annual reports (s32) for 2025/26, up from 358 (33%) in 2024/25. Its 2024/25 annual report gives private-body s83(4) submissions as counts (91,096; 34,460 in 2023/24), not a percentage. No published Information Officer registration rate and no source for '~2%' was found.
+  edits:
+  - path: jurisdictions/za/privacy-legal/topics/enforcement-and-compliance.md
+    line: 219
+    current: |-
+      ### Compliance rate
+
+      As of IR reporting:
+
+      | Body type | Approximate IO registration compliance |
+      |---|---|
+      | Private bodies | **~2%** |
+      | Public bodies | **~33%** |
+
+      This extremely low compliance rate means the IR is likely to increase enforcement focus on IO registration.
+    proposed: |-
+      ### Compliance rate
+
+      No Information Officer registration compliance rate published by the IR was found (checked: IR annual report 2024/25; IR media briefing 31 August 2026). The "~33%" figure sometimes quoted is the public-body PAIA annual-report rate for 2024/25, not IO registration: see section 9.
+
+      A body cannot submit its PAIA annual report on the IR portal unless its IO (or head of private body) and deputy IOs are registered with the IR (IR notice for 2024/25 reports).
+  - path: jurisdictions/za/privacy-legal/topics/enforcement-and-compliance.md
+    line: 378
+    current: |-
+      ### Compliance rates
+
+      | Body type | Approximate compliance rate | Source |
+      |---|---|---|
+      | Private bodies | **~2%** | IR annual report |
+      | Public bodies | **~33%** | IR annual report |
+    proposed: |-
+      ### Compliance rates (PAIA annual reports)
+
+      | Body type | Reports submitted | Source |
+      |---|---|---|
+      | Public bodies (s32, mandatory) | 2024/25: 358 bodies (33%); 2025/26: 417 of 853 (about 52%) | IR media briefing, 31 August 2026 |
+      | Private bodies (s83(4), on request) | 2023/24: 34,460; 2024/25: 91,096 (no percentage published) | IR annual report 2024/25 |
+
+      No PAIA manual compliance rate published by the IR was found.
+  - path: jurisdictions/za/statutes/paia.yaml
+    line: 13
+    current: '    note: "PAIA manual compliance rates are extremely low — only 2% of private bodies submitted annual reports in 2023/24. The Information Regulator is actively assessing compliance."'
+    proposed: '    note: "No PAIA manual compliance rate published by the Information Regulator was found (checked: IR annual report 2024/25; IR media briefing 31 August 2026). The Information Regulator is actively assessing compliance."'
+  sources:
+  - title: Information Regulator briefing, 31 August 2026
+    locator: Annual reporting
+    url: https://inforegulator.org.za/wp-content/uploads/2026/08/MEDIA-ADDRESS_INFORMATION-REGULATORS-ENFORCEMENTS-AND-POPIA-PAIA-DEVELOPMENTS-AUGUST-2026.pdf
+    file: b3a/ir-aug26/ir-aug26.txt
+    quote: "four hundred and seventeen (417) \nof the eight hundred and fifty-three (853) public bodies, including national and \nprovincial departments, municipalities, public entities, universities and TVET colleges, \nsubmitted their Annual Reports. This translates to an overall compliance rate of \napproximately 52%."
+    currency: Regulator statement of 31 August 2026, reused from approved batch 3 items; latest reporting cycle (2025/26).
+  - title: Information Regulator briefing, 31 August 2026
+    locator: Annual reporting
+    url: https://inforegulator.org.za/wp-content/uploads/2026/08/MEDIA-ADDRESS_INFORMATION-REGULATORS-ENFORCEMENTS-AND-POPIA-PAIA-DEVELOPMENTS-AUGUST-2026.pdf
+    file: b3a/ir-aug26/ir-aug26.txt
+    quote: "during \nwhich only three hundred and fifty-eight (358) public bodies submitted reports, \nreflecting a compliance rate of just 33%"
+    currency: Same briefing; identifies the 33% as the 2024/25 public-body figure.
+  - title: Information Regulator Annual Report, year to 31 March 2025
+    locator: PAIA s84 report, 2.4
+    url: https://inforegulator.org.za/wp-content/uploads/2025/11/Information-Regulator-Annual-Report-2025-210mm-x-260mm-1.pdf
+    file: b3a/ir-ar2025/ir-ar2025.txt
+    quote: "About 91,096 Private Bodies (including Political Parties) have submitted their PAIA Annual Report to the Regulator, and this is a \nsignificant increase from the 2023/24 submissions of 34,460."
+    currency: Latest annual report found (reused from batch 3); gives counts, not a percentage.
+  - title: 'Information Regulator notice: PAIA annual reports 2024/25'
+    locator: page 2
+    url: https://inforegulator.org.za/wp-content/uploads/2025/03/NOTICE-FOR-PAIA-ANNUAL-REPORT-2025.pdf
+    file: med-p/ir-paia-notice25/notice.txt
+    quote: "Please note that the body will not be able to submit the Annual Report unless the IO, HPB \n and DIOs are registered with the Regulator."
+    currency: Regulator notice for the 1 April-30 June 2025 cycle; the 2026 cycle used the same portal (31 August 2026 briefing).
+  knock_on:
+  - paia.yaml:36 note (same 33%/2% claim) is corrected under MP05
+  - 'enforcement-and-compliance.md:401 high-risk flag asks whether an annual PAIA report was submitted: correct for public bodies; for private bodies it applies when the IR requests (see MP05). Not changed'
+  confidence: high
+  second_opinion: Perplexity said the IR invites private bodies to submit s83(4) reports, that its annual reports give private-body submission counts (34,460 for 2023/24; 91,096 for 2024/25) and no percentage, and that no private-body IO registration rate is published. Verified the counts in the 2024/25 annual report and the invitation in the 2025 notice. It cited a '33%' for 295 entities that I did not use; the 33% in the overlay matches the public-body 2024/25 figure in the 31 August 2026 briefing.
+- id: MP05
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: 'PAIA annual reports: mandatory for public bodies (s32); private bodies report only if the Regulator requests (s83(4))'
+  verdict: confirmed
+  law: 'The information officer of each public body must report annually to the Regulator (s32). The head of a private body ''may'' furnish information about access requests, for the Regulator''s s84 annual report, ''if so requested'' (s83(4)). The Regulator does request it each year (2024/25 cycle: 1 April-30 June 2025, via the eServices portal).'
+  edits:
+  - path: jurisdictions/za/statutes/paia.yaml
+    line: 35
+    current: |2-
+          effect: "Both public and private bodies must submit annual PAIA reports to the Information Regulator showing how they handle requests for information."
+          note: "Compliance is extremely low: 33% of public bodies and less than 2% of private bodies submitted reports in 2023/24. The IR is increasing monitoring and enforcement."
+    proposed: |2-
+          effect: "The information officer of each public body must submit an annual report to the Information Regulator on requests for access (s32). The head of a private body may furnish information about requests for access to the Regulator for its annual report if the Regulator requests it (s83(4)); the Regulator requests this annually (2024/25 reports: 1 April-30 June 2025, via the eServices portal)."
+          note: "Public bodies: 33% submitted for 2024/25 and about 52% (417 of 853) for 2025/26 (IR media briefing, 31 August 2026). Private bodies: 34,460 submissions for 2023/24 and 91,096 for 2024/25; no percentage published (IR annual report 2024/25). The IR is increasing monitoring and enforcement."
+  sources:
+  - title: PAIA 2 of 2000 (Justice consolidation)
+    locator: s83(4)
+    url: https://www.justice.gov.za/legislation/acts/2000-002.pdf
+    file: b3a/paia-justice-2000-002.txt
+    quote: |-
+      (4) For the purpose of the annual report referred to in section 84 and if so requested by the Information Regulator, the
+      head of a private body may furnish to that Commission information about requests for access to records of the body.
+    currency: Justice Department (Juta) consolidation downloaded 29 May 2025; s83 last amended by POPIA s110 (30 June 2021). No later amending Act found (batch 3 check).
+  - title: PAIA 2 of 2000 (Justice consolidation)
+    locator: s32
+    url: https://www.justice.gov.za/legislation/acts/2000-002.pdf
+    file: b3a/paia-justice-2000-002.txt
+    quote: |-
+      The information officer of each public body must annually submit to the Information Regulator a report stating in relation to
+      the public body-
+    currency: Justice Department (Juta) consolidation downloaded 29 May 2025; s83 last amended by POPIA s110 (30 June 2021). No later amending Act found (batch 3 check).
+  - title: 'Information Regulator notice: PAIA annual reports 2024/25'
+    locator: page 1
+    url: https://inforegulator.org.za/wp-content/uploads/2025/03/NOTICE-FOR-PAIA-ANNUAL-REPORT-2025.pdf
+    file: med-p/ir-paia-notice25/notice.txt
+    quote: "in accordance with section 83(4) of PAIA, the \n Heads of Private Bodies (“HPBs”) or Deputy Information Officers (“DIOs”) are hereby requested \n to submit to the Regulator, their Annual Reports"
+    currency: Regulator notice for the 2024/25 cycle; the 31 August 2026 briefing confirms the same s32/s83(4) collection for 2025/26.
+  - title: Information Regulator briefing, 31 August 2026
+    locator: Annual reporting
+    url: https://inforegulator.org.za/wp-content/uploads/2026/08/MEDIA-ADDRESS_INFORMATION-REGULATORS-ENFORCEMENTS-AND-POPIA-PAIA-DEVELOPMENTS-AUGUST-2026.pdf
+    file: b3a/ir-aug26/ir-aug26.txt
+    quote: "We are empowered, in terms of sections 32 and 83 (4) of PAIA, to receive PAIA Annual \nReports from public and private bodies"
+    currency: Latest Regulator statement on annual reporting (reused from batch 3).
+  knock_on:
+  - the percentages in the note are covered by MP04's sources (ir-aug26, ir-ar2025)
+  - kazi-legal-za mirror holds no paia.yaml
+  confidence: high
+  second_opinion: 'Same Perplexity query as MP04: it said the Regulator ''invited'' and ''requested'' private bodies to submit s83(4) reports for 2024/25. Verified in the Regulator''s notice ("are hereby requested") and in s83(4) itself ("if so requested ... may"). It did not suggest any statutory duty for private bodies.'
+- id: MP06
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: 'ECTA: excluded transactions are in Schedule 2 (s4(4)); Schedule 1 disapplies listed sections; safe harbour needs s72 membership'
+  verdict: partly
+  law: 'ECTA does not give validity to the Schedule 2 transactions: an agreement for the alienation of immovable property, a long-term lease of immovable property over 20 years (both under the Alienation of Land Act), the execution of a bill of exchange, and the execution, retention and presentation of a will or codicil (s4(4)). Separately, the sections listed in column B of Schedule 1 do not apply to the laws in column A (s4(3)). Where a law requires a signature without specifying the type, only an advanced electronic signature meets it for a data message (s13(1)). The Chapter XI limitations of liability apply only to a service provider that is a member of a representative body recognised by the Minister under s71 and has adopted and implemented its code of conduct (s72); the Internet Service Providers'' Association was recognised by GN 588 of 22 May 2009. The cooling-off points (s42(2) exclusions; services run from conclusion) were already fixed by approved item P14.'
+  edits:
+  - path: jurisdictions/za/statutes/ecta.yaml
+    line: 50
+    current: |2-
+        schedule_1_exclusions:
+          ref: "ECTA Schedule 1"
+          value: "alienation of land, long leases >20 years, wills, bills of exchange"
+          effective_from: "2002-08-30"
+          effective_until: null
+          effect: "The provisions of ECTA relating to data messages, electronic signatures, and electronic transactions do not apply to these categories of agreements."
+    proposed: |2-
+        schedule_1_exclusions:
+          ref: "ECTA s4(3)-(4), Schedules 1 and 2"
+          value: "alienation of land, long leases >20 years, wills, bills of exchange"
+          effective_from: "2002-08-30"
+          effective_until: null
+          effect: "ECTA must not be construed as giving validity to the transactions in Schedule 2: an agreement for the alienation of immovable property, or for the long-term lease of immovable property in excess of 20 years, under the Alienation of Land Act; the execution of a bill of exchange; and the execution, retention and presentation of a will or codicil (s4(4)). Separately, the sections listed in column B of Schedule 1 (for example ss12 and 13 for the Alienation of Land Act and the Bills of Exchange Act, and ss11-16 and 18-20 for the Wills Act) do not apply to the laws in column A (s4(3))."
+  - path: jurisdictions/za/statutes/ecta.yaml
+    line: 62
+    current: |2-
+          effect: "A complainant may send a takedown notice to a service provider's designated agent requesting removal of infringing content. The notice must include: full contact details, description and location of the infringing material, statement of ownership or authority, and signature. Service providers that comply with takedown requests benefit from limitations on liability (safe harbour). There is no statutory counter-notice procedure — unlike the US DMCA, there is no mandatory 'put back' mechanism."
+          note: "ECTA takedowns are not limited to copyright — they can apply to any unlawful content. The absence of a counter-notice regime means ISPs often over-comply (quick removal) to preserve safe harbour. Practice varies between ISPs."
+    proposed: |2-
+          effect: "A complainant may send a takedown notice to a service provider's designated agent requesting removal of infringing content. The notice must include: full contact details, description and location of the infringing material, statement of ownership or authority, and signature. Service providers that comply with takedown requests benefit from limitations on liability (safe harbour), but only if the provider is a member of an industry representative body recognised by the Minister under s71 and has adopted and implemented its code of conduct (s72); the Internet Service Providers' Association was recognised by GN 588, GG 32252 of 22 May 2009. The hosting limitation also requires a designated agent whose details are published (s75(2)). There is no statutory counter-notice procedure — unlike the US DMCA, there is no mandatory 'put back' mechanism."
+          note: "ECTA takedowns are not limited to copyright — they can apply to any unlawful content. The absence of a counter-notice regime means ISPs often over-comply (quick removal) to preserve safe harbour. Practice varies between ISPs. A provider that is not a member of a recognised body gets no Chapter XI limitation."
+  - path: jurisdictions/za/commercial-legal/topics/contract-fundamentals.md
+    line: 70
+    current: |2-
+        - **Standard electronic signature** (s13(1)) — any data attached to or associated with a data message, intended as a signature. Includes typed names, email signatures, click-wrap acceptances.
+        - **Advanced electronic signature** (s13(3)) — accredited by the South African Accreditation Authority. Required only for transactions listed in ECTA Schedule 2.
+
+      ### Schedule 1 and 2 exclusions
+
+      Certain transactions are excluded from electronic formation:
+
+      - **Schedule 1** — agreements excluded from ECTA entirely: wills, bills of exchange, alienation of immovable property.
+      - **Schedule 2** — agreements requiring advanced electronic signatures: long-term insurance, alienation of real rights in immovable property.
+    proposed: |2-
+        - **Standard electronic signature** (s13(2)-(3)) — any data attached to or associated with a data message, intended as a signature. Includes typed names, email signatures, click-wrap acceptances.
+        - **Advanced electronic signature** (s13(1), (4)) — accredited by the South African Accreditation Authority. Required where a law requires a person's signature without specifying the type (s13(1)); Schedule 2 does not list transactions that need one.
+
+      ### Schedule 1 and 2 exclusions
+
+      Certain transactions are excluded from electronic formation:
+
+      - **Schedule 2** — ECTA does not give validity to: agreements for the alienation of immovable property, long-term leases of immovable property over 20 years (Alienation of Land Act), the execution of a bill of exchange, and the execution, retention and presentation of a will or codicil (s4(4)).
+      - **Schedule 1** — lists sections of ECTA that do not apply to particular laws (for example ss12 and 13 for the Alienation of Land Act and the Bills of Exchange Act, and ss11-16 and 18-20 for the Wills Act) (s4(3)).
+  - path: jurisdictions/za/ip-legal/practice-profile-template.md
+    line: 398
+    current: '**ECTA s77 takedowns (not US notice-and-takedown):** SA uses ECTA Chapter XI s77 for online infringement takedowns. The notice must include: full contact details, precise URL/location of infringing material, description of the infringed right, statement of ownership or authority, and signature. Service providers that comply benefit from safe harbour (limitation on liability). There is NO statutory counter-notice procedure — unlike the US framework, there is no mandatory "put back" mechanism. In practice, ISPs tend to over-comply with removal.'
+    proposed: '**ECTA s77 takedowns (not US notice-and-takedown):** SA uses ECTA Chapter XI s77 for online infringement takedowns. The notice must include: full contact details, precise URL/location of infringing material, description of the infringed right, statement of ownership or authority, and signature. Service providers that comply benefit from safe harbour (limitation on liability), but only if they are members of a representative body recognised by the Minister (the Internet Service Providers'' Association, GN 588 of 2009) and have adopted its code of conduct (s72). There is NO statutory counter-notice procedure — unlike the US framework, there is no mandatory "put back" mechanism. In practice, ISPs tend to over-comply with removal.'
+  - path: jurisdictions/za/ip-legal/topics/copyright-and-fair-dealing.md
+    line: 114
+    current: Service providers that receive, act on, and comply with valid takedown notices benefit from **limitations on liability** under ECTA — the safe harbour protects against secondary infringement claims for hosting infringing content if the provider acts expeditiously on notice.
+    proposed: Service providers that receive, act on, and comply with valid takedown notices benefit from **limitations on liability** under ECTA — the safe harbour protects against secondary infringement claims for hosting infringing content if the provider acts expeditiously on notice (s75(1)(c)). The limitations apply only if the provider is a member of an industry representative body recognised by the Minister under s71 (the Internet Service Providers' Association, GN 588 of 2009) and has adopted and implemented its code of conduct (s72); a hosting provider must also have a designated agent whose details are published (s75(2)).
+  sources:
+  - title: ECTA 25 of 2002, GG 23708
+    locator: s4(3)-(4)
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/a25-02.pdf
+    file: b3b/ecta/ecta.txt
+    quote: "(3) The sections of this Act mentioned  in  Column B of Schedule 1 do  not apply to  the \nlaws mentioned  in  Column A of that Schedule. \n(4) This Act must not be  construed  as  giving validity to any transaction  mentioned in 25 \nSchedule 2."
+    currency: 'As-enacted Gazette text (GG 23708). Amending Acts checked in batch 3 (P12): CPA Sch 1 (ss1, 49), POPIA Schedule (s1; repeal of ss45, 50, 51), Cybercrimes Act Schedule (ss85-89); none touches ss4, 13, 71-77 or the Schedules. Also checked here: Electronic Deeds Registration Systems Act 19 of 2019 refers to ECTA but does not amend it (med-p/lc-2019-19-edrsa.txt).'
+  - title: ECTA 25 of 2002, GG 23708
+    locator: Schedule 2
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/a25-02.pdf
+    file: b3b/ecta/ecta.txt
+    quote: An  agreement for the  long-term  lease of immovable  property  in  excess of 20 years as
+    currency: 'As-enacted Gazette text (GG 23708). Amending Acts checked in batch 3 (P12): CPA Sch 1 (ss1, 49), POPIA Schedule (s1; repeal of ss45, 50, 51), Cybercrimes Act Schedule (ss85-89); none touches ss4, 13, 71-77 or the Schedules. Also checked here: Electronic Deeds Registration Systems Act 19 of 2019 refers to ECTA but does not amend it (med-p/lc-2019-19-edrsa.txt). The Schedule 2 OCR interleaves the four items; all four are legible.'
+  - title: ECTA 25 of 2002, GG 23708
+    locator: Schedule 1
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/a25-02.pdf
+    file: b3b/ecta/ecta.txt
+    quote: 12  and 13 Alienation of Land  Act,  1981  (Act No. 68 of 1981) 2.
+    currency: 'As-enacted Gazette text (GG 23708). Amending Acts checked in batch 3 (P12): CPA Sch 1 (ss1, 49), POPIA Schedule (s1; repeal of ss45, 50, 51), Cybercrimes Act Schedule (ss85-89); none touches ss4, 13, 71-77 or the Schedules. Also checked here: Electronic Deeds Registration Systems Act 19 of 2019 refers to ECTA but does not amend it (med-p/lc-2019-19-edrsa.txt). Schedule 1 columns are scrambled in OCR; the Wills Act entry reads ''11, 12, 13, 14, 15, ... 16, 18, 19 and 20''. The Stamp Duties Act row is not described in the proposal (that Act was repealed).'
+  - title: ECTA 25 of 2002, GG 23708
+    locator: s13(1)
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/a25-02.pdf
+    file: b3b/ecta/ecta.txt
+    quote: "13. (1) Where  the  signature of a person is required by law and such law does not \nspecify the  type of signature, that requirement in relation to a  data  message is met only \nif an advanced  electronic  signature is used."
+    currency: 'As-enacted Gazette text (GG 23708). Amending Acts checked in batch 3 (P12): CPA Sch 1 (ss1, 49), POPIA Schedule (s1; repeal of ss45, 50, 51), Cybercrimes Act Schedule (ss85-89); none touches ss4, 13, 71-77 or the Schedules. Also checked here: Electronic Deeds Registration Systems Act 19 of 2019 refers to ECTA but does not amend it (med-p/lc-2019-19-edrsa.txt).'
+  - title: ECTA 25 of 2002, GG 23708
+    locator: s72
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/a25-02.pdf
+    file: b3b/ecta/ecta.txt
+    quote: "72. The limitations on liability  established  by  this  Chapter  apply  to  a  service  provider \nonly if- \n(a) the service  provider is a  member of the  representative  body  referred to in 45 \nsection 71; and"
+    currency: 'As-enacted Gazette text (GG 23708). Amending Acts checked in batch 3 (P12): CPA Sch 1 (ss1, 49), POPIA Schedule (s1; repeal of ss45, 50, 51), Cybercrimes Act Schedule (ss85-89); none touches ss4, 13, 71-77 or the Schedules. Also checked here: Electronic Deeds Registration Systems Act 19 of 2019 refers to ECTA but does not amend it (med-p/lc-2019-19-edrsa.txt).'
+  - title: ECTA 25 of 2002, GG 23708
+    locator: s72(b)
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/a25-02.pdf
+    file: b3b/ecta/ecta.txt
+    quote: "(b) the  service  provider has adopted and implemented  the  official  code  of  conduct \nof that representative body."
+    currency: 'As-enacted Gazette text (GG 23708). Amending Acts checked in batch 3 (P12): CPA Sch 1 (ss1, 49), POPIA Schedule (s1; repeal of ss45, 50, 51), Cybercrimes Act Schedule (ss85-89); none touches ss4, 13, 71-77 or the Schedules. Also checked here: Electronic Deeds Registration Systems Act 19 of 2019 refers to ECTA but does not amend it (med-p/lc-2019-19-edrsa.txt).'
+  - title: ECTA 25 of 2002, GG 23708
+    locator: s75(2)
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/a25-02.pdf
+    file: b3b/ecta/ecta.txt
+    quote: "(2) The  limitations  on  liability  established by this  section do not  apply  to  a  service \nprovider unless  it  has designated an agent to receive notifications of infringement"
+    currency: 'As-enacted Gazette text (GG 23708). Amending Acts checked in batch 3 (P12): CPA Sch 1 (ss1, 49), POPIA Schedule (s1; repeal of ss45, 50, 51), Cybercrimes Act Schedule (ss85-89); none touches ss4, 13, 71-77 or the Schedules. Also checked here: Electronic Deeds Registration Systems Act 19 of 2019 refers to ECTA but does not amend it (med-p/lc-2019-19-edrsa.txt).'
+  - title: GN 588, GG 32252, 22 May 2009 (Minister of Communications)
+    locator: s71 recognition
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/32252588.pdf
+    file: med-p/gn588/gn588-ocr.txt
+    quote: |-
+      hereby
+      recognise the Internet Service Providers’ Association as an industry representative
+      body for internet service providers.
+    currency: Gazette notice (OCR of the scanned PDF). No withdrawal found; Perplexity also named this notice as the recognition.
+  knock_on:
+  - 'cooling-off part of the finding already fixed by approved item P14 (ecta.yaml:109-110): no edit'
+  - commercial-legal/topics/contract-fundamentals.md is a commercial-area file (MC09 edits other lines, 101/112/231); the same Schedule 1/2 error appears there, so it is included. The s13 pinpoints on lines 70-71 were also wrong (s13(1) is the advanced-signature rule) and are corrected in the same edit
+  - 'ecta.yaml:34 note (''Required for: suretyships, copyright assignments, notarised documents, sealed documents'') is a separate unsourced list; not checked here'
+  - copyright-and-fair-dealing.md:120 ('over-comply ... to preserve their safe harbour') is consistent once :114 states s72
+  - the ecta.yaml key name schedule_1_exclusions is kept for consumers
+  confidence: high
+  second_opinion: Perplexity said the Chapter XI limitations apply only to a member of a s71-recognised body that has adopted its code (s72) and named ISPA under GN 588, GG 32252 of 22 May 2009. Verified s72 in the Gazette text and the notice itself (saved, OCR). Nothing it said was wrong.
+  fable: |-
+    Fable agreed to keep the s13 corrections with the Schedule and s72 fixes. Re-checked s13(1)-(4) in the saved Gazette text: (1) is the advanced-signature rule where a law requires a signature, (2)-(3) give ordinary electronic signatures effect, (4) is the presumption for advanced signatures, so the corrected pinpoints stand. Question removed.
+- id: MP07
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: 'Copyright: use by way of illustration for teaching is permitted (s12(4)); s13 regulations also allow some reproduction'
+  verdict: confirmed
+  law: Copyright in a literary or musical work is not infringed by using it, to the extent justified by the purpose, by way of illustration in any publication, broadcast or sound or visual record for teaching, if compatible with fair practice and the source and author are mentioned (s12(4)). Reproduction is also permitted as prescribed by regulation, if not in conflict with normal exploitation and not unreasonably prejudicial to the owner (s13). Section 12 also contains other specific exceptions besides the s12(1) fair-dealing purposes, e.g. judicial proceedings (s12(2)) and quotation (s12(3)).
+  edits:
+  - path: jurisdictions/za/ip-legal/topics/copyright-and-fair-dealing.md
+    line: 66
+    current: '| Reporting current events | News reporting of current events. Commentary on historical events is not "current." |'
+    proposed: |-
+      | Reporting current events | News reporting of current events. Commentary on historical events is not "current." |
+
+      These are the s12(1) fair-dealing purposes. Section 12 also has specific exceptions with their own conditions, including judicial proceedings (s12(2)), quotation (s12(3)) and use by way of illustration for teaching (s12(4)); and reproduction is permitted as prescribed by regulations under s13.
+  - path: jurisdictions/za/ip-legal/topics/copyright-and-fair-dealing.md
+    line: 74
+    current: '- Educational copying beyond personal study'
+    proposed: '- Educational copying beyond personal study, except use by way of illustration in a publication, broadcast or sound or visual record for teaching, to the extent justified and with the source and author named (s12(4)), and reproduction allowed by the s13 regulations'
+  sources:
+  - title: Copyright Act 98 of 1978 (dtic consolidation)
+    locator: s12(4)
+    url: https://www.thedtic.gov.za/wp-content/uploads/copyright_act.pdf
+    file: b3c/dtic-copyright-act.txt
+    quote: "(4)   The copyright in a literary or musical work shall not be infringed by \nusing such work, to the extent justified by the purpose, by way of \nillustration in any publication, broadcast or sound or visual record for \nteaching: Provided that such use shall be compatible with fair practice \nand that the source shall be mentioned, as well as the name of the \nauthor if it appears on the work."
+    currency: 'dtic consolidation to Act 9 of 2002, reused from approved items P16-P18. Later Acts checked in batch 3: Companies Act 71 of 2008 Sch 3 (definitions and registrar only); Act 28 of 2013 not in force; the Copyright Amendment Bill is not law (P31; s12D(1)-(5) was held invalid in [2026] ZACC 26).'
+  - title: Copyright Act 98 of 1978 (dtic consolidation)
+    locator: s13
+    url: https://www.thedtic.gov.za/wp-content/uploads/copyright_act.pdf
+    file: b3c/dtic-copyright-act.txt
+    quote: "In addition to reproductions permitted in terms of this Act reproduction of a \nwork shall also be permitted as prescribed by regulation"
+    currency: 'dtic consolidation to Act 9 of 2002, reused from approved items P16-P18. Later Acts checked in batch 3: Companies Act 71 of 2008 Sch 3 (definitions and registrar only); Act 28 of 2013 not in force; the Copyright Amendment Bill is not law (P31; s12D(1)-(5) was held invalid in [2026] ZACC 26).'
+  - title: Copyright Act 98 of 1978 (dtic consolidation)
+    locator: s12(3)
+    url: https://www.thedtic.gov.za/wp-content/uploads/copyright_act.pdf
+    file: b3c/dtic-copyright-act.txt
+    quote: "(3)   The copyright in a literary or musical work which is lawfully available to \nthe public shall not be infringed by any quotation therefrom"
+    currency: 'dtic consolidation to Act 9 of 2002, reused from approved items P16-P18. Later Acts checked in batch 3: Companies Act 71 of 2008 Sch 3 (definitions and registrar only); Act 28 of 2013 not in force; the Copyright Amendment Bill is not law (P31; s12D(1)-(5) was held invalid in [2026] ZACC 26).'
+  knock_on:
+  - line 78 ('does not fall within one of the four listed purposes') reads as covering s12(1) only; the new paragraph after the table qualifies it. Not changed separately
+  - the Copyright Regulations, 1978 (s13) were not retrieved; the proposal points to them without stating their limits
+  - Bill s12D (educational copying) was held invalid in [2026] ZACC 26; the 1978 Act s12(4) is unaffected
+  confidence: high
+- id: MP08
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: 'Trade marks: s10 paragraph pinpoints; well-known marks are s10(6)/s35, not s11; s34(1)(a) covers registered goods only'
+  verdict: confirmed
+  law: 'Under s10: (1) a mark that does not constitute a trade mark; (2)(a) not capable of distinguishing, (2)(b) descriptive, (2)(c) customary/generic; (12) inherently deceptive, or use likely to deceive or confuse, contrary to law or contra bonos mores; (13) likely to deceive or confuse because of how it has been used; (10) is prohibited marks in the regulations and (11) containers and shapes limiting the development of an art or industry. Section 11 is registration by class. Well-known marks: refusal (s10(6)) and protection against use (s35(3)). s34(1)(a) covers goods or services for which the mark is registered; similar goods fall under s34(1)(b). The defences pinpoint (s34(2)) was fixed by approved item P20.'
+  edits:
+  - path: jurisdictions/za/statutes/trade-marks.yaml
+    line: 19
+    current: '    effect: "Marks that shall not be registered include: marks devoid of distinctive character (s10(1)), descriptive or generic marks (s10(2)), marks where the applicant has no bona fide claim to proprietorship (s10(3)), marks confusingly similar to earlier marks (s10(12), s10(14)), marks contrary to law or morality (s10(10)), and marks that would cause deception (s10(11))."'
+    proposed: '    effect: "Marks that shall not be registered include: a mark that does not constitute a trade mark (s10(1)); marks not capable of distinguishing (s10(2)(a)); descriptive marks (s10(2)(b)) or marks that have become customary in the trade (s10(2)(c)); marks where the applicant has no bona fide claim to proprietorship (s10(3)); marks confusingly similar to earlier registered marks or applications (s10(14), s10(15)); marks inherently deceptive, likely to deceive or cause confusion, contrary to law or contra bonos mores (s10(12)); and marks likely to deceive or cause confusion because of the manner of their use (s10(13))."'
+  - path: jurisdictions/za/statutes/trade-marks.yaml
+    line: 21
+    current: |2-
+        well_known_marks_registered:
+          ref: "Trade Marks Act s11"
+          value: true
+          effective_from: null
+          effective_until: null
+          effect: "A well-known trade mark as defined in the Paris Convention is entitled to protection in South Africa even if not registered. The Registrar must refuse to register a mark that conflicts with a well-known mark."
+    proposed: |2-
+        well_known_marks_registered:
+          ref: "Trade Marks Act s10(6)"
+          value: true
+          effective_from: null
+          effective_until: null
+          effect: "Subject to s36(2), a mark that, at the application or priority date, reproduces, imitates or translates (wholly or in its essential part) a mark entitled to protection under the Paris Convention as a well-known mark (s35(1)), for identical or similar goods or services where use is likely to cause deception or confusion, may not be registered and, if registered, is liable to removal (s10(6)). Protection against use: see well_known_unregistered (s35(3))."
+  - path: jurisdictions/za/statutes/trade-marks.yaml
+    line: 33
+    current: '    effect: "A registered trade mark is infringed by the unauthorized use, in the course of trade, of an identical or confusingly similar mark in relation to identical or similar goods or services, where such use is likely to cause deception or confusion."'
+    proposed: '    effect: "A registered trade mark is infringed by the unauthorized use, in the course of trade, of an identical mark or a mark so nearly resembling it as to be likely to deceive or cause confusion, in relation to the goods or services for which the mark is registered. Use on similar (not registered) goods or services falls under s34(1)(b)."'
+  - path: jurisdictions/za/ip-legal/topics/trademarks.md
+    line: 23
+    current: '**Unregistrable marks (TMA s10):** Grounds for refusal include marks that are devoid of distinctive character (s10(1)), descriptive or generic marks (s10(2)), marks without a bona fide claim to proprietorship (s10(3)), marks confusingly similar to earlier marks (s10(12)), marks contrary to law or morality (s10(10)), and deceptive marks (s10(11)).'
+    proposed: '**Unregistrable marks (TMA s10):** Grounds for refusal include a mark that does not constitute a trade mark (s10(1)), marks not capable of distinguishing (s10(2)(a)), descriptive or customary marks (s10(2)(b)-(c)), marks without a bona fide claim to proprietorship (s10(3)), marks confusingly similar to earlier marks (s10(12), s10(14)-(15)), marks contrary to law or morality or inherently deceptive (s10(12)), and marks likely to deceive or confuse because of how they have been used (s10(13)).'
+  - path: jurisdictions/za/ip-legal/topics/trademarks.md
+    line: 64
+    current: '| s34(1)(a) | Identical/similar mark on identical/similar goods | Likely to cause deception or confusion |'
+    proposed: '| s34(1)(a) | Identical or confusingly similar mark on the goods/services for which the mark is registered | Likely to cause deception or confusion |'
+  sources:
+  - title: Trade Marks Act 194 of 1993 (dtic consolidation)
+    locator: s10(1)-(2)
+    url: https://www.thedtic.gov.za/wp-content/uploads/trade_marks_act.pdf
+    file: b3c/dtic-trade-marks-act.txt
+    quote: "(1) A mark which does not constitute a trade mark; \n  \n(2)     a mark which— \n \n  (a) is not capable of distinguishing within the meaning of section 9;"
+    currency: dtic consolidation (amendments to Act 38 of 1997 and later), reused from approved item P20. The Intellectual Property Laws Amendment Act 28 of 2013 is not in force (no proclamation found, batch 3 check).
+  - title: Trade Marks Act 194 of 1993 (dtic consolidation)
+    locator: s10(10)-(13)
+    url: https://www.thedtic.gov.za/wp-content/uploads/trade_marks_act.pdf
+    file: b3c/dtic-trade-marks-act.txt
+    quote: "(10) a mark which contains any mark specified in the regulations as being \nfor the purposes of this section a prohibited mark; \n  \n(11) a mark which consists of a container for goods or the shape, \nconfiguration, colour or pattern of goods, where the registration of \nsuch mark is or has become likely to limit the development of any art \nor industry; \n \n(12) a mark which is inherently deceptive or the use of which would be \nlikely to deceive or cause confusion, be contrary to law, be contra \nbonos mores, or be likely to give offence to any class of persons; \n  \n(13) a mark which, as a result of the manner in which it has been used, \nwould be likely to cause deception or confusion;"
+    currency: dtic consolidation (amendments to Act 38 of 1997 and later), reused from approved item P20. The Intellectual Property Laws Amendment Act 28 of 2013 is not in force (no proclamation found, batch 3 check).
+  - title: Trade Marks Act 194 of 1993 (dtic consolidation)
+    locator: s11(1)
+    url: https://www.thedtic.gov.za/wp-content/uploads/trade_marks_act.pdf
+    file: b3c/dtic-trade-marks-act.txt
+    quote: 11.    Registration to be in respect of particular goods or services.
+    currency: dtic consolidation (amendments to Act 38 of 1997 and later), reused from approved item P20. The Intellectual Property Laws Amendment Act 28 of 2013 is not in force (no proclamation found, batch 3 check).
+  - title: Trade Marks Act 194 of 1993 (dtic consolidation)
+    locator: s10(6)
+    url: https://www.thedtic.gov.za/wp-content/uploads/trade_marks_act.pdf
+    file: b3c/dtic-trade-marks-act.txt
+    quote: "(6) subject to the provisions of section 36 (2), a mark which, on the date \nof application for registration thereof, or, where appropriate, of the \npriority claimed in respect of the application for registration thereof, \nconstitutes, or the essential part of which constitutes, a reproduction, \nimitation or translation of a trade mark which is entitled to protection \nunder the Paris Convention as a well-known trade mark"
+    currency: dtic consolidation (amendments to Act 38 of 1997 and later), reused from approved item P20. The Intellectual Property Laws Amendment Act 28 of 2013 is not in force (no proclamation found, batch 3 check).
+  - title: Trade Marks Act 194 of 1993 (dtic consolidation)
+    locator: s34(1)(a)-(b)
+    url: https://www.thedtic.gov.za/wp-content/uploads/trade_marks_act.pdf
+    file: b3c/dtic-trade-marks-act.txt
+    quote: "(a) the unauthorized use in the course of trade in relation to goods \nor services in respect of which the trade mark is registered, of \nan identical mark or of a mark so nearly resembling it as to be \nlikely to deceive or cause confusion;"
+    currency: dtic consolidation (amendments to Act 38 of 1997 and later), reused from approved item P20. The Intellectual Property Laws Amendment Act 28 of 2013 is not in force (no proclamation found, batch 3 check).
+  knock_on:
+  - 'defences pinpoint (s36 -> s34(2)) already fixed by approved item P20: no edit'
+  - 'eval cease-desist/case-02 (s34(1)(a), identical goods) is consistent: no change'
+  - well_known_unregistered (trade-marks.yaml:49-54) and trademarks.md:88 omit that s35 protects only marks of convention-country nationals or residents and only against use on identical or similar goods with likely confusion (s35(1), (3)); not in this finding
+  - trade-marks.yaml key name well_known_marks_registered kept for consumers
+  confidence: high
+- id: MP09
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: 'Patents: treatment methods s25(11); no exhibition exception (s26); rights s45, remedies s65(3), declaration s69'
+  verdict: confirmed
+  law: Methods of treatment by surgery or therapy, or diagnosis practised on the human or animal body, are deemed not industrially applicable (s25(11)); products for use in them are not excluded (s25(12)). s25(4)(a) excludes inventions whose publication or exploitation would be expected to encourage offensive or immoral behaviour; there is no s25(4)(c). Section 26 excuses only (a) disclosure or use without the patentee's knowledge or consent derived from the patentee (with diligent filing if learnt of before the priority date) and (b) working in the Republic by way of reasonable technical trial or experiment; there is no exhibition exception. The patentee's rights are in s45(1) (make, use, exercise, dispose or offer to dispose of, import); relief is interdict, delivery up and damages (s65(3)), or a reasonable royalty in lieu of damages (s65(6)); s66 restricts damages; s67 is presumptions for process products; the declaration of non-infringement is s69.
+  edits:
+  - path: jurisdictions/za/statutes/patents.yaml
+    line: 19
+    current: '    effect: "SA applies absolute worldwide novelty. Any prior disclosure anywhere in the world before the priority date is prior art. There is NO general 12-month grace period like the US (35 USC §102(a)(1)). Very limited exceptions exist (officially recognised exhibitions, unlawful third-party disclosure) but should not be relied upon."'
+    proposed: '    effect: "SA applies absolute worldwide novelty. Any prior disclosure anywhere in the world before the priority date is prior art. There is NO general 12-month grace period like the US (35 USC §102(a)(1)). Section 26 excuses only (a) a disclosure or use made without the patentee''s knowledge or consent and derived from the patentee (with diligent filing after learning of it, if before the priority date) and (b) working of the invention in the Republic by way of reasonable technical trial or experiment by the applicant. There is no exhibition exception. Do not rely on s26."'
+  - path: jurisdictions/za/statutes/patents.yaml
+    line: 31
+    current: '    ref: "Patents Act s25(4)(a)"'
+    proposed: '    ref: "Patents Act s25(11)-(12)"'
+  - path: jurisdictions/za/statutes/patents.yaml
+    line: 54
+    current: |2-
+          ref: "Patents Act s65-66"
+          value: true
+          effective_from: null
+          effective_until: null
+          effect: "Patent infringement includes: for product patents — making, using, exercising, disposing of, offering to dispose of, importing, or stocking the patented product; for process patents — using the patented process and dealing in products obtained directly by that process. SA does not have the same developed doctrine of indirect/contributory infringement as the US."
+    proposed: |2-
+          ref: "Patents Act s45(1), s65"
+          value: true
+          effective_from: null
+          effective_until: null
+          effect: "A patent gives the patentee the right to exclude others from making, using, exercising, disposing or offering to dispose of, or importing the invention (s45(1)); the patentee may sue for infringement (s65(1)). A process claim extends to the product of the process, and a new product is presumed to have been made by the patented process unless the contrary is proved (s67). SA does not have the same developed doctrine of indirect/contributory infringement as the US."
+  - path: jurisdictions/za/statutes/patents.yaml
+    line: 61
+    current: |2-
+          ref: "Patents Act s67"
+          value: true
+          effective_from: null
+          effective_until: null
+          effect: "Remedies for patent infringement include: interdict, damages (compensatory only — no treble/enhanced damages), reasonable royalty, and delivery up. The Commissioner of Patents (a High Court judge sitting in that capacity) hears patent matters."
+    proposed: |2-
+          ref: "Patents Act s65(3), (6); s66"
+          value: true
+          effective_from: null
+          effective_until: null
+          effect: "Remedies for patent infringement: interdict, delivery up of the infringing product (or an article of which it forms an inseparable part), and damages (s65(3)), or at the plaintiff's option a reasonable royalty in lieu of damages (s65(6)) — compensatory only, no treble/enhanced damages. No damages against a defendant who proves it was not aware and had no reasonable means of becoming aware of the patent; marking 'patent' without the number is not notice (s66(1)). The Commissioner of Patents (a High Court judge sitting in that capacity) hears patent matters."
+  - path: jurisdictions/za/statutes/patents.yaml
+    line: 68
+    current: |2-
+          ref: "Patents Act s68"
+          value: true
+          effective_from: null
+          effective_until: null
+          effect: "Any person may apply to the Commissioner for a declaration that a process or article does not infringe a patent. The applicant must first request and be refused or not receive a written acknowledgement from the patentee."
+    proposed: |2-
+          ref: "Patents Act s69(1)"
+          value: true
+          effective_from: null
+          effective_until: null
+          effect: "Any person may obtain from the Commissioner a declaration that a process or article does not or would not infringe a patent, even if the patentee has not asserted infringement, if that person applied in writing to the patentee for a written acknowledgement to that effect, with full particulars of the process or article, and the patentee failed to give it (s69(1))."
+  - path: jurisdictions/za/ip-legal/topics/patents.md
+    line: 33
+    current: |-
+      **Limited exceptions exist but should not be relied upon:**
+      - Disclosures at officially recognised international exhibitions (narrow, rarely applicable)
+      - Unlawful third-party disclosure (must prove the disclosure was made without authority)
+    proposed: |-
+      **Limited exceptions exist but should not be relied upon (s26):**
+      - Disclosure or use made without the applicant's knowledge or consent and derived from the applicant — the applicant must prove this and, if it learnt of the disclosure before the priority date, must have applied with all reasonable diligence (s26(a))
+      - Working of the invention in South Africa by way of reasonable technical trial or experiment by the applicant (s26(b))
+      - There is no exhibition exception
+  - path: jurisdictions/za/ip-legal/topics/patents.md
+    line: 70
+    current: |-
+      | Methods of treatment of the human or animal body by surgery, therapy, or diagnosis | s25(4)(a) | Excluded from patentability. **Products** (e.g., pharmaceutical compounds, medical devices, diagnostics) for use in such methods CAN be patented. |
+      | Plant or animal varieties (essentially biological processes) | s25(4)(b) | Excluded |
+      | Perpetual motion machines (no useful purpose, contrary to physical laws) | s25(4)(c) | Excluded |
+    proposed: |-
+      | Methods of treatment of the human or animal body by surgery, therapy, or diagnosis | s25(11)-(12) | Deemed not capable of industrial application. **Products** (e.g., pharmaceutical compounds, medical devices, diagnostics) for use in such methods CAN be patented. |
+      | Plant or animal varieties (essentially biological processes) | s25(4)(b) | Excluded (micro-biological processes and their products are not) |
+      | Inventions whose publication or exploitation would generally be expected to encourage offensive or immoral behaviour | s25(4)(a) | Excluded |
+  - path: jurisdictions/za/ip-legal/topics/patents.md
+    line: 105
+    current: |-
+      ## 7. Infringement (Patents Act s65-66)
+
+      ### Product patents
+
+      Infringement occurs where any person, without authority, makes, uses, exercises, disposes of, offers to dispose of, imports, or stocks the patented product in South Africa.
+    proposed: |-
+      ## 7. Infringement (Patents Act s45, s65)
+
+      ### Product patents
+
+      Infringement occurs where any person, without authority, makes, uses, exercises, disposes of, offers to dispose of, or imports the patented product in South Africa (s45(1)).
+  - path: jurisdictions/za/ip-legal/topics/patents.md
+    line: 142
+    current: |-
+      ## 9. Civil remedies (Patents Act s67)
+
+      | Remedy | Notes |
+      |---|---|
+      | **Interdict** | Primary remedy — prevents continued infringement. Interim and final interdicts available. |
+      | **Damages** | Compensatory only. No treble or enhanced damages available. Calculation: lost profits, price erosion, or reasonable royalty. |
+      | **Reasonable royalty** | In lieu of or in addition to proven damages — the notional licence fee a willing licensor and willing licensee would have agreed at the time infringement began. |
+      | **Delivery up** | Infringing articles or implements used in infringement may be delivered up or destroyed. |
+    proposed: |-
+      ## 9. Civil remedies (Patents Act s65(3), (6); s66)
+
+      | Remedy | Notes |
+      |---|---|
+      | **Interdict** | Primary remedy — prevents continued infringement. Interim and final interdicts available. |
+      | **Damages** | Compensatory only. No treble or enhanced damages available. Calculation: lost profits, price erosion, or reasonable royalty. Not recoverable from a defendant who proves it was not aware, and had no reasonable means of becoming aware, of the patent (s66(1)). |
+      | **Reasonable royalty** | At the plaintiff's option, **in lieu of** damages (s65(6)) — the notional licence fee a willing licensor and willing licensee would have agreed at the time infringement began. |
+      | **Delivery up** | Of any infringing product, or any article or product of which the infringing product forms an inseparable part (s65(3)(b)). |
+  - path: jurisdictions/za/ip-legal/topics/patents.md
+    line: 153
+    current: |-
+      ## 10. Declaration of non-infringement (Patents Act s68)
+
+      Any person may apply to the Commissioner for a **declaration that a process or article does not infringe a patent**. Prerequisite: the applicant must first request — and be refused or not receive within a reasonable time — a written acknowledgement of non-infringement from the patentee.
+    proposed: |-
+      ## 10. Declaration of non-infringement (Patents Act s69)
+
+      Any person may apply to the Commissioner for a **declaration that a process or article does not infringe a patent**. Prerequisite: the applicant must first apply in writing to the patentee for a written acknowledgement of non-infringement, with full particulars of the process or article, and the patentee must have failed to give it (s69(1)).
+  - path: jurisdictions/za/ip-legal/practice-profile-template.md
+    line: 364
+    current: '**Absolute novelty (Patents Act s25(1)):** SA applies absolute worldwide novelty. Any prior disclosure anywhere in the world before the priority date is prior art. There is NO general grace period. Very limited exceptions exist (officially recognised exhibitions, unlawful third-party disclosure) but should not be relied upon.'
+    proposed: '**Absolute novelty (Patents Act s25(1)):** SA applies absolute worldwide novelty. Any prior disclosure anywhere in the world before the priority date is prior art. There is NO general grace period. Section 26 excuses only disclosure without the applicant''s consent derived from the applicant, and reasonable technical trial in SA; there is no exhibition exception. Do not rely on s26.'
+  - path: jurisdictions/za/ip-legal/practice-profile-template.md
+    line: 370
+    current: '**Methods of treatment (Patents Act s25(4)(a)):** Excluded in SA. Methods of surgery, therapy, or diagnosis on the human or animal body are not patentable. Products for use in such methods (pharmaceuticals, devices) CAN be patented.'
+    proposed: '**Methods of treatment (Patents Act s25(11)-(12)):** Excluded in SA. Methods of surgery, therapy, or diagnosis on the human or animal body are not patentable. Products for use in such methods (pharmaceuticals, devices) CAN be patented.'
+  sources:
+  - title: Patents Act 57 of 1978 (dtic consolidation)
+    locator: s25(11)-(12)
+    url: https://www.thedtic.gov.za/wp-content/uploads/patent_act.pdf
+    file: b3c/dtic-patents-act.txt
+    quote: "(11)   An invention of a method of treatment of the human or animal body by \nsurgery or therapy or of diagnosis practised on the human or animal \nbody shall be deemed not to be capable of being used or applied in \ntrade or industry or agriculture."
+    currency: dtic consolidation to Patents Amendment Act 58 of 2002 (reused from approved item P18). The only later amending Act in force, Patents Amendment Act 20 of 2005, amends ss2, 30 and 61 only (med-p/lc-2005-20-patents-amendment.txt); Act 28 of 2013 is not in force.
+  - title: Patents Act 57 of 1978 (dtic consolidation)
+    locator: s25(4)
+    url: https://www.thedtic.gov.za/wp-content/uploads/patent_act.pdf
+    file: b3c/dtic-patents-act.txt
+    quote: "(4)   A patent shall not be granted— \n(a) for an invention the publication or exploitation of which would \nbe generally expected to encourage offensive or immoral \nbehaviour; or"
+    currency: dtic consolidation to Patents Amendment Act 58 of 2002 (reused from approved item P18). The only later amending Act in force, Patents Amendment Act 20 of 2005, amends ss2, 30 and 61 only (med-p/lc-2005-20-patents-amendment.txt); Act 28 of 2013 is not in force.
+  - title: Patents Act 57 of 1978 (dtic consolidation)
+    locator: s26
+    url: https://www.thedtic.gov.za/wp-content/uploads/patent_act.pdf
+    file: b3c/dtic-patents-act.txt
+    quote: "(a) if the patentee or his or her predecessor in title proves that such \nknowledge was acquired or such disclosure or use was made without \nhis or her knowledge or consent, and that the knowledge acquired or \nthe matter disclosed or used was derived or obtained from him or her"
+    currency: dtic consolidation to Patents Amendment Act 58 of 2002 (reused from approved item P18). The only later amending Act in force, Patents Amendment Act 20 of 2005, amends ss2, 30 and 61 only (med-p/lc-2005-20-patents-amendment.txt); Act 28 of 2013 is not in force. s26 was substituted by Act 38 of 1997 s32.
+  - title: Patents Act 57 of 1978 (dtic consolidation)
+    locator: s26(b)
+    url: https://www.thedtic.gov.za/wp-content/uploads/patent_act.pdf
+    file: b3c/dtic-patents-act.txt
+    quote: "(b) as a result of the invention being worked in the Republic by way of \nreasonable technical trial or experiment by the applicant or patentee \nor the predecessor in title of the applicant or patentee."
+    currency: dtic consolidation to Patents Amendment Act 58 of 2002 (reused from approved item P18). The only later amending Act in force, Patents Amendment Act 20 of 2005, amends ss2, 30 and 61 only (med-p/lc-2005-20-patents-amendment.txt); Act 28 of 2013 is not in force.
+  - title: Patents Act 57 of 1978 (dtic consolidation)
+    locator: s45(1)
+    url: https://www.thedtic.gov.za/wp-content/uploads/patent_act.pdf
+    file: b3c/dtic-patents-act.txt
+    quote: "right to exclude other persons from making, using, exercising, \ndisposing or offering to dispose of, or importing the invention"
+    currency: dtic consolidation to Patents Amendment Act 58 of 2002 (reused from approved item P18). The only later amending Act in force, Patents Amendment Act 20 of 2005, amends ss2, 30 and 61 only (med-p/lc-2005-20-patents-amendment.txt); Act 28 of 2013 is not in force.
+  - title: Patents Act 57 of 1978 (dtic consolidation)
+    locator: s65(3), (6)
+    url: https://www.thedtic.gov.za/wp-content/uploads/patent_act.pdf
+    file: b3c/dtic-patents-act.txt
+    quote: "(6)   In lieu of damages the plaintiff may, at his or her option, be awarded \nan amount calculated on the basis of a reasonable royalty"
+    currency: dtic consolidation to Patents Amendment Act 58 of 2002 (reused from approved item P18). The only later amending Act in force, Patents Amendment Act 20 of 2005, amends ss2, 30 and 61 only (med-p/lc-2005-20-patents-amendment.txt); Act 28 of 2013 is not in force.
+  - title: Patents Act 57 of 1978 (dtic consolidation)
+    locator: s65(3)(b)
+    url: https://www.thedtic.gov.za/wp-content/uploads/patent_act.pdf
+    file: b3c/dtic-patents-act.txt
+    quote: "(b) delivery up of any infringing product or any article or product of \nwhich the infringing product forms an inseparable part; and"
+    currency: dtic consolidation to Patents Amendment Act 58 of 2002 (reused from approved item P18). The only later amending Act in force, Patents Amendment Act 20 of 2005, amends ss2, 30 and 61 only (med-p/lc-2005-20-patents-amendment.txt); Act 28 of 2013 is not in force.
+  - title: Patents Act 57 of 1978 (dtic consolidation)
+    locator: s66(1)
+    url: https://www.thedtic.gov.za/wp-content/uploads/patent_act.pdf
+    file: b3c/dtic-patents-act.txt
+    quote: "(1)   A patentee shall not be entitled to recover damages in respect of \ninfringement of a patent from a defendant who proves that at the date \nof the infringement he was not aware, and had no reasonable means \nof making himself aware, of the existence of the patent"
+    currency: dtic consolidation to Patents Amendment Act 58 of 2002 (reused from approved item P18). The only later amending Act in force, Patents Amendment Act 20 of 2005, amends ss2, 30 and 61 only (med-p/lc-2005-20-patents-amendment.txt); Act 28 of 2013 is not in force.
+  - title: Patents Act 57 of 1978 (dtic consolidation)
+    locator: s67(1)-(2)
+    url: https://www.thedtic.gov.za/wp-content/uploads/patent_act.pdf
+    file: b3c/dtic-patents-act.txt
+    quote: "(1)   A claim in respect of a patent for a process or an apparatus for \nproducing any product shall be construed as extending to such \nproduct when produced by the process or apparatus claimed."
+    currency: dtic consolidation to Patents Amendment Act 58 of 2002 (reused from approved item P18). The only later amending Act in force, Patents Amendment Act 20 of 2005, amends ss2, 30 and 61 only (med-p/lc-2005-20-patents-amendment.txt); Act 28 of 2013 is not in force.
+  - title: Patents Act 57 of 1978 (dtic consolidation)
+    locator: s69(1)
+    url: https://www.thedtic.gov.za/wp-content/uploads/patent_act.pdf
+    file: b3c/dtic-patents-act.txt
+    quote: "(a) that such person has applied in writing to the patentee for a \nwritten acknowledgement to the effect of the declaration \nclaimed, and has furnished the patentee with full particulars of \nthe process or article in question; and \n  (b) that the patentee has failed to give such an acknowledgement."
+    currency: dtic consolidation to Patents Amendment Act 58 of 2002 (reused from approved item P18). The only later amending Act in force, Patents Amendment Act 20 of 2005, amends ss2, 30 and 61 only (med-p/lc-2005-20-patents-amendment.txt); Act 28 of 2013 is not in force.
+  - title: Patents Amendment Act 20 of 2005 (as enacted)
+    locator: long title, ss1-3
+    url: https://github.com/LawCodex/za/blob/main/acts/2005/2005-20-patents-amendment.md
+    file: med-p/lc-2005-20-patents-amendment.txt
+    quote: 'Section 30 of the principal Act is hereby amended by the insertion after subsection (3) of the following subsections:'
+    currency: As-enacted text; confirms the 2005 Act touches ss2, 30 and 61 only, so the dtic consolidation is current for the sections cited.
+  knock_on:
+  - patents.yaml:36 note (US contrast) and the key names methods_of_treatment, infringement, remedies, declaration_of_non_infringement kept
+  - 'patents.md:155 old ''within a reasonable time'' gloss removed: s69(1) requires only that the patentee failed to give the acknowledgement'
+  - the 'stocking' limb in the old infringement text is not in s45(1); removed
+  - 'ip-enforcement.md:44 already cites s65(3) and (6) (approved P18): no change'
+  confidence: high
+  second_opinion: Perplexity said s26 has no exhibition exception and quoted s26(a)-(b) as in force. Its quote matches the dtic text verbatim. Nothing it said was wrong.
+- id: MP10
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: Films and Publications Amendment Act 11 of 2019 commenced 1 March 2022; FPB take-down notices are s18E
+  verdict: confirmed
+  law: The Films and Publications Amendment Act 11 of 2019 (assented October 2019) came into operation on 1 March 2022 (Proclamation 52 of 2022, GG 45959 of 25 February 2022). The Board's power to issue take-down notices (through the ECTA s77 procedure) to non-commercial online distributors and internet service providers is s18E(2), inserted by that Act; s24C (inserted in 2009) is the child-oriented services duty.
+  edits:
+  - path: jurisdictions/za/statutes/films-publications.yaml
+    line: 15
+    current: |2-
+          ref: "Films and Publications Act s24A-24C, amended 2019"
+          value: "online distributors may need to register and comply with classification requirements"
+          effective_from: "2019-10-01"
+    proposed: |2-
+          ref: "Films and Publications Act s24A-24C, as amended by Act 11 of 2019"
+          value: "online distributors may need to register and comply with classification requirements"
+          effective_from: "2022-03-01"
+  - path: jurisdictions/za/statutes/films-publications.yaml
+    line: 36
+    current: |2-
+          ref: "Films and Publications Act s24C"
+          value: "platforms must comply with FPB takedown notices"
+          effective_from: "2019-10-01"
+          effective_until: null
+          effect: "Online platforms and internet service providers must comply with takedown notices issued by the Film and Publication Board directing the removal of content that contravenes the Act, including unclassified, prohibited, or incorrectly classified material."
+    proposed: |2-
+          ref: "Films and Publications Act s18E"
+          value: "platforms must comply with FPB takedown notices"
+          effective_from: "2022-03-01"
+          effective_until: null
+          effect: "Any person may complain to the Film and Publication Board about unclassified or prohibited content offered online (s18E(1)). If the complaint has merit, the Board may issue a take-down notice under the ECTA s77 procedure to a non-commercial online distributor or to an internet service provider (s18E(2)); the internet service provider must give the Board or SAPS the identity of the person who published the prohibited content (s18E(3))."
+  - path: jurisdictions/za/product-legal/topics/content-and-minors.md
+    line: 30
+    current: 'The Films and Publications Amendment Act 11 of 2019 extended the classification framework to online content:'
+    proposed: 'The Films and Publications Amendment Act 11 of 2019 (in force 1 March 2022) extended the classification framework to online content:'
+  sources:
+  - title: gov.za, Films and Publications Amendment Act 11 of 2019 page
+    locator: Commencement
+    url: https://www.gov.za/documents/acts/films-and-publications-amendment-act-11-2019-english-afrikaans-03-oct-2019
+    file: b3b/govza-fpa19.txt
+    quote: |-
+      Commencement
+      1 March 2022, (
+      Gazettte 45959 of 25 February 2022
+    currency: Reused from approved item P25.
+  - title: 'gov.za notice page: Films and Publications Amendment Act: Commencement'
+    locator: Proclamation 52 of 2022
+    url: https://www.gov.za/documents/notices/films-and-publications-amendment-act-commencement-1-march-2022-english-afrikaans
+    file: b3b/govza-fpacomm.txt
+    quote: 'Films and Publications Amendment Act: Commencement on 1 March 2022 (English / Afrikaans)'
+    currency: Points to 45959pr52.pdf. The Gazette PDF (b3b/fpacomm/fpacomm.txt) is a scan with no text layer, so the proclamation wording itself is not quoted; its header shows 'PROCLAMATION NOTICE 52 OF 2022', GG 45959 of 25 February 2022.
+  - title: Films and Publications Amendment Act 11 of 2019 (as enacted)
+    locator: s19 inserting s18E(2)
+    url: https://github.com/LawCodex/za/blob/main/acts/2019/2019-11-films-and-publications-amendment.md
+    file: b3b/lc-2019-11-films-and-publications-amendment.txt
+    quote: (a) in the case of a non-commercial online distributor, issue a take-down notice in accordance with the procedure in section 77 of Electronic Communications and Transactions, 2002 (Act No. 25 of 2002); or (b) in the case of internet service providers, issue a take-down notice in terms of section 77 of Electronic Communications and Transactions, 2002 (Act No. 25 of 2002).
+    currency: As-enacted; in force 1 March 2022. No later amending Act found (LawCodex list; gov.za Act page lists none).
+  - title: Films and Publications Amendment Act 11 of 2019 (as enacted)
+    locator: s18E(3)
+    url: https://github.com/LawCodex/za/blob/main/acts/2019/2019-11-films-and-publications-amendment.md
+    file: b3b/lc-2019-11-films-and-publications-amendment.txt
+    quote: the internet service provider shall be compelled to furnish the Board or a member of the South African Police Services with information of the identity of the person who published the prohibited content.
+    currency: As above.
+  knock_on:
+  - takedown_obligations was pinned to s24C, which is the 2009 child-oriented services duty (approved item P25 describes it); the FPB take-down power is s18E, so the ref changes with the date. If you prefer to keep s24C, its commencement under Act 3 of 2009 would need checking instead
+  - 'sector-regulatory-map.md:80 (''2019 online content amendments'') is a label, not a date: not changed'
+  - 'content-and-minors.md:44-50 (takedown) could cross-refer to s18E: not changed'
+  confidence: high
+- id: MP11
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: 'Merchandise Marks Act: offences are s6 (applying) and s7 (selling); s2 only defines ''applying''; s15A event protection omitted'
+  verdict: confirmed
+  law: 'Section 2 says what amounts to applying a trade description. Applying a false trade description is an offence if the person knew or had reason to suspect it was not genuine, or did not take all reasonable steps to avoid the offence (s6(1)); selling, letting or offering for sale or hire goods bearing one is an offence on the same basis (s7). Penalty: on a first conviction a fine per article or up to three years'' imprisonment, or both; five years on a later conviction (s20(1)(a)). ''Trade description'' includes the place or country of manufacture (s1). During a protected event designated by the Minister, no person may use a trade mark to derive special promotional benefit from the event without the organiser''s authority (s15A(2)); contravention is an offence (s15A(4)).'
+  edits:
+  - path: jurisdictions/za/statutes/merchandise-marks.yaml
+    line: 8
+    current: |2-
+          ref: "Merchandise Marks Act s2(1)"
+          value: "applying a false trade description to goods is a criminal offence"
+          effective_from: null
+          effective_until: null
+          effect: "Any person who applies a false trade description to goods, or causes a false trade description to be applied, commits a criminal offence punishable by fine or imprisonment."
+    proposed: |2-
+          ref: "Merchandise Marks Act s6(1), s7, read with s2 and s20"
+          value: "applying a false trade description to goods is a criminal offence"
+          effective_from: null
+          effective_until: null
+          effect: "Any person who applies a false trade description to goods (s2 defines applying) commits an offence if they knew or had reason to suspect that it was not genuine, or did not take all reasonable steps to avoid the offence (s6(1)). Selling, letting or offering for sale or hire goods bearing a false trade description is an offence on the same basis (s7). Penalty: a fine or imprisonment up to three years (five on a later conviction), or both (s20(1)(a))."
+  - path: jurisdictions/za/statutes/merchandise-marks.yaml
+    line: 15
+    current: '    ref: "Merchandise Marks Act s2(1)(a)"'
+    proposed: '    ref: "Merchandise Marks Act s1 (''trade description''), s6-7"'
+  - path: jurisdictions/za/statutes/merchandise-marks.yaml
+    line: 29
+    current: |2-
+          ref: "Merchandise Marks Act s2(1) read with Standards Act 8 of 2008"
+          value: "claiming SABS or NRCS certification without authorisation is prohibited"
+          effective_from: null
+          effective_until: null
+          effect: "Claiming that goods bear SABS (South African Bureau of Standards) or NRCS (National Regulator for Compulsory Specifications) certification marks without having obtained the relevant authorisation constitutes a false trade description and is a criminal offence under the Merchandise Marks Act read with the Standards Act."
+    proposed: |2-
+          ref: "Merchandise Marks Act s6-7 read with Standards Act 8 of 2008"
+          value: "claiming SABS or NRCS certification without authorisation is prohibited"
+          effective_from: null
+          effective_until: null
+          effect: "Claiming that goods bear SABS (South African Bureau of Standards) or NRCS (National Regulator for Compulsory Specifications) certification marks without having obtained the relevant authorisation constitutes a false trade description and is a criminal offence under the Merchandise Marks Act read with the Standards Act."
+
+        protected_event_ambush_marketing:
+          ref: "Merchandise Marks Act s15A"
+          value: "no use of a trade mark to gain promotional benefit from a protected event without the organiser's authority"
+          effective_from: null
+          effective_until: null
+          effect: "The Minister may by Gazette notice designate an event as a protected event, for a period ending no later than one month after the event (s15A(1)). While it is protected, no person may use a trade mark (including any mark) in relation to the event in a manner calculated to achieve publicity for that trade mark and so derive special promotional benefit from the event, without the organiser's prior authority (s15A(2)); use includes visual or audible use and promotional activities intended to be associated with or allude to the event (s15A(3)). Contravention is an offence (s15A(4))."
+  sources:
+  - title: Merchandise Marks Act 17 of 1941 (dtic consolidation)
+    locator: s6(1)
+    url: https://www.thedtic.gov.za/wp-content/uploads/merchandise_act.pdf
+    file: med-p/mma/mma.txt
+    quote: "(1) Any person who applies any false trade description to goods shall be \nguilty of an offence, if- \n\n(a) at the time of the commission of the alleged offence, the \nperson knew or had reason to suspect that the trade \ndescription was not genuine; or \n\n(b) the person did not take all reasonable steps in order to avoid \nthe commission of the alleged offence."
+    currency: dtic consolidation listing amendments to Merchandise Marks Amendment Act 61 of 2002. LawCodex lists no later merchandise-marks amending Act (lc.txt); Act 28 of 2013 is not in force.
+  - title: Merchandise Marks Act 17 of 1941 (dtic consolidation)
+    locator: s7
+    url: https://www.thedtic.gov.za/wp-content/uploads/merchandise_act.pdf
+    file: med-p/mma/mma.txt
+    quote: "Any person who sells or lets or offers for sale or hire any goods to which any \nfalse trade description is applied"
+    currency: dtic consolidation listing amendments to Merchandise Marks Amendment Act 61 of 2002. LawCodex lists no later merchandise-marks amending Act (lc.txt); Act 28 of 2013 is not in force.
+  - title: Merchandise Marks Act 17 of 1941 (dtic consolidation)
+    locator: s2(1)
+    url: https://www.thedtic.gov.za/wp-content/uploads/merchandise_act.pdf
+    file: med-p/mma/mma.txt
+    quote: "2. What acts amount to applying trade description \n\n(1) A person shall be deemed to apply a trade description to goods who-"
+    currency: dtic consolidation listing amendments to Merchandise Marks Amendment Act 61 of 2002. LawCodex lists no later merchandise-marks amending Act (lc.txt); Act 28 of 2013 is not in force.
+  - title: Merchandise Marks Act 17 of 1941 (dtic consolidation)
+    locator: s1 'trade description'
+    url: https://www.thedtic.gov.za/wp-content/uploads/merchandise_act.pdf
+    file: med-p/mma/mma.txt
+    quote: "or as to the place \nor country in which any goods were made or produced"
+    currency: dtic consolidation listing amendments to Merchandise Marks Amendment Act 61 of 2002. LawCodex lists no later merchandise-marks amending Act (lc.txt); Act 28 of 2013 is not in force.
+  - title: Merchandise Marks Act 17 of 1941 (dtic consolidation)
+    locator: s20(1)(a)
+    url: https://www.thedtic.gov.za/wp-content/uploads/merchandise_act.pdf
+    file: med-p/mma/mma.txt
+    quote: "(i) in the case of a first conviction, to a fine not exceeding \nR5 000 for each article to which the offence relates or \nto imprisonment for a period not exceeding three years \nor to both such fine and such imprisonment;"
+    currency: dtic consolidation listing amendments to Merchandise Marks Amendment Act 61 of 2002. LawCodex lists no later merchandise-marks amending Act (lc.txt); Act 28 of 2013 is not in force. The per-article fine may be affected by the Adjustment of Fines Act 101 of 1991 s1(2); the proposal states no amount.
+  - title: Merchandise Marks Act 17 of 1941 (dtic consolidation)
+    locator: s15A(2)
+    url: https://www.thedtic.gov.za/wp-content/uploads/merchandise_act.pdf
+    file: med-p/mma/mma.txt
+    quote: "(2) For the period during which an event is protected, no person may use \na trade mark in relation to such event in a manner which is calculated \nto achieve publicity for that trade mark and thereby to derive special \npromotional benefit from the event, without the prior authority of the \norganiser of such event."
+    currency: dtic consolidation listing amendments to Merchandise Marks Amendment Act 61 of 2002. LawCodex lists no later merchandise-marks amending Act (lc.txt); Act 28 of 2013 is not in force. s15A inserted by Act 61 of 2002.
+  - title: Merchandise Marks Act 17 of 1941 (dtic consolidation)
+    locator: s15A(4)
+    url: https://www.thedtic.gov.za/wp-content/uploads/merchandise_act.pdf
+    file: med-p/mma/mma.txt
+    quote: "(4) Any person who contravenes subsection (2) shall be guilty of an \noffence."
+    currency: dtic consolidation listing amendments to Merchandise Marks Amendment Act 61 of 2002. LawCodex lists no later merchandise-marks amending Act (lc.txt); Act 28 of 2013 is not in force.
+  knock_on:
+  - origin_claims (line 15) carried the same wrong s2(1)(a) pinpoint; corrected in the same item
+  - protected_marks_and_symbols (lines 21-26) cites s15 (Minister's prohibition by Gazette notice) for flags and emblems that s14 governs directly; not in this finding
+  - product-legal/topics/advertising-and-claims.md:141-159 (Merchandise Marks section) has no pinpoints and does not mention s15A; not changed
+  - new key protected_event_ambush_marketing added; product-legal router already loads merchandise-marks
+  confidence: high
+- id: MP12
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: 'Lotteries Act s54 (repealed by CPA): already fixed'
+  verdict: already_fixed
+  law: 'Fixed by approved item P22 (batch 3, product): lotteries.yaml now cites s57(1) read with s56 for unlawful lotteries and records that s54 was repealed by CPA Schedule 1 (promotional_competition_boundary); advertising-and-claims.md:122 says the same. No edits.'
+  knock_on:
+  - lotteries.yaml criminal_penalties still cites 's57' for penalties ('as determined by the court'); the Act has a separate Penalties provision. Not in this finding
+  confidence: high
+- id: MP13
+  decision: "approved 2026-12-02 (practitioner); applied"
+  title: 'Property sector: Property Practitioners Act 22 of 2019 (from 1 February 2022) replaced the Estate Agency Affairs Act; regulator PPRA'
+  verdict: confirmed
+  law: The Property Practitioners Act 22 of 2019 came into operation on 1 February 2022 (Proclamation 47 of 2022, GG 45735 of 14 January 2022). It repealed the Estate Agency Affairs Act 112 of 1976 (s76), disestablished the Estate Agency Affairs Board (s75(1)(a)) and established the Property Practitioners Regulatory Authority (s5(1)).
+  edits:
+  - path: jurisdictions/za/product-legal/topics/sector-regulatory-map.md
+    line: 20
+    current: '| **Property / proptech** | Estate agency regulation, consumer protection | Estate Agency Affairs Act 112/1976, CPA, FICA | EAAB, NCC |'
+    proposed: '| **Property / proptech** | Property practitioner regulation, consumer protection | Property Practitioners Act 22/2019 (from 1 February 2022; repealed the Estate Agency Affairs Act 112/1976), CPA, FICA | PPRA (Property Practitioners Regulatory Authority), NCC |'
+  sources:
+  - title: Proclamation 47 of 2022, GG 45735, 14 January 2022
+    locator: commencement under s77
+    url: https://www.gov.za/sites/default/files/gcis_document/202201/45735pr47.pdf
+    file: med-p/pr47/pr47-ocr.txt
+    quote: |-
+      hereby determine the 01 February 2022 as the date on which the said
+      Act shall come into operation.
+    currency: Presidential proclamation (OCR of the scanned page 113). gov.za's Act page gives the same date (citing GG 45737; the proclamation itself is in GG 45735).
+  - title: Property Practitioners Act 22 of 2019 (as enacted)
+    locator: s76
+    url: https://github.com/LawCodex/za/blob/main/acts/2019/2019-22-property-practitioners.md
+    file: med-p/lc-2019-22-property-practitioners.txt
+    quote: 76\. The Estate Agents Affairs Act, 1976 (Act No. 112 of 1976), is hereby repealed.
+    currency: As-enacted; LawCodex lists no amending Act. Repeal and PPRA provisions in force from 1 February 2022.
+  - title: Property Practitioners Act 22 of 2019 (as enacted)
+    locator: s5(1), s75(1)(a)
+    url: https://github.com/LawCodex/za/blob/main/acts/2019/2019-22-property-practitioners.md
+    file: med-p/lc-2019-22-property-practitioners.txt
+    quote: 5\. (1) There is hereby established a juristic person to be known as the Property Practitioners Regulatory Authority.
+    currency: As above.
+  - title: gov.za, Property Practitioners Act 22 of 2019 page
+    locator: Commencement
+    url: https://www.gov.za/documents/acts/property-practitioners-act-22-2019-english-tshivenda-03-oct-2019
+    file: med-p/govza-ppa/property-practitioners-act-22-2019-english-tshivenda-03-oct-2019.txt
+    quote: |-
+      Commencement
+      1 February 2022 (
+    currency: Government page, retrieved 2 December 2026.
+  knock_on:
+  - no other EAAB / Estate Agency Affairs Act references in the overlay or skills
+  confidence: high

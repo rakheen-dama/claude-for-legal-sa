@@ -49,7 +49,7 @@ During the first six months of employment, an employee is entitled to **one day 
 | More than 2 consecutive days | Required | BCEA s23(1) |
 | Pattern of short absences (more than 2 in 8 weeks) | Certificate may be required for every absence | BCEA s23(1) |
 
-The medical certificate must be issued by a **medical practitioner, traditional health practitioner, or any other person who is certified to diagnose and treat patients** and who is registered with a professional council established by an Act of Parliament (BCEA s23(2)).
+The medical certificate must be issued and signed by a **medical practitioner or any other person who is certified to diagnose and treat patients** and who is registered with a professional council established by an Act of Parliament (BCEA s23(2)). Traditional health practitioners are not named in s23(2); a certificate from one qualifies only if he or she meets both of those requirements.
 
 ### Exhaustion of sick leave
 
@@ -157,7 +157,7 @@ Parental leave (10 days) is **unpaid**, but the employee may claim benefits from
 
 ### Threshold applicability
 
-Working time provisions in BCEA ss9-16 apply **only to employees earning below the BCEA earnings threshold** (read `jurisdictions/za/statutes/bcea.yaml` → the `earnings_threshold*` entry whose `effective_from`–`effective_until` dates span the relevant date (`null` = open-ended)). Employees earning above the threshold are excluded from these provisions, though employers may contractually agree to apply them.
+Employees earning **in excess of** the BCEA earnings threshold (read `jurisdictions/za/statutes/bcea.yaml` → the `earnings_threshold*` entry whose `effective_from`–`effective_until` dates span the relevant date (`null` = open-ended)) are excluded from BCEA ss9, 10, 11, 12, 14, 15, 16, 17(2) and 18(3) by the s6(3) determination; s13 and the rest of Chapter Two still apply to them. Separately, Chapter Two (except s7) does not apply at all to senior managerial employees, sales staff who travel to customers' premises and regulate their own hours, or employees who work less than 24 hours a month for an employer, whatever they earn (s6(1)). Employers may contractually agree to apply the excluded provisions.
 
 ### Ordinary hours
 

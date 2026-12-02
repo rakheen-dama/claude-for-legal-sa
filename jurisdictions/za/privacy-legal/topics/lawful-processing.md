@@ -242,13 +242,13 @@ The responsible party must:
 3. Regularly verify that the safeguards are effectively implemented
 4. Ensure the safeguards are continually updated in response to new risks or deficiencies
 
-#### s20 — Safeguards regarding information processed by operators
+#### s20–s21 — Information processed by operators
 
 When PI is processed by an operator:
 
-1. The responsible party must ensure the operator establishes and maintains security measures (s21(1))
+1. The responsible party must ensure, by written contract, that the operator establishes and maintains the s19 security measures (s21(1))
 2. The operator must notify the responsible party immediately where there are reasonable grounds to believe that PI has been accessed or acquired by an unauthorised person (s21(2))
-3. The operator must treat the PI with the same level of security as if it were the responsible party
+3. The operator (and anyone processing on behalf of the responsible party or operator) may process the PI only with the knowledge or authorisation of the responsible party, and must treat it as confidential and not disclose it unless required by law or in the proper performance of their duties (s20)
 
 #### s22 — Breach notification
 
@@ -346,18 +346,19 @@ A data subject may not be subject to a decision which results in **legal consequ
 
 ### s71 exceptions
 
-The s71 prohibition does not apply where:
+The s71(1) prohibition does not apply where the decision (s71(2)):
 
-1. The decision was taken in connection with the conclusion or performance of a contract, and the data subject's request was satisfied (s71(1)(a))
-2. The decision is authorised or required by law and appropriate measures have been taken to protect the data subject's legitimate interests (s71(1)(b))
+1. Was taken in connection with the conclusion or execution of a contract, and either the data subject's request under the contract has been met, or appropriate measures have been taken to protect the data subject's legitimate interests (s71(2)(a)); or
+2. Is governed by a law or code of conduct in which appropriate measures are specified for protecting the legitimate interests of data subjects (s71(2)(b))
 
 ### s71 procedural safeguards
 
-Where a data subject is affected by an automated decision:
+The "appropriate measures" relied on under s71(2)(a)(ii) must (s71(3)):
 
-1. The responsible party must notify the data subject that the decision was taken on the basis of automated processing (s71(2))
-2. The data subject must be given an opportunity to make representations about the decision (s71(2))
-3. The responsible party must provide sufficient information about the logic involved in the automated decision (s71(3))
+1. Give the data subject an opportunity to make representations about the decision (s71(3)(a))
+2. Require the responsible party to provide sufficient information about the underlying logic of the automated processing to enable those representations (s71(3)(b))
+
+s71 does not separately require notice that a decision was automated, but the s71(3) measures cannot work unless the data subject is told.
 
 ---
 

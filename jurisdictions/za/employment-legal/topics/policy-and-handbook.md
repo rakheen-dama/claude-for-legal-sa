@@ -71,7 +71,7 @@ A clear grievance procedure is essential for resolving workplace disputes before
 
 ### Sexual harassment policy (strongly recommended)
 
-The **Code of Good Practice on the Handling of Sexual Harassment Cases in the Workplace** (issued under the EEA) provides detailed guidance. Employers should adopt a standalone sexual harassment policy that:
+The **Code of Good Practice on the Prevention and Elimination of Harassment in the Workplace** (GN R.1890, GG 46056, 18 March 2022, issued under EEA s54(1)(b)) provides detailed guidance. It repealed and replaced the 2005 Code of Good Practice on the Handling of Sexual Harassment Cases in the Workplace and covers all forms of harassment, not only sexual harassment. Employers should adopt a harassment policy (Code item 9.1) that, for sexual harassment:
 
 - Defines sexual harassment (including verbal, non-verbal, physical, and quid pro quo forms).
 - States that sexual harassment is a form of unfair discrimination under EEA s6.
@@ -88,10 +88,10 @@ The **Code of Good Practice on the Handling of Sexual Harassment Cases in the Wo
 |---|---|---|
 | **Leave policy** | BCEA ss20-27 | Consolidates annual, sick, family responsibility, maternity, parental leave. May provide above-minimum entitlements. |
 | **Working hours and overtime** | BCEA ss9-16 | Applicable to employees below the earnings threshold. Include compressed week and shift arrangements if applicable. |
-| **Health and safety** | Occupational Health and Safety Act 85 of 1993 (OHSA) | Mandatory H&S representatives (20+ employees), H&S committees (20+ employees at one site), incident reporting, risk assessments. |
-| **HIV/AIDS** | Code of Good Practice on Key Aspects of HIV/AIDS and Employment (EEA) | Non-discrimination, confidentiality, no compulsory testing (except with Labour Court authorisation), reasonable accommodation, access to treatment support. |
+| **Health and safety** | Occupational Health and Safety Act 85 of 1993 (OHSA) | Mandatory H&S representatives where more than 20 employees work at a workplace (s17(1)), H&S committees at each workplace where two or more representatives have been designated (s19(1)), incident reporting, risk assessments. |
+| **HIV/AIDS** | Code of Good Practice on HIV and AIDS and the World of Work (GN 451, GG 35435, 15 June 2012, EEA s54(1)(a); the revised version of the 2000 Key Aspects Code) | Non-discrimination, confidentiality, no compulsory testing (except with Labour Court authorisation), reasonable accommodation, access to treatment support. |
 | **Substance abuse** | OHSA s8 (general duty) | Fitness for duty, testing protocols (where applicable), EAP referral, progressive discipline for policy violations. |
-| **IT, email, and social media** | POPIA, RICA, Constitution s14 (privacy) | Acceptable use, monitoring disclosure (RICA s6 requires consent for interception), personal information processing (POPIA), social media conduct guidelines. |
+| **IT, email, and social media** | POPIA, RICA, Constitution s14 (privacy) | Acceptable use, monitoring disclosure (RICA allows an employer to intercept only with a party's prior written consent (s5) or, for business communications on its own system, under s6, which needs the system controller's consent, a listed business purpose, and reasonable advance notice to users or their consent), personal information processing (POPIA), social media conduct guidelines. |
 | **POPIA / data protection** | Protection of Personal Information Act 4 of 2013 (POPIA) | Processing of employee personal information, consent and purpose limitation, security safeguards, PAIA manual, information officer registration. |
 
 ---
@@ -106,7 +106,7 @@ Every policy should identify the statute, bargaining council agreement, or secto
 
 ### Use the BCEA/LRA employee definition
 
-Do not create a bespoke definition of "employee" in a policy. Refer to the statutory definition (BCEA s213 / LRA s213). Where the policy applies differently to employees above and below the BCEA earnings threshold, state this clearly.
+Do not create a bespoke definition of "employee" in a policy. Refer to the statutory definition (BCEA s1 / LRA s213). Where the policy applies differently to employees above and below the BCEA earnings threshold, state this clearly.
 
 ### Include acknowledgement forms
 

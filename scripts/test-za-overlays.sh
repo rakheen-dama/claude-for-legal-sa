@@ -98,7 +98,7 @@ RETIRED_LITERALS=(
     "R190 ?m"          # pre-2026 large-merger target threshold (R190m/R190 million)
     "R600 ?m"          # pre-2026 intermediate-merger combined threshold
     "R165 ?000|R165,000|R165k"   # pre-2026 intermediate-merger filing fee
-    "R550 ?000|R550,000|R550k"   # pre-2026 large-merger filing fee
+    "(merger|filing).{0,120}(R550 ?000|R550,000|R550k)|(R550 ?000|R550,000|R550k).{0,40}(merger|filing| fee)"   # pre-2026 large-merger filing fee (R550 000 is also the current severance tax-free amount, so match fee context only)
 )
 
 # Build the list of files to scan

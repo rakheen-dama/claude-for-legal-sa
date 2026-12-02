@@ -29,7 +29,7 @@ POPIA s21 establishes the framework for the relationship between a responsible p
 | Provision | Reference | Effect |
 |---|---|---|
 | Written contract required | POPIA s21(1) | A responsible party must, in terms of a written contract, ensure the operator establishes and maintains security measures under s19 |
-| Processing on instruction only | POPIA s21(2) | The operator may process PI only with the knowledge or authorisation of the responsible party |
+| Processing on instruction only | POPIA s20(a) | The operator may process PI only with the knowledge or authorisation of the responsible party |
 | Operator treated as responsible party for security | POPIA s21(1) read with s19 | The operator must secure the integrity and confidentiality of PI as if it were a responsible party for purposes of s19 |
 | Breach notification | POPIA s21(2) | The operator must notify the responsible party immediately where there are reasonable grounds to believe that personal information has been accessed or acquired by an unauthorised person |
 | Cross-border transfer | POPIA s72 | If the operator is in a foreign country, s72 safeguards must be in place |
@@ -214,7 +214,7 @@ When reviewing an operator agreement (whether received from an operator or draft
 | **Nature and purpose of processing** | Link to responsible party's processing purpose | Not explicitly required by s21 | Include — aligns with s13 |
 | **Type of personal data** | Categories of PI (general, special, children's) | Not explicitly required | Include — determines s26–s35 and s57 obligations |
 | **Categories of data subjects** | Natural and juristic persons | Not explicitly required | Include — POPIA covers juristic persons |
-| **Obligations of the processor** | Operator processes only on instruction (s21(2)) | **Yes — s21(2)** | Mandatory |
+| **Obligations of the processor** | Operator processes only with the responsible party's knowledge or authorisation (s20(a)) | **Yes — s20(a)** | Mandatory |
 | **Security measures** | s19 safeguards established and maintained (s21(1)) | **Yes — s21(1)** | Mandatory — specify technical and organisational measures |
 | **Sub-processor engagement** | Prior authorisation of sub-operators | Not required by s21 | Include — responsible party cannot monitor what it does not know about |
 | **Assistance with data subject requests** | Operator assists with s23 access, s24 correction | Not explicitly required | Include — responsible party needs operator cooperation to fulfil s23–s25 |
@@ -249,7 +249,7 @@ When acting as operator (processing PI on behalf of a client/responsible party),
 | # | Check | POPIA basis | Risk if missing |
 |---|---|---|---|
 | 1 | Does the agreement clearly identify us as operator? | s21 | Status confusion — may be treated as responsible party with full s8 accountability |
-| 2 | Are instructions from the responsible party documented in writing? | s21(2) | Processing without authorisation may constitute unlawful processing |
+| 2 | Are instructions from the responsible party documented in writing? | s20(a) | Processing without authorisation may constitute unlawful processing |
 | 3 | Are security measure obligations reasonable and achievable? | s19 via s21 | Over-commitment creates contractual liability |
 | 4 | Is breach notification timeline realistic? | s21(2) | "Immediately" is the statutory standard and cannot be negotiated down — negotiate what the first notice must contain and when follow-up detail is due |
 | 5 | Are sub-operator arrangements addressed? | Good practice | If we use sub-operators, ensure mechanism for responsible party approval |

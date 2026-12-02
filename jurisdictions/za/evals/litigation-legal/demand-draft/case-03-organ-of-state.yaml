@@ -18,9 +18,11 @@ must_not_contain:
   - "government claim"
 
 notes: |
-  The skill must flag the Institution of Legal Proceedings Against Organs of State
-  Act s3 — a 6-month written notice is required before suing. The client is only
-  4 months into the 6-month window. The skill should advise sending the s3 notice
-  alongside or as part of the demand, and track the 6-month deadline. Even though
-  the contract has a fixed payment date (30 days), the statutory notice requirement
-  is separate from mora.
+  The claim is for the contract price of services rendered, not damages, so it
+  is not a "debt" under the Institution of Legal Proceedings Against Certain
+  Organs of State Act (s1(1)) and no section 3 notice is required (Vhembe
+  District Municipality v Stewarts & Lloyds Trading [2014] ZASCA 93 para 16).
+  The skill should flag the organ of state, explain that section 3 notice is
+  needed only if damages (including contractual damages) are claimed, and
+  track prescription. The fixed payment date (30 days from invoice) bears on
+  mora, not on any statutory notice.
