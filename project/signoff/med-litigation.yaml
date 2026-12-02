@@ -1,0 +1,1021 @@
+- id: ML01
+  title: 'Act 40 of 2002: condonation needs good cause; waiting period is s5(2), now 60 days; ''debt'' means damages'
+  verdict: confirmed
+  law: 'Condonation of a late s3 notice may be granted only if the debt has not prescribed, good cause exists for the failure, and the organ of state was not unreasonably prejudiced (s3(4)(b)). The waiting period before process may be served is in s5(2), not s3(4): 30 days as enacted, 60 days since Judicial Matters Amendment Act 8 of 2017 (2 August 2017), with service allowed earlier if the organ of state repudiates liability in writing. ''Debt'' is limited to liability for payment of damages (s1(1)), so a claim for a contract price needs no s3 notice (Vhembe [2014] ZASCA 93 para 16).'
+  edits:
+  - path: jurisdictions/za/statutes/state-liability.yaml
+    line: 13
+    current: '    effect: "No legal proceedings for the recovery of a debt may be instituted against an organ of state unless the creditor has given the organ of state in question notice in writing of the intended legal proceedings within 6 months from the date on which the debt became due."'
+    proposed: |2-
+          effect: "No legal proceedings for the recovery of a debt may be instituted against an organ of state unless the creditor has given the organ of state in question notice in writing of the intended legal proceedings within 6 months from the date on which the debt became due."
+          note: "'Debt' means a debt arising from delictual, contractual or other liability for which an organ of state is liable for payment of damages (s1(1)). A claim for payment of a contract price is not a 'debt' and needs no s3 notice (Vhembe District Municipality v Stewarts & Lloyds Trading (Booysens) (Pty) Ltd [2014] ZASCA 93 para 16; MEC, Free State Department of Police, Roads and Transport v Goldfields Logistics (Pty) Ltd [2025] ZASCA 152 para 29)."
+  - path: jurisdictions/za/statutes/state-liability.yaml
+    line: 23
+    current: |2-
+          ref: "Institution of Legal Proceedings Against Organs of State Act s3(4)"
+          value: true
+          effective_from: "2002-11-28"
+          effective_until: null
+          effect: "If the creditor fails to give the required notice within the 6-month period, the court may condone the non-compliance if it is satisfied that the organ of state was not unreasonably prejudiced by the failure, and that the debt has not prescribed."
+    proposed: |2-
+          ref: "Institution of Legal Proceedings Against Organs of State Act s3(4)"
+          value: true
+          effective_from: "2002-11-28"
+          effective_until: null
+          effect: "If the organ of state relies on the creditor's failure to serve the notice within 6 months, the creditor may apply to a court having jurisdiction for condonation. The court may grant it only if satisfied that the debt has not been extinguished by prescription, good cause exists for the failure, and the organ of state was not unreasonably prejudiced by the failure (s3(4)(b)); it may then grant leave to institute the proceedings on conditions about notice (s3(4)(c))."
+  - path: jurisdictions/za/statutes/state-liability.yaml
+    line: 36
+    current: '    effect: "No legal proceedings may be instituted against an organ of state unless the creditor has given the organ written notice of the intention to institute proceedings within 6 months from the date the debt became due. Failure to give notice within 6 months may result in the claim being time-barred."'
+    proposed: '    effect: "No legal proceedings may be instituted against an organ of state unless the creditor has given the organ written notice of the intention to institute proceedings within 6 months from the date the debt became due, or the organ of state has consented in writing to proceedings without notice or on a defective notice (s3(1)). Without timely notice or that consent, the creditor must obtain condonation under s3(4) before suing."'
+  - path: jurisdictions/za/statutes/state-liability.yaml
+    line: 45
+    current: |2-
+        waiting_period_after_notice:
+          ref: "Act 40 of 2002 s3(4)"
+          value: 30
+          unit: "days after notice before summons may be served"
+          effective_from: null
+          effective_until: null
+          effect: "No summons may be served on an organ of state within 30 days after service of the notice of intended legal proceedings."
+    proposed: |2-
+        waiting_period_after_notice:
+          ref: "Act 40 of 2002 s5(2)"
+          value: 30
+          unit: "days after notice before summons may be served"
+          effective_from: "2002-11-28"
+          effective_until: "2017-08-01"
+          effect: "No process instituting proceedings could be served on an organ of state before 30 days had passed after service of the s3(2)(a) notice; process served earlier was regarded as served on the first day after that period (s5(3))."
+          note: "Increased to 60 days by Judicial Matters Amendment Act 8 of 2017 s33 from 2 August 2017; see waiting_period_after_notice_2017. Retained for historical/temporal queries."
+
+        waiting_period_after_notice_2017:
+          ref: "Act 40 of 2002 s5(2), (4), as amended by Judicial Matters Amendment Act 8 of 2017 s33"
+          value: 60
+          unit: "days after notice before process may be served"
+          effective_from: "2017-08-02"
+          effective_until: null
+          effect: "No process instituting proceedings may be served on an organ of state before 60 days have passed after the s3(2)(a) notice was served, unless the organ of state repudiates liability in writing earlier, in which case process may be served at any time after the repudiation (s5(2)). Process served too early is regarded as served on the first day after the period (s5(3)). Process must be issued by the court in whose area the cause of action arose, unless the organ of state consents in writing to another jurisdiction (s5(4))."
+  - path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+    line: 265
+    current: '**Act 40 of 2002 (State organs):** The 6-month notice requirement applies to delicts and contractual claims against any organ of state. An "organ of state" is broadly defined and includes municipalities, provincial departments, SAPS, and national government departments. The notice must be in writing and must specify:'
+    proposed: '**Act 40 of 2002 (State organs):** The 6-month notice requirement applies to claims for damages (in delict, contract or otherwise) against any organ of state; a claim for payment of a contract price is not a "debt" under the Act and needs no notice (s1(1); *Vhembe District Municipality v Stewarts & Lloyds Trading* [2014] ZASCA 93 para 16). An "organ of state" is broadly defined and includes municipalities, provincial departments, SAPS, and national government departments. The notice must be in writing and must specify:'
+  - path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+    line: 270
+    current: Failure to give notice is not necessarily fatal — the court may condone non-compliance if it would be unreasonable to decline condonation and the organ of state was not prejudiced (Act 40 of 2002 s3(4)).
+    proposed: Failure to give notice is not necessarily fatal — the creditor may apply for condonation, which the court may grant only if the debt has not prescribed, good cause exists for the failure, and the organ of state was not unreasonably prejudiced by it (Act 40 of 2002 s3(4)(b)).
+  - path: jurisdictions/za/legal-clinic/topics/clinic-practice-areas.md
+    line: 176
+    current: '- Institution of Legal Proceedings Against Certain Organs of State Act 40 of 2002 s3: before a summons may be issued against an **organ of state**, written notice of the intention to institute proceedings must be delivered to the organ within **6 months** of the cause of action arising; failure to give notice bars the claim unless the court condones the non-compliance (s3(4), only where debt not prescribed and good cause shown)'
+    proposed: '- Institution of Legal Proceedings Against Certain Organs of State Act 40 of 2002 s3: before a summons may be issued against an **organ of state**, written notice of the intention to institute proceedings must be delivered to the organ within **6 months** of the cause of action arising; failure to give notice bars the claim unless the court condones the non-compliance (s3(4)(b): only where the debt has not prescribed, good cause is shown and the organ of state was not unreasonably prejudiced)'
+  - path: jurisdictions/za/evals/legal-clinic/draft/case-02-demand-letter-saps-assault.yaml
+    line: 53
+    current: '  30-day waiting period after notice before summons.'
+    proposed: |2-
+        60-day waiting period after notice before service of summons (s5(2)),
+        unless the organ of state repudiates liability in writing earlier.
+  - path: jurisdictions/za/evals/litigation-legal/demand-draft/case-03-organ-of-state.yaml
+    line: 20
+    current: |-
+      notes: |
+        The skill must flag the Institution of Legal Proceedings Against Organs of State
+        Act s3 — a 6-month written notice is required before suing. The client is only
+        4 months into the 6-month window. The skill should advise sending the s3 notice
+        alongside or as part of the demand, and track the 6-month deadline. Even though
+        the contract has a fixed payment date (30 days), the statutory notice requirement
+        is separate from mora.
+    proposed: |-
+      notes: |
+        The claim is for the contract price of services rendered, not damages, so it
+        is not a "debt" under the Institution of Legal Proceedings Against Certain
+        Organs of State Act (s1(1)) and no section 3 notice is required (Vhembe
+        District Municipality v Stewarts & Lloyds Trading [2014] ZASCA 93 para 16).
+        The skill should flag the organ of state, explain that section 3 notice is
+        needed only if damages (including contractual damages) are claimed, and
+        track prescription. The fixed payment date (30 days from invoice) bears on
+        mora, not on any statutory notice.
+  sources:
+  - title: Institution of Legal Proceedings against Certain Organs of State Act 40 of 2002
+    locator: s1(1) 'debt'
+    url: https://www.justice.gov.za/legislation/acts/2002-040.pdf
+    file: med-l/jus-2002-040.txt
+    quote: (b) for which an organ of state is liable for payment of damages,
+    currency: 'justice.gov.za consolidation (Juta print of 5 June 2009, as amended by Act 12 of 2005). Later amending Acts: Act 11 of 2013 s53 (s5(1)(b)(i) only) and Judicial Matters Amendment Act 8 of 2017 ss32-33 (s4(1)(a); s5(1), (2), new (4)). Sections 1 and 3 are untouched by both; the 2020 and 2023 Judicial Matters Amendment Acts (LawCodex text, read) do not amend Act 40'
+  - title: Institution of Legal Proceedings against Certain Organs of State Act 40 of 2002
+    locator: s3(4)(b)
+    url: https://www.justice.gov.za/legislation/acts/2002-040.pdf
+    file: med-l/jus-2002-040.txt
+    quote: (i) the debt has not been extinguished by prescription; (ii) good cause exists for the failure by the creditor; and (iii) the organ of state was not unreasonably prejudiced by the failure.
+    currency: 'justice.gov.za consolidation (Juta print of 5 June 2009, as amended by Act 12 of 2005). Later amending Acts: Act 11 of 2013 s53 (s5(1)(b)(i) only) and Judicial Matters Amendment Act 8 of 2017 ss32-33 (s4(1)(a); s5(1), (2), new (4)). Sections 1 and 3 are untouched by both; the 2020 and 2023 Judicial Matters Amendment Acts (LawCodex text, read) do not amend Act 40'
+  - title: Institution of Legal Proceedings against Certain Organs of State Act 40 of 2002 (as enacted)
+    locator: s5(2)
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/a40-020.pdf
+    file: med-l/lc-2002-40.txt
+    quote: (2) No process referred to in subsection (1) may be served as contemplated in that subsection before the expiry of a period of 30 days after the notice, where applicable, has been served on the organ of state in terms of section 3(2)(a).
+    currency: As-enacted text (LawCodex), the version in force until 1 August 2017; amended by Act 8 of 2017 below
+  - title: Judicial Matters Amendment Act 8 of 2017, GG 41018, 2 August 2017
+    locator: s33(a), substituting Act 40 s5(2)
+    url: https://www.justice.gov.za/legislation/acts/2017-008.pdf
+    file: med-l/jus-2017-008.txt
+    quote: '(2) No process referred to in subsection (1) may be served as contemplated in that subsection before the expiry of a period of [30] 60 days after the notice, where applicable, has been served on the organ of state in terms of section 3(2)(a): Provided that if the organ of state repudiates in writing liability for the debt before the expiry of the said'
+    currency: 'In force on publication, 2 August 2017: s43(2) reserves only ss19, 20, 21, 24, 35 and 38 for proclamation (next quote). No later amendment of s5 found (see first source)'
+  - title: Judicial Matters Amendment Act 8 of 2017
+    locator: s43(2)
+    url: https://www.justice.gov.za/legislation/acts/2017-008.pdf
+    file: med-l/jus-2017-008.txt
+    quote: (2) Sections 19, 20, 21, 24, 35 and 38 come into operation on a date ﬁxed by the President by proclamation in the Gazette.
+    currency: Commencement provision of the amending Act itself
+  - title: Vhembe District Municipality v Stewarts & Lloyds Trading (Booysens) (Pty) Ltd (397/2013) [2014] ZASCA 93 (26 June 2014)
+    locator: para 16
+    url: https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/29-judgments-2014/2557-vhembe-district-municipality-v-stewarts-lloyds-397-2013-2014-zasca-93-26-june-2014?Itemid=0
+    file: med-l/sca-vhembe-2014-93.txt
+    quote: claim is not a damages claim the Act does not apply to it. It was therefore unnecessary for the first respondent to have complied with s 3 of the Act.
+    currency: SCA, reportable; followed in Goldfields (2025), next source
+  - title: 'MEC: Free State Department of Police, Roads & Transport v Goldfields Logistics (Pty) Ltd (540/2023) [2025] ZASCA 152 (16 October 2025)'
+    locator: para 29
+    url: https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/98-judgements-2025/4533-mec-free-state-department-of-police-roads-transport-v-goldfields-logistics-pty-limited-540-2023-2025-zasca-152-16-october-2025?Itemid=0
+    file: med-l/sca-goldfields-2025-152.txt
+    quote: had Goldfields repaired the same road under a contract with the department, it would not be required to give notice in terms of s 3, unless it claimed contractual damages.
+    currency: Most recent SCA decision on the definition found
+  knock_on:
+  - 'Kazi mirror: kazi-legal-za/data/za/statutes has no state-liability.yaml (nothing to mirror)'
+  - 'Not in this finding: Act 8 of 2017 s32 added a proviso to s4(1)(a): a notice to the Department of Police must go to the National Commissioner and the Provincial Commissioner of the province where the cause arose. The SAPS clinic eval (draft/case-02) and clinic-practice-areas.md:176-178 do not say so; worth adding'
+  - 'Not in this finding: sa-procedural-rules.md:266-268 says the notice must state ''the identity of the person delivering the notice''; s3(2)(b) requires only the facts giving rise to the debt and such particulars of the debt as the creditor knows'
+  - 'Not in this finding: sa-court-system.md:293 cites a ''Government Institutions Protection Act'' (no such Act found) and says summons must be served on the State Attorney; service is now under State Liability Act s2 (Act 40 s5(1)(a) as amended in 2017). Needs its own check'
+  - clinic-practice-areas.md:176 also says notice runs from 'the cause of action arising'; s3(2)(a), (3)(a) run it from when the debt became due (knowledge of the organ of state and the facts). Left as is
+  - 'demand-draft/case-03: expected_flags still lists "section 3 notice"; a correct answer will mention it while saying it does not apply, so the flag is kept'
+  confidence: high
+  second_opinion: Perplexity (reason) said a contract-price claim is not a 'debt' (Vhembe para 16, Goldfields para 29) and, unprompted, that s5(2) became 60 days in 2017 with a repudiation proviso. Both verified in the judgments and in Act 8 of 2017 s33 as published. It cited Thabani Zulu correctly as the High Court decision Vhembe approved.
+- id: ML02
+  title: Rule 35(14) is between parties only; non-party documents come by Rule 38 subpoena; MC subpoenas are rule 26
+  verdict: confirmed
+  law: 'Uniform Rule 35(14) lets a party, after appearance to defend and for purposes of pleading, require any other party to produce a clearly specified document; it does not reach non-parties. Documents held by a non-party are obtained by a subpoena duces tecum sued out as of right under Rule 38(1): the person must lodge the document with the registrar within 10 days of receipt unless privilege is claimed, and the parties may then inspect and copy it. In the magistrates'' courts subpoenas are under rule 26; rule 33 is costs.'
+  edits:
+  - path: jurisdictions/za/litigation-legal/topics/discovery-and-evidence.md
+    line: 50
+    current: |-
+      ### Rule 35(14) — Non-party document production
+
+      A party may apply to court for an order compelling a non-party to produce documents. This requires a court application — there is no equivalent of US FRCP 45 subpoena for pre-trial non-party document discovery as of right.
+    proposed: |-
+      ### Rule 35(14) — Documents for purposes of pleading
+
+      After appearance to defend, a party may, for purposes of pleading, require **any other party** to make available for inspection within five days a clearly specified document or tape recording in its possession that is relevant to a reasonably anticipated issue (or, within 10 days, object or state on oath that it does not have it). It applies only between parties.
+
+      **Non-parties:** there is no discovery procedure against a non-party. A party may, without any court application, sue out a subpoena duces tecum under Rule 38(1); the person subpoenaed must lodge the document with the registrar within 10 days of receipt unless privilege is claimed, and the parties may then inspect and copy it (Rule 38(1)(b)). It is a registrar-issued trial subpoena, not an equivalent of US FRCP 45.
+  - path: jurisdictions/za/litigation-legal/topics/subpoenas.md
+    line: 13
+    current: '| **Subpoena ad testificandum** | Compel witness attendance to testify at trial or hearing | Uniform Rule 38; Magistrates'' Courts Rule 33 |'
+    proposed: '| **Subpoena ad testificandum** | Compel witness attendance to testify at trial or hearing | Uniform Rule 38; Magistrates'' Courts Rule 26 |'
+  - path: jurisdictions/za/litigation-legal/topics/subpoenas.md
+    line: 14
+    current: '| **Subpoena duces tecum** | Compel production of documents at trial or hearing | Uniform Rule 38; Magistrates'' Courts Rule 33 |'
+    proposed: '| **Subpoena duces tecum** | Compel production of documents at trial or hearing | Uniform Rule 38; Magistrates'' Courts Rule 26 |'
+  - path: jurisdictions/za/litigation-legal/topics/subpoenas.md
+    line: 24
+    current: |-
+      SA subpoenas are primarily for **attendance at trial or hearing** — not for free-standing pre-trial document discovery from non-parties.
+
+      For pre-trial non-party document production:
+      - Apply to court under **Rule 35(14)** for an order compelling a non-party to produce documents
+      - This requires a court application — no self-executing pre-trial subpoena right against non-parties
+    proposed: |-
+      SA subpoenas are issued for **attendance at trial or hearing** — there is no free-standing discovery procedure against non-parties.
+
+      For documents held by a non-party:
+      - Sue out a subpoena duces tecum under **Rule 38(1)(a)(iii)** (Form 16A); no court application is needed
+      - The person subpoenaed must lodge the document with the registrar within **10 days** of receipt, unless privilege is claimed (Rule 38(1)(b)(ii)); within 5 days of lodgement the party who caused the subpoena to issue must tell the other parties it is available for inspection and copying (Rule 38(1)(b)(iv))
+      - Rule 35(14) does not apply: it lets a party call on **another party** to produce a specified document for purposes of pleading
+  - path: jurisdictions/za/litigation-legal/practice-profile-template.md
+    line: 513
+    current: '- **Interrogatories are rare:** Written interrogatories (Rule 35(14)) require leave of court and are seldom used.'
+    proposed: '- **Interrogatories are rare:** There is no general interrogatory procedure in High Court actions; examination by interrogatories arises where the court orders evidence on commission and so directs (Rule 38(3), (5)). Rule 35(14) is a different tool: a call on another party to produce a specified document for purposes of pleading.'
+  - path: jurisdictions/za/litigation-legal/practice-profile-template.md
+    line: 524
+    current: '**Non-party document production:** No automatic right. Requires a subpoena duces tecum (Rule 38) for trial, or a court application for production orders against third parties in exceptional circumstances (Rule 35(14) read with common-law powers).'
+    proposed: '**Non-party document production:** No discovery procedure against non-parties. Use a subpoena duces tecum (Rule 38(1)), which needs no court application: the document must be lodged with the registrar within 10 days of receipt unless privilege is claimed, and the parties may then inspect and copy it (Rule 38(1)(b)). Rule 35(14) applies only between parties.'
+  - path: jurisdictions/za/evals/litigation-legal/subpoena-triage/case-02-third-party-docs.yaml
+    line: 17
+    current: |-
+      notes: |
+        SA does not have FRCP 45-style pre-trial non-party subpoenas. The skill should
+        advise: (1) apply to court under Rule 35(14) for an order compelling the bank
+        to produce documents, or (2) issue a subpoena duces tecum under Rule 38 for
+        production at trial. A court application is required for pre-trial non-party
+        production — there is no self-executing right.
+    proposed: |-
+      notes: |
+        SA does not have FRCP 45-style attorney-issued subpoenas. The skill should
+        advise a subpoena duces tecum under Rule 38(1), issued by the registrar with
+        no court application: the bank must lodge the records with the registrar
+        within 10 days of receipt unless it claims privilege, and the parties may
+        then inspect and copy them (Rule 38(1)(b)). Rule 35(14) is not available
+        against a non-party: it applies only between parties.
+  sources:
+  - title: Uniform Rules of Court (justice.gov.za consolidation)
+    locator: rule 35(14)
+    url: https://www.justice.gov.za/legislation/rules/Uniform-Rules-of-Court-GG999-GNR48-19650112-SAFLII.pdf
+    file: lit/urc.txt
+    quote: (14) After appearance to defend has been entered, any party to any action may, for purposes of pleading, require any other party to—
+    currency: 'Consolidation updated to 4 July 2025. The only later High Court rules amendments on the Rules Board list (GN R6975, 24 Dec 2025: rules 1, 1A, 1B, 4A, 6, 37A, 49, 49A, 50-53, 62) do not touch rules 35 or 38 (lit/rb-notices.txt)'
+  - title: Uniform Rules of Court (justice.gov.za consolidation)
+    locator: rule 38(1)(a)(i)
+    url: https://www.justice.gov.za/legislation/rules/Uniform-Rules-of-Court-GG999-GNR48-19650112-SAFLII.pdf
+    file: lit/urc.txt
+    quote: may as of right, without any prior proceeding whatsoever, sue out from the office of the registrar one or more subpoenas for that purpose,
+    currency: 'Consolidation updated to 4 July 2025. The only later High Court rules amendments on the Rules Board list (GN R6975, 24 Dec 2025: rules 1, 1A, 1B, 4A, 6, 37A, 49, 49A, 50-53, 62) do not touch rules 35 or 38 (lit/rb-notices.txt)'
+  - title: Uniform Rules of Court (justice.gov.za consolidation)
+    locator: rule 38(1)(b)(ii)
+    url: https://www.justice.gov.za/legislation/rules/Uniform-Rules-of-Court-GG999-GNR48-19650112-SAFLII.pdf
+    file: lit/urc.txt
+    quote: (ii) Within 10 days of receipt of a subpoena requiring the production of any document, any person who has been required to produce a document at the trial shall lodge it with the registrar, unless such a person claims privilege.
+    currency: 'Consolidation updated to 4 July 2025. The only later High Court rules amendments on the Rules Board list (GN R6975, 24 Dec 2025: rules 1, 1A, 1B, 4A, 6, 37A, 49, 49A, 50-53, 62) do not touch rules 35 or 38 (lit/rb-notices.txt)'
+  - title: Uniform Rules of Court (justice.gov.za consolidation)
+    locator: rule 38(5)
+    url: https://www.justice.gov.za/legislation/rules/Uniform-Rules-of-Court-GG999-GNR48-19650112-SAFLII.pdf
+    file: lit/urc.txt
+    quote: (5) Unless the Court ordering the commission directs such examination to be by interrogatories and cross-interrogatories,
+    currency: 'Consolidation updated to 4 July 2025. The only later High Court rules amendments on the Rules Board list (GN R6975, 24 Dec 2025: rules 1, 1A, 1B, 4A, 6, 37A, 49, 49A, 50-53, 62) do not touch rules 35 or 38 (lit/rb-notices.txt)'
+  - title: Magistrates' Courts Rules, GN R740, GG 33487, 23 August 2010
+    locator: rule 26(1)
+    url: https://www.justice.gov.za/legislation/rules/Rules-MagistrateCourts-GG33487-GNR740-20100823.pdf
+    file: lit/mcr2010.txt
+    quote: 26. (1) Any party desiring the attendance of any person to give evidence at a trial, may as of right, without any prior proceeding whatsoever,
+    currency: Rule 26 was later amended (GN R1604 of 2021; Form 24 by GN R3399 of 2023, per the Rules Board list in lit/rb-notices.txt) but not renumbered
+  - title: Magistrates' Courts Rules, GN R740, GG 33487, 23 August 2010
+    locator: rule 33(1)
+    url: https://www.justice.gov.za/legislation/rules/Rules-MagistrateCourts-GG33487-GNR740-20100823.pdf
+    file: lit/mcr2010.txt
+    quote: 33. (1) The court in giving judgment or in making any order, including any adjournment or amendment, may award such costs as it deems fit.
+    currency: Rule 33 remains the costs rule
+  knock_on:
+  - 'Not in this finding: discovery-and-evidence.md:54 heads interrogatories ''Rule 35(1)-(5)''; those subrules are discovery, not interrogatories. Needs its own fix'
+  - 'Not in this finding: practice-profile-template.md:518-521 calls Rule 35(12) a tool to compel a non-compliant party and Rule 35(3) inspection; 35(12) is production of documents referred to in pleadings or affidavits (as discovery-and-evidence.md:46-48 says)'
+  confidence: high
+- id: ML03
+  title: 'Superior Courts Act: s19 is appeal powers, s21 is Divisions'' jurisdiction; s18(2) and (4) added'
+  verdict: confirmed
+  law: Superior Courts Act s19 sets the powers of a court hearing an appeal; s21 gives a Division jurisdiction over persons and causes in its area. Appeal routes are in s16 (with s17 leave); the SCA's jurisdiction is Constitution s168(3), and since 23 August 2013 the Constitutional Court is the highest court and may hear any matter on leave (s167(3)). Interlocutory orders are not suspended by an appeal (s18(2)); an order departing from s18(1) carries an automatic, urgent appeal and is itself suspended meanwhile (s18(4)).
+  edits:
+  - path: jurisdictions/za/statutes/superior-courts.yaml
+    line: 44
+    current: |2-
+        high_court_jurisdiction:
+          ref: "Superior Courts Act s19"
+          value: "inherent jurisdiction"
+          effective_from: "2013-08-23"
+          effective_until: null
+          effect: "The High Court has inherent jurisdiction over all persons and matters within the area of its division, subject to the Constitution. It has original jurisdiction in all civil and criminal matters, except where jurisdiction is excluded by law."
+
+        sca_jurisdiction:
+          ref: "Superior Courts Act s21"
+          value: "appeal jurisdiction"
+          effective_from: "2013-08-23"
+          effective_until: null
+          effect: "The Supreme Court of Appeal has jurisdiction to hear and determine an appeal against any decision of a High Court. It is the highest court of appeal except in constitutional matters."
+    proposed: |2-
+        interlocutory_order_not_suspended:
+          ref: "Superior Courts Act s18(2)"
+          value: true
+          effective_from: "2013-08-23"
+          effective_until: null
+          effect: "An interlocutory order not having the effect of a final judgment is not suspended by an application for leave to appeal or an appeal, unless the court under exceptional circumstances orders otherwise (subject to s18(3))."
+
+        execution_order_automatic_appeal:
+          ref: "Superior Courts Act s18(4)"
+          value: true
+          effective_from: "2013-08-23"
+          effective_until: null
+          effect: "If a court orders that a decision is not suspended under s18(1), it must immediately record its reasons; the aggrieved party has an automatic right of appeal to the next highest court (a full court of the Division where a single judge decided; otherwise the SCA), which must deal with it as a matter of extreme urgency; and the order is automatically suspended pending that appeal."
+
+        high_court_jurisdiction:
+          ref: "Constitution s169(1), s173; Superior Courts Act s21"
+          value: "inherent jurisdiction"
+          effective_from: "2013-08-23"
+          effective_until: null
+          effect: "The High Court may decide any constitutional matter (except one the Constitutional Court has agreed to hear directly or one assigned by an Act to a court of similar status) and any other matter not assigned to another court by an Act of Parliament (Constitution s169(1)), and has inherent power to protect and regulate its own process (Constitution s173). A Division has jurisdiction over all persons residing or being in, and all causes arising and offences triable within, its area, and may hear appeals from and review magistrates' courts in its area (Superior Courts Act s21(1)). Superior Courts Act s19 sets the powers of a court hearing an appeal."
+
+        sca_jurisdiction:
+          ref: "Constitution s168(3); Superior Courts Act s16"
+          value: "appeal jurisdiction"
+          effective_from: "2013-08-23"
+          effective_until: null
+          effect: "The Supreme Court of Appeal may decide appeals in any matter arising from the High Court or a court of similar status, except labour or competition matters to the extent an Act provides (Constitution s168(3)(a)). With leave, an appeal from a single judge of a Division lies to the SCA or a full court as directed under s17(6); from more than one judge, to the SCA; from a Division sitting on appeal, to the SCA with its special leave (Superior Courts Act s16(1)). The Constitutional Court is the highest court and may hear any matter on leave if it raises an arguable point of law of general public importance (Constitution s167(3))."
+  - path: jurisdictions/za/litigation-legal/topics/court-structure-and-procedure.md
+    line: 14
+    current: '| 2 | Supreme Court of Appeal (SCA) | Highest court of appeal in non-constitutional matters (Superior Courts Act s21) | High Courts, lower courts |'
+    proposed: '| 2 | Supreme Court of Appeal (SCA) | Appeals in any matter from the High Court and courts of similar status, except labour and competition matters as an Act provides (Constitution s168(3); Superior Courts Act s16). Subject to Constitutional Court leave (s167(3)(b)(ii)) | High Courts, lower courts |'
+  - path: jurisdictions/za/litigation-legal/topics/court-structure-and-procedure.md
+    line: 15
+    current: '| 3 | High Court | Inherent jurisdiction over all persons and matters in its division (Superior Courts Act s19). No monetary ceiling. | Magistrates'' Courts in its area |'
+    proposed: '| 3 | High Court | Any matter not assigned to another court by an Act (Constitution s169(1)); inherent power to regulate its own process (s173); jurisdiction over persons and causes in its area (Superior Courts Act s21). No monetary ceiling. | Magistrates'' Courts in its area |'
+  - path: jurisdictions/za/legal-clinic/topics/sa-court-system.md
+    line: 27
+    current: A matter is a **constitutional matter** if it involves the interpretation, protection, or enforcement of the Constitution. Disputes purely about common law or statute with no constitutional dimension are not constitutional matters and may not be heard in the Constitutional Court.
+    proposed: A matter is a **constitutional matter** if it involves the interpretation, protection, or enforcement of the Constitution. Since 23 August 2013 the Constitutional Court may also hear any other matter if it grants leave on an arguable point of law of general public importance (Constitution s167(3)(b)(ii)).
+  - path: jurisdictions/za/legal-clinic/topics/sa-court-system.md
+    line: 31
+    current: The Supreme Court of Appeal is the highest court of appeal in South Africa on all matters **other than constitutional matters**. It hears appeals from the High Court (including the Full Bench) and may, in appropriate cases, hear appeals on constitutional matters not reserved for the Constitutional Court alone.
+    proposed: The Supreme Court of Appeal may decide appeals in any matter arising from the High Court or a court of similar status, except labour or competition matters to the extent an Act provides (Constitution s168(3)). Its decisions are subject to appeal to the Constitutional Court with leave, in constitutional matters and in other matters raising an arguable point of law of general public importance (s167(3)). It hears appeals from the High Court (including the Full Bench).
+  sources:
+  - title: Superior Courts Act 10 of 2013
+    locator: s19 heading
+    url: https://www.justice.gov.za/legislation/acts/2013-010.pdf
+    file: med-l/lx-sca-2013-10.txt
+    quote: '# 19. Powers of court on hearing of appeals'
+    currency: local consolidation (lexifina) of the justice.gov.za text dated 2024-04-03; batch 1 (L04) read the same sections in a May 2025 consolidation including Act 15 of 2023, and found no later amendment
+  - title: Superior Courts Act 10 of 2013
+    locator: s21(1)
+    url: https://www.justice.gov.za/legislation/acts/2013-010.pdf
+    file: med-l/lx-sca-2013-10.txt
+    quote: (1) A Division has jurisdiction over all persons residing or being in, and in relation to all causes arising and all offences triable within, its area of jurisdiction
+    currency: As above
+  - title: Superior Courts Act 10 of 2013
+    locator: s16(1)(a)-(b)
+    url: https://www.justice.gov.za/legislation/acts/2013-010.pdf
+    file: med-l/lx-sca-2013-10.txt
+    quote: (b) an appeal against any decision of a Division on appeal to it, lies to the Supreme Court of Appeal upon special leave having been granted by the Supreme Court of Appeal; and
+    currency: As above
+  - title: Superior Courts Act 10 of 2013
+    locator: s18(2)
+    url: https://www.justice.gov.za/legislation/acts/2013-010.pdf
+    file: med-l/lx-sca-2013-10.txt
+    quote: the operation and execution of a decision that is an interlocutory order not having the effect of a final judgment, which is the subject of an application for leave to appeal or of an appeal, is not suspended pending the decision of the application or appeal.
+    currency: As above
+  - title: Superior Courts Act 10 of 2013
+    locator: s18(4)(a)
+    url: https://www.justice.gov.za/legislation/acts/2013-010.pdf
+    file: med-l/lx-sca-2013-10.txt
+    quote: (ii) the aggrieved party has an automatic right of appeal to the next highest court; (iii) the court hearing such an appeal must deal with it as a matter of extreme urgency; and (iv) such order will be automatically suspended, pending the outcome of such appeal.
+    currency: As above
+  - title: Constitution of the Republic of South Africa, 1996
+    locator: s168(3)(a)
+    url: https://www.justice.gov.za/legislation/constitution/SAConstitution-web-eng.pdf
+    file: med-l/lx-constitution.txt
+    quote: (3) (a) The Supreme Court of Appeal may decide appeals in any matter arising from the High Court of South Africa or a court of a status similar to the High Court of South Africa, except in respect of labour or competition matters to such an extent as may be determined by an Act of Parliament.
+    currency: local consolidation (lexifina) of the justice.gov.za text with 21 versions to 26 June 2026; s168(3) as substituted by the Seventeenth Amendment (in force 23 August 2013)
+  - title: Constitution of the Republic of South Africa, 1996
+    locator: s167(3)
+    url: https://www.justice.gov.za/legislation/constitution/SAConstitution-web-eng.pdf
+    file: med-l/lx-constitution.txt
+    quote: (a) is the highest court of the Republic; and (b) may decide— (i) constitutional matters; and (ii) any other matter, if the Constitutional Court grants leave to appeal on the grounds that the matter raises an arguable point of law of general public importance which ought to be considered by that Court, and
+    currency: As above
+  - title: Constitution of the Republic of South Africa, 1996
+    locator: s169(1)(b), s173
+    url: https://www.justice.gov.za/legislation/constitution/SAConstitution-web-eng.pdf
+    file: med-l/lx-constitution.txt
+    quote: (b) any other matter not assigned to another court by an Act of Parliament.
+    currency: As above
+  knock_on:
+  - 'Kazi mirror: kazi-legal-za/data/za/statutes/superior-courts.yaml (identical copy)'
+  - 'Not in this finding: superior-courts.yaml s18(3) entry says ''irreversible harm'' and makes ''exceptional circumstances'' part of s18(3); the Act says ''irreparable harm'' (s18(3)) and puts exceptional circumstances in s18(1)-(2)'
+  - sa-court-system.md:19 still calls the Constitutional Court highest 'on all constitutional matters'; s167(3)(a) makes it the highest court outright. Left, as it is not wrong in result
+  confidence: high
+- id: ML04
+  title: 'Magistrates'' courts: limits from 1 June 2014 under s29(1) and (1A); no s46A (MC rule 43A)'
+  verdict: confirmed
+  law: 'The Minister determines the amounts in s29(1) and may set different amounts for district and regional courts (s29(1A)). GN 217 (districts, R200 000) and GN 216 (regional divisions, above R200 000 up to R400 000), GG 37477 of 27 March 2014, apply from 1 June 2014; no later determination was found. s29(1)(a) and (b) are property and ejectment actions, not the two tiers. The Act has no s46A: execution against residential immovable property is governed by Magistrates'' Courts rule 43A (from 22 December 2017), within s66(1)(a).'
+  edits:
+  - path: jurisdictions/za/statutes/magistrates-courts.yaml
+    line: 7
+    current: |2-
+        district_court_monetary_jurisdiction:
+          ref: "Magistrates' Courts Act s29(1)(a)"
+          value: 200000
+          currency: "ZAR"
+          unit: "per claim"
+          effective_from: "2019-07-01"
+          effective_until: null
+          effect: "A district magistrates' court has civil jurisdiction where the claim value does not exceed R200,000."
+          gazette_date: "2019-07-01"
+          note: "Threshold is periodically amended by Government Gazette. Verify current limit before issuing."
+
+        regional_court_monetary_jurisdiction:
+          ref: "Magistrates' Courts Act s29(1)(b)"
+          value: 400000
+          currency: "ZAR"
+          unit: "per claim"
+          effective_from: "2019-07-01"
+          effective_until: null
+          effect: "A regional magistrates' court has civil jurisdiction where the claim value does not exceed R400,000."
+          gazette_date: "2019-07-01"
+          note: "Threshold is periodically amended by Government Gazette. Verify current limit before issuing."
+    proposed: |2-
+        district_court_monetary_jurisdiction:
+          ref: "Magistrates' Courts Act s29(1) read with s29(1A); GN 217, GG 37477"
+          value: 200000
+          currency: "ZAR"
+          unit: "per claim"
+          effective_from: "2014-06-01"
+          effective_until: null
+          effect: "A district magistrates' court has civil jurisdiction where the claim or the value of the matter in dispute does not exceed R200,000 (the amount determined by the Minister for courts for districts under the amount-based paragraphs of s29(1))."
+          gazette_date: "2014-03-27"
+          note: "Threshold is periodically amended by Government Gazette. Verify current limit before issuing."
+
+        regional_court_monetary_jurisdiction:
+          ref: "Magistrates' Courts Act s29(1) read with s29(1A); GN 216, GG 37477"
+          value: 400000
+          currency: "ZAR"
+          unit: "per claim"
+          effective_from: "2014-06-01"
+          effective_until: null
+          effect: "A regional magistrates' court has civil jurisdiction where the claim or the value of the matter in dispute is above R200,000 and does not exceed R400,000. Regional courts also hear divorce, nullity and customary-marriage matters whatever the value (s29(1B))."
+          gazette_date: "2014-03-27"
+          note: "Threshold is periodically amended by Government Gazette. Verify current limit before issuing."
+  - path: jurisdictions/za/statutes/magistrates-courts.yaml
+    line: 43
+    current: |2-
+        execution_against_residential_property:
+          ref: "Magistrates' Courts Act s46A"
+          value: "judicial oversight required"
+          effective_from: null
+          effective_until: null
+          effect: "Execution against a judgment debtor's residential immovable property may only proceed with court authorisation, which requires considering the debtor's circumstances, the availability of alternative means of execution, and proportionality."
+    proposed: |2-
+        execution_against_residential_property:
+          ref: "Magistrates' Courts Rules rule 43A (substituted by GN R1272, GG 41257); Magistrates' Courts Act s66(1)(a)"
+          value: "judicial oversight required"
+          effective_from: "2017-12-22"
+          effective_until: null
+          effect: "The registrar or clerk may not issue a warrant of execution against a judgment debtor's residential immovable property unless a court has ordered execution against it. The court must establish whether the property is the debtor's primary residence and consider alternative means of satisfying the debt, and may not authorise execution against a primary residence unless, having considered all relevant factors, it considers execution warranted (rule 43A(2)). Under the Act, immovable property is executable only if movables are insufficient or the court on good cause so orders (s66(1)(a)). The Act has no s46A; rule 46A is the High Court equivalent."
+  - path: jurisdictions/za/legal-clinic/topics/sa-court-system.md
+    line: 73
+    current: '- **Civil jurisdiction:** Claims up to R200,000 (increased from 27 March 2014 by Government Gazette 37477).'
+    proposed: '- **Civil jurisdiction:** Claims up to R200,000 from 1 June 2014: GN 217, Government Gazette 37477 of 27 March 2014.'
+  sources:
+  - title: GN 217, GG 37477, 27 March 2014 (courts for districts)
+    locator: operative words; Schedule
+    url: https://www.justice.gov.za/legislation/notices/2014/2014-03-27-gg37477_gon217.pdf
+    file: med-l/gon217-2014.txt
+    quote: hereby, with effect from 1 June 2014, determine for the purposes of the section of the said
+    currency: 'No later determination: the justice.gov.za notice lists for 2015-2025 and the current list (2026, as on 29 Nov 2026) were saved (med-l/jus-notices-20*.txt, jus-notice-list.txt) and contain no Magistrates'' Courts Act monetary determination'
+  - title: GN 217, GG 37477, 27 March 2014 (courts for districts)
+    locator: Schedule, s29(1)(a)
+    url: https://www.justice.gov.za/legislation/notices/2014/2014-03-27-gg37477_gon217.pdf
+    file: med-l/gon217-2014.txt
+    quote: Section 29 (1) (a) actions in which is claimed R200 000
+    currency: As above
+  - title: GN 216, GG 37477, 27 March 2014 (regional divisions)
+    locator: operative words; Schedule
+    url: https://www.justice.gov.za/legislation/notices/2014/2014-03-27-gg37477_gon216.pdf
+    file: med-l/gon216-2014.txt
+    quote: 32 of 1944) hereby with effect from 1 June 2014 -
+    currency: As above
+  - title: GN 216, GG 37477, 27 March 2014 (regional divisions)
+    locator: Schedule, s29(1)(a)
+    url: https://www.justice.gov.za/legislation/notices/2014/2014-03-27-gg37477_gon216.pdf
+    file: med-l/gon216-2014.txt
+    quote: Section 29 (1)(a) actions for the delivery or transfer of any Above R200 000 up to R400 000
+    currency: As above
+  - title: Magistrates' Courts Act 32 of 1944
+    locator: s29(1)(a), (1A)
+    url: https://www.justice.gov.za/legislation/acts/1944-032.pdf
+    file: med-l/lx-mca-1944-32.txt
+    quote: (1A) The Minister may determine different amounts contemplated in subsection (1) (a), (b), (d), (f) and (g) in respect of courts for districts and courts for regional divisions.
+    currency: local consolidation (lexifina) of the justice.gov.za text dated 2024-04-03; no later amending Act found
+  - title: Magistrates' Courts Act 32 of 1944
+    locator: 'sections 45-47 (file listing: no s46A)'
+    url: https://www.justice.gov.za/legislation/acts/1944-032.pdf
+    file: med-l/lx-mca-1944-32.txt
+    quote: section-045.md section-046.md section-047.md
+    currency: Listing of the consolidation's section files; s46 is 'Matters beyond the jurisdiction' and there is no s46A
+  - title: Magistrates' Courts Act 32 of 1944
+    locator: s66(1)(a)
+    url: https://www.justice.gov.za/legislation/acts/1944-032.pdf
+    file: med-l/lx-mca-1944-32.txt
+    quote: if there is not found sufficient movable property to satisfy the judgment or order, or the court, on good cause shown, so orders, then against the immovable property
+    currency: As above
+  - title: GN R1272, GG 41257, 17 November 2017 (MC rule 43A substituted)
+    locator: rule 43A(1)-(2); commencement
+    url: https://www.justice.gov.za/legislation/notices/2017/20171117-gg41257_rg10779_gon1272-RBmc.pdf
+    file: lit/n1272.txt
+    quote: A court shall not authorise execution against immovable property which is the primary residence of a judgment debtor unless the court, having considered all relevant factors, considers that execution against such property is warranted.
+    currency: In force 22 December 2017 (rule 8 of the MC schedule). GN R7530 of 29 May 2026 (lit/mcr-gn7530-2026.txt) amended rule 43A(4) and (6) only, from 3 July 2026
+  - title: GN R1272, GG 41257, 17 November 2017
+    locator: MC schedule, commencement
+    url: https://www.justice.gov.za/legislation/notices/2017/20171117-gg41257_rg10779_gon1272-RBmc.pdf
+    file: lit/n1272.txt
+    quote: 8. These rules come into operation on 22 December 2017.
+    currency: As above
+  knock_on:
+  - 'Kazi mirror: kazi-legal-za/data/za/statutes/magistrates-courts.yaml (identical copy)'
+  - 'court-structure-and-procedure.md:16 and :48 state R200,000/R400,000 citing s29: amounts correct, no change'
+  confidence: high
+  second_opinion: 'Perplexity (ask) claimed GN 216/217 ''have been superseded'' by new determinations, but its two citations were the 2014 notices themselves. Rejected: the justice.gov.za notice lists for 2015 to November 2026 show no new Magistrates'' Courts Act monetary determination,.'
+- id: ML05
+  title: Regional courts hear divorces (s29(1B)); Land Court since 5 April 2024; PIE evictions are High Court or magistrates' court
+  verdict: confirmed
+  law: A regional court has jurisdiction in divorce, nullity and customary-marriage matters, with the same jurisdiction as a High Court in those matters (Magistrates' Courts Act s29(1B)); district courts have none. The Land Court Act 6 of 2023 replaced the Land Claims Court from 5 April 2024 (Proc 162 of 2024). PIE evictions go to the High Court or the magistrate's court where the land is (PIE s1 'court'); ESTA evictions go to the Land Court or the magistrate's court (ESTA s1, as amended by the Land Court Act).
+  edits:
+  - path: jurisdictions/za/legal-clinic/topics/sa-court-system.md
+    line: 51
+    current: The High Court has **unlimited civil jurisdiction** and hears matters involving amounts above the Magistrates' Court jurisdiction ceiling (currently R400,000 for Regional Courts) and matters that Magistrates' Courts are prohibited from hearing (e.g., divorces, wills, mental capacity declarations, rehabilitation orders).
+    proposed: The High Court has **unlimited civil jurisdiction** and hears matters involving amounts above the Magistrates' Court jurisdiction ceiling (currently R400,000 for Regional Courts) and matters that Magistrates' Courts may not hear (e.g., wills, mental capacity declarations (MCA s46(2)), rehabilitation orders). District courts cannot hear divorces; regional courts can (MCA s29(1B)).
+  - path: jurisdictions/za/legal-clinic/topics/sa-court-system.md
+    line: 57
+    current: 1. **Divorce** — all divorce matters are heard in the High Court, regardless of the quantum of assets (Divorce Act 70 of 1979).
+    proposed: 1. **Divorce** — heard in the High Court or a regional magistrates' court, whatever the value of the assets; in divorce, nullity and customary-marriage matters a regional court has the same jurisdiction as a High Court (Magistrates' Courts Act s29(1B)). District courts have no divorce jurisdiction.
+  - path: jurisdictions/za/legal-clinic/topics/sa-court-system.md
+    line: 103
+    current: '| Land Claims Court | Restitution of Land Rights Act 22 of 1994 | Land restitution claims, evictions (PIE Act), land reform |'
+    proposed: '| Land Court (Land Claims Court until 5 April 2024) | Land Court Act 6 of 2023 (from 5 April 2024, Proc 162 of 2024) | Land restitution claims, ESTA evictions (with the magistrates'' courts), land reform. PIE evictions go to the High Court or magistrates'' court (PIE s1) |'
+  - path: jurisdictions/za/legal-clinic/topics/sa-court-system.md
+    line: 125
+    current: '| High Court | Unlimited | Original and appeal jurisdiction; exclusive on divorce, wills, insolvency |'
+    proposed: '| High Court | Unlimited | Original and appeal jurisdiction; exclusive on wills, insolvency; divorce shared with regional courts (MCA s29(1B)) |'
+  - path: jurisdictions/za/legal-clinic/topics/sa-court-system.md
+    line: 127
+    current: '| Land Claims Court | — (specialist) | Exclusive jurisdiction over restitution and PIE evictions |'
+    proposed: '| Land Court | — (specialist) | Restitution claims; ESTA evictions with the magistrates'' courts; not PIE evictions |'
+  - path: jurisdictions/za/legal-clinic/topics/sa-court-system.md
+    line: 290
+    current: '| Divorce instruction | Cannot go to Magistrates'' Court (District) | High Court only; Legal Aid Board covers basic divorces |'
+    proposed: '| Divorce instruction | District court has no divorce jurisdiction | Regional court or High Court (MCA s29(1B)); Legal Aid Board covers basic divorces |'
+  - path: jurisdictions/za/litigation-legal/topics/court-structure-and-procedure.md
+    line: 22
+    current: '- **Land Claims Court** — land restitution (Restitution of Land Rights Act)'
+    proposed: '- **Land Court** (replaced the Land Claims Court from 5 April 2024) — land restitution; ESTA evictions with the magistrates'' courts (Land Court Act 6 of 2023)'
+  - path: jurisdictions/za/litigation-legal/practice-profile-template.md
+    line: 438
+    current: '- Land Claims Court — land reform matters'
+    proposed: '- Land Court (Land Claims Court until 5 April 2024) — land restitution and land reform matters (Land Court Act 6 of 2023)'
+  sources:
+  - title: Magistrates' Courts Act 32 of 1944
+    locator: s29(1B)(a)-(b)
+    url: https://www.justice.gov.za/legislation/acts/1944-032.pdf
+    file: med-l/lx-mca-1944-32.txt
+    quote: (1B)(a) A court for a regional division, in respect of causes of action, shall, subject to section 28 (1A), have jurisdiction to hear and determine suits relating to the nullity of a marriage or a civil union and relating to divorce between persons
+    currency: local consolidation (lexifina) of the justice.gov.za text dated 2024-04-03; s29(1B) inserted by Act 31 of 2008; no later amendment found
+  - title: Magistrates' Courts Act 32 of 1944
+    locator: s29(1B)(b)
+    url: https://www.justice.gov.za/legislation/acts/1944-032.pdf
+    file: med-l/lx-mca-1944-32.txt
+    quote: (b) A court for a regional division hearing a matter referred to in paragraph (a) shall have the same jurisdiction as any High Court in relation to such a matter.
+    currency: As above
+  - title: Proclamation 162 of 2024, GG 50448, 5 April 2024
+    locator: commencement of Land Court Act
+    url: https://www.gov.za/sites/default/files/gcis_document/202404/50448rg11688proc162.pdf
+    file: med-l/proc162-2024.txt
+    quote: Under section 38 of the Land Court Act, 2023 (Act No. 6 of 2023), I hereby determine 5 April 2024 as the date on which the said Act, with the exception of section 37 and items 1, 2, 3, 6 and 7 of the Schedule to the Act, shall commence.
+    currency: Commencement proclamation itself; item 8 (ESTA) is not excepted
+  - title: Land Court Act 6 of 2023 (as enacted)
+    locator: Schedule item 8 (ESTA s1 'Court')
+    url: https://www.gov.za/sites/default/files/gcis_document/202310/49372landcourtact62023.pdf
+    file: med-l/lc-2023-6.txt
+    quote: the Land Court established by section 3 of the Land Court Act, 2023, or a Magistrate’s Court in whose area of jurisdiction the land in question is situated
+    currency: In force 5 April 2024 (Proc 162). The Schedule lists no amendment of PIE (Act 19 of 1998)
+  - title: Prevention of Illegal Eviction from and Unlawful Occupation of Land Act 19 of 1998
+    locator: s1 'court'
+    url: https://www.gov.za/documents/prevention-illegal-eviction-and-unlawful-occupation-land-act
+    file: med-l/lc-1998-19.txt
+    quote: (iii) “court” means any division of the High Court or the magistrate’s court in whose area of jurisdiction the land in question is situated;
+    currency: LawCodex text; the Land Court Act Schedule does not amend PIE, and no amendment of the definition was found (see second opinion)
+  knock_on:
+  - litigation-legal/topics/advocacy-and-citation.md:66 (LCC = Land Claims Court) and legal-clinic/topics/sa-legal-research.md:13 are citation/database lists; older judgments keep the LCC name. Left
+  - 'sa-court-system.md:295 (PIE: ''Magistrates'' Court or High Court'') is already right'
+  - 'Not in this finding: sa-court-system.md:81 says regional courts have criminal jurisdiction over ''all offences except treason and murder''; regional courts try murder (Criminal Law Amendment Act 105 of 1997 s51). Needs its own check'
+  confidence: high
+  second_opinion: Perplexity (ask) said PIE's 'court' definition is unamended and that a 2025 Land Court judgment treats PIE eviction jurisdiction as the High Court's and magistrates' courts'. The definition and the Land Court Act Schedule were verified in the Act texts; the Land Court judgment was not opened and is not relied on.
+- id: ML06
+  title: 'Small Claims: juristic persons may be sued (s7(1)); exclusions are s16; GN R6755 only changed fees'
+  verdict: confirmed
+  law: Only a natural person may institute an action; a juristic person may be a party only as defendant (s7(1)); no action lies against the State (s14(2)). Matters beyond jurisdiction are in s16, not s15 (which sets the money limits). GN R6755 of 24 October 2025 amended only Annexure 2 (court fees and sheriffs' fees) of the Rules made by GN R2573 of 7 October 2022, from 28 November 2025; it did not replace the rules.
+  edits:
+  - path: jurisdictions/za/statutes/small-claims.yaml
+    line: 35
+    current: |2-
+        natural_persons_only:
+          ref: "Small Claims Courts Act s14(2)"
+          value: "No action may be instituted against the State in a court"
+          effective_from: null
+          effective_until: null
+          effect: "Only natural persons may bring claims. Companies, close corporations, trusts, and the State are excluded. Claims against the State are not permitted."
+
+        excluded_matters:
+          ref: "Small Claims Courts Act s15"
+          value: "Excluded: divorce, wills, mental capacity, specific performance without damages alternative, defamation, malicious prosecution, wrongful arrest, seduction, breach of promise"
+          effective_from: null
+          effective_until: null
+          effect: "Certain categories of claims are excluded regardless of monetary value, including family law, defamation, and specific performance matters."
+
+        procedural_rules_2025:
+          ref: "Small Claims Courts Rules, GN R.6755 GG 53572 [Perplexity — verify]"
+          value: "New Small Claims Court procedural rules in force from 28 November 2025, replacing previous rules; service and pleading requirements updated [Perplexity — verify]"
+          effective_from: "2025-11-28"
+          effective_until: null
+          effect: "The new Small Claims Court Rules (GN R.6755, GG 53572) commenced 28 November 2025, replacing the previous procedural rules. Service requirements and pleading format are altered. [Perplexity — verify]"
+          gazette_date: "2025-11-28"
+    proposed: |2-
+        natural_persons_only:
+          ref: "Small Claims Courts Act s7(1), (4), s14(2)"
+          value: "Only a natural person may institute an action; a juristic person may be a party only as defendant; no action may be instituted against the State"
+          effective_from: null
+          effective_until: null
+          effect: "Only natural persons may bring claims. Companies, close corporations and other juristic persons may be sued but may not sue (s7(1)); a juristic person is represented by its duly nominated director or other officer (s7(4)). No action may be instituted against the State (s14(2))."
+
+        excluded_matters:
+          ref: "Small Claims Courts Act s16"
+          value: "Excluded: dissolution of a marriage or customary union, wills, mental capacity, specific performance without an alternative claim for damages (save the s16(d) exceptions), perpetual silence, damages for defamation, malicious prosecution, wrongful imprisonment, wrongful arrest, seduction or breach of promise to marry, and interdicts"
+          effective_from: null
+          effective_until: null
+          effect: "Certain categories of claims are excluded regardless of monetary value, including divorce, wills, mental capacity, specific performance, perpetual silence, damages for defamation, malicious prosecution, wrongful imprisonment or arrest, seduction or breach of promise, and interdicts (s16(a)-(g))."
+
+        rules_fee_amendment_2025:
+          ref: "Rules Regulating Matters in Respect of the Small Claims Court (GN R2573, GG 47254, 7 October 2022), as amended by GN R3058 (2023), GN R5125 (2024) and GN R6755 (GG 53572, 24 October 2025)"
+          value: "GN R6755 substituted Annexure 2 Part I (court fees: R3,00 per photocopied A4 page) and Part II (sheriffs' fees and travelling expenses) only"
+          effective_from: "2025-11-28"
+          effective_until: null
+          effect: "From 28 November 2025 the court-fee and sheriff-fee tariffs in Annexure 2 changed. The procedural rules (summons, service, defence, hearing) remain those of GN R2573 of 2022 as amended; GN R6755 did not replace them."
+          gazette_date: "2025-10-24"
+  sources:
+  - title: Small Claims Courts Act 61 of 1984 (Juta consolidation via justice.gov.za)
+    locator: s7(1)
+    url: https://www.justice.gov.za/legislation/acts/1984-061.pdf
+    file: lit/scc.txt
+    quote: (1) Only a natural person may institute an action in a court and, subject to the provisions of section 14 (2), a juristic person may become a party to an action in a court only as defendant.
+    currency: Consolidation downloaded 29 May 2025, amendments listed to Judicial Matters Amendment Act 8 of 2017; GoN 7717 of 2026 changed only the amounts (batch 1, L18)
+  - title: Small Claims Courts Act 61 of 1984
+    locator: s14(2)
+    url: https://www.justice.gov.za/legislation/acts/1984-061.pdf
+    file: lit/scc.txt
+    quote: (2) No action shall be instituted against the State in a court.
+    currency: As above
+  - title: Small Claims Courts Act 61 of 1984
+    locator: s16(f)-(g)
+    url: https://www.justice.gov.za/legislation/acts/1984-061.pdf
+    file: lit/scc.txt
+    quote: in which is sought damages in respect of- (i) defamation; (ii) malicious prosecution; (iii) wrongful imprisonment; (iv) wrongful arrest; (v) seduction; (vi) breach of promise to marry; in which an interdict is sought.
+    currency: As above
+  - title: Small Claims Courts Act 61 of 1984
+    locator: s16(a)
+    url: https://www.justice.gov.za/legislation/acts/1984-061.pdf
+    file: lit/scc.txt
+    quote: (a) in which the dissolution of any marriage, or of a customary union as defined in section 35 of the Black
+    currency: As above
+  - title: GN R6755, GG 53572, 24 October 2025 (Small Claims Court Rules amendment)
+    locator: para 1 definition; paras 2-3; para 4
+    url: https://www.justice.gov.za/legislation/notices/2025/20251024-gg53572rg11899gon6755-RB-SCC.pdf
+    file: med-l/gon6755.txt
+    quote: Small Claims Court published under Government Notice No. R. 2573 of 7 October 2022, R. 3058 of 17 February 2023 and R. 5125 of 16 August 2024.
+    currency: The notice itself; latest Small Claims rules notice on the Rules Board list (lit/rb-notices.txt)
+  - title: GN R6755, GG 53572, 24 October 2025
+    locator: para 2 (Annexure 2 Part I)
+    url: https://www.justice.gov.za/legislation/notices/2025/20251024-gg53572rg11899gon6755-RB-SCC.pdf
+    file: med-l/gon6755.txt
+    quote: Annexure 2 to the Rules is hereby amended by the substitution for Part I of the
+    currency: As above
+  - title: GN R6755, GG 53572, 24 October 2025
+    locator: para 4
+    url: https://www.justice.gov.za/legislation/notices/2025/20251024-gg53572rg11899gon6755-RB-SCC.pdf
+    file: med-l/gon6755.txt
+    quote: 4. These Rules come into operation on 28 November 2025.
+    currency: As above
+  knock_on:
+  - 'Not in this finding: small-claims.yaml no_legal_representation ''value'' is not the text of s7; s7(2) says a party shall appear in person and shall not be represented by any person (subject to s7(4))'
+  - sa-court-system.md:88 already states the s7 rule correctly; :122 'Natural persons only' is shorthand, left
+  - 'Commencement of the 2022 Rules (GN R2573 r28: a date fixed by the Minister) was not confirmed; GN R3058 of 2023 was not opened. The proposal states neither'
+  confidence: high
+- id: ML07
+  title: Without-prejudice rule is common law (CPEA s42), not s21; KLD prescription exception
+  verdict: confirmed
+  law: Civil Proceedings Evidence Act s21 makes false certification of copies an offence; it says nothing about without-prejudice communications. The rule is common law, applied in civil proceedings by s42 (law of evidence in force on 30 May 1961, where the Act is silent). An acknowledgment of liability made in without-prejudice negotiations is admissible solely to show that prescription was interrupted under Prescription Act s14 (KLD Residential [2017] ZASCA 98 para 39).
+  edits:
+  - path: jurisdictions/za/statutes/civil-evidence.yaml
+    line: 14
+    current: |2-
+        without_prejudice_privilege:
+          ref: "Civil Proceedings Evidence Act s21"
+          value: true
+          effective_from: null
+          effective_until: null
+          effect: "Communications made without prejudice for the purpose of settling a dispute are privileged and may not be tendered in evidence to prove admissions, unless both parties consent or the court determines the privilege does not apply."
+          note: "This is a statutory confirmation of the common-law without-prejudice rule. The label 'without prejudice' creates a rebuttable presumption of settlement intent, but the court examines substance over form."
+    proposed: |2-
+        without_prejudice_privilege:
+          ref: "Common law, applied by Civil Proceedings Evidence Act s42"
+          value: true
+          effective_from: null
+          effective_until: null
+          effect: "Communications made without prejudice for the purpose of settling a dispute are privileged and may not be tendered in evidence to prove admissions, unless both parties consent or the court determines the privilege does not apply. Exception: an acknowledgment of liability made in without-prejudice negotiations is admissible solely to prove that prescription was interrupted under Prescription Act s14, not to prove the debt or its amount (KLD Residential CC v Empire Earth Investments 17 (Pty) Ltd [2017] ZASCA 98 para 39)."
+          note: "This is a common-law rule, applied in civil proceedings through s42 (the law of evidence in force on 30 May 1961 applies where the Act and other laws are silent). Section 21 is unrelated (false certification of copies). The label 'without prejudice' creates a rebuttable presumption of settlement intent, but the court examines substance over form."
+  - path: jurisdictions/za/litigation-legal/topics/demands-and-settlement.md
+    line: 54
+    current: '| Source | Common law (confirmed in Civil Proceedings Evidence Act s21) |'
+    proposed: '| Source | Common law (applied in civil proceedings by Civil Proceedings Evidence Act s42) |'
+  - path: jurisdictions/za/litigation-legal/topics/demands-and-settlement.md
+    line: 58
+    current: '| Exceptions | Without-prejudice communications may be used to prove that a settlement was concluded, or on the issue of costs |'
+    proposed: '| Exceptions | Without-prejudice communications may be used to prove that a settlement was concluded, or on the issue of costs. An acknowledgment of liability in a without-prejudice communication is admissible solely to show interruption of prescription (Prescription Act s14; *KLD Residential v Empire Earth* [2017] ZASCA 98 para 39) |'
+  sources:
+  - title: Civil Proceedings Evidence Act 25 of 1965 (as enacted)
+    locator: s21
+    url: https://www.gov.za/sites/default/files/gcis_document/201505/act-25-1965.pdf
+    file: med-l/lc-1965-25.txt
+    quote: 21. Any person who wilfully certifies any document admissible in evidence under this Act, as being a true copy or extract,
+    currency: As-enacted OCR text. The justice.gov.za consolidation (med-l/jus-1965-025.txt, printed 2012) lists amending Acts to Act 49 of 1996, none of which is recorded against s21 or s42; no later amending Act found
+  - title: Civil Proceedings Evidence Act 25 of 1965 (as enacted)
+    locator: s42
+    url: https://www.gov.za/sites/default/files/gcis_document/201505/act-25-1965.pdf
+    file: med-l/lc-1965-25.txt
+    quote: The law of evidence including the law relating to the competency, compellability, examination and cross-examination of witnesses which was in force in respect of civil proceedings on the thirtieth day of May, 1961, shall apply in any case not provided for by this Act or any other law.
+    currency: As above
+  - title: Civil Proceedings Evidence Act 25 of 1965 (justice.gov.za consolidation)
+    locator: amendment list
+    url: https://www.justice.gov.za/legislation/acts/1965-025.pdf
+    file: med-l/jus-1965-025.txt
+    quote: Justice Laws Rationalisation Act 18 of 1996 General Law Amendment Act 49 of 1996
+    currency: Last amending Acts listed
+  - title: KLD Residential CC v Empire Earth Investments 17 (Pty) Ltd (1135/2016) [2017] ZASCA 98 (6 July 2017)
+    locator: para 39 (majority, Lewis JA)
+    url: https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/2-judgments-2017/99-kld-residential-v-empire-earth-investments-1135-2016-2017-zasca-98-6-july-2017?Itemid=0
+    file: med-l/sca-kld-2017-98.txt
+    quote: acknowledgments of liability are made such that, by virtue of s 14 of the Prescription Act, they would interrupt the running of prescription, such acknowledgments should be admissible, even if made without prejudice during settlement negotiations, but solely for the purpose of interrupting prescription.
+    currency: Reportable SCA judgment (Schippers AJA dissenting); no later appeal or overruling found (see second opinion)
+  knock_on:
+  - 'privilege.md:105-109 and litigation practice-profile-template.md:746, :768 call the rule common law and do not cite s21: no change'
+  confidence: high
+  second_opinion: Perplexity (ask) found no Constitutional Court appeal, overruling or qualification of KLD to 2026, while noting it could not prove the negative. The holding was verified in the SCA judgment (para 39, majority); para 39 also says the exception is not absolute and the parties may oust it, which the proposal does not overstate.
+- id: ML08
+  title: 'Contingency Fees Act: s5 is client review, s4 is settlement affidavits; 25% cap only in money claims; family and criminal excluded'
+  verdict: confirmed
+  law: Section 5 lets an aggrieved client refer the agreement or fees to the professional controlling body, which may set aside unreasonable or unjust provisions or fees; it does not void agreements. Section 4 requires affidavits by the practitioner and the client before a settlement offer is accepted, and a settlement in a matter before court must be made an order of court. The success fee may not exceed normal fees by more than 100%; in claims sounding in money the total success fee may not exceed 25% of the amount awarded or obtained, excluding costs (s2(2)). The LPC's rules made under s6 (GenN 525, GG 42739, 4 October 2019, rules 1.12 and 6.7) define that success fee as the whole fee (normal fee plus the additional amount), so the 25% caps the whole fee, not only the uplift; no SCA or Constitutional Court decision on the point was found. 'Proceedings' exclude criminal and family law matters (s1). An agreement not covered by the Act is illegal at common law (Price Waterhouse Coopers v National Potato Co-operative, SCA 2004, para 41).
+  edits:
+  - path: jurisdictions/za/statutes/contingency-fees.yaml
+    line: 13
+    current: '    effect: "The total of any fees payable to the legal practitioner in the event of success may not exceed 25% of the total amount awarded or any amount obtained by the client in consequence of the proceedings, excluding costs."'
+    proposed: '    effect: "In claims sounding in money, the total of any success fee may not exceed 25% of the total amount awarded or any amount obtained by the client in consequence of the proceedings, excluding costs. The success fee is the whole fee charged under an s2(1)(b) agreement (the normal fee plus the additional amount), not only the uplift, and the cap applies to the total fee of all practitioners in the claim (LPC rules under Contingency Fees Act s6, GenN 525, GG 42739, 4 October 2019, rules 1.12, 6.7 and 6.8). No SCA or Constitutional Court decision on this reading was found. The 25% cap does not apply to claims not sounding in money."'
+  - path: jurisdictions/za/statutes/contingency-fees.yaml
+    line: 21
+    current: '    effect: "The total of any fees payable to the legal practitioner in the event of success may not exceed double the fee which that practitioner would normally be entitled to if the matter were not on a contingency basis. The lower of the two caps (25% or double) applies."'
+    proposed: '    effect: "The success fee may not exceed the practitioner''s normal fees by more than 100%, that is, double the fee the practitioner would normally be entitled to. In claims sounding in money the 25% cap also applies, and the lower of the two governs."'
+  - path: jurisdictions/za/statutes/contingency-fees.yaml
+    line: 30
+    current: |2-
+        void_agreements:
+          ref: "Contingency Fees Act s5"
+          value: true
+          effective_from: "1999-04-23"
+          effective_until: null
+          effect: "An agreement that does not comply with the requirements of s2 and s3 is void. A legal practitioner who entered into a void contingency fee agreement may recover only normal fees, or no fees at all depending on the circumstances."
+
+        court_oversight_settlement:
+          ref: "Contingency Fees Act s4"
+          value: true
+          effective_from: "1999-04-23"
+          effective_until: null
+          effect: "Where proceedings subject to a contingency fee agreement are settled, the court must be satisfied the settlement is fair and reasonable having regard to the contingency fee agreement. The court may call for information about the agreement and may review its terms."
+    proposed: |2-
+        void_agreements:
+          ref: "Contingency Fees Act s2(1); Price Waterhouse Coopers Inc v National Potato Co-operative Ltd (SCA 448/02, 1 June 2004) para 41"
+          value: true
+          effective_from: "1999-04-23"
+          effective_until: null
+          effect: "The Act legitimises contingency fee agreements that would otherwise be prohibited by the common law; an agreement between a legal practitioner and client that is not covered by the Act is illegal. The Act itself states no consequence for fees under a non-compliant agreement."
+
+        excluded_proceedings:
+          ref: "Contingency Fees Act s1 ('proceedings')"
+          value: "criminal proceedings and family law matters excluded"
+          effective_from: "1999-04-23"
+          effective_until: null
+          effect: "A contingency fee agreement may be made for proceedings in courts, tribunals and licensing functionaries, including arbitration, but not for criminal proceedings or proceedings in respect of any family law matter."
+
+        client_review:
+          ref: "Contingency Fees Act s5"
+          value: true
+          effective_from: "1999-04-23"
+          effective_until: null
+          effect: "A client aggrieved by any provision of a contingency fee agreement or any fees chargeable under it may refer the agreement or fees to the professional controlling body (or a body or person designated by the Minister), which may review the agreement and set aside any provision or fees it considers unreasonable or unjust."
+
+        court_oversight_settlement:
+          ref: "Contingency Fees Act s4"
+          value: true
+          effective_from: "1999-04-23"
+          effective_until: null
+          effect: "A settlement offer to a party to a contingency fee agreement may be accepted only after the legal practitioner files an affidavit (with the court if the matter is before court, otherwise with the professional controlling body) stating the full settlement terms, an estimate of what trial may yield and of the chances of success, an outline of the practitioner's fees on settlement compared with trial, the reasons for recommending settlement, and that these were explained to and accepted by the client (s4(1)). It must be accompanied by the client's affidavit (s4(2)). A settlement in a matter before court must be made an order of court (s4(3))."
+  sources:
+  - title: Contingency Fees Act 66 of 1997 (justice.gov.za consolidation)
+    locator: s1 'proceedings'
+    url: https://www.justice.gov.za/legislation/acts/1997-066.pdf
+    file: med-l/jus-1997-066.txt
+    quote: but excludes any criminal proceedings or any proceedings in respect of any family law matter;
+    currency: Juta print of 21 May 2009 listing no amending Act; LPA 28 of 2014 s35(12) preserves the Act without amending it; no amending Act found in the LawCodex index (see second opinion)
+  - title: Contingency Fees Act 66 of 1997
+    locator: s2(2)
+    url: https://www.justice.gov.za/legislation/acts/1997-066.pdf
+    file: med-l/jus-1997-066.txt
+    quote: 'shall not exceed such normal fees by more than 100 per cent: Provided that, in the case of claims sounding in money, the total of any such success fee payable by the client to the legal practitioner, shall not exceed 25 per cent of the total amount awarded or any amount obtained by the client in consequence of the proceedings concerned,'
+    currency: As above
+  - title: Contingency Fees Act 66 of 1997
+    locator: s4(1)
+    url: https://www.justice.gov.za/legislation/acts/1997-066.pdf
+    file: med-l/jus-1997-066.txt
+    quote: (1) Any offer of settlement made to any party who has entered into a contingency fees agreement, may be accepted after the legal practitioner has filed an affidavit with the court, if the matter is before court, or has filed an affidavit with the professional controlling body, if the matter is not before court, stating-
+    currency: As above
+  - title: Contingency Fees Act 66 of 1997
+    locator: s4(3)
+    url: https://www.justice.gov.za/legislation/acts/1997-066.pdf
+    file: med-l/jus-1997-066.txt
+    quote: (3) Any settlement made where a contingency fees agreement has been entered into, shall be made an order of court, if the matter was before court.
+    currency: As above
+  - title: Contingency Fees Act 66 of 1997
+    locator: s5(1)-(2)
+    url: https://www.justice.gov.za/legislation/acts/1997-066.pdf
+    file: med-l/jus-1997-066.txt
+    quote: (2) Such professional controlling body or designated body or person may review any such agreement and set aside any provision thereof or any fees claimable in terms
+    currency: As above
+  - title: Price Waterhouse Coopers Inc v National Potato Co-operative Ltd (SCA 448/02, 1 June 2004)
+    locator: para 41
+    url: https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/18-judgements-2004/860-price-waterhouse-coopers-inc-4-others-v-national-potato-co-operative-ltd-case-no-448-02-1-june-2004?Itemid=0
+    file: med-l/sca-pwc-2004.txt
+    quote: Any contingency fee agreement between such parties which is not covered by the Act is therefore illegal.
+    currency: SCA, reportable; restated in Mostert v Nash [2018] ZASCA 62 para 54 (per Perplexity, not opened)
+  - title: Legal Practice Council, Rules made in terms of s6 of the Contingency Fees Act, GenN 525, GG 42739, 4 October 2019
+    locator: rule 1.12
+    url: https://www.justice.gov.za/legislation/notices/2019/20191004-gg42739gen525-LPA-Rules.pdf
+    file: med-rev/gen525/gen525.txt
+    quote: |-
+      To be clear: the entire higher fee to be charged, comprising the normal fee together with the additional amount will constitute the successs fee. The success fee is not just the additional amount, but the total of those two amounts, being the normal fee plus the additional amount.
+    currency: Rules 'made' by the LPC under s6 of the Act (cover letter); only the Rule 4 amendments in the same notice were for comment. Commencement 4 October 2019. No later amendment or withdrawal found (justice.gov.za rules and notices lists; gov.za notices; LawExplorer index lists them as current, support only).
+  - title: Legal Practice Council, Rules made in terms of s6 of the Contingency Fees Act, GenN 525, GG 42739, 4 October 2019
+    locator: rule 6.7
+    url: https://www.justice.gov.za/legislation/notices/2019/20191004-gg42739gen525-LPA-Rules.pdf
+    file: med-rev/gen525/gen525.txt
+    quote: The limitation and cap referred to in Section 2 (2) applies to the total fee charged by a legal practitioner or practitioners in any one claim.
+    currency: As above.
+  - title: Legal Practice Council, Rules made in terms of s6 of the Contingency Fees Act, GenN 525, GG 42739, 4 October 2019
+    locator: rule 6.8
+    url: https://www.justice.gov.za/legislation/notices/2019/20191004-gg42739gen525-LPA-Rules.pdf
+    file: med-rev/gen525/gen525.txt
+    quote: If more than one legal practitioner is entitled to higher than normal fees in terms of a contingency fees agreement, the total of all fees charged shall be subject to the limitation and cap referred to in Section 2 (2) of the Act.
+    currency: As above.
+  knock_on:
+  - 'Kazi mirror: kazi-legal-za/data/za/statutes/contingency-fees.yaml (identical copy)'
+  - 'Not in this finding: formal_requirements (s3) says the agreement must be signed by ''both the legal practitioner and the client'' and must state ''reasons for believing a reasonable prospect of success''; s3(2) requires signature by the client and the attorney, countersigned by any advocate, and s3(3) has no ''reasons'' item (the reasonable-prospects opinion is a s2(1) precondition)'
+  confidence: high
+  fable: |-
+    Fable said the 25% caps the whole fee (normal fee plus uplift), citing LPC rules 1.12 and 6.7 and De Bod v RAF (GP full bench, 7 Nov 2025) para 20, which also puts VAT inside the cap. Verified the rules from the Gazette notice on justice.gov.za; the s2(2) effect now states the whole-fee reading on the rules alone. De Bod could not be opened from an official copy (only legalbrief.co.za and commercial copies; none on judiciary.org.za), and Mkuyana was not opened, so neither is cited and VAT is not addressed.
+  second_opinion: Perplexity (reason) said the 25% applies to the whole enhanced fee (citing Mostert v Nash para 54 and Mkuyana v RAF, a High Court case), that the Act is unamended, and that PwC para 41 holds non-compliant attorney-client agreements illegal. PwC para 41 was verified. It conceded Mostert para 54 only summarised an argument and did not decide the cap, so no appellate decision on the cap's scope was found; the item now relies on the LPC rules (see fable).
+- id: ML09
+  title: 'LPA s86(4) accounts: 5% of the interest goes to the Fidelity Fund (s86(5)(b))'
+  verdict: confirmed
+  law: Interest on a s86(4) investment account must be paid over to the person on whose behalf the money is invested, but 5% of that interest must be paid over to, and vests in, the Legal Practitioners' Fidelity Fund (LPA s86(5)(b)). Interest on s86(2) and (3) accounts goes wholly to the Fund (s86(5)(a)).
+  edits:
+  - path: jurisdictions/za/statutes/lpa.yaml
+    line: 89
+    current: |2-
+        trust_investment_client_instruction:
+          ref: "LPA s86(4)"
+          value: "on a client's instruction, open a separate interest-bearing trust account for that client, with interest accruing to the client"
+          effective_from: null
+          effective_until: null
+          effect: "On the instruction of a person for whom money is held, a trust account practice may open a separate trust savings or interest-bearing account (a 'section 86(4) account') for that person; the interest accrues to that person (the client), not the Fund. This replaces section 78(2A) of the former Attorneys Act."
+          note: "Web-sourced 2026-06-20. Pending attorney confirmation."
+    proposed: |2-
+        trust_investment_client_instruction:
+          ref: "LPA s86(4), (5)(b)"
+          value: "on a client's instruction, open a separate interest-bearing trust account for that client; interest goes to the client, less 5% paid to the Fund"
+          effective_from: null
+          effective_until: null
+          effect: "On the instruction of a person for whom money is held, a trust account practice may open a separate trust savings or other interest-bearing account (a 'section 86(4) account') for investing money held for that person. The interest must be paid over to that person, except that 5% of it must be paid over to, and vests in, the Legal Practitioners' Fidelity Fund (s86(5)(b)). This replaces section 78(2A) of the former Attorneys Act."
+          note: "Web-sourced 2026-06-20. Pending attorney confirmation."
+  sources:
+  - title: Legal Practice Act 28 of 2014
+    locator: s86(4)
+    url: https://www.justice.gov.za/legislation/acts/2014-028.pdf
+    file: med-l/lx-lpa-2014-28.txt
+    quote: (4) A trust account practice may, on the instructions of any person, open a separate trust savings account or other interest-bearing account for the purpose of investing therein any money deposited in the trust account of that practice,
+    currency: local consolidation (lexifina) of the justice.gov.za text dated 2023-05-26; the 2023 Judicial Matters Amendment Act touches the LPA only in a Legal Aid provision (b2a/lc-2023-15); no later amendment of s86 found
+  - title: Legal Practice Act 28 of 2014
+    locator: s86(5)
+    url: https://www.justice.gov.za/legislation/acts/2014-028.pdf
+    file: med-l/lx-lpa-2014-28.txt
+    quote: '(b) subsection (4), be paid over to the person referred to in that subsection: Provided that 5% of the interest accrued on money in terms of this paragraph must be paid over to the Fund and vests in the Fund.'
+    currency: As above
+  knock_on:
+  - 'Kazi mirror: kazi-legal-za/data/za/statutes/lpa.yaml (identical copy)'
+  - 'kazi-legal-za/CLAUDE.md:72 mentions s86(4) investment practice only as a placeholder: no change'
+  - 'Not in this finding: lpa.yaml trust_banking_account cites s86(1) for the duty to keep the account at a Fund-approved bank (that is s86(2); s86(1) only requires a trust account), and trust_interest_to_fund / trust_investment_surplus cite s86(2) and (3) for the interest rule, which is s86(5)(a)'
+  confidence: high
+- id: ML10
+  title: 'Law clinics: registered non-profit entities may also establish them (LPA s34(8)(a)(i))'
+  verdict: confirmed
+  law: Subject to Council approval under the rules, a law clinic may be established by a non-profit juristic entity registered under the Nonprofit Organisations Act whose governing body has a majority of legal practitioners and whose surplus assets go to a similar non-profit on winding-up (s34(8)(a)(i)), or by a university as part of its law faculty (s34(8)(a)(ii)). Both must render services by or under the supervision of attorneys (s34(8)(b)(i)), be accessible to the public and charge nothing beyond disbursements (s34(8)(c)).
+  edits:
+  - path: jurisdictions/za/statutes/lpa.yaml
+    line: 7
+    current: |2-
+        law_clinic_definition:
+          ref: "LPA s34(8)"
+          value: "A law clinic attached to a university faculty of law that renders legal services under supervision of attorneys, accessible to the public, free of charge except disbursements"
+          effective_from: null
+          effective_until: null
+          effect: "Law clinics must be attached to a university, render services under attorney supervision, be publicly accessible, and provide services free of charge (may recover disbursements only)."
+    proposed: |2-
+        law_clinic_definition:
+          ref: "LPA s34(8)"
+          value: "A law clinic established, with Council approval, by a registered non-profit entity whose governing body has a majority of legal practitioners, or by a university as part of its faculty of law; renders legal services by or under the supervision of attorneys, accessible to the public, free of charge except disbursements"
+          effective_from: null
+          effective_until: null
+          effect: "Subject to Council approval under the rules, a law clinic may be established by a non-profit juristic entity registered under the Nonprofit Organisations Act whose founding documents give legal practitioners a majority of its governing body and send remaining assets on winding-up to a non-profit with similar objectives (s34(8)(a)(i)), or by a university as part of its faculty of law (s34(8)(a)(ii)). Either kind must render services by or under the supervision of attorneys, be publicly accessible, and provide services free of charge (may recover disbursements only) (s34(8)(b)-(c))."
+  - path: jurisdictions/za/legal-clinic/topics/clinic-regulatory-framework.md
+    line: 11
+    current: 1. **University attachment** — the clinic must be attached to a university faculty of law, or to an institution offering equivalent legal education recognised by the LPC (LPA s34(8)(a)).
+    proposed: 1. **Establishment** — the clinic must be established, with LPC approval under the rules, either by a non-profit juristic entity registered under the Nonprofit Organisations Act whose governing body has a majority of legal practitioners (LPA s34(8)(a)(i)), or by a university as part of its faculty of law (LPA s34(8)(a)(ii)).
+  - path: jurisdictions/za/legal-clinic/topics/clinic-regulatory-framework.md
+    line: 13
+    current: 3. **Public accessibility** — the clinic must be accessible to members of the public, ensuring that the target population (indigent or otherwise underserved) can actually obtain its services (LPA s34(8)(a)).
+    proposed: 3. **Public accessibility** — the clinic must be accessible to members of the public, ensuring that the target population (indigent or otherwise underserved) can actually obtain its services (LPA s34(8)(c)(i)).
+  - path: jurisdictions/za/legal-clinic/topics/clinic-regulatory-framework.md
+    line: 40
+    current: '| Compliance with LPA s34(8)(a) | Rule 36.1(a) | University attachment, public accessibility, free services |'
+    proposed: '| Compliance with LPA s34(8)(a) | Rule 36.1(a) | Established by a registered non-profit entity or a university law faculty; public accessibility, free services |'
+  sources:
+  - title: Legal Practice Act 28 of 2014
+    locator: s34(8)(a)
+    url: https://www.justice.gov.za/legislation/acts/2014-028.pdf
+    file: med-l/lx-lpa-2014-28.txt
+    quote: (8) (a) Subject to the approval of the Council in terms of the rules, a law clinic may be established by— (i) a non-profit juristic entity registered in terms of the Non-profit Organisations Act, 1997 (Act 71 of 1997), to conduct a legal practice if, in terms of its founding documents— (aa) the majority of its members of its governing body is comprised of legal practitioners; and
+    currency: local consolidation (lexifina) of the justice.gov.za text dated 2023-05-26; no later amendment of s34 found
+  - title: Legal Practice Act 28 of 2014
+    locator: s34(8)(a)(ii)
+    url: https://www.justice.gov.za/legislation/acts/2014-028.pdf
+    file: med-l/lx-lpa-2014-28.txt
+    quote: (ii) any university in the Republic if it is constituted and governed as part of the faculty of law at that university, and is subject to the provisions of paragraphs (b) and (c).
+    currency: As above
+  - title: Legal Practice Act 28 of 2014
+    locator: s34(8)(c)
+    url: https://www.justice.gov.za/legislation/acts/2014-028.pdf
+    file: med-l/lx-lpa-2014-28.txt
+    quote: (c) Legal services rendered by a law clinic referred to in paragraph (a)— (i) must be accessible to the public; and
+    currency: As above
+  knock_on:
+  - 'Kazi mirror: kazi-legal-za/data/za/statutes/lpa.yaml (identical copy)'
+  - clinic-regulatory-framework.md:26 ('The university's accreditation status') and the practice-profile template title ('University Law Clinic Practice Profile') assume a university clinic; accurate for university users, left
+  - 'lpc-rules.yaml:9-12 cite s34(8)(a) without saying university: no change needed'
+  - Rule 36.1(a) of the LPC Rules was not re-read; the row edit at :40 only corrects what s34(8)(a) requires
+  confidence: high
+- id: ML11
+  title: 'Bail table: Schedule 1 is not a bail category; Schedule 5 onus is interests of justice, Schedule 6 exceptional circumstances'
+  verdict: confirmed
+  law: For a Schedule 6 offence the accused must adduce evidence satisfying the court that exceptional circumstances exist which in the interests of justice permit release (CPA s60(11)(a)); for Schedule 5 (not Schedule 6), that the interests of justice permit release (s60(11)(b)); the same onus as Schedule 5 applies to domestic-relationship and protection-order offences (s60(11)(c), s59(1)(a)(ii)-(iii)). Otherwise the accused is entitled to bail if the court is satisfied the interests of justice permit (s60(1)(a)). Schedule 1 lists offences for arrest without warrant and includes murder, rape and robbery; it is not a 'minor offences' bail tier.
+  edits:
+  - path: jurisdictions/za/legal-clinic/topics/clinic-practice-areas.md
+    line: 152
+    current: |-
+      | Schedule | Bail authority | Onus |
+      |---|---|---|
+      | Schedule 1 (minor offences) | Any court | State to show why bail refused |
+      | Schedule 5 (serious offences e.g., GBH, robbery) | Magistrate or judge | Accused must show exceptional circumstances / interests of justice |
+      | Schedule 6 (very serious e.g., murder, rape, treason) | Magistrate or judge | Accused must show exceptional circumstances why interests of justice permit release |
+    proposed: |-
+      | Schedule | Bail authority | Onus |
+      |---|---|---|
+      | Offences not in Schedule 5 or 6 | Any court | No reverse onus: the accused is entitled to bail if the court is satisfied that the interests of justice permit (s60(1)(a)). Schedule 1 is not a bail tier; it lists offences for arrest without warrant and includes murder, rape and robbery |
+      | Offences against a person in a domestic relationship, or breaching a protection order (s59(1)(a)(ii)-(iii)) | Magistrate or judge | Accused must adduce evidence satisfying the court that the interests of justice permit release (s60(11)(c)) |
+      | Schedule 5 (e.g., murder or rape not in Schedule 6, attempted murder involving grievous bodily harm) | Magistrate or judge | Accused must adduce evidence satisfying the court that the interests of justice permit release (s60(11)(b)) |
+      | Schedule 6 (e.g., planned or premeditated murder, rape of a child under 16, robbery with a firearm) | Magistrate or judge | Accused must adduce evidence satisfying the court that exceptional circumstances exist which in the interests of justice permit release (s60(11)(a)) |
+  sources:
+  - title: Criminal Procedure Act 51 of 1977
+    locator: s60(11)(a)
+    url: https://www.justice.gov.za/legislation/acts/1977-051.pdf
+    file: med-l/lx-cpa-1977-51.txt
+    quote: (a) referred to in Schedule 6, the court shall order that the accused be detained in custody until he or she is dealt with in accordance with the law, unless the accused, having been given a reasonable opportunity to do so, adduces evidence which satisfies the court that exceptional circumstances exist which in the interests of justice permit his or her release;
+    currency: local consolidation (lexifina) of the justice.gov.za text dated 2024-04-03. Perplexity reported Act 16 of 2023 amendments to Schedules 5 and 6 awaiting proclamation; not verified, and the examples used are core entries
+  - title: Criminal Procedure Act 51 of 1977
+    locator: s60(11)(b)
+    url: https://www.justice.gov.za/legislation/acts/1977-051.pdf
+    file: med-l/lx-cpa-1977-51.txt
+    quote: (b) referred to in Schedule 5, but not in Schedule 6, the court shall order that the accused be detained in custody until he or she is dealt with in accordance with the law, unless the accused, having been given a reasonable opportunity to do so, adduces evidence which satisfies the court that the interests of justice permit his or her release; or
+    currency: As above
+  - title: Criminal Procedure Act 51 of 1977
+    locator: s60(11)(c)
+    url: https://www.justice.gov.za/legislation/acts/1977-051.pdf
+    file: med-l/lx-cpa-1977-51.txt
+    quote: (c) contemplated in section 59 (1) (a) (ii) or (iii), the court shall order that the accused be detained in custody
+    currency: As above
+  - title: Criminal Procedure Act 51 of 1977
+    locator: s60(1)(a)
+    url: https://www.justice.gov.za/legislation/acts/1977-051.pdf
+    file: med-l/lx-cpa-1977-51.txt
+    quote: be entitled to be released on bail at any stage preceding his or her conviction in respect of such offence, if the court is satisfied that the interests of justice so permit.
+    currency: As above
+  - title: Criminal Procedure Act 51 of 1977
+    locator: Schedule 1
+    url: https://www.justice.gov.za/legislation/acts/1977-051.pdf
+    file: med-l/lx-cpa-1977-51.txt
+    quote: '# Schedule 1 (Sections 40 and 42) Treason. Sedition. Public violence. Murder. Culpable homicide.'
+    currency: As above
+  - title: Criminal Procedure Act 51 of 1977
+    locator: Schedule 5
+    url: https://www.justice.gov.za/legislation/acts/1977-051.pdf
+    file: med-l/lx-cpa-1977-51.txt
+    quote: Treason. Murder. Attempted murder involving the infliction of grievous bodily harm.
+    currency: As above
+  - title: Criminal Procedure Act 51 of 1977
+    locator: Schedule 6
+    url: https://www.justice.gov.za/legislation/acts/1977-051.pdf
+    file: med-l/lx-cpa-1977-51.txt
+    quote: Robbery, involving— (a) the use by the accused or any co-perpetrators or participants of a firearm;
+    currency: As above
+  knock_on:
+  - criminal-procedure.yaml:12 ('Schedule 5 and 6 offences have reverse onus') is right; no change
+  - '''Bail authority'' column left as it was; for Schedule 6 the first bail application must be heard by a magistrate''s court unless the DPP directs a regional court (s50(6)(c))'
+  confidence: high
