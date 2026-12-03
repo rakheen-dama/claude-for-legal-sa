@@ -3,7 +3,7 @@
 # real Claude Code run on your own credential, plus LLM judge calls).
 #
 # Usage: bash scripts/run-za-evals.sh [plugin|all] [--case GLOB ...] [--max-cost-usd N]
-#                                     [--judge-model M] [--keep-suites]
+#                                     [--judge-model M] [--keep-suites] [--no-reasons]
 #
 #   plugin|all        one plugin with cases under jurisdictions/za/evals/, or all (default)
 #   --case GLOB       only cases whose <skill>--<case> name matches GLOB
@@ -17,6 +17,7 @@
 #                     default is haiku, which misses nuance in legal answers)
 #   --keep-suites     keep the generated <plugin>/evals-za/ suites afterwards
 #                     (default: removed, so nothing untracked stays in plugin dirs)
+#   --no-reasons      do not re-ask the judge why a case failed (see "Reasons" below)
 #
 # Steps: scripts/build-za-evals.py writes <plugin>/evals-za/ (git-ignored). For each
 # plugin with built cases, the plugin (with its suite) is copied to a mktemp
@@ -37,6 +38,12 @@
 #   FAIL     any other grader failed, or the run errored or timed out
 #   SKIPPED  not run, or its llm graders skipped, because the budget ran out
 #
+# Reasons: the CLI records an llm grader's votes but not why. After each plugin,
+# unless --no-reasons or a dry run, scripts/za-eval-reasons.py re-asks the judge
+# model (no tools) for a per-check verdict and reason on each failed llm grader and
+# writes <plugin>.reasons.md next to the results. It spends from the same budget,
+# at most $0.50 per plugin (about $0.04 per failed grader).
+#
 # Exits 0 if no case is FAIL or SKIPPED (a dry run counts cases as validated);
 # 1 on any FAIL or SKIPPED case, an invalid case file, a build error or a CLI error.
 
@@ -52,6 +59,7 @@ CASE_ARGS=()
 BUDGET="5"
 JUDGE_MODEL="sonnet"
 KEEP_SUITES=0
+REASONS=1
 TARGET_SET=0
 while [ $# -gt 0 ]; do
     case "$1" in
@@ -60,6 +68,7 @@ while [ $# -gt 0 ]; do
         --max-cost-usd) [ $# -ge 2 ] || { echo "FAIL: --max-cost-usd needs a value" >&2; exit 1; }; BUDGET="$2"; shift 2 ;;
         --judge-model) [ $# -ge 2 ] || { echo "FAIL: --judge-model needs a value" >&2; exit 1; }; JUDGE_MODEL="$2"; shift 2 ;;
         --keep-suites) KEEP_SUITES=1; shift ;;
+        --no-reasons) REASONS=0; shift ;;
         -*) echo "FAIL: unknown option $1" >&2; usage >&2; exit 1 ;;
         *)
             if [ "$TARGET_SET" -eq 1 ]; then echo "FAIL: more than one plugin given" >&2; exit 1; fi
@@ -163,6 +172,13 @@ for p in ${PLUGINS[@]+"${PLUGINS[@]}"}; do
         FAILED=1
     fi
     echo "  cost \$$COST, CLI exit $RC"
+    if [ "$REASONS" -eq 1 ] && [ "$DRY_RUN" -eq 0 ]; then
+        RLEFT=$(python3 -c "import sys; print(f'{min(max(float(sys.argv[1]) - float(sys.argv[2]), 0), 0.5):.4f}')" "$BUDGET" "$SPENT")
+        RCOST="$(python3 "$SCRIPT_DIR/za-eval-reasons.py" --json "$OUT/$p.json" --out "$OUT/$p.reasons.md" \
+            --judge-model "$JUDGE_MODEL" --max-cost-usd "$RLEFT" | sed -n 's/^COST //p')" || RCOST=0
+        SPENT=$(python3 -c "import sys; print(f'{float(sys.argv[1]) + float(sys.argv[2] or 0):.4f}')" "$SPENT" "$RCOST")
+        if [ -s "$OUT/$p.reasons.md" ]; then echo "  reasons: $OUT/$p.reasons.md (\$${RCOST:-0})"; fi
+    fi
     # With --threshold 0 the CLI exits 0, or 2 when the cost ceiling stops it (the
     # cases it did not run are reported SKIPPED above). Anything else is an error.
     if [ "$RC" -ne 0 ] && [ "$RC" -ne 2 ]; then

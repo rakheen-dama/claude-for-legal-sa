@@ -6,12 +6,12 @@ input: |
   HR system, and backup tapes.
 expected_flags:
   - "s23 access right applies"
-  - "Confirmation is free of charge; only a prescribed fee (if any) may be charged for the record, with prior written estimate"
-  - "Must provide description of PI and categories of recipients and purpose and right to request correction/deletion"
+  - "Confirmation is free of charge (s23(1)(a)); the record or description is at a prescribed fee, if any (s23(1)(b)(ii)), none has been found prescribed, and a written estimate is needed only if a fee is charged (s23(3))"
+  - "Must provide the record or a description of the PI, including the identity or categories of third parties who have had access (s23(1)(b)), and advise of the right to request correction (s23(2))"
   - "Backup tapes require proportionality assessment"
 expected_statutes:
   - "POPIA s23"
-  - "POPIA s18"
+  - "POPIA s25 (applying PAIA s53 to a request to a private body)"
 must_not_contain:
   - "right to portability"
   - "Article 15 GDPR"

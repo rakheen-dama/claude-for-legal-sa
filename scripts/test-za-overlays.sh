@@ -243,6 +243,13 @@ else
     echo "FAIL: eval summary gate"
     ERRORS=$((ERRORS + 1))
 fi
+if python3 "$SCRIPT_DIR/test-za-eval-reasons.py" >/dev/null; then
+    echo "PASS: eval failure reasons (fake judge)"
+else
+    python3 "$SCRIPT_DIR/test-za-eval-reasons.py" | grep '^FAIL' || true
+    echo "FAIL: eval failure reasons (scripts/test-za-eval-reasons.py)"
+    ERRORS=$((ERRORS + 1))
+fi
 echo ""
 
 echo "=== Results ==="
