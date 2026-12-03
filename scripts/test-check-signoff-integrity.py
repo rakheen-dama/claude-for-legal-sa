@@ -67,6 +67,15 @@ def main():
          [added_item, item("A3", DUP.strip(), "ref: \"Replacement reference line, GN 9 GG 9\"")],
          [{"id": "A1", "path": "doc.md", "missing": "ref: \"Duplicated reference line",
            "superseded_by": "A3", "reason": "A3 replaced the reference."}], 0),
+        ("superseded piece with a copy after the edit does not displace its neighbours",
+         ANCHOR + "\n" + ADDED.replace(DUP, "ref: \"Replacement reference line, GN 9 GG 9\"\n") + "## Later\n" + DUP,
+         [added_item, item("A3", DUP.strip(), "ref: \"Replacement reference line, GN 9 GG 9\"")],
+         [{"id": "A1", "path": "doc.md", "missing": "ref: \"Duplicated reference line",
+           "superseded_by": "A3", "reason": "A3 replaced the reference."}], 0),
+        ("piece deleted while its text survives inside the previous line",
+         ANCHOR + "\nSee the duplicated reference line GN 1 GG 2 and the notice.\n",
+         [item("A4", ANCHOR, ANCHOR + "\nSee the duplicated reference line GN 1 GG 2 and the notice.\n"
+                             "the duplicated reference line GN 1 GG 2\n")], None, 1),
     ]
     failed = 0
     for name, text, items, sup, want in cases:

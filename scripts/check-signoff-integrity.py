@@ -22,12 +22,13 @@ changed only such lines checks nothing.
 Item ids must be unique across all sheets; a duplicate id fails.
 
 Order: the added pieces of one edit must be found in the file in their
-approved order, each at or after the start of the previous one (pieces overlap
-when short lines are extended), and a piece identical to the one before it
-must be a separate occurrence. So a piece whose text also occurs elsewhere in
-the file is pinned between its neighbours: deleting or moving it at its
-approved place fails even though a copy survives elsewhere. A piece out of
-place is treated like a missing one (a superseded.yaml entry can explain it).
+approved order, each after the end of the previous one (or after its start,
+when the two share lines because a short line was extended). So a piece whose
+text also occurs elsewhere in the file is pinned between its neighbours:
+deleting or moving it at its approved place fails even though a copy survives
+elsewhere. A piece out of place is treated like a missing one (a
+superseded.yaml entry can explain it); an exempted piece is checked only
+between its neighbours and does not move the search.
 
 Limitation: the first and last piece of an edit are pinned on one side only,
 and an edit with a single piece not at all; such a piece can still be deleted
@@ -65,14 +66,19 @@ def norm(s):
     return re.sub(r"\s+", " ", s).strip()
 
 
+class Piece(str):
+    """A piece of approved text; `joined` is True when it shares lines with the previous piece."""
+    joined = False
+
+
 def split_lines(text):
     """Non-blank normalised lines; each alphanumeric line becomes a piece.
 
     A line shorter than MIN_LEN is extended with the preceding line(s) (or, at the
     start of the text, the following ones) so the match is meaningful. Pure
     punctuation lines (YAML/table rules) are never pieces of their own. A piece
-    identical to the previous one and built from overlapping lines is dropped,
-    so identical consecutive pieces always stand for separate occurrences.
+    that shares lines with the previous one (through that extension) is marked
+    `joined`.
     """
     lines = [norm(l) for l in text.splitlines() if l.strip()]
     pieces, prev_hi = [], -1
@@ -87,11 +93,37 @@ def split_lines(text):
             else:
                 hi += 1
                 buf += " " + lines[hi]
-        if pieces and buf == pieces[-1] and lo <= prev_hi:
-            continue  # same lines as the previous piece (an extension artefact), not a second copy
-        pieces.append(buf)
+        piece = Piece(buf)
+        piece.joined = lo <= prev_hi
+        pieces.append(piece)
         prev_hi = hi
     return pieces
+
+
+def place(text, pieces, is_exempt):
+    """Where each added piece is found at its approved place, or None.
+
+    Pieces that are not exempt are placed in order: a piece is searched for
+    from the start of the previous placed piece when it shares lines with it,
+    otherwise from that piece's end. An exempt piece does not move the cursor;
+    it counts as placed only if found between its placed neighbours.
+    """
+    at, start, end = [None] * len(pieces), 0, 0
+    for i, piece in enumerate(pieces):
+        if is_exempt(piece):
+            continue
+        prev_placed = i > 0 and at[i - 1] is not None
+        j = text.find(piece, start if (prev_placed and getattr(piece, "joined", False)) else end)
+        if j >= 0:
+            at[i], start, end = j, j, j + len(piece)
+    for i, piece in enumerate(pieces):
+        if not is_exempt(piece):
+            continue
+        lo = max([at[k] for k in range(i) if at[k] is not None], default=0)
+        hi = min([at[k] + len(pieces[k]) for k in range(i + 1, len(pieces)) if at[k] is not None], default=len(text))
+        j = text.find(piece, lo)
+        at[i] = j if 0 <= j and j + len(piece) <= hi else None
+    return at
 
 
 def drop_review_lines(text):
@@ -202,20 +234,18 @@ def run(root):
                 cache[path] = norm(f.read_text()) if f.is_file() else None
             kind, pieces = added_pieces(edit.get("current"), edit.get("proposed"),
                                         yaml_path=path.endswith((".yaml", ".yml")))
-            pos, prev = 0, None  # added pieces must appear in order: each at or after the previous one
-            for piece in pieces:
+            text = cache[path]
+
+            def keys_for(piece):
+                return [k for k in exempt if k[0] == iid and k[1] == path and piece.startswith(k[2])]
+
+            if text is not None and kind == "added":
+                found = [a is not None for a in place(text, pieces, lambda p: bool(keys_for(p)))]
+            else:
+                found = [text is not None and piece not in text for piece in pieces]
+            for piece, ok in zip(pieces, found):
                 checked += 1
-                text = cache[path]
-                if text is None:
-                    ok = False
-                elif kind == "deleted":
-                    ok = piece not in text
-                else:
-                    at = text.find(piece, pos + (piece == prev))
-                    ok = at >= 0
-                    if ok:
-                        pos, prev = at, piece
-                keys = [k for k in exempt if k[0] == iid and k[1] == path and piece.startswith(k[2])]
+                keys = keys_for(piece)
                 if ok:
                     for k in keys:
                         problems.append((iid, sheet, path, piece[:80], "stale exemption: text is present again; remove it"))
