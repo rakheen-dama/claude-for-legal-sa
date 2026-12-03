@@ -14,7 +14,7 @@
 
         - item: "LPA regulations 4A and 4B (community service hours): implementation postponed by the LPC and referred back to the Department of Justice (GN R3778, GG 49104, 11 August 2023)"
           type: regulation
-          status: "In operation since 11 August 2023, but the LPC postponed implementation (notices of 5 December 2023 and 2 December 2024) and on 21 July 2025 referred the regulations back to the Department of Justice. No implementation date or amendment found"
+          status: "In operation since 11 August 2023, but the LPC postponed implementation (notices of 5 December 2023 and 2 December 2024) and on 21 July 2025 referred the regulations back to the Department of Justice. No implementation date or amendment found; the draft Legal Practice Amendment Bill, 2026 (GG 55166) would revise the community service provisions"
           expected_effect: >
             Candidate legal practitioners would have to record at least 8 hours and practising legal
             practitioners at least 40 hours of community service a year. Until the LPC announces an
@@ -60,6 +60,16 @@
     quote: The Council has therefore referred the matter back to the Department of Justice and Correctional Services for further
       consideration.
     currency: Latest notice KF01 found (searched to 3 December 2026).
+  - title: Draft Legal Practice Amendment Bill, 2026 (GN 4088, GG 55166, 7 August 2026)
+    locator: long title
+    url: https://www.justice.gov.za/legislation/invitations/20260807-gg55166gon4088-LPA-Bill-2026.pdf
+    file: u-w/gg55166-lpab.txt
+    quote: "to revise the \nprovisions relating to community service"
+    currency: Draft Bill for comment (already on the watchlist as UW22); not law.
+  second_opinion: Fable (2026-12-03) agreed with KF01 and suggested noting that the draft Legal Practice Amendment Bill, 2026
+    proposes to revise the community service provisions; the lead added this to the status from the saved Bill text. Fable
+    also found that an LPC report to the Minister of 22 May 2026 speaks of operationalising the regulations in 2025, which
+    conflicts with the LPC notices; the entry therefore asks for a quarterly check rather than stating a date.
   knock_on:
   - The quarterly next_check is a lead's choice (no scheduled event); za-due.py will list it from February 2027.
   confidence: high

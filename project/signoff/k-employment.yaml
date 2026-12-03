@@ -276,8 +276,15 @@
   - path: jurisdictions/za/employment-legal/topics/dismissal.md
     line: 237
     current: This applies only to retrenchment as defined in the Income Tax Act — not to resignation or dismissal for misconduct.
-    proposed: 'This applies only to a "severance benefit" as defined in s1(1) of the Income Tax Act: a lump sum from the employer on the termination or loss of employment where the employee is 55 or older, is permanently incapable of working because of sickness, accident, injury or infirmity, or loses the job because the employer stops (or intends to stop) trading or reduces staff. Leave pay, notice pay and bonuses are not part of it.'
+    proposed: 'This applies only to a "severance benefit" as defined in s1(1) of the Income Tax Act: a lump sum from the employer on the termination or loss of employment where the employee is 55 or older, is permanently incapable of working because of sickness, accident, injury or infirmity, or loses the job because the employer stops (or intends to stop) trading or reduces staff. It does not apply to an employee who at any time held more than 5% of the issued shares or members'' interest in the employer. Leave pay, notice pay and bonuses are not part of it.'
+  second_opinion: Fable (2026-12-03) agreed and noted that the proposal omitted SARS's exclusion of anyone who at any time held more than 5% of the shares or members' interest; the lead added that sentence from the saved SARS page. Fable also reported that the Taxation Laws Amendment Act 2026 added "associated institution" to the opening words of the definition from 1 March 2026 (seen on a secondary site only; no change of substance here).
   sources:
+  - title: SARS, Tax and retrenchment (web page)
+    locator: exclusion of holders of more than 5% of shares
+    url: https://www.sars.gov.za/individuals/tax-during-all-life-stages-and-events/tax-and-retrenchment/
+    file: med-e1/sars-tax-and-retrenchment.txt
+    quote: "You will not qualify for the tax concession in respect of severance benefits if you at any time held more than 5% of the issued shares or member’s interest in the company paying you the severance benefit."
+    currency: Current SARS page (saved for ME09, December 2026); added by the lead after the Fable second opinion pointed out the omission.
   - title: SARS, Guide for Employers in respect of Employees' Tax (2026 tax year), PAYE-GEN-01-G20
     locator: para 12.5, quoting the s1 definition of 'severance benefit'
     url: https://www.sars.gov.za/wp-content/uploads/Ops/Guides/PAYE-GEN-01-G20-Guide-for-Employers-iro-Employees-Tax-for-2026-External-Guide.pdf

@@ -385,6 +385,12 @@ Notes:
 
 **Rule:** A 'severance benefit' (Income Tax Act s1(1)) is a lump sum from the employer for the relinquishment, termination, loss, repudiation, cancellation or variation of employment where the employee is 55 or older, is permanently incapable of the work through sickness, accident, injury or infirmity, or loses the job because the employer ceases (or intends to cease) the trade or reduces staff generally or in a class. Leave pay, notice pay and bonuses are excluded.
 
+**Source:** [SARS, Tax and retrenchment (web page)](https://www.sars.gov.za/individuals/tax-during-all-life-stages-and-events/tax-and-retrenchment/) exclusion of holders of more than 5% of shares
+
+> You will not qualify for the tax concession in respect of severance benefits if you at any time held more than 5% of the issued shares or member’s interest in the company paying you the severance benefit.
+
+*Current because:* Current SARS page (saved for ME09, December 2026); added by the lead after the Fable second opinion pointed out the omission.
+
 **Source:** [SARS, Guide for Employers in respect of Employees' Tax (2026 tax year), PAYE-GEN-01-G20](https://www.sars.gov.za/wp-content/uploads/Ops/Guides/PAYE-GEN-01-G20-Guide-for-Employers-iro-Employees-Tax-for-2026-External-Guide.pdf) para 12.5, quoting the s1 definition of 'severance benefit'
 
 > Person has attained the age of 55 years;
@@ -425,10 +431,12 @@ Notes:
 
 ````diff
 - This applies only to retrenchment as defined in the Income Tax Act — not to resignation or dismissal for misconduct.
-+ This applies only to a "severance benefit" as defined in s1(1) of the Income Tax Act: a lump sum from the employer on the termination or loss of employment where the employee is 55 or older, is permanently incapable of working because of sickness, accident, injury or infirmity, or loses the job because the employer stops (or intends to stop) trading or reduces staff. Leave pay, notice pay and bonuses are not part of it.
++ This applies only to a "severance benefit" as defined in s1(1) of the Income Tax Act: a lump sum from the employer on the termination or loss of employment where the employee is 55 or older, is permanently incapable of working because of sickness, accident, injury or infirmity, or loses the job because the employer stops (or intends to stop) trading or reduces staff. It does not apply to an employee who at any time held more than 5% of the issued shares or members' interest in the employer. Leave pay, notice pay and bonuses are not part of it.
 ````
 
 **Also affects:** Edits only the last sentence of dismissal.md:237; the R550,000 text approved under ME09 is unchanged.; Dropping 'not to resignation': a lump sum paid by the employer on the relinquishment of employment by an employee aged 55 or older can be a severance benefit.; The 5% shareholder exclusion is not added (SARS sources attach it to the redundancy limb; the Act itself was not opened).
+
+**Second opinions:** Fable (2026-12-03) agreed and noted that the proposal omitted SARS's exclusion of anyone who at any time held more than 5% of the shares or members' interest; the lead added that sentence from the saved SARS page. Fable also reported that the Taxation Laws Amendment Act 2026 added "associated institution" to the opening words of the definition from 1 March 2026 (seen on a secondary site only; no change of substance here).
 
 - [ ] Approve  - [ ] Approve with changes  - [ ] Reject
 
@@ -4989,6 +4997,13 @@ Notes:
 
 *Current because:* Latest notice KF01 found (searched to 3 December 2026).
 
+**Source:** [Draft Legal Practice Amendment Bill, 2026 (GN 4088, GG 55166, 7 August 2026)](https://www.justice.gov.za/legislation/invitations/20260807-gg55166gon4088-LPA-Bill-2026.pdf) long title
+
+> to revise the 
+> provisions relating to community service
+
+*Current because:* Draft Bill for comment (already on the watchlist as UW22); not law.
+
 `jurisdictions/za/watchlist.yaml:None`
 
 ````diff
@@ -4997,7 +5012,7 @@ Notes:
 + 
 +   - item: "LPA regulations 4A and 4B (community service hours): implementation postponed by the LPC and referred back to the Department of Justice (GN R3778, GG 49104, 11 August 2023)"
 +     type: regulation
-+     status: "In operation since 11 August 2023, but the LPC postponed implementation (notices of 5 December 2023 and 2 December 2024) and on 21 July 2025 referred the regulations back to the Department of Justice. No implementation date or amendment found"
++     status: "In operation since 11 August 2023, but the LPC postponed implementation (notices of 5 December 2023 and 2 December 2024) and on 21 July 2025 referred the regulations back to the Department of Justice. No implementation date or amendment found; the draft Legal Practice Amendment Bill, 2026 (GG 55166) would revise the community service provisions"
 +     expected_effect: >
 +       Candidate legal practitioners would have to record at least 8 hours and practising legal
 +       practitioners at least 40 hours of community service a year. Until the LPC announces an
@@ -5012,6 +5027,8 @@ Notes:
 ````
 
 **Also affects:** The quarterly next_check is a lead's choice (no scheduled event); za-due.py will list it from February 2027.
+
+**Second opinions:** Fable (2026-12-03) agreed with KF01 and suggested noting that the draft Legal Practice Amendment Bill, 2026 proposes to revise the community service provisions; the lead added this to the status from the saved Bill text. Fable also found that an LPC report to the Minister of 22 May 2026 speaks of operationalising the regulations in 2025, which conflicts with the LPC notices; the entry therefore asks for a quarterly check rather than stating a date.
 
 - [ ] Approve  - [ ] Approve with changes  - [ ] Reject
 

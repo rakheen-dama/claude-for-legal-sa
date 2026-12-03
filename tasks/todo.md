@@ -25,8 +25,8 @@ Status: Phase 0 done on branch `fix/za-overlay-delivery` except the open items b
 - [ ] LOW rows and the knock-on notes in the sign-off sheets: K batch (branch `fix/za-low-rows`).
   - [x] Triage 2026-12-03: 527 knock-on notes checked against main a999861; 79 still outstanding, about 46 coverage gaps deferred (`project/signoff/k-register.md`).
   - [x] Register: 89 K items (8 LOW audit rows, 79 knock-ons, the termination-review eval note, the 72-hour evals).
-  - [ ] Six preparation agents (KE, KC, KL, KF, KP, KI) re-verify from primary text and write `project/signoff/k-*.yaml`.
-  - [ ] `check.py` renders `project/signoff/k-sheet.md`; trial apply; all checks pass; second opinions on open questions.
+  - [x] Six preparation agents (KE, KC, KL, KF, KP, KI) re-verified from primary text and wrote `project/signoff/k-*.yaml`; the lead added KW01 (watchlist). 76 items: 68 confirmed, 7 partly, 1 rejected.
+  - [x] `check.py` renders `project/signoff/k-sheet.md`; full trial apply passed all checks; Fable second opinion on 14 items: no disagreement (two additions adopted in KE04 and KW01). Apply steps: `project/signoff/k-apply-notes.md`.
   - [ ] Practitioner approval, then apply mechanically, bump versions, re-sync the Kazi mirror, open the PR.
 
 ## Phase 2: Evidence-based verification
