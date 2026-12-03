@@ -21,9 +21,17 @@ changed only such lines checks nothing.
 
 Item ids must be unique across all sheets; a duplicate id fails.
 
-Limitation: matching is against the whole file, not the place the edit was
-made. A piece whose text also occurs elsewhere in the same file can be deleted
-at its approved place without this check noticing.
+Order: the added pieces of one edit must be found in the file in their
+approved order, each at or after the start of the previous one (pieces overlap
+when short lines are extended), and a piece identical to the one before it
+must be a separate occurrence. So a piece whose text also occurs elsewhere in
+the file is pinned between its neighbours: deleting or moving it at its
+approved place fails even though a copy survives elsewhere. A piece out of
+place is treated like a missing one (a superseded.yaml entry can explain it).
+
+Limitation: the first and last piece of an edit are pinned on one side only,
+and an edit with a single piece not at all; such a piece can still be deleted
+at its approved place unnoticed if a copy of it survives on its open side.
 
 Exceptions are listed in project/signoff/superseded.yaml as
 {id, path, missing, superseded_by, reason}. `missing` is the leading text
@@ -62,10 +70,12 @@ def split_lines(text):
 
     A line shorter than MIN_LEN is extended with the preceding line(s) (or, at the
     start of the text, the following ones) so the match is meaningful. Pure
-    punctuation lines (YAML/table rules) are never pieces of their own.
+    punctuation lines (YAML/table rules) are never pieces of their own. A piece
+    identical to the previous one and built from overlapping lines is dropped,
+    so identical consecutive pieces always stand for separate occurrences.
     """
     lines = [norm(l) for l in text.splitlines() if l.strip()]
-    pieces = []
+    pieces, prev_hi = [], -1
     for i, line in enumerate(lines):
         if not re.search(r"\w", line):
             continue
@@ -77,7 +87,10 @@ def split_lines(text):
             else:
                 hi += 1
                 buf += " " + lines[hi]
+        if pieces and buf == pieces[-1] and lo <= prev_hi:
+            continue  # same lines as the previous piece (an extension artefact), not a second copy
         pieces.append(buf)
+        prev_hi = hi
     return pieces
 
 
@@ -189,10 +202,19 @@ def run(root):
                 cache[path] = norm(f.read_text()) if f.is_file() else None
             kind, pieces = added_pieces(edit.get("current"), edit.get("proposed"),
                                         yaml_path=path.endswith((".yaml", ".yml")))
+            pos, prev = 0, None  # added pieces must appear in order: each at or after the previous one
             for piece in pieces:
                 checked += 1
                 text = cache[path]
-                ok = text is not None and ((piece not in text) if kind == "deleted" else (piece in text))
+                if text is None:
+                    ok = False
+                elif kind == "deleted":
+                    ok = piece not in text
+                else:
+                    at = text.find(piece, pos + (piece == prev))
+                    ok = at >= 0
+                    if ok:
+                        pos, prev = at, piece
                 keys = [k for k in exempt if k[0] == iid and k[1] == path and piece.startswith(k[2])]
                 if ok:
                     for k in keys:
@@ -203,7 +225,9 @@ def run(root):
                     exempt[keys[0]] += 1
                     explained += 1
                     continue
-                why = "file missing" if text is None else ("deleted text still present" if kind == "deleted" else "text missing")
+                why = ("file missing" if text is None else "deleted text still present" if kind == "deleted"
+                       else "text not at its approved place (found only elsewhere in the file)" if piece in text
+                       else "text missing")
                 problems.append((iid, sheet, path, piece[:80], why))
     for (sid, spath, missing), n in exempt.items():
         if n == 0:
