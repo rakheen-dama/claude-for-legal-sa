@@ -8,8 +8,20 @@ normalised) in the file at `path`. The added text is `proposed` minus its
 `current` anchor when `current` is contained in `proposed` (the pieces before
 and after the anchor are each checked); otherwise the whole `proposed`.
 
+Pieces: a multi-line added text is split by line (blank and pure-punctuation
+lines are skipped); a piece under 25 characters is extended with the next
+(or, at the end, previous) line so the match is meaningful. An edit with an
+empty `proposed` is a deletion: its `current` text must be ABSENT.
+
 Exceptions are listed in project/signoff/superseded.yaml as
-{id, path, superseded_by, reason}. Does not need project/signoff/.sources.
+{id, path, missing, superseded_by, reason}. `missing` is the leading text
+(30-40 characters, whitespace-normalised) of the one piece exempted; only
+pieces starting with it are exempt. `superseded_by` is another approved item
+id, or "same-approval" (then `recorded_in: decision|question` and a `quote`
+found in that field of the item itself are required). Entries are validated:
+id/superseded_by must be approved items, path must be one of the item's
+edits, and an exemption whose text is present again, or that matches no
+piece, is a failure (remove stale entries). Does not need project/signoff/.sources.
 
 Exits 0 if every approved text is present or explained, 1 otherwise.
 """
@@ -23,48 +35,135 @@ import yaml
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
 
+MIN_LEN = 25
+SAME_APPROVAL = "same-approval"
+
+
 def norm(s):
     return re.sub(r"\s+", " ", s).strip()
 
 
+def split_lines(text):
+    """Non-blank normalised lines; each alphanumeric line becomes a piece.
+
+    A line shorter than MIN_LEN is extended with the preceding line(s) (or, at the
+    start of the text, the following ones) so the match is meaningful. Pure
+    punctuation lines (YAML/table rules) are never pieces of their own.
+    """
+    lines = [norm(l) for l in text.splitlines() if l.strip()]
+    pieces = []
+    for i, line in enumerate(lines):
+        if not re.search(r"\w", line):
+            continue
+        buf, lo, hi = line, i, i
+        while len(buf) < MIN_LEN and (lo > 0 or hi + 1 < len(lines)):
+            if lo > 0:
+                lo -= 1
+                buf = lines[lo] + " " + buf
+            else:
+                hi += 1
+                buf += " " + lines[hi]
+        pieces.append(buf)
+    return pieces
+
+
 def added_pieces(current, proposed):
+    """Pieces that must be present. Returns (kind, [pieces]); kind is "added" or "deleted"."""
     current, proposed = current or "", proposed or ""
+    if not proposed.strip():
+        return "deleted", [norm(current)] if norm(current) else []
     if current.strip() and norm(current) in norm(proposed):
-        pre, _, post = norm(proposed).partition(norm(current))
-        return [p.strip() for p in (pre, post) if p.strip()]
-    return [norm(proposed)] if norm(proposed) else []
+        # text around the anchor; the anchor itself is not "added"
+        pre, post = proposed.split(current.strip(), 1) if current.strip() in proposed else (None, None)
+        if pre is None:
+            pre, _, post = norm(proposed).partition(norm(current))
+        pieces = split_lines(pre) + split_lines(post)
+    else:
+        pieces = split_lines(proposed)
+    if not pieces:
+        pieces = [norm(proposed)]
+    return "added", pieces
+
+
+def load_items(signoff):
+    items = {}
+    for sheet in sorted(signoff.glob("*.yaml")):
+        if sheet.name == "superseded.yaml":
+            continue
+        data = yaml.safe_load(sheet.read_text())
+        if not isinstance(data, list):
+            continue
+        for item in data:
+            if isinstance(item, dict) and "id" in item:
+                items[item["id"]] = (sheet.name, item)
+    return items
+
+
+def approved(item):
+    return str(item.get("decision", "")).startswith("approved")
 
 
 def run(root):
     signoff = root / "project" / "signoff"
     sup_file = signoff / "superseded.yaml"
-    superseded = yaml.safe_load(sup_file.read_text()) if sup_file.exists() else []
-    explained = {(s["id"], s["path"]) for s in superseded or []}
-    cache, failures, checked, skipped = {}, [], 0, 0
-    for sheet in sorted(signoff.glob("*.yaml")):
-        if sheet.name == "superseded.yaml":
+    superseded = (yaml.safe_load(sup_file.read_text()) if sup_file.exists() else None) or []
+    items = load_items(signoff)
+    problems = []  # (id, sheet, path, text, why)
+
+    exempt = {}  # (id, path, missing) -> fired count
+    for s in superseded:
+        sid, spath, by, missing = s.get("id"), s.get("path"), s.get("superseded_by"), norm(s.get("missing") or "")
+        sheet = items[sid][0] if sid in items else "superseded.yaml"
+        bad = None
+        if not (sid and spath and by and missing and s.get("reason")):
+            bad = "entry needs id, path, superseded_by, missing, reason"
+        elif sid not in items or not approved(items[sid][1]):
+            bad = "id is not an approved item"
+        elif spath not in [e.get("path") for e in items[sid][1].get("edits") or []]:
+            bad = "path is not one of the item's edits"
+        elif by == SAME_APPROVAL:
+            field, quote = s.get("recorded_in"), norm(s.get("quote") or "")
+            if field not in ("decision", "question") or not quote or quote not in norm(str(items[sid][1].get(field, ""))):
+                bad = "same-approval needs recorded_in (decision|question) and a quote found in that field of the item"
+        elif by not in items or not approved(items[by][1]):
+            bad = f"superseded_by {by} is not an approved item"
+        elif by == sid:
+            bad = "superseded_by must be another item (or same-approval)"
+        if bad:
+            problems.append((sid, sheet, spath, missing[:80], "invalid exemption: " + bad))
+        else:
+            exempt[(sid, spath, missing)] = 0
+
+    cache, checked, explained = {}, 0, 0
+    for iid, (sheet, item) in items.items():
+        if not approved(item):
             continue
-        items = yaml.safe_load(sheet.read_text())
-        if not isinstance(items, list):
-            continue
-        for item in items:
-            if not isinstance(item, dict) or not str(item.get("decision", "")).startswith("approved"):
-                continue
-            for edit in item.get("edits") or []:
-                path = edit["path"]
-                if path not in cache:
-                    f = root / path
-                    cache[path] = norm(f.read_text()) if f.is_file() else None
-                for piece in added_pieces(edit.get("current"), edit.get("proposed")):
-                    checked += 1
-                    if cache[path] is not None and piece in cache[path]:
-                        continue
-                    if (item["id"], path) in explained:
-                        skipped += 1
-                        continue
-                    failures.append((item["id"], sheet.name, path, piece[:80],
-                                     "file missing" if cache[path] is None else "text missing"))
-    return checked, skipped, failures
+        for edit in item.get("edits") or []:
+            path = edit["path"]
+            if path not in cache:
+                f = root / path
+                cache[path] = norm(f.read_text()) if f.is_file() else None
+            kind, pieces = added_pieces(edit.get("current"), edit.get("proposed"))
+            for piece in pieces:
+                checked += 1
+                text = cache[path]
+                ok = text is not None and ((piece not in text) if kind == "deleted" else (piece in text))
+                keys = [k for k in exempt if k[0] == iid and k[1] == path and piece.startswith(k[2])]
+                if ok:
+                    for k in keys:
+                        problems.append((iid, sheet, path, piece[:80], "stale exemption: text is present again; remove it"))
+                        exempt.pop(k, None)
+                    continue
+                if keys:
+                    exempt[keys[0]] += 1
+                    explained += 1
+                    continue
+                why = "file missing" if text is None else ("deleted text still present" if kind == "deleted" else "text missing")
+                problems.append((iid, sheet, path, piece[:80], why))
+    for (sid, spath, missing), n in exempt.items():
+        if n == 0:
+            problems.append((sid, items[sid][0], spath, missing[:80], "exemption matches no missing piece of that item and path"))
+    return checked, explained, problems
 
 
 def main():
