@@ -1,7 +1,9 @@
 #!/usr/bin/env bash
 # Run all ZA overlay validation checks.
-# Usage: bash scripts/test-za-overlays.sh
+# Usage: bash scripts/test-za-overlays.sh [--strict-due]
 # Exits 0 if all pass, 1 if any fail.
+#   --strict-due   Check 10 also fails when any statute file or watchlist item is
+#                  overdue for review (used by the scheduled CI job).
 
 set -euo pipefail
 
@@ -9,6 +11,14 @@ SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 ROOT="$(dirname "$SCRIPT_DIR")"
 ERRORS=0
 SKIPPED=0
+STRICT_DUE=0
+
+for arg in "$@"; do
+    case "$arg" in
+        --strict-due) STRICT_DUE=1 ;;
+        *) echo "Unknown argument: $arg (supported: --strict-due)" >&2; exit 1 ;;
+    esac
+done
 
 echo "=== ZA Overlay Validation ==="
 echo ""
@@ -178,6 +188,52 @@ fi
 if [ "$CLAIM_FAIL" -eq 0 ]; then
     echo "PASS: no readiness claims"
 else
+    ERRORS=$((ERRORS + 1))
+fi
+echo ""
+
+echo "--- 10. What's due (informational; fails on overdue only with --strict-due) ---"
+if ! python3 "$SCRIPT_DIR/test-za-due.py" >/dev/null; then
+    python3 "$SCRIPT_DIR/test-za-due.py" | grep '^FAIL' || true
+    echo "FAIL: za-due.py due-date rule (scripts/test-za-due.py)"
+    ERRORS=$((ERRORS + 1))
+fi
+if [ "$STRICT_DUE" -eq 1 ]; then
+    if python3 "$SCRIPT_DIR/za-due.py" --strict; then
+        echo "PASS: nothing overdue"
+    else
+        echo "FAIL: overdue reviews, or za-due.py could not run (--strict-due)"
+        ERRORS=$((ERRORS + 1))
+    fi
+else
+    # Keep going under set -euo pipefail when za-due.py fails (e.g. a bad date):
+    # print its error, count the failure and still run checks 11-12 and the summary.
+    DUE_OUT=$(python3 "$SCRIPT_DIR/za-due.py" 2>&1) && DUE_RC=0 || DUE_RC=$?
+    echo "$DUE_OUT" | grep -E '^(ZA review status|OVERDUE|DUE WITHIN|OK \(|FAIL)' || true
+    if [ "$DUE_RC" -ne 0 ]; then
+        echo "FAIL: za-due.py could not run"
+        ERRORS=$((ERRORS + 1))
+    else
+        echo "PASS: due check (informational)"
+    fi
+fi
+echo ""
+
+echo "--- 11. Approved sign-off text still present ---"
+if python3 "$SCRIPT_DIR/check-signoff-integrity.py"; then
+    echo "PASS: approved text present or explained in project/signoff/superseded.yaml"
+else
+    echo "FAIL: approved sign-off text missing (see above)"
+    ERRORS=$((ERRORS + 1))
+fi
+echo ""
+
+echo "--- 12. Eval gate (PASS / NOTE / FAIL / SKIPPED in za-eval-summary.py) ---"
+if python3 "$SCRIPT_DIR/test-za-eval-summary.py" >/dev/null; then
+    echo "PASS: eval summary gate"
+else
+    python3 "$SCRIPT_DIR/test-za-eval-summary.py" | grep '^FAIL' || true
+    echo "FAIL: eval summary gate"
     ERRORS=$((ERRORS + 1))
 fi
 echo ""

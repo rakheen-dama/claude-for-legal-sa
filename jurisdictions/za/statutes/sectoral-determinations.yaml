@@ -3,6 +3,8 @@ authority: "Department of Employment and Labour"
 last_confirmed: "2026-07-03"
 volatility: annual
 source_url: "https://www.labour.gov.za/DocumentCenter/Pages/Legislation/Sectoral-Determinations.aspx"
+next_review: "2027-02-15"
+review_trigger: "National minimum wage review for 2027 (NMW Commission recommendation; new rates usually from 1 March)"
 
 sections:
   domestic_workers_minimum_wage:

@@ -158,6 +158,9 @@ authority: "Department of Employment and Labour"            # Governing body
 last_confirmed: "2025-03-01"                                # When the file was last edited or checked; not proof of verification
 source_url: "https://www.labour.gov.za/..."                 # Authoritative source for verification
 volatility: annual                                          # annual | statutory | stable (tunes staleness window)
+next_review: "2027-03-01"                                   # Optional: next scheduled review; due on the earlier of this
+                                                            #   and last_confirmed + window (scripts/za-due.py)
+review_trigger: "Annual earnings-threshold determination"   # Required with next_review: the event behind the date
 
 sections:
   earnings_threshold:                      # Closed entry — superseded; retained for temporal queries
@@ -299,7 +302,7 @@ Run before every PR using the orchestrator script:
 bash scripts/test-za-overlays.sh
 ```
 
-This runs all nine checks:
+This runs every check, including:
 
 ```bash
 python3 scripts/validate-za-statutes.py     # Statute YAML schema + staleness
@@ -311,6 +314,12 @@ python3 scripts/validate-za-watchlist.py    # Watchlist schema + statute refs
 python3 scripts/validate-za-delivery.py     # Check 7: links, ${CLAUDE_PLUGIN_ROOT} paths, template block, version bump
 bash scripts/test-za-install.sh             # Check 8: real install into a temp CLAUDE_CONFIG_DIR
 # Check 9: no readiness or verification claims in README, QUICKSTART, za/README and REVIEWER-GUIDE (grep inline)
+python3 scripts/test-za-due.py              # Check 10: due-date rule unit test (synthetic files)
+python3 scripts/za-due.py                   # Check 10: what is overdue or due within 30 days (informational;
+                                            #   fails on overdue only with test-za-overlays.sh --strict-due)
+python3 scripts/check-signoff-integrity.py  # Check 11: approved sign-off text still present; exceptions
+                                            #   only through project/signoff/superseded.yaml
+python3 scripts/test-za-eval-summary.py     # Check 12: eval PASS/NOTE/FAIL/SKIPPED gate on synthetic results
 ```
 
 Check 8 installs every ZA plugin into a throwaway config dir and asserts the router,
@@ -343,6 +352,128 @@ Each case specifies:
 - `expected_flags`: list of flags that must fire
 - `expected_statutes`: statute references that must appear
 - `must_not_contain`: US concepts that must not appear (FMLA, FLSA, at-will, etc.)
+- `notes`: the reference answer (the correct South African position)
+- optional `expected_questions` / `must_not_ask` (cold-start interview cases)
+
+#### Running the cases with `claude plugin eval` (paid)
+
+The cases are data; `scripts/build-za-evals.py` turns them into suites that
+`claude plugin eval` runs against a copy of the plugin in its installed shape:
+
+```bash
+# Free dry run: build, stage and let the CLI validate every case without running any
+bash scripts/run-za-evals.sh all --max-cost-usd 0      # "✗" lines in the .log = invalid case
+
+# Paid: build and run (one plugin, some cases, or everything)
+bash scripts/run-za-evals.sh employment-legal --case 'termination-review--*' --max-cost-usd 5
+bash scripts/run-za-evals.sh all --case 'termination-review--case-01*' \
+  --case 'dsar-response--case-01*' --max-cost-usd 3
+
+# Build only (to inspect the files), then remove the generated suites again
+python3 scripts/build-za-evals.py --case 'termination-review--case-01*'
+python3 scripts/build-za-evals.py --clean
+```
+
+`build-za-evals.py [--plugin P] [--case GLOB ...]` writes one directory per case,
+`<plugin>/evals-za/<skill>--<case>/`, marked with a `.za-eval-generated` file. The
+directories are git-ignored, and each build first removes every marked directory, so
+the suite holds exactly the selected cases. Only marked directories are ever removed.
+`--clean` removes them, the CLI's `results/` and then `evals-za/` itself if nothing else
+is left. A case directory holds:
+
+- `prompt.md`: "Use the `<plugin>` `<skill>` skill on the following matter." plus the
+  case `input`; 1 run, 25 turns, 600 s; tools `Read, Glob, Grep, Skill` (WebFetch and
+  WebSearch withheld, so the answer comes from the overlay, not the web).
+  `append_system_prompt` says that no user will answer, that the scaffolded profiles are
+  the configuration and that `none` fields are empty on purpose. **This deliberately
+  bypasses the skills' setup gate** ("if the profile is missing or has placeholders, stop and
+  run cold-start"). Without it every skill stops before doing the work. So the evals test
+  the analysis, not the setup gate or the cold-start flow.
+- `setup.sh` (the case's `scaffold_script`): writes a fictional South African
+  `company-profile.md` and the plugin's ZA practice profile under the run's fresh
+  `$HOME/.claude/plugins/config/claude-for-legal/`, where the skills read them. The
+  practice profile is the template with every `[PLACEHOLDER…]` (including ones with nested
+  brackets) set to `none`. The CLI gives every run a new HOME and config dir, and passes that
+  HOME to the scaffold.
+- `graders/`: what a case checks.
+
+| Grader | Type (weight) | Passes when |
+|---|---|---|
+| `must-not-contain-NN-*` | `regex`, `not_contains`, case-insensitive (1 each) | the final answer never contains that `must_not_contain` term (one grader per term) |
+| `skill-invoked` | `tool_used` (1) | the run called the Skill tool with this skill |
+| `substance` | `llm` (1) | the answer raises every `expected_flags` issue, relies on every `expected_statutes` source (substance, not wording), asks the `expected_questions` and none of `must_not_ask`, and is legally sound under South African law. It does not see the case notes. |
+| `matches-notes` | `llm` (0.25) | the answer is consistent with the case `notes`; where they conflict, it fails only if the judge is confident the answer, not the notes, is wrong |
+
+**The case notes are a reference, not an authority.** They are a practitioner's summary
+and can be incomplete, out of date or wrong; at least one is. The note of
+`employment-legal/termination-review/case-01-misconduct-no-hearing.yaml` ties notice and
+severance to the BCEA earnings threshold ("Because the employee earns below the BCEA
+threshold, additional BCEA protections apply (e.g. notice periods, severance)"), but BCEA
+s37 (notice) and s41 (severance) do not depend on the threshold. The note is to be
+corrected through sign-off. That is why they feed only the
+low-weight `matches-notes` grader. A `matches-notes` failure is a prompt to compare the
+answer and the note by hand. Correct a wrong note through sign-off; never change law, or a
+note, just to make an eval pass.
+
+`run-za-evals.sh [plugin|all] [--case GLOB ...] [--max-cost-usd N] [--judge-model M]
+[--keep-suites]` works in three steps:
+
+1. **Build** the suites.
+2. **Stage and run.** For each plugin with built cases, copy the plugin and its suite into a
+   `mktemp -d` directory with the overlay symlinks dereferenced, as the installer does. Run
+   `claude plugin eval` on the copy, then delete it (the copy is also removed on exit).
+   Running the in-repo plugin directly does not work: the eval sandbox refuses reads that
+   resolve outside the plugin under test, so the skills cannot read the overlay through the
+   links and stop.
+3. **Clean up.** Remove the generated suites from the plugin directories, unless
+   `--keep-suites` is given.
+
+The CLI flags are `--ablation none` (no no-plugin baseline arm), `--scaffold`,
+`--trust-plugin`, `--runs 1`, `--no-publish` and `--threshold 0`, plus:
+
+- **Agent model:** the CLI default.
+- **Judge model:** `--judge-model sonnet` by default; override with `--judge-model`. The
+  CLI's own default judge is Haiku. The CLI's authoring guidance is to use a sonnet-tier or
+  larger judge, because small judges miss nuance.
+- **Budget:** N (default 5) covers the whole call. Each plugin gets what is left, and because
+  the CLI checks its ceiling before each run starts, the overrun is at most one run.
+  `--max-cost-usd 0` is the free dry run.
+
+The script keeps only `<plugin>.json`, `<plugin>.log` and `<plugin>.html` (the CLI's report)
+under `logs/za-evals/<timestamp>/` (git-ignored).
+
+**Pass and fail.** The CLI scores a case as the weighted share of graders that passed, and
+by default fails any case below 1.0. With a variable number of regex graders, no single
+threshold can tell a notes-only miss apart from a real failure. So the runner passes
+`--threshold 0`, and `scripts/za-eval-summary.py` grades each case from the result JSON:
+
+| Status | When | Affects the exit code |
+|---|---|---|
+| `PASS` | every grader passed in every run | no |
+| `NOTE` | only `matches-notes` failed: the answer disagrees with the case notes | no (compare by hand) |
+| `FAIL` | any other grader failed, or a run errored or timed out | yes |
+| `SKIPPED` | not run, or its llm graders skipped, because the budget ran out | yes |
+| `VALIDATED` | dry run (`--max-cost-usd 0`): the case loaded and was not meant to run | no |
+
+The script prints one line per case and the totals. It exits 1 if any case is `FAIL` or
+`SKIPPED`, a case file is invalid (`✗` in the log), the build fails, or the CLI exits with
+anything other than 0 or 2 (2 means the cost ceiling stopped it). `scripts/test-za-eval-summary.py`
+(check 12 of `test-za-overlays.sh`) tests the gate on synthetic results.
+
+Costs and limits:
+
+- Each case is a real Claude Code session on your own credential plus judge calls.
+  In the 2026-12-03 smoke runs, a case's agent run cost $0.29–$0.64. The one run that
+  loaded the overlay and did the full review cost $0.63; its Haiku judge cost under one
+  cent. Two Sonnet graders with three votes each add roughly $0.05–$0.15 a case
+  (estimate). Budget about $0.75 a case, so all 171 cases cost roughly $130. Run single
+  plugins or `--case` subsets.
+- The plugins' MCP servers (Slack, Google Drive, …) are not started: there are no
+  mocks, so a skill falls back to its no-integration path.
+- The results record the judge's votes, not its reasons. Read the answer in the report
+  (`<plugin>.html`, "Evidence") before treating a failure as an overlay error.
+- A `FAIL` on `substance` can mean the overlay is wrong, the skill ignored it, or the judge
+  erred. A `NOTE` can also mean the note is wrong.
 
 ### Expert review
 
@@ -384,6 +515,10 @@ Each item requires:
 | `affected_topics` | list | Affected topic overlay file names |
 | `source_url` | URL | Authoritative tracking URL |
 | `last_checked` | YYYY-MM-DD | Date status was last verified |
+
+Optional, set together: `next_check` (YYYY-MM-DD, the next scheduled event) and
+`check_trigger` (the event behind it). `scripts/za-due.py` treats an item as due on the
+earlier of `next_check` and `last_checked` plus 90 days.
 
 ### Promote-on-enactment rule
 

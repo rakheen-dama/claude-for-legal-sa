@@ -27,8 +27,11 @@ Status: Phase 0 done on branch `fix/za-overlay-delivery` except the open items b
 ## Phase 2: Evidence-based verification
 - [ ] Schema: each section needs `verified_against: {source, locator, quote, date, kind}`; `[Gazette — confirmed]` only with a quote.
 - [ ] `scripts/verify-za-quotes.py`: check quotes against a pinned lexifina commit for the allowlisted Acts; report "not covered" elsewhere, never "pass".
-- [ ] Event-driven staleness (SARB MPC dates, NMW/threshold season, watchlist `next_check`), not age alone. Watchlist overdue (>90 days) must fail the check.
-- [ ] Eval runner: 100+ case files have no runner today.
+- [x] Event-driven staleness (SARB MPC dates, NMW/threshold season, watchlist `next_check`), not age alone: `next_review`/`next_check` plus `scripts/za-due.py` (due on the earlier of the scheduled date and the age limit). Overdue fails only the weekly/manual `--strict-due` run of `za-checks`; PR and push runs only report it.
+- [x] Eval runner: `scripts/run-za-evals.sh` on `claude plugin eval` (paid, on demand only).
+- [ ] Fix the `employment-legal/termination-review` case-01 note through sign-off: it ties notice and severance to the BCEA earnings threshold; BCEA ss37 and 41 do not depend on it.
+- [ ] Paid smoke re-run of the eval runner, awaiting approval (about $2.00-2.40).
+- [ ] `check-signoff-integrity.py` matches pieces against the whole file: a piece whose text also occurs elsewhere in the same file can be deleted at its approved place unnoticed.
 
 ## Phase 3: Coverage
 - [ ] Mediation (r41A + Gauteng directive), s197/s198A-D/s188A LRA, PRECCA s34A, costs scales, Court Online.

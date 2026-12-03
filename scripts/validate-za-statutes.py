@@ -75,6 +75,21 @@ def _check_duplicate_open_entries(sections: dict, errors: list[str]) -> None:
             )
 
 
+def _is_real_date(val) -> bool:
+    """True for a quoted YYYY-MM-DD string that is a real calendar date."""
+    if not isinstance(val, str) or not DATE_PATTERN.match(val):
+        return False
+    try:
+        date.fromisoformat(val)
+    except ValueError:
+        return False
+    return True
+
+
+def _non_empty_str(val) -> bool:
+    return isinstance(val, str) and bool(val.strip())
+
+
 def validate_statute(data: dict, filename: str) -> list[str]:
     errors = []
 
@@ -88,6 +103,18 @@ def validate_statute(data: dict, filename: str) -> list[str]:
     if "last_confirmed" in data and isinstance(data["last_confirmed"], str):
         if not DATE_PATTERN.match(data["last_confirmed"]):
             errors.append(f"'last_confirmed' must match YYYY-MM-DD, got: {data['last_confirmed']}")
+
+    # next_review / review_trigger — optional, but travel together
+    if "next_review" in data:
+        val = data["next_review"]
+        if not _is_real_date(val):
+            errors.append(f"'next_review' must be a real date in YYYY-MM-DD form, got: {val!r}")
+        if not _non_empty_str(data.get("review_trigger")):
+            errors.append("'review_trigger' (non-empty string) is required when 'next_review' is set")
+    elif "review_trigger" in data:
+        errors.append("'review_trigger' is set without 'next_review'")
+    if "review_trigger" in data and not _non_empty_str(data["review_trigger"]):
+        errors.append("'review_trigger' must be a non-empty string")
 
     if "volatility" in data:
         if data["volatility"] not in VOLATILITY_ENUM:

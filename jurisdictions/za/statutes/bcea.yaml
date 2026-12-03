@@ -3,6 +3,8 @@ authority: "Department of Employment and Labour"
 last_confirmed: "2026-07-03"
 volatility: annual
 source_url: "https://www.labour.gov.za/DocumentCenter/Pages/Acts.aspx"
+next_review: "2027-03-01"
+review_trigger: "Annual earnings-threshold determination (BCEA s6(3)); recent notices took effect 1 Apr 2025 and 1 May 2026"
 
 sections:
   earnings_threshold:

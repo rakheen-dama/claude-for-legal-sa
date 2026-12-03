@@ -9,6 +9,10 @@ Required fields per item:
   item, type, status, expected_effect, affected_statutes (list),
   affected_topics (list), source_url, last_checked (YYYY-MM-DD)
 
+Optional fields per item:
+  next_check (YYYY-MM-DD, a real date) and check_trigger (non-empty string
+  naming the event or rule behind next_check). The two must be set together.
+
 type must be one of: bill | regulation | case | commencement | consultation
 
 affected_statutes entries must resolve to files in jurisdictions/za/statutes/.
@@ -17,6 +21,7 @@ Exits 0 if valid, 1 on any error.
 """
 import re
 import sys
+from datetime import date
 from pathlib import Path
 
 import yaml
@@ -110,6 +115,22 @@ def validate_item(idx: int, item: dict, statute_names: set[str]) -> list[str]:
             errors.append(
                 f"{label}: 'last_checked' must match YYYY-MM-DD, got: {val!r}"
             )
+
+    # next_check / check_trigger — optional, but travel together
+    if "next_check" in item:
+        val = item["next_check"]
+        ok = isinstance(val, str) and DATE_PATTERN.match(val) is not None
+        if ok:
+            try:
+                date.fromisoformat(val)
+            except ValueError:
+                ok = False
+        if not ok:
+            errors.append(f"{label}: 'next_check' must be a real date in YYYY-MM-DD form, got: {val!r}")
+        if not isinstance(item.get("check_trigger"), str) or not item["check_trigger"].strip():
+            errors.append(f"{label}: 'check_trigger' (non-empty string) is required when 'next_check' is set")
+    elif "check_trigger" in item:
+        errors.append(f"{label}: 'check_trigger' is set without 'next_check'")
 
     return errors
 

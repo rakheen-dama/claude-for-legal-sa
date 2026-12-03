@@ -56,6 +56,23 @@ The ~50 YAML files in `statutes/` carry temporally-versioned threshold values (m
 
 To refresh stale statute values: run `/za-statute-refresh`. To check staleness without refreshing: `python3 scripts/validate-za-statutes.py`.
 
+## How This Stays Current
+
+Statute files carry an optional `next_review` date and `review_trigger`; watchlist items carry `next_check` and `check_trigger`. `python3 scripts/za-due.py` lists what is overdue or due within 30 days. An item is due on the earlier of its scheduled date and its age limit (`last_confirmed` plus the file's volatility window; `last_checked` plus 90 days), so a far-future date cannot hide a stale entry.
+
+The `za-checks` workflow (`.github/workflows/za-checks.yml`) runs:
+
+- on every pull request and push to `main`: a JSON parse of every tracked `.json` file, the tool-scope lint, the Kazi knowledge sync check and `scripts/test-za-overlays.sh`. Overdue reviews are shown but do not fail these runs: they do not use `--strict-due`.
+- every Monday at 06:00 UTC, and on manual dispatch: the same checks plus `--strict-due`, which fails if any review date has passed.
+
+A red weekly run usually means a review is overdue, but it can also mean `main` itself is broken (any check fails, not only the due check); read the failing step. To clear an overdue review: run `/za-statute-refresh`, update the value with a sign-off sheet, then set the next `next_review` or `next_check` date. Because pull request runs do not use `--strict-due`, after merging a refresh run `python3 scripts/za-due.py --strict` locally, or dispatch the workflow manually from the Actions tab, to confirm nothing is still overdue.
+
+Alerts: GitHub emails a failed scheduled run to the person who last changed the workflow's `cron` schedule, subject to their notification settings; nobody else is told. GitHub disables scheduled workflows in a public repository after 60 days without repository activity; re-enable it from the Actions tab.
+
+**Replacing approved text.** Check 11 of `test-za-overlays.sh` (`scripts/check-signoff-integrity.py`) fails if text a practitioner approved in `project/signoff/*.yaml` is no longer in the file. Review-date lines in YAML files (`last_checked`, `last_confirmed`, `next_check`, `next_review` and the triggers) are not checked, so a date-only refresh needs no sign-off. A refresh that replaces approved text needs: (1) a new approved item in `project/signoff/<sheet>.yaml` with a unique id, the edits, a source quote and the practitioner's decision; (2) an entry in `project/signoff/superseded.yaml` (`id` of the earlier item, `path`, `missing`, `superseded_by` the new item, `reason`); (3) a re-run of check 11, which must pass.
+
+The paid eval run (`scripts/run-za-evals.sh`) is on demand only and never runs in CI.
+
 ## Research Connectors (Deferred)
 
 No live SA research connectors are included in this release. The CourtListener, Trellis, and Descrybe connectors in the upstream plugins are US-only and will not return SA case law.

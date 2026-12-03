@@ -1,0 +1,39 @@
+# Approved sign-off text that a later approved item replaced or extended.
+# Each entry exempts the pieces of one (id, path) that start with `missing`
+# (leading ~35 characters, whitespace-normalised) from scripts/check-signoff-integrity.py.
+# superseded_by is another approved item, or same-approval (then recorded_in + quote
+# must be found in that field of the item). Stale entries fail the check.
+# Review-date lines in YAML files (last_checked, next_check, ...) are not checked,
+# so a routine date refresh needs no entry here.
+- id: P12
+  path: jurisdictions/za/product-legal/topics/e-commerce-and-digital.md
+  missing: "| **ECTA e-commerce disclosure failure"
+  superseded_by: X13
+  reason: X13 (batch4-consistency) rewrote the ECTA disclosure-failures row to add that CPA s16 does not apply where ECTA s44 applies.
+- id: X10
+  path: jurisdictions/za/employment-legal/topics/dismissal.md
+  missing: "Section 189A applies when the employer"
+  superseded_by: same-approval
+  recorded_in: question
+  quote: "Add \"(including operational-requirements dismissals in the 12 months before the s189(3) notice: s189A(1)(b))\" after"
+  reason: The same approval's question added the s189A(1)(b) 12-month count to the lead-in sentence at dismissal.md:133; the file carries the extended text.
+- id: C17
+  path: jurisdictions/za/corporate-legal/topics/board-governance.md
+  missing: "| Min members | 3 | 3 | 3 (King IV) |"
+  superseded_by: UC02
+  reason: UC02 (unrated-commercial) changed the remuneration committee column of the committee table, including the Min members row (now JSE LR para 5.7(g)(iii)).
+- id: E08
+  path: jurisdictions/za/employment-legal/topics/leave-and-conditions.md
+  missing: "Working time provisions in BCEA ss9-16"
+  superseded_by: ME27
+  reason: ME27 (med-employment-2) rewrote the working-time paragraph at leave-and-conditions.md:160 to say employees in excess of the threshold are excluded.
+- id: ME05
+  path: jurisdictions/za/employment-legal/topics/dismissal.md
+  missing: "LRA s186(1)(b) — failure to renew a fix"
+  superseded_by: UE03
+  reason: UE03 (unrated-employment) extended the fixed-term row with the Naidoo (no-expectation clause) and Maphosa (s198B) passages.
+- id: P31
+  path: jurisdictions/za/watchlist.yaml
+  missing: "status: \"Not assented to. Constitutional"
+  superseded_by: UW01
+  reason: UW01 (unrated-watchlist) changed the status text of the Copyright Amendment Bill entry (Parliament Proceedings on Bills, 2 December 2026 check date).
