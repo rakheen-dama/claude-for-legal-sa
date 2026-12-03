@@ -299,7 +299,7 @@ Run before every PR using the orchestrator script:
 bash scripts/test-za-overlays.sh
 ```
 
-This runs all nine checks:
+This runs every check, including:
 
 ```bash
 python3 scripts/validate-za-statutes.py     # Statute YAML schema + staleness
@@ -311,6 +311,7 @@ python3 scripts/validate-za-watchlist.py    # Watchlist schema + statute refs
 python3 scripts/validate-za-delivery.py     # Check 7: links, ${CLAUDE_PLUGIN_ROOT} paths, template block, version bump
 bash scripts/test-za-install.sh             # Check 8: real install into a temp CLAUDE_CONFIG_DIR
 # Check 9: no readiness or verification claims in README, QUICKSTART, za/README and REVIEWER-GUIDE (grep inline)
+python3 scripts/test-za-eval-summary.py     # Check 12: eval PASS/NOTE/FAIL/SKIPPED gate on synthetic results
 ```
 
 Check 8 installs every ZA plugin into a throwaway config dir and asserts the router,
@@ -416,21 +417,36 @@ note, just to make an eval pass.
    `--keep-suites` is given.
 
 The CLI flags are `--ablation none` (no no-plugin baseline arm), `--scaffold`,
-`--trust-plugin`, `--runs 1` and `--no-publish`, plus:
+`--trust-plugin`, `--runs 1`, `--no-publish` and `--threshold 0`, plus:
 
 - **Agent model:** the CLI default.
 - **Judge model:** `--judge-model sonnet` by default; override with `--judge-model`. The
   CLI's own default judge is Haiku. The CLI's authoring guidance is to use a sonnet-tier or
-  larger judge, because small judges miss nuance, and the judge should not be the agent's
-  model.
+  larger judge, because small judges miss nuance.
 - **Budget:** N (default 5) covers the whole call. Each plugin gets what is left, and because
   the CLI checks its ceiling before each run starts, the overrun is at most one run.
   `--max-cost-usd 0` is the free dry run.
 
-The script prints a line per case (score, cost, each grader's verdict). It keeps only
-`<plugin>.json`, `<plugin>.log` and `<plugin>.html` (the CLI's report) under
-`logs/za-evals/<timestamp>/` (git-ignored). It exits 0 only if every case passed every
-grader, including `matches-notes`, so read which grader failed.
+The script keeps only `<plugin>.json`, `<plugin>.log` and `<plugin>.html` (the CLI's report)
+under `logs/za-evals/<timestamp>/` (git-ignored).
+
+**Pass and fail.** The CLI scores a case as the weighted share of graders that passed, and
+by default fails any case below 1.0. With a variable number of regex graders, no single
+threshold can tell a notes-only miss apart from a real failure. So the runner passes
+`--threshold 0`, and `scripts/za-eval-summary.py` grades each case from the result JSON:
+
+| Status | When | Affects the exit code |
+|---|---|---|
+| `PASS` | every grader passed in every run | no |
+| `NOTE` | only `matches-notes` failed: the answer disagrees with the case notes | no (compare by hand) |
+| `FAIL` | any other grader failed, or a run errored or timed out | yes |
+| `SKIPPED` | not run, or its llm graders skipped, because the budget ran out | yes |
+| `VALIDATED` | dry run (`--max-cost-usd 0`): the case loaded and was not meant to run | no |
+
+The script prints one line per case and the totals. It exits 1 if any case is `FAIL` or
+`SKIPPED`, a case file is invalid (`✗` in the log), the build fails, or the CLI exits with
+anything other than 0 or 2 (2 means the cost ceiling stopped it). `scripts/test-za-eval-summary.py`
+(check 12 of `test-za-overlays.sh`) tests the gate on synthetic results.
 
 Costs and limits:
 
@@ -444,8 +460,8 @@ Costs and limits:
   mocks, so a skill falls back to its no-integration path.
 - The results record the judge's votes, not its reasons. Read the answer in the report
   (`<plugin>.html`, "Evidence") before treating a failure as an overlay error.
-- A failing `substance` grader can mean the overlay is wrong, the skill ignored it, or
-  the judge erred; a failing `matches-notes` can also mean the note is wrong.
+- A `FAIL` on `substance` can mean the overlay is wrong, the skill ignored it, or the judge
+  erred. A `NOTE` can also mean the note is wrong.
 
 ### Expert review
 

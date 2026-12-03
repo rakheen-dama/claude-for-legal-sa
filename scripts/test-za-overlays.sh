@@ -221,6 +221,16 @@ else
 fi
 echo ""
 
+echo "--- 12. Eval gate (PASS / NOTE / FAIL / SKIPPED in za-eval-summary.py) ---"
+if python3 "$SCRIPT_DIR/test-za-eval-summary.py" >/dev/null; then
+    echo "PASS: eval summary gate"
+else
+    python3 "$SCRIPT_DIR/test-za-eval-summary.py" | grep '^FAIL' || true
+    echo "FAIL: eval summary gate"
+    ERRORS=$((ERRORS + 1))
+fi
+echo ""
+
 echo "=== Results ==="
 if [ "$ERRORS" -eq 0 ]; then
     if [ "$SKIPPED" -gt 0 ]; then

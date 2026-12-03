@@ -23,14 +23,22 @@
 # directory with its overlay symlinks dereferenced, as the installer does: the eval
 # sandbox refuses reads that resolve outside the plugin under test. Then:
 #   claude plugin eval <copy> --eval-dir evals-za --trust-plugin --scaffold \
-#     --ablation none --runs 1 --no-publish --judge-model <M> \
+#     --ablation none --runs 1 --no-publish --judge-model <M> --threshold 0 \
 #     --json <out> --max-cost-usd <left>
 # The copy is deleted after each run (and on exit). Results stay in
 # logs/za-evals/<UTC timestamp>/ (git-ignored): <plugin>.json, <plugin>.log and
-# <plugin>.html (the CLI's report). Prints one line per case and the path.
+# <plugin>.html (the CLI's report).
 #
-# Exits 0 if every case passed every grader, 1 otherwise (a failed grader, a
-# build error, the budget running out, or a CLI error).
+# --threshold 0 stops the CLI from failing on scores; scripts/za-eval-summary.py
+# grades instead and prints one line per case:
+#   PASS     every grader passed
+#   NOTE     only matches-notes failed (disagrees with the case notes, which are a
+#            reference, not an authority); does not affect the exit code
+#   FAIL     any other grader failed, or the run errored or timed out
+#   SKIPPED  not run, or its llm graders skipped, because the budget ran out
+#
+# Exits 0 if no case is FAIL or SKIPPED (a dry run counts cases as validated);
+# 1 on any FAIL or SKIPPED case, an invalid case file, a build error or a CLI error.
 
 set -euo pipefail
 
@@ -96,39 +104,41 @@ done
 OUT="$ROOT/logs/za-evals/$(date -u +%Y-%m-%dT%H-%M-%SZ)"
 mkdir -p "$OUT"
 
-# Reads one CLI result JSON; prints a line per case, then "COST <usd>" last.
+DRY_RUN=0
+if python3 -c "import sys; sys.exit(0 if float(sys.argv[1]) == 0 else 1)" "$BUDGET"; then DRY_RUN=1; fi
+
+# Prints the per-case lines from za-eval-summary.py, adds its COST to SPENT and its
+# COUNTS to the totals, and sets FAILED when it exits non-zero. Args: suite [json].
+TOTALS="pass=0 note=0 fail=0 skipped=0 validated=0"
 summarise() {
-    python3 - "$1" <<'PY'
-import json, sys
-d = json.load(open(sys.argv[1]))
-total = 0.0
-for c in d.get("cases") or []:
-    name = c.get("name", "?")
-    runs = (c.get("arms") or {}).get("with") or []
-    verdicts = []
-    for r in runs:
-        if r.get("error"):
-            verdicts.append(f"ERROR({str(r['error'])[:80]})")
-        for g in r.get("graders") or []:
-            verdicts.append(f"{g.get('name')}={'pass' if g.get('passed') else 'FAIL'}")
-    score = (c.get("aggregates") or {}).get("score")
-    score_s = f"{score:.2f}" if isinstance(score, (int, float)) else "?"
-    cost = sum((r.get("costUsd") or 0) + (r.get("judgeCostUsd") or 0) for r in runs)
-    total += cost
-    print(f"  {name}: score {score_s}, ${cost:.2f} | " + (", ".join(verdicts) or "no runs"))
-print(f"COST {max(total, float(d.get('costUsd') or 0)):.4f}")
+    local args=(--suite "$1") out src=0
+    if [ $# -ge 2 ]; then args+=(--json "$2"); fi
+    if [ "$DRY_RUN" -eq 1 ]; then args+=(--dry-run); fi
+    out="$(python3 "$SCRIPT_DIR/za-eval-summary.py" "${args[@]}")" || src=$?
+    echo "$out" | grep -v '^COST \|^COUNTS ' || true
+    COST="$(echo "$out" | sed -n 's/^COST //p')"
+    SPENT=$(python3 -c "import sys; print(f'{float(sys.argv[1]) + float(sys.argv[2] or 0):.4f}')" "$SPENT" "$COST")
+    TOTALS=$(python3 - "$TOTALS" "$(echo "$out" | sed -n 's/^COUNTS //p')" <<'PY'
+import sys
+def parse(s):
+    return {k: int(v) for k, v in (kv.split("=") for kv in s.split())}
+a, b = parse(sys.argv[1]), parse(sys.argv[2] or "")
+print(" ".join(f"{k}={a[k] + b.get(k, 0)}" for k in a))
 PY
+)
+    if [ "$src" -ne 0 ]; then FAILED=1; fi
 }
 
 echo ""
 echo "=== Run (budget \$$BUDGET across ${#PLUGINS[@]} plugin(s), judge $JUDGE_MODEL) ==="
 SPENT="0"
 FAILED=0
+COST="0"
 for p in ${PLUGINS[@]+"${PLUGINS[@]}"}; do
     LEFT=$(python3 -c "import sys; print(f'{max(float(sys.argv[1]) - float(sys.argv[2]), 0):.4f}')" "$BUDGET" "$SPENT")
     if python3 -c "import sys; sys.exit(0 if float(sys.argv[2]) > 0 and float(sys.argv[1]) <= 0 else 1)" "$LEFT" "$BUDGET"; then
         echo "$p: SKIPPED (budget used up)"
-        FAILED=1
+        summarise "$ROOT/$p/evals-za"
         continue
     fi
     echo "$p (budget left \$$LEFT):"
@@ -137,7 +147,7 @@ for p in ${PLUGINS[@]+"${PLUGINS[@]}"}; do
     rm -rf "$STAGE/evals-za/results"
     RC=0
     claude plugin eval "$STAGE" --eval-dir evals-za --trust-plugin --scaffold \
-        --ablation none --runs 1 --no-publish --judge-model "$JUDGE_MODEL" \
+        --ablation none --runs 1 --no-publish --judge-model "$JUDGE_MODEL" --threshold 0 \
         --json "$OUT/$p.json" --report "$OUT/$p.html" --output-dir "$STAGE_ROOT/$p-results" \
         --max-cost-usd "$LEFT" > "$OUT/$p.log" 2>&1 || RC=$?
     rm -rf "$STAGE" "$STAGE_ROOT/$p-results"
@@ -146,21 +156,23 @@ for p in ${PLUGINS[@]+"${PLUGINS[@]}"}; do
         FAILED=1
         continue
     fi
-    SUMMARY="$(summarise "$OUT/$p.json")"
-    echo "$SUMMARY" | grep -v '^COST ' || true
+    summarise "$ROOT/$p/evals-za" "$OUT/$p.json"
     INVALID=$(grep -c '^✗' "$OUT/$p.log" || true)
     if [ "$INVALID" -gt 0 ]; then
         echo "  FAIL: $INVALID invalid case file(s); see $OUT/$p.log"
         FAILED=1
     fi
-    COST="$(echo "$SUMMARY" | sed -n 's/^COST //p')"
-    SPENT=$(python3 -c "import sys; print(f'{float(sys.argv[1]) + float(sys.argv[2]):.4f}')" "$SPENT" "$COST")
-    echo "  cost \$$COST, exit $RC"
-    # A dry run (budget 0) always stops at the ceiling: CLI exit 2 is expected there.
-    if [ "$RC" -ne 0 ] && ! { [ "$RC" -eq 2 ] && [ "$BUDGET" = "0" ]; }; then FAILED=1; fi
+    echo "  cost \$$COST, CLI exit $RC"
+    # With --threshold 0 the CLI exits 0, or 2 when the cost ceiling stops it (the
+    # cases it did not run are reported SKIPPED above). Anything else is an error.
+    if [ "$RC" -ne 0 ] && [ "$RC" -ne 2 ]; then
+        echo "  FAIL: claude plugin eval exited $RC; see $OUT/$p.log"
+        FAILED=1
+    fi
 done
 
 echo ""
+echo "Cases: $TOTALS"
 echo "Total cost: \$$SPENT"
 echo "Results: $OUT"
 exit "$FAILED"
