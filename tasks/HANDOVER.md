@@ -101,7 +101,7 @@ Plugins are at 1.0.8; kazi-legal-za is at 0.2.4. The overlay is still labelled "
 6. **Phase 2 and 3 in `tasks/todo.md`:**
    - `verified_against` metadata on statute sections;
    - quote verification against pinned primary text in CI;
-   - the integrity check's whole-file matching limitation;
+   - the integrity check's remaining edge case (an edit's first and last piece are pinned on one side only);
    - an SA overlay for `ai-governance-legal`;
    - a Laws.Africa licence for consolidated BCEA, EEA, LRA, Competition, IP and tax text (SAFLII and LawLibrary are off-limits);
    - an SA variant of the `reg-monitor` cookbook (Gazette and regulator feeds).

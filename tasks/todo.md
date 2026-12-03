@@ -36,7 +36,7 @@ Status: Phase 0 done on branch `fix/za-overlay-delivery` except the open items b
 - [x] Eval runner: `scripts/run-za-evals.sh` on `claude plugin eval` (paid, on demand only).
 - [ ] (K batch, KE01) Fix the `employment-legal/termination-review` case-01 note through sign-off: it ties notice and severance to the BCEA earnings threshold; BCEA ss37 and 41 do not depend on it.
 - [ ] Paid smoke re-run of the eval runner, awaiting approval (about $2.00-2.40).
-- [ ] `check-signoff-integrity.py` matches pieces against the whole file: a piece whose text also occurs elsewhere in the same file can be deleted at its approved place unnoticed.
+- [x] `check-signoff-integrity.py` matched pieces against the whole file: a piece whose text also occurs elsewhere in the same file could be deleted at its approved place unnoticed. Now each edit's pieces must appear in approved order, so a duplicated piece is pinned between its neighbours (unit test `scripts/test-check-signoff-integrity.py`, run in check 11). Remaining gap: an edit's first and last piece are pinned on one side only.
 
 ## Phase 3: Coverage
 - [ ] Mediation (r41A + Gauteng directive), s197/s198A-D/s188A LRA, PRECCA s34A, costs scales, Court Online.

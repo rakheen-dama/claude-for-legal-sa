@@ -317,8 +317,9 @@ bash scripts/test-za-install.sh             # Check 8: real install into a temp 
 python3 scripts/test-za-due.py              # Check 10: due-date rule unit test (synthetic files)
 python3 scripts/za-due.py                   # Check 10: what is overdue or due within 30 days (informational;
                                             #   fails on overdue only with test-za-overlays.sh --strict-due)
-python3 scripts/check-signoff-integrity.py  # Check 11: approved sign-off text still present; exceptions
-                                            #   only through project/signoff/superseded.yaml
+python3 scripts/check-signoff-integrity.py  # Check 11: approved sign-off text still present, in approved
+                                            #   order; exceptions only through project/signoff/superseded.yaml
+python3 scripts/test-check-signoff-integrity.py  # Check 11: order-rule unit test (synthetic sheet)
 python3 scripts/test-za-eval-summary.py     # Check 12: eval PASS/NOTE/FAIL/SKIPPED gate on synthetic results
 ```
 
