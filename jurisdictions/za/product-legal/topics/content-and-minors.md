@@ -79,7 +79,7 @@ POPIA imposes heightened requirements for processing personal information of chi
 - **Definition of child** — a natural person under the age of 18 years who is not legally competent, without the assistance of a competent person, to take any action or decision in respect of any matter concerning him- or herself (s1).
 - **Prohibition** — processing of a child's personal information is prohibited unless specific conditions are met (s34).
 - **Competent person consent** — processing is permitted if a competent person (parent, guardian, or other person with legal authority) consents on behalf of the child (s35(1)(a)).
-- **Other grounds** — processing may also be permitted if necessary to comply with an obligation of international public law, for historical, statistical, or research purposes, or if the information was deliberately made public by the child with consent of a competent person.
+- **Other grounds** — processing may also be permitted if necessary for the establishment, exercise or defence of a right or obligation in law (s35(1)(b)), to comply with an obligation of international public law (s35(1)(c)), for historical, statistical, or research purposes where the s35(1)(d) safeguards are met, or if the information was deliberately made public by the child with consent of a competent person (s35(1)(e)).
 
 ### Prior authorisation from Information Regulator
 
@@ -98,14 +98,14 @@ Prior authorisation is required before transferring children's personal informat
 
 ### National Gambling Act 7/2004
 
-The National Gambling Act establishes a closed list of permitted gambling activities in South Africa:
+The National Gambling Act has no list of permitted games. It defines gambling activities (bets and wagers, totalisator bets, bingo and other gambling games, and amusement games where provincial law requires a licence: s3) and makes any gambling activity unlawful unless it is licensed, permitted social gambling, or an informal bet (s8). The main licensed forms are:
 
 - Casino games (licensed by provincial boards).
 - Horse racing and betting (licensed by provincial boards).
 - Limited payout machines (licensed by provincial boards).
 - Bingo (licensed by provincial boards).
 - Sports betting (licensed by provincial boards).
-- National lottery (operated under the Lotteries Act by licence from the NLB).
+- National lottery and other lotteries (regulated by the Lotteries Act, not the National Gambling Act: NGA s2).
 
 ### Online gambling
 
@@ -135,7 +135,7 @@ If loot box contents can be traded, sold, or converted to real-world value, the 
 
 Any mechanic where users pay to participate and may win prizes of value must be assessed against:
 
-1. **National Gambling Act** — is this gambling? (Closed list; if yes, requires provincial licence.)
+1. **National Gambling Act** — is this a gambling activity (s3)? A gambling game is played for consideration with a chance of a pay-out, the result decided by skill, chance or both (s5). If yes, it is unlawful without a licence (s8).
 2. **Lotteries Act** — is this an unlawful lottery? (Distribution of prizes by lot or chance, s1; consideration is not an element.)
 3. **CPA s36** — can this be structured as a lawful promotional competition? (No consideration beyond an ordinary-price purchase or entry transmission cost + rules + disclosure = lawful.)
 

@@ -22,19 +22,21 @@ sections:
     ref: "LPA s29, Regulation 4B"
     value: 40
     unit: "hours per calendar year"
-    effective_from: "2024-01-01"
+    effective_from: "2023-08-11"
     effective_until: null
     effect: "Practising legal practitioners must complete 40 hours of community service or pro bono legal services per calendar year to maintain good standing with the LPC."
     gazette_date: "2023-08-11"
+    note: "Regulation 4B was inserted by GN R3778 (GG 49104, 11 August 2023; republished unchanged as GN R3882, GG 49193, 25 August 2023) and came into operation on publication. The LPC postponed implementing regulations 4A and 4B (notices of 5 December 2023 and 2 December 2024) and on 21 July 2025 referred them back to the Department of Justice. Confirm the LPC's current position before treating the hours as enforced."
 
   community_service_candidates:
     ref: "LPA s29, Regulation 4A"
     value: 8
     unit: "hours per calendar year"
-    effective_from: "2024-01-01"
+    effective_from: "2023-08-11"
     effective_until: null
     effect: "Candidate legal practitioners must complete 8 hours of community service per calendar year as a component of practical vocational training. Must be supervised by principal."
     gazette_date: "2023-08-11"
+    note: "Inserted by GN R3778 (GG 49104, 11 August 2023), in operation on publication. Implementation by the LPC postponed since December 2023; see community_service_practitioners."
 
   admission_requirements:
     ref: "LPA s26(1)"
@@ -63,7 +65,7 @@ sections:
     note: "Web-sourced 2026-06-20. Pending attorney confirmation."
 
   trust_banking_account:
-    ref: "LPA s86(1)"
+    ref: "LPA s86(1), (2)"
     value: "must keep a separate trust banking account at a bank and deposit all trust money in it"
     effective_from: null
     effective_until: null
@@ -71,15 +73,15 @@ sections:
     note: "Web-sourced 2026-06-20. Pending attorney confirmation."
 
   trust_interest_to_fund:
-    ref: "LPA s86(2)"
+    ref: "LPA s86(5)(a)"
     value: "interest on the trust banking account vests in and is paid to the Legal Practitioners' Fidelity Fund"
     effective_from: null
     effective_until: null
-    effect: "Interest accrued on money in the section 86(1) trust banking account vests in the Legal Practitioners' Fidelity Fund; the bank pays the interest (less permitted bank charges) to the Fund."
+    effect: "Interest accrued on money in the section 86(2) trust banking account must be paid over to, and vests in, the Legal Practitioners' Fidelity Fund (s86(5)(a))."
     note: "Web-sourced 2026-06-20. Pending attorney confirmation."
 
   trust_investment_surplus:
-    ref: "LPA s86(3)"
+    ref: "LPA s86(3), (5)(a)"
     value: "trust money not immediately required may be invested in a separate interest-bearing trust account, interest to the Fund"
     effective_from: null
     effective_until: null

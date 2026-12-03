@@ -9,7 +9,7 @@ sections:
     value: true
     effective_from: "2021-12-01"
     effective_until: null
-    effect: "Any person who unlawfully and intentionally accesses or intercepts data, a computer program, a computer data storage medium, or a computer system is guilty of an offence."
+    effect: "Any person who unlawfully and intentionally accesses a computer system or a computer data storage medium is guilty of an offence (s2(2)); access includes using or storing data or a computer program held in it, and instructing, communicating with or otherwise using the system. It is also an offence to unlawfully and intentionally perform an act in respect of a computer system or computer data storage medium which places that person or another in a position to commit an offence under s2(2), 3(1), 5(1) or 6(1) (s2(1)). Interception of data is s3."
 
   unlawful_interception:
     ref: "Cybercrimes Act s3"

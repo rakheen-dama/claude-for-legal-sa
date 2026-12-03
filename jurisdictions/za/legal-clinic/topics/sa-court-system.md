@@ -78,7 +78,7 @@ Two tiers exist:
 
 - **Civil jurisdiction:** R200,001–R400,000 (MCA s29).
 - **Can hear:** Divorces, maintenance matters, customary marriage dissolution.
-- **Criminal jurisdiction:** All offences except treason and murder (original jurisdiction to impose imprisonment up to 15 years and fines up to R120,000).
+- **Criminal jurisdiction:** All offences except treason (MCA s89(2)), including murder and rape. Imprisonment up to 15 years and fines up to R600,000 (s92(1); GN R63 of 2013), and the prescribed minimum sentences, including life imprisonment, under Criminal Law Amendment Act 105 of 1997 s51.
 
 ### 2.5 Small Claims Court
 
@@ -290,6 +290,6 @@ The following situations require jurisdiction awareness and should be identified
 | Divorce instruction | District court has no divorce jurisdiction | Regional court or High Court (MCA s29(1B)); Legal Aid Board covers basic divorces |
 | Will validity dispute | Magistrates' Court has no jurisdiction | High Court required |
 | Labour dismissal | CCMA referral first, not court | 30-day referral deadline from dismissal — check urgency |
-| State organ as defendant | Government Institutions Protection Act and/or PAJA review | Summons must be served on the State Attorney; 6-month notice under Act 40 of 2002 |
+| State organ as defendant | Notice under Act 40 of 2002 (claims for damages); PAJA review if an administrative decision is challenged | Give written notice within 6 months of the debt becoming due (Act 40 of 2002 s3). For a national or provincial department, cite the executive authority as nominal defendant, serve the summons on the head of department and, within 5 days, a copy on the State Attorney (State Liability Act 20 of 1957 s2; Act 40 of 2002 s5(1)(a)). Do not serve before 60 days after the notice unless liability is repudiated in writing (s5(2)) |
 | Urgent interdict | Application to High Court, not Magistrates' Court | Certificate of urgency required; attend duty judge |
 | Eviction (PIE) | Separate PIE Act process | Magistrates' Court or High Court depending on parties; PNA order required first |

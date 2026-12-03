@@ -1,6 +1,6 @@
 # Discovery and Evidence — South African Framework
 
-This overlay covers SA discovery (Rule 35), the Hartzenberg rule, the absence of depositions, witness preparation, and electronic evidence. Loaded by chronology, privilege-log-review, and deposition-prep when jurisdiction = ZA.
+This overlay covers SA discovery (Rule 35), the relevance test for discovery, the absence of depositions, witness preparation, and electronic evidence. Loaded by chronology, privilege-log-review, and deposition-prep when jurisdiction = ZA.
 
 ---
 
@@ -21,15 +21,15 @@ SA discovery is **list-based**, not the broad request-for-production model of US
 
 | US FRCP | SA Uniform Rules |
 |---|---|
-| Multiple discovery tools (interrogatories, RFP, depositions, RFA) | Primarily document discovery (Rule 35). Interrogatories require court leave. |
+| Multiple discovery tools (interrogatories, RFP, depositions, RFA) | Primarily document discovery (Rule 35). No general interrogatories: only on a court-ordered commission (Rule 38(3), (5)). |
 | Broad "relevant to any party's claim or defense and proportional" | "Relating to any matter in question" — tied to pleaded issues |
 | Routine depositions (FRCP 30) | **No depositions.** Evidence is by affidavit (applications) or oral testimony at trial. |
 | Iterative discovery phases | Typically one round of discovery after close of pleadings |
 | Detailed ESI protocols (FRCP 26(f)) | No formal ESI protocol rules; handled through practice directives in some divisions |
 
-### Hartzenberg rule
+### Relevance — no fishing expeditions
 
-From *Swissborough Diamond Mines v Government of the Republic of South Africa* 1999 (2) SA 279 (T):
+Rule 35(1) covers documents "relating to any matter in question" in the action. The test (*Rellams (Pty) Ltd v James Brown & Hamer Ltd* 1983 (1) SA 556 (N) at 564A-B, adopting *Compagnie Financière et Commerciale du Pacifique v Peruvian Guano Co* (1882) 11 QBD 55) is whether it is reasonable to suppose that the document contains information which may, directly or indirectly, enable the requesting party to advance its own case or damage its adversary's.
 
 **Discovery is not a fishing expedition.** Parties must identify the issues in their pleadings and show relevance for requested documents. Overbroad, speculative discovery requests are not allowed. The court will refuse oppressive or irrelevant requests.
 
@@ -41,7 +41,7 @@ From *Swissborough Diamond Mines v Government of the Republic of South Africa* 1
 
 ### Rule 35(3) — Further discovery / specific documents
 
-A party may deliver a notice calling on the other party to make discovery on oath of specific documents or categories. If the recipient objects, the requesting party may apply to court for an order compelling discovery.
+A party who believes the other holds further documents or tape recordings that may be relevant may give notice requiring them to be made available for inspection, or a statement on oath within 10 days that they are not in that party's possession (with their whereabouts, if known). If a party fails to make discovery or give inspection, the requesting party may apply to court under Rule 35(7), which may order compliance and, failing that, dismiss the claim or strike out the defence.
 
 ### Rule 35(12) — Documents referred to in pleadings
 
@@ -53,13 +53,11 @@ After appearance to defend, a party may, for purposes of pleading, require **any
 
 **Non-parties:** there is no discovery procedure against a non-party. A party may, without any court application, sue out a subpoena duces tecum under Rule 38(1); the person subpoenaed must lodge the document with the registrar within 10 days of receipt unless privilege is claimed, and the parties may then inspect and copy it (Rule 38(1)(b)). It is a registrar-issued trial subpoena, not an equivalent of US FRCP 45.
 
-### Interrogatories (Rule 35(1)-(5))
+### Interrogatories (Rule 38(3), (5))
 
-Written questions to another party. Key points:
-- **Leave of court is required** unless parties agree — interrogatories are not automatic
-- Must relate to matters in question on the pleadings
-- Answered on oath by the party (or corporate representative)
-- Courts will limit or refuse oppressive interrogatories
+There is no general interrogatory procedure in High Court actions. Key points:
+- Interrogatories arise only where the court, on application, orders a witness's evidence to be taken before a commissioner (Rule 38(3)) and directs that the examination be by interrogatories and cross-interrogatories (Rule 38(5))
+- Otherwise evidence on commission is taken by oral examination, with cross-examination and re-examination (Rule 38(5))
 - Rarely used in practice compared to document discovery
 
 ---

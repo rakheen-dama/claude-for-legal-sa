@@ -33,11 +33,11 @@ sections:
     effect: "Civil legal aid requires Legal Aid SA to be satisfied the matter has merit, an enforceable outcome is likely, and resources exist. Based on written merit report."
 
   means_test:
-    ref: "Legal Aid SA Regulations"
-    value: "Household income and asset thresholds determine eligibility"
-    effective_from: "2017-07-26"
+    ref: "Legal Aid SA Regulations regs 27-28 (GN R745 of 2017, as amended by GN R680 of 2021)"
+    value: "Monthly income after income tax and net assets must fall within the means test thresholds"
+    effective_from: "2017-08-22"
     effective_until: null
-    effect: "Legal aid applicants must meet a means test based on household income and assets. Thresholds are updated periodically by regulation."
+    effect: "To qualify for legal aid in civil or criminal matters, the applicant's gross monthly income less tax and net assets must fall within the means test (reg 27(1)). In criminal matters the applicant's own net income counts, whether or not the applicant has a spouse or household; in civil matters the household's income after tax counts where the applicant has a spouse or is a member of a household (reg 27(2)-(4)). A higher asset limit applies where the applicant or household owns immovable property and lives in it (reg 27(5)-(6)). SASSA grants are not counted as income; maintenance and child support received are (reg 28(1)-(2)). The amounts increase each 1 April in line with CPI, rounded to the next R100 (reg 27(7))."
     note: "Exact thresholds updated periodically — verify against current Legal Aid Manual"
 
   means_test_thresholds_2026:

@@ -62,8 +62,8 @@ sections:
     value: "categories of accountable institutions subject to FICA obligations"
     effective_from: "2003-02-01"
     effective_until: null
-    effect: "Schedule 1 lists the categories of accountable institutions subject to the full suite of FICA customer due diligence, record keeping, and reporting obligations. Categories include banks, insurers, estate agents, attorneys, accountants, motor vehicle dealers, and others."
-    note: "Schedule expanded multiple times — crypto-asset service providers added 2022"
+    effect: "Schedule 1 lists the categories of accountable institutions subject to the full suite of FICA customer due diligence, record keeping, and reporting obligations. Categories include legal practitioners (item 1), trust and company service providers (item 2), estate agents, banks, life insurers, credit providers (item 11), financial services providers, money or value transfer providers, dealers in high-value goods receiving payment of R100 000 or more (item 20), crypto asset service providers (item 22), and others. Accountants and motor vehicle dealers are not listed as such: they are accountable institutions only when they carry on a listed business (for example item 2 or item 20)."
+    note: "Schedule expanded multiple times. GN 2800 (GG 47596) amended Schedules 1-3 from 19 December 2022: it added trust and company service providers, credit providers, high-value goods dealers and crypto asset service providers, and deleted motor vehicle dealers from Schedule 3 (reporting institutions)."
 
   administrative_sanctions:
     ref: "FICA s45C"

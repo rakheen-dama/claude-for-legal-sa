@@ -1,4 +1,5 @@
 - id: KE01
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'Termination-review eval case-01: notice and severance do not depend on the earnings threshold'
   verdict: confirmed
   law: Every employee has the right not to be unfairly dismissed (LRA s185), and BCEA Chapter Five (notice, s37; severance, s41) applies whatever the employee earns; it excludes only employees working less than 24 hours a month (s36). Section 37 does not affect the right to terminate without notice for any cause recognised by law (s37(6)(b)), and severance is due only on dismissal for operational requirements or a termination under Insolvency Act s38 (s41(2)). The s6(3) earnings threshold excludes higher earners only from BCEA ss9-12, 14-16, 17(2) and 18(3).
@@ -68,6 +69,7 @@
   - No kazi-legal-za mirror of evals.
   confidence: high
 - id: KE02
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: BCEA pinpoints in the leave and hiring overlays (annual leave, overtime time off, meal interval, notice, written particulars)
   verdict: confirmed
   law: Annual leave must be granted within six months after the cycle (BCEA s20(4)); it may not be taken during another period of Chapter Three leave or during notice (s20(5)); a public holiday on a usual working day during leave earns an extra day (s20(8)); leave may be paid out instead of taken only on termination (s20(11), s40). Time off instead of overtime pay is at least 90 minutes per hour, or the ordinary wage plus 30 minutes per hour (s10(3)), granted within a month or up to 12 months by written agreement (s10(4)). A written agreement may reduce the meal interval to 30 minutes (s14(5)(a)). Notice must be in writing except from an illiterate employee (s37(4)(a)) and an employer's notice may not be given during Chapter Three leave or run with it, except sick leave (s37(5)). Written particulars are listed in s29(1)(a)-(p).
@@ -247,6 +249,7 @@
   - 'kazi-legal-za mirror: run scripts/sync-kazi-knowledge.py if it mirrors these topic files.'
   confidence: high
 - id: KE03
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: Severance pay also covers Insolvency Act s38 terminations
   verdict: confirmed
   law: Since Act 11 of 2002, BCEA s41(2) requires severance pay of at least one week's remuneration per completed year of continuous service both for an employee dismissed for the employer's operational requirements and for one whose contract terminates or is terminated under s38 of the Insolvency Act 24 of 1936.
@@ -269,6 +272,7 @@
   - dismissal.md:233 'not customarily payable for dismissals based on misconduct or incapacity' could say 'not payable under s41'; not changed.
   confidence: high
 - id: KE04
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: Severance-benefit tax concession is wider than retrenchment
   verdict: confirmed
   law: A 'severance benefit' (Income Tax Act s1(1)) is a lump sum from the employer for the relinquishment, termination, loss, repudiation, cancellation or variation of employment where the employee is 55 or older, is permanently incapable of the work through sickness, accident, injury or infirmity, or loses the job because the employer ceases (or intends to cease) the trade or reduces staff generally or in a class. Leave pay, notice pay and bonuses are excluded.
@@ -321,6 +325,7 @@
   - The 5% shareholder exclusion is not added (SARS sources attach it to the redundancy limb; the Act itself was not opened).
   confidence: medium
 - id: KE05
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'Worker-classification eval case-01: presumption is LRA s200A / BCEA s83A, and it does not apply above the threshold'
   verdict: confirmed
   law: The presumption of employment is in LRA s200A and BCEA s83A (both inserted in 2002); BCEA s200A does not exist. It arises if any one of seven factors is present, but not for a person who earns more than the s6(3) earnings threshold (LRA s200A(2), BCEA s83A(2)), currently R269 600.90 a year (GN 7384, from 1 May 2026).
@@ -385,6 +390,7 @@
   confidence: high
   question: The case input pays R180,000 for six months (R360,000 a year), above the threshold, so the note now says the presumption does not apply. Approve that, or instead change the input to a fee below the threshold (e.g. R120,000 for six months) so that the case keeps testing the presumption?
 - id: KE06
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'Hiring: medical testing need not be authorised by the employer''s own policies'
   verdict: confirmed
   law: EEA s7(1) prohibits medical testing of an employee (including an applicant, s9) unless legislation permits or requires it, or it is justifiable on the listed grounds. Nothing in s7 makes the employer's own policy a requirement or a justification.
@@ -416,6 +422,7 @@
   - Deletes the sentence and its blank line only; the s7(1)(a)/(b) bullets approved under ME16 (lines 124-125) are unchanged.
   confidence: high
 - id: KE07
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'Hiring-review eval case-03: s7(1)(a) is ''permits or requires'''
   verdict: confirmed
   law: EEA s7(1)(a) allows medical testing where legislation permits or requires it; s7(1)(b) where it is justifiable on the listed grounds.
@@ -435,6 +442,7 @@
   - Same file as KE08.
   confidence: high
 - id: KE08
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'Hiring-review eval case-03: HPCSA certification of psychometric tests no longer required by EEA s8'
   verdict: confirmed
   law: EEA s8 prohibits psychological testing and similar assessments unless the test has been scientifically shown to be valid and reliable, can be applied fairly to all employees and is not biased against any employee or group. The HPCSA-certification requirement (s8(d), added by Act 47 of 2013) was deleted by s2 of Act 4 of 2022 with effect from 1 January 2025.
@@ -482,6 +490,7 @@
   - 'Adjacent, not changed: the same note (:28-30) says a psychometric assessment ''may be justifiable if it is relevant to the inherent requirements of the job''; that is not an s8 criterion (s8 is validity, reliability, fairness and lack of bias).'
   confidence: high
 - id: KE09
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: '''BCEA ss9-16'' shorthand for the earnings-threshold exclusion'
   verdict: confirmed
   law: The s6(3) determination excludes employees earning above the threshold from BCEA ss9-12, 14-16, 17(2) and 18(3) only; s13 and the rest of Chapter Two (ss6-18, 'Regulation of working time') still apply. Separately, s6(1) excludes senior managerial employees, sales staff who travel to customers and regulate their own hours, and employees working less than 24 hours a month from Chapter Two except s7.
@@ -517,6 +526,7 @@
   - The leave-and-conditions heading change could break an anchor link; none found by grep in the repo.
   confidence: high
 - id: KE10
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: Protected Disclosures Act protects workers as well as employees since 2017
   verdict: confirmed
   law: 'Since 2 August 2017 (Act 5 of 2017) the PDA protects ''workers'' as well as employees: independent contractors, consultants and agents who work for or assist in the business of an employer or client, and people placed with a client by a temporary employment service. No employee or worker may be subjected to occupational detriment by his or her employer for a protected disclosure (s3); an employer acting with a client''s authority or knowledge is jointly and severally liable with the client (s3A). A disclosure may concern the conduct of the employer or of its employees or workers.'
@@ -576,6 +586,7 @@
   - 'watchlist: Protected Disclosures Bill 2026 (already flagged by E05).'
   confidence: high
 - id: KE11
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'Employment cold-start: BCEA leave minimum is parental leave under Van Wyk, not 4 months'' maternity'
   verdict: confirmed
   law: From 3 October 2025, pending remedial legislation, Van Wyk v Minister of Employment and Labour [2025] ZACC 20 reads BCEA s25 as giving a single parent, or the only employed parent, at least four consecutive months' parental leave; where both parents are employed they share four months and ten days. The BCEA does not require the employer to pay it; payment of parental benefits is left to the UIF Act.
@@ -619,6 +630,7 @@
   - docs/superpowers plan line 1678-1680 repeats the old text (historical; leave).
   confidence: high
 - id: KE12
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'Corporate diligence: ''60-day minimum for large-scale retrenchments'' left as is'
   verdict: rejected
   law: With a facilitator, notice of termination may not be given until 60 days after the s189(3) notice (LRA s189A(7)(a)); without one, a dispute may not be referred until 30 days after that notice and notice of termination follows the s64(1)(a) period (s189A(8)). The Constitutional Court reads both tracks as requiring 60 days from the s189(3) notice before dismissal notices may issue (Industrial Oleo para 51, obiter for s189A(8)).

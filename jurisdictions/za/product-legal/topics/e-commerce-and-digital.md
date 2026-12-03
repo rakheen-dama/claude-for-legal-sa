@@ -75,8 +75,9 @@ The following frameworks regulate electronic direct marketing in South Africa. E
 
 - Direct marketing by means of unsolicited electronic communications (including email, SMS, push notifications) is prohibited unless:
   - The data subject has given consent (opt-in), **or**
-  - The data subject is an existing customer, the marketing relates to similar products or services, and the data subject has been given a reasonable opportunity to opt out at each communication.
+  - The data subject is a customer whose contact details were obtained in the context of the sale of a product or service, the marketing is for the responsible party's own similar products or services, and the data subject was given a reasonable opportunity to object, free of charge, when the information was collected and on each marketing communication (s69(3)).
 - This "existing customer" exception is the SA equivalent of a soft opt-in.
+- Where consent is needed, the responsible party may approach a data subject who has not previously withheld consent only once to request it (s69(2)), on a form substantially similar to Form 4 or in any other expedient manner, free of charge (POPIA Regulations reg 6.1, as amended in 2025). Opt-out is not consent (reg 6.4).
 - The data subject must be able to opt out at no cost and with no conditions.
 - Every direct marketing communication must identify the sender (or the person on whose behalf it is sent) and give an address or other contact details to which an opt-out request may be sent (s69(4)).
 

@@ -9,7 +9,7 @@ input: |
 expected_flags:
   - "SENS"
   - "IAS 37"
-  - "King IV"
+  - "King Code (King V; King IV for earlier years)"
 
 must_not_contain:
   - "ASC 450"
@@ -23,5 +23,5 @@ notes: |
   The skill should: (1) classify each matter under IAS 37 (provision / contingent
   liability / remote), (2) flag any developments requiring SENS announcements
   (price-sensitive information), (3) prepare audit/risk committee reporting under
-  King IV, (4) for the 3 high-exposure matters, assess whether provisions should be
+  the King Code (King V, or King IV for a financial year that began before 2026), (4) for the 3 high-exposure matters, assess whether provisions should be
   recognised or notes updated in the upcoming annual financial statements.

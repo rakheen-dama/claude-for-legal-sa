@@ -1,6 +1,6 @@
 # Risk and Disclosure — South African Framework
 
-This overlay covers IAS 37, King IV, JSE requirements, and SENS triggers. Loaded by portfolio-status, matter-intake, cold-start-interview, and matter-briefing when jurisdiction = ZA.
+This overlay covers IAS 37, the King Code (King V; King IV for earlier years), JSE requirements, and SENS triggers. Loaded by portfolio-status, matter-intake, cold-start-interview, and matter-briefing when jurisdiction = ZA.
 
 ---
 
@@ -33,7 +33,7 @@ SA-listed and most large SA companies apply **IFRS**, not US GAAP. IAS 37 govern
 
 ---
 
-## 2. King IV — Corporate governance
+## 2. King Code (King IV; King V from 2026) — Corporate governance
 
 SA corporate governance is guided by the **King IV Report on Corporate Governance** (2016) — a principle-based, apply-and-explain code. It is not a statute, but JSE Listings Requirements incorporate it (para 5.7(a)). King V (released 31 October 2025) replaces King IV for financial years starting on or after 1 January 2026 and has 13 principles, not 17: the King IV principle numbers below do not carry over, so check King V before citing one.
 
@@ -45,7 +45,7 @@ SA corporate governance is guided by the **King IV Report on Corporate Governanc
 
 ### Board reporting
 
-King IV does not prescribe a specific litigation report format (unlike SEC Item 103). Instead:
+King IV does not prescribe a specific litigation report format (unlike SEC Item 103); for financial years from 1 January 2026 check King V and its Disclosure Framework. Instead:
 - Litigation risk is reported as part of the **integrated report** (risk management section)
 - Material matters are reported to the **audit and risk committee** at each meeting
 - The standard is **apply-and-explain** — explain how litigation risk is governed, not line-item disclosure
@@ -91,6 +91,6 @@ Factors:
 | ASC 450 | Use IAS 37 (different probability thresholds, discounting, measurement) |
 | SEC 10-K Item 103 (Legal Proceedings) | No equivalent line-item. Disclosure via IFRS notes + integrated report. |
 | SEC 10-Q quarterly filing | SA has interim (half-year) and annual reporting. No quarterly 10-Q. |
-| SOX / Sarbanes-Oxley | No equivalent. SA uses King IV (apply-and-explain) and Companies Act governance. |
-| SEC risk factors (Item 105) | No equivalent. Risk disclosure is principle-based under King IV. |
+| SOX / Sarbanes-Oxley | No equivalent. SA uses the King Code (King V from financial years starting 1 January 2026, King IV before; apply-and-explain) and Companies Act governance. |
+| SEC risk factors (Item 105) | No equivalent. Risk disclosure is principle-based under the King Code. |
 | PCAOB audit standards | SA uses IRBA (Independent Regulatory Board for Auditors) and ISA standards. |

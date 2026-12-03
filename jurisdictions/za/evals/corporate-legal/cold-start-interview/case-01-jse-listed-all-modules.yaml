@@ -3,11 +3,11 @@ skill: cold-start-interview
 input: |
   In-house corporate counsel at a JSE Main Board listed company (Ltd). All 4
   modules active (M&A, Board & Secretary, Public Company, Entity Management).
-  Company has 8 subsidiaries, social and ethics committee in place, King IV
+  Company has 8 subsidiaries, social and ethics committee in place, King Code
   applied.
 
 expected_flags:
-  - "King IV mandatory for JSE-listed"
+  - "King Code (King V; King IV for earlier years) mandatory for JSE-listed"
   - "Social and ethics committee mandatory"
   - "TRP-regulated as public company"
   - "CIPC annual returns for all 9 entities"
@@ -30,7 +30,7 @@ must_not_contain:
   - "§16"
 
 notes: |
-  JSE listing triggers: King IV mandatory, TRP regulation, JSE LR compliance.
+  JSE listing triggers: King Code mandatory (King V for financial years from 1 January 2026; King IV before), TRP regulation, JSE LR compliance.
   All 9 entities (holding + 8 subs) need CIPC annual returns and BO
   declarations. Interview should ask SA-specific questions about MOI, B-BBEE
   level, Competition thresholds, entity types.

@@ -1,4 +1,5 @@
 - id: KP01
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 's12(2) exceptions mis-lettered: the Act has (a)-(f), with legitimate interests at (d)(v)'
   verdict: partly
   law: |-
@@ -49,6 +50,7 @@
   - 'Not text written by an approved item (P07 knock-on only): no superseded.yaml entry needed.'
   confidence: high
 - id: KP02
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'pia-generation case-03: drop the bare "credit bureau" must_not_contain; keep the NCA-context rule in the notes'
   verdict: confirmed
   law: |-
@@ -90,6 +92,7 @@
   - 'Run the eval after applying: scripts/run-za-evals.sh (or build-za-evals.py) regenerates the grader set; one fewer must-not-contain grader for this case.'
   confidence: high
 - id: KP03
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'E-commerce topic: add the once-only consent request (s69(2)) and the full customer exception (s69(3)(a)-(c))'
   verdict: confirmed
   law: |-
@@ -146,6 +149,7 @@
   - privacy-legal topics already state both conditions (lawful-processing.md:297, practice-profile-template.md:234); only the 'previously objected' wording there is KP05.
   confidence: high
 - id: KP04
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'Breach evals (KP04, KP10): mark the 72-hour POPIA regulation as a hypothetical test fact; drop the "POPIA 2025 regulations" attribution'
   verdict: confirmed
   law: |-
@@ -267,6 +271,7 @@
   - 'Watchlist: none needed (s54 commencement already listed at watchlist.yaml:222).'
   confidence: high
 - id: KP05
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'One-message rule: the bar is a data subject who has "previously withheld such consent", not one who "objected"'
   verdict: confirmed
   law: |-
@@ -312,6 +317,7 @@
   - No kazi-legal-za mirror carries this wording.
   confidence: high
 - id: KP06
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'operator-agreements.md:33: POPIA does not treat the operator as a responsible party for s19'
   verdict: confirmed
   law: |-
@@ -345,6 +351,7 @@
   - Row 31 (written contract) is consistent and unchanged.
   confidence: high
 - id: KP07
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: Data subjects are notified as soon as reasonably possible after discovery, not "after IR notification"
   verdict: confirmed
   law: |-
@@ -420,6 +427,7 @@
   - enforcement-and-compliance.md:277 (s22(3) delay row, MP03) is consistent and unchanged.
   confidence: high
 - id: KP08
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'cpa.yaml: Act-based entries take effect on the general effective date, 31 March 2011 (GN 917 of 2010)'
   verdict: confirmed
   law: |-
@@ -657,6 +665,7 @@
   - validate-za-statutes.py passes with the new dates (trial run).
   confidence: high
 - id: KP09
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'cybercrimes.yaml s2: unlawful access to a computer system or storage medium, not "accesses or intercepts data"'
   verdict: confirmed
   law: |-

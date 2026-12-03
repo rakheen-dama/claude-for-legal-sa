@@ -1,6 +1,6 @@
 {
   "name": "employment-legal",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "description": "Reviews hires and terminations for LRA/BCEA risk flags (CCMA procedure, dismissal fairness, retrenchment consultation), classifies workers under the BCEA common-law control test, tracks leave entitlements, runs internal investigations, and drafts disciplinary codes and employment policies for South African practice. SA overlay: draft, unverified.",
   "author": {
     "name": "Anthropic"

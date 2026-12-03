@@ -124,8 +124,6 @@ Medical testing of an employee is prohibited unless:
 - **Legislation permits or requires** the testing (EEA s7(1)(a)) (e.g., occupational health requirements for specific industries under the Mine Health and Safety Act 29 of 1996 or the Occupational Health and Safety Act 85 of 1993).
 - It is **justifiable** in the light of medical facts, employment conditions, social policy, the fair distribution of employee benefits or the inherent requirements of a job (EEA s7(1)(b)) (e.g., a pilot's medical fitness).
 
-Medical testing must be authorised by the employer's own policies and must comply with the requirements of the Act.
-
 ### HIV testing (EEA s7(2))
 
 Testing of an employee to determine HIV status is **prohibited** unless the **Labour Court**, on application, determines the testing to be justifiable under EEA s50(4). When it does, the court may make any appropriate order, including conditions on:
@@ -162,14 +160,17 @@ The BCEA s29 requires the employer to supply the employee with written particula
 | Place of work (or required travel) | BCEA s29(1)(c) |
 | Date employment began | BCEA s29(1)(d) |
 | Ordinary hours of work and days of work | BCEA s29(1)(e) |
-| Wage or rate of remuneration, method of calculation, and rate of pay for overtime | BCEA s29(1)(f)-(h) |
-| Frequency of remuneration payment | BCEA s29(1)(i) |
-| Deductions from remuneration | BCEA s29(1)(j) |
-| Leave entitlement | BCEA s29(1)(k) |
-| Notice period required for termination | BCEA s29(1)(l) |
-| Description of any council or sectoral determination that covers the employer's business | BCEA s29(1)(m) |
-| Period of employment (if not indefinite) | BCEA s29(1)(n) |
-| Any other prescribed particulars | BCEA s29(1)(o) |
+| Wage or rate and method of calculating wages | BCEA s29(1)(f) |
+| Rate of pay for overtime work | BCEA s29(1)(g) |
+| Any other cash payments the employee is entitled to | BCEA s29(1)(h) |
+| Any payment in kind and its value | BCEA s29(1)(i) |
+| Frequency of remuneration payment | BCEA s29(1)(j) |
+| Deductions from remuneration | BCEA s29(1)(k) |
+| Leave entitlement | BCEA s29(1)(l) |
+| Notice period required for termination, or for a fixed-term contract the termination date | BCEA s29(1)(m) |
+| Description of any council or sectoral determination that covers the employer's business | BCEA s29(1)(n) |
+| Any period of employment with a previous employer that counts towards the employee's period of employment | BCEA s29(1)(o) |
+| List of any other documents that form part of the contract, and where the employee can get a copy | BCEA s29(1)(p) |
 
 ### Timing
 

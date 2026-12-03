@@ -80,9 +80,10 @@ sections:
   investigation_powers:
     ref: "Competition Act ss46-49A"
     value: "Commission may summon, search, and seize"
-    effective_from: "2009-08-28"
+    effective_from: "2001-02-01"
     effective_until: null
     effect: "An inspector may enter and search premises under a warrant issued by a judge or magistrate (s46) or, for premises other than a private dwelling, without a warrant (s47), and may examine, copy, attach and remove anything that has a bearing on the investigation (s48). The Commissioner may summon persons to appear for interrogation or to produce documents (s49A)."
+    note: "Part B of Chapter 5 (ss46-49A) as substituted by the Competition Second Amendment Act 39 of 2000, in force 1 February 2001 (GG 22025); similar powers existed from the original Act (summons then in s45(4)). Not amended by Act 1 of 2009 or Act 18 of 2018. Entry without a warrant (s47) needs the permission of the person in control, or reasonable grounds to believe a warrant would be issued and that delay would defeat the search."
 
   leniency_policy:
     ref: "Competition Act s49E, Corporate Leniency Policy"

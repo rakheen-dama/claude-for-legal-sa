@@ -218,7 +218,7 @@ POPIA does not include an explicit data portability right. If a data subject req
 ## Breach response
 
 **s22 notification — Information Regulator:** Notify the IR "as soon as reasonably possible" after becoming aware of a breach where there are reasonable grounds to believe PI has been accessed or acquired by an unauthorised person. *(Note: POPIA does not specify a fixed deadline — "72 hours" is the Cybercrimes Act s54 deadline for ESPs/FIs reporting to SAPS, not the POPIA standard.)*
-**s22 notification — Data subjects:** Notify affected data subjects "as soon as reasonably possible" after notifying the IR, unless the IR directs otherwise.
+**s22 notification — Data subjects:** Notify affected data subjects "as soon as reasonably possible" after discovery of the compromise (s22(2)), the same standard as for the IR; it need not wait for the IR notification. Delay is allowed only if a public body responsible for investigating offences, or the IR, determines that notification will impede a criminal investigation (s22(3)).
 **eServices portal:** As of 1 April 2025, breach notifications to the IR must be submitted via the eServices portal at https://eservices.inforegulator.org.za. Manual or email submissions are no longer accepted.
 **Cybercrimes Act s54 — SAPS reporting:** When s54 comes into force for ESPs and FIs, a parallel 72-hour reporting obligation to SAPS applies. This is separate from POPIA s22 notification. [PLACEHOLDER — ESP/FI status: Y/N]
 **Joint Notice 2 of 2026 — PA/FSCA reporting (listed financial institutions):** From 1 September 2026, 24 hours after classifying an IT or cyber incident as material, then 14 calendar days for the impact part. [PLACEHOLDER — listed financial institution: Y/N]

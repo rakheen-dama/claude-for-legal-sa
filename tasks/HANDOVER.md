@@ -27,7 +27,7 @@ The user is a South African practitioner with deep employment-law knowledge. The
 | #18 | 3946b39 | Unrated law changes since July 2026 (VAT, King V, FICA s30, court rules, etc.) and watchlist rebuilt (38 entries) |
 | #19 | 5d71919 | Keep-current: due dates + `za-due.py`, approved-text integrity check, eval runner, CI workflow |
 
-Plugins are at 1.0.8; kazi-legal-za is at 0.2.4. The overlay is still labelled "Draft, under verification", deliberately.
+Plugins are at 1.0.9; kazi-legal-za is at 0.2.5 (after PR #22). The overlay is still labelled "Draft, under verification", deliberately.
 
 **Evidence trail:**
 - `project/za-audit-2026-11-30.md`: the original audit (leads, not law).
@@ -83,14 +83,9 @@ Plugins are at 1.0.8; kazi-legal-za is at 0.2.4. The overlay is still labelled "
    3. Set a new `next_check` and `check_trigger`.
    4. If any approved text changes, record it through a sign-off item.
    - Next due: the B-BBEE Regulations (13 Dec 2026); LPC rules comment (14 Dec 2026); NMW 2027 comment (11 Jan 2027); VAT Bill B34-2026 (15 Jan 2027); prescribed rate after the 28 Jan 2027 SARB MPC (29 Jan 2027).
-2. **Wrong eval note.** `jurisdictions/za/evals/employment-legal/termination-review/case-01-misconduct-no-hearing.yaml` `notes` ties BCEA notice and severance to the earnings threshold. BCEA ss37 and 41 do not depend on it. Fix through a one-item sign-off.
+2. **Wrong eval note:** fixed in the K batch (KE01, PR #22).
 3. **Paid eval smoke re-run** (about $2.00-2.40), awaiting user approval, after item 2: `bash scripts/run-za-evals.sh all --case 'termination-review--case-01*' --case 'demand-draft--case-03*' --case 'dsar-response--case-01*' --max-cost-usd 3`. Then consider a wider run, plugin by plugin, with approval. Expect more wrong case notes; they surface as NOTE.
-4. **LOW audit rows** and the `knock_on` notes in all sign-off sheets, which list known adjacent errors not yet fixed. Same sign-off process. Notable leftovers:
-   - King IV mentions in practice-profile templates and evals;
-   - worker-classification eval case-01 cites "BCEA s200A" (should be LRA s200A / BCEA s83A);
-   - eval case-03-ee-obligations expects HPCSA test certification;
-   - the two regulatory policy-diff and policy-redraft evals assume a hypothetical POPIA 72-hour regulation;
-   - Scalabrini [2026] ZACC 30 (refugee law) and DVA s2B are not covered.
+4. **LOW audit rows and knock-on notes:** done in the K batch (PR #22, `project/signoff/k-sheet.md`, 76 items approved 2026-12-03), including the King IV, "BCEA s200A", HPCSA and 72-hour leftovers. The coverage gaps it deferred, plus Scalabrini [2026] ZACC 30 and DVA s2B, are listed at the end of `project/signoff/k-register.md`.
 5. **Lower-confidence approved items to re-verify when official copies appear:**
    - P27: SCA leave in DBE v Information Regulator rests on a party statement and press; confirm with the SCA registry.
    - UE03: the LAC fixed-term cases were read on a third-party site and are cited by case number.

@@ -22,19 +22,19 @@ Status: Phase 0 done on branch `fix/za-overlay-delivery` except the open items b
 - [x] Batch 4: consistency follow-ups (18 items), signed off and applied 2026-12-02.
 - [x] Unrated changes and watchlist (63 items), signed off and applied 2026-12-02 (`project/signoff/unrated-sheet.md`).
 - [x] 63 MED rows, signed off and applied 2026-12-02 (`project/signoff/med-sheet.md`).
-- [ ] LOW rows and the knock-on notes in the sign-off sheets: K batch (branch `fix/za-low-rows`).
+- [x] LOW rows and the knock-on notes in the sign-off sheets: K batch (branch `fix/za-low-rows`).
   - [x] Triage 2026-12-03: 527 knock-on notes checked against main a999861; 79 still outstanding, about 46 coverage gaps deferred (`project/signoff/k-register.md`).
   - [x] Register: 89 K items (8 LOW audit rows, 79 knock-ons, the termination-review eval note, the 72-hour evals).
   - [x] Six preparation agents (KE, KC, KL, KF, KP, KI) re-verified from primary text and wrote `project/signoff/k-*.yaml`; the lead added KW01 (watchlist). 76 items: 68 confirmed, 7 partly, 1 rejected.
   - [x] `check.py` renders `project/signoff/k-sheet.md`; full trial apply passed all checks; Fable second opinion on 14 items: no disagreement (two additions adopted in KE04 and KW01). Apply steps: `project/signoff/k-apply-notes.md`.
-  - [ ] Practitioner approval, then apply mechanically, bump versions, re-sync the Kazi mirror, open the PR.
+  - [x] Practitioner approved all 76 items 2026-12-03; applied mechanically (104 files), nine superseded.yaml entries, ZA plugins 1.0.9, kazi-legal-za 0.2.5, Kazi mirror re-synced; all checks pass (PR 22).
 
 ## Phase 2: Evidence-based verification
 - [ ] Schema: each section needs `verified_against: {source, locator, quote, date, kind}`; `[Gazette — confirmed]` only with a quote.
 - [ ] `scripts/verify-za-quotes.py`: check quotes against a pinned lexifina commit for the allowlisted Acts; report "not covered" elsewhere, never "pass".
 - [x] Event-driven staleness (SARB MPC dates, NMW/threshold season, watchlist `next_check`), not age alone: `next_review`/`next_check` plus `scripts/za-due.py` (due on the earlier of the scheduled date and the age limit). Overdue fails only the weekly/manual `--strict-due` run of `za-checks`; PR and push runs only report it.
 - [x] Eval runner: `scripts/run-za-evals.sh` on `claude plugin eval` (paid, on demand only).
-- [ ] (K batch, KE01) Fix the `employment-legal/termination-review` case-01 note through sign-off: it ties notice and severance to the BCEA earnings threshold; BCEA ss37 and 41 do not depend on it.
+- [x] (K batch, KE01) Fix the `employment-legal/termination-review` case-01 note through sign-off: it ties notice and severance to the BCEA earnings threshold; BCEA ss37 and 41 do not depend on it.
 - [ ] Paid smoke re-run of the eval runner, awaiting approval (about $2.00-2.40).
 - [x] `check-signoff-integrity.py` matched pieces against the whole file: a piece whose text also occurs elsewhere in the same file could be deleted at its approved place unnoticed. Now each edit's pieces must appear in approved order, so a duplicated piece is pinned between its neighbours (unit test `scripts/test-check-signoff-integrity.py`, run in check 11). Remaining gap: an edit's first and last piece are pinned on one side only.
 

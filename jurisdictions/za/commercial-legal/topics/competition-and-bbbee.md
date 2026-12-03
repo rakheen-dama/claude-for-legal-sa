@@ -120,11 +120,11 @@ While B-BBEE is mandatory only for government procurement, the **enterprise and 
 
 ---
 
-## 3. Fronting prohibition (B-BBEE Act s13F)
+## 3. Fronting prohibition (B-BBEE Act s1, s13O)
 
 ### Definition
 
-Fronting is a transaction, arrangement, or other act or conduct that directly or indirectly undermines or frustrates the achievement of the objectives of the B-BBEE Act. Section 13F, introduced by the 2013 amendment, makes fronting a **criminal offence**.
+Fronting is a transaction, arrangement, or other act or conduct that directly or indirectly undermines or frustrates the achievement of the objectives of the B-BBEE Act. Section 13O(1)(d), introduced by the 2013 amendment, makes knowingly engaging in a fronting practice a **criminal offence**; the B-BBEE Commission investigates (s13J).
 
 ### Indicators of fronting
 

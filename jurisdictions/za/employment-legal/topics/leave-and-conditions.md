@@ -17,11 +17,11 @@ By **written agreement**, the entitlement may be calculated as **one day of leav
 | Rule | Detail | Reference |
 |---|---|---|
 | Annual leave cycle | 12 months from date of employment or completion of prior cycle | BCEA s20(1) |
-| Grant timing | Leave must be granted within 6 months after end of cycle | BCEA s20(3) |
-| No cashing out during employment | Annual leave may not be paid in lieu during the employment relationship — the employee must take the leave | BCEA s20(6) |
-| Payout on termination | Accrued but untaken annual leave must be paid out on termination | BCEA s20(5) |
-| Public holidays during leave | Public holidays that fall during annual leave do not count as leave days | BCEA s20(9) |
-| Sick leave during annual leave | If an employee falls ill during annual leave, the employer may agree to convert those days to sick leave (at the employer's discretion) | Best practice, not statutory mandate |
+| Grant timing | Leave must be granted not later than 6 months after the end of the cycle | BCEA s20(4) |
+| No cashing out during employment | Annual leave may not be paid in lieu during the employment relationship — the employee must take the leave | BCEA s20(11) |
+| Payout on termination | Accrued but untaken annual leave must be paid out on termination | BCEA s20(11)(a), s40(b)-(c) |
+| Public holidays during leave | A public holiday that falls during annual leave on a day the employee would ordinarily have worked earns an additional day of paid leave | BCEA s20(8) |
+| Sick leave during annual leave | An employer may not require or permit annual leave to be taken during any other period of leave under Chapter Three. This supports recording certified sick days during annual leave as sick leave, but the point is not settled | BCEA s20(5)(a) |
 
 ### Above-minimum provisions
 
@@ -153,7 +153,7 @@ Parental leave (10 days) is **unpaid**, but the employee may claim benefits from
 
 ---
 
-## Working time (BCEA ss9-16)
+## Working time (BCEA Chapter Two)
 
 ### Threshold applicability
 
@@ -175,7 +175,7 @@ Employees earning **in excess of** the BCEA earnings threshold (read `jurisdicti
 | Maximum overtime per week | **10 hours** | BCEA s10(1) |
 | Overtime rate | **1.5x** normal wage | BCEA s10(2) |
 | Agreement required | Overtime may only be worked by agreement (not compelled unilaterally) | BCEA s10(1) |
-| Time off instead of overtime pay | By agreement, paid time off equal to the overtime worked may be granted | BCEA s10(4) |
+| Time off instead of overtime pay | By agreement, the employer may grant at least 90 minutes' paid time off for each hour of overtime, or pay at least the ordinary wage plus at least 30 minutes' paid time off per hour; the time off must be granted within one month (up to 12 months by written agreement) | BCEA s10(3), (4) |
 
 ### Sunday work
 
@@ -194,7 +194,7 @@ An employer may only require or permit an employee to perform night work (work b
 
 ### Meal interval (BCEA s14)
 
-An employer must give an employee who works continuously for more than **5 hours** a meal interval of at least **60 minutes** (BCEA s14(1)). By written agreement, the meal interval may be reduced to **30 minutes** (BCEA s14(2)).
+An employer must give an employee who works continuously for more than **5 hours** a meal interval of at least **60 minutes** (BCEA s14(1)). By written agreement, the meal interval may be reduced to **30 minutes** (BCEA s14(5)(a)).
 
 ---
 
@@ -210,8 +210,8 @@ An employer must give an employee who works continuously for more than **5 hours
 
 ### Key rules
 
-- Notice must be given in **writing** (BCEA s37(2)).
-- Notice may not be given **during any period of leave** to which the employee is entitled under the Act (BCEA s37(3)).
+- Notice must be given in **writing**, except by an illiterate employee (BCEA s37(4)(a)).
+- Notice by the employer may not be given **during any period of leave** under Chapter Three, and may not run concurrently with such leave other than sick leave (BCEA s37(5)).
 - A contract may provide for a **longer** notice period than the statutory minimum, but not a shorter one.
 - For employees employed as **farm workers or domestic workers** who have been employed for more than 6 months, the minimum notice period is **4 weeks** (BCEA s37(1)(c) read with Sectoral Determination 7 and 13).
 - Payment in lieu of notice is permissible by agreement or custom.

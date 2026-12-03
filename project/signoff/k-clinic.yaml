@@ -1,4 +1,5 @@
 - id: KF01
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: Trust records retention is LPC rule 54.9.1; community service regulations 4A and 4B commenced on 11 August 2023, not 1 January 2024
   verdict: confirmed
   law: |-
@@ -128,6 +129,7 @@
   confidence: high
 
 - id: KF02
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: Legal Aid SA means test (merges KF02, KF17) - 2026 amounts confirmed by Legal Aid SA; income is measured after tax, not gross
   verdict: partly
   law: |-
@@ -261,6 +263,7 @@
   confidence: high
 
 - id: KF03
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: Asylum seeker visa, not permit; right to work is endorsed only after assessment (merges KF03, KF04)
   verdict: confirmed
   law: |-
@@ -347,6 +350,7 @@
   confidence: high
 
 - id: KF05
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: Template says reporting duties override legal professional privilege; no statute or ruling says so
   verdict: confirmed
   law: |-
@@ -397,6 +401,7 @@
   confidence: medium
 
 - id: KF06
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: DVA s2B duty to report stated loosely in the template and clinic-practice-areas
   verdict: confirmed
   law: |-
@@ -460,6 +465,7 @@
   confidence: high
 
 - id: KF07
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: Clinic cold-start reporting acknowledgment omits Sexual Offences Act s54
   verdict: confirmed
   law: |-
@@ -488,6 +494,7 @@
   confidence: high
 
 - id: KF08
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: dva.yaml s4(3) application on behalf still uses the pre-2023 wording
   verdict: confirmed
   law: |-
@@ -575,6 +582,7 @@
   confidence: high
 
 - id: KF09
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: Interim order service is by clerk, sheriff or peace officer, within 24 hours if served in person - not "SAPS within 24 hours"
   verdict: confirmed
   law: |-
@@ -651,6 +659,7 @@
   confidence: high
 
 - id: KF10
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: Final order on default is mandatory ("must"), not discretionary (DVA s6(1))
   verdict: confirmed
   law: |-
@@ -685,6 +694,7 @@
   confidence: high
 
 - id: KF11
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: The DVA application form is Form 6 (with Form 6A), not Form 2
   verdict: confirmed
   law: |-
@@ -735,6 +745,7 @@
   confidence: high
 
 - id: KF12
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: Act 40 of 2002 notice contents are the facts and known particulars of the debt, not the deliverer's identity
   verdict: confirmed
   law: |-
@@ -769,6 +780,7 @@
   confidence: high
 
 - id: KF13
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: sa-court-system.md cites a non-existent "Government Institutions Protection Act"; service on a department is under State Liability Act s2
   verdict: confirmed
   law: |-
@@ -819,6 +831,7 @@
   confidence: high
 
 - id: KF14
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: Act 40 notice period runs from when the debt became due, not from the cause of action arising
   verdict: confirmed
   law: |-
@@ -856,6 +869,7 @@
   confidence: high
 
 - id: KF15
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: Contingency fee agreements are signed by client and attorney and countersigned by any advocate; no "reasons" item
   verdict: confirmed
   law: |-
@@ -913,6 +927,7 @@
   confidence: high
 
 - id: KF16
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: lpa.yaml trust sections cite the wrong subsections of s86
   verdict: confirmed
   law: |-
@@ -967,6 +982,7 @@
   confidence: high
 
 - id: KF18
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: Prescription tables give 3 years for claims against the state without the Act 40 of 2002 notice
   verdict: confirmed
   law: |-

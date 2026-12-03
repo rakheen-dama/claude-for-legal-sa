@@ -66,13 +66,13 @@ Moral rights remain with the author regardless of copyright ownership or assignm
 
 **Cannot be assigned:** Moral rights cannot be assigned or transferred. They remain with the individual author.
 
-**Can be waived:** An author can waive moral rights by express written consent. A waiver clause should be included in:
+**Waiver is unsettled:** Section 20 does not provide for waiver and no court has decided whether moral rights can be waived. The dtic's copyright guide says they can be waived and the author may elect not to enforce them; some academic writing says they cannot. Take the author's written consent to the intended uses and modifications, with an undertaking not to assert the rights, in:
 - Employment agreements where the employer will modify or adapt works
 - Contractor and freelance agreements where the client needs flexibility to modify the work
 - IP assignment agreements
 - Creative services agreements
 
-**Standard clause guidance:** Include a moral rights waiver consent clause. Do not assume moral rights are automatically waived by virtue of employment or payment.
+**Standard clause guidance:** Include a moral rights consent and non-assertion clause (often called a waiver); do not rely on a bare waiver alone. Do not assume moral rights are given up by virtue of employment or payment. Authors of computer programs cannot object to modifications absolutely necessary on technical grounds or for commercial exploitation (s20(1) proviso).
 
 ---
 
@@ -93,7 +93,7 @@ SA law does not impose a statutory distinction between background and foreground
 | **Foreground IP** | IP created in the course of, or directly resulting from, activities conducted under the agreement |
 | **Sideground IP** | (Optional) IP developed independently during the agreement period but outside its scope |
 
-**Ownership allocation:** Clearly specify who owns foreground IP (sole ownership or joint). Joint ownership in SA creates co-ownership — each co-owner can exploit the work independently but cannot assign or license without the other's consent (Copyright Act s22). This is often commercially inconvenient — consider a sole-ownership model with a licence-back, or a clear allocation based on contribution.
+**Ownership allocation:** Clearly specify who owns foreground IP (sole ownership or joint). Joint ownership in SA creates co-ownership in undivided shares. The Copyright Act does not say how co-owners may deal with the copyright (s22 covers assignment and licences generally), but one co-owner may not exploit the copyright without the other co-owners' consent (*Feldman v EMI Music* [2009] ZASCA 75 para 6). A joint patentee may not, without agreement or the others' consent, work the invention, grant a licence or assign its interest (Patents Act s49(2)). Record in the agreement what each co-owner may do. This is often commercially inconvenient — consider a sole-ownership model with a licence-back, or a clear allocation based on contribution.
 
 ---
 
@@ -167,7 +167,7 @@ Because there is no statutory registration or presumption of protection, **opera
 |---|---|
 | IP ownership | Specify who owns foreground IP — do not rely on statutory default |
 | Assignment of copyright | Written, signed by assignor (s22(3) formalities) |
-| Moral rights waiver | Explicit written waiver by the author |
+| Moral rights consent | Written consent by the author to the intended uses and modifications, with an undertaking not to assert moral rights (s20 does not provide for waiver) |
 | Background IP licence | Grant a licence for the other party to use background IP as needed for the agreement's purpose |
 | Confidentiality | Define confidential information broadly; specify obligations (no disclosure, no use beyond purpose, return/destruction) |
 | Trade secrets | Classify, list categories if possible; specify remedies for breach |

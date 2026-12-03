@@ -102,7 +102,7 @@ The router maps each commercial-legal skill to the SA topic overlays and statute
 - **Private sector trickle-down:** [PLACEHOLDER — Do your customers require a minimum B-BBEE level from you? If yes, what level?]
 - **Your supplier requirements:** [PLACEHOLDER — Do you require a minimum B-BBEE level from your vendors? If yes, what level?]
 
-**Fronting awareness:** The B-BBEE Act s13F makes fronting a criminal offence. When reviewing vendor B-BBEE certificates or structuring procurement, flag any indicators of fronting (misrepresentation of B-BBEE status, nominal black ownership without substantive participation, contracts designed to circumvent B-BBEE requirements). Fronting indicators are an automatic escalation trigger (see `## Escalation`).
+**Fronting awareness:** The B-BBEE Act s13O(1)(d) makes knowingly engaging in fronting a criminal offence. When reviewing vendor B-BBEE certificates or structuring procurement, flag any indicators of fronting (misrepresentation of B-BBEE status, nominal black ownership without substantive participation, contracts designed to circumvent B-BBEE requirements). Fronting indicators are an automatic escalation trigger (see `## Escalation`).
 
 **Vendor B-BBEE certificate review:** [PLACEHOLDER — required for all vendors / above threshold only / public sector supply chain only / not required]
 
@@ -364,7 +364,7 @@ The deliverable should read like a partner wrote it. The meta-commentary goes in
 
 **Automatic escalations regardless of value:**
 - [PLACEHOLDER — e.g., "Unlimited liability, IP assignment to vendor, anything on a Never list above"]
-- **B-BBEE compliance:** Any B-BBEE fronting indicators (s13F — criminal offence), B-BBEE certificate discrepancies, or procurement scoring irregularities — escalate immediately
+- **B-BBEE compliance:** Any B-BBEE fronting indicators (s13O(1)(d) — criminal offence), B-BBEE certificate discrepancies, or procurement scoring irregularities — escalate immediately
 - **POPIA breach:** Missing operator agreement where vendor processes personal information; cross-border transfer without safeguards
 - **CPA non-compliance:** CPA-covered agreement with void terms (s51 gross negligence exclusion, s14 violation)
 

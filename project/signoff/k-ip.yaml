@@ -1,4 +1,5 @@
 - id: KI01
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: Copyright co-owners may not exploit without consent; s22 is not the source
   verdict: confirmed
   law: |-
@@ -55,6 +56,7 @@
   confidence: high
 
 - id: KI02
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: Moral rights waiver is not provided for by s20 and is unsettled
   verdict: partly
   law: |-
@@ -133,6 +135,7 @@
   confidence: medium
 
 - id: KI03
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: "Legal clinic: Copyright Act s1 has no human-author requirement; computer-generated works"
   verdict: confirmed
   law: |-
@@ -167,6 +170,7 @@
   confidence: high
 
 - id: KI04
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: Copyright qualified person (s3(1)) and Berne-country works (s4, s37 notice)
   verdict: confirmed
   law: |-
@@ -221,6 +225,7 @@
   confidence: high
 
 - id: KI05
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: Copyright criminal penalties are s27 (ss25-26 are civil)
   verdict: confirmed
   law: |-
@@ -266,6 +271,7 @@
   confidence: high
 
 - id: KI06
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: "Designs infringement: rights in s20(1), proceedings and relief in s35 (s21 is compulsory licences)"
   verdict: partly
   law: |-
@@ -314,6 +320,7 @@
   confidence: high
 
 - id: KI07
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: Well-known marks (s35) are limited to convention-country proprietors and to identical or similar goods with likely confusion
   verdict: confirmed
   law: |-
@@ -367,6 +374,7 @@
   confidence: high
 
 - id: KI08
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: "Merchandise Marks: flags and emblems are s14; SA national flag by Minister's notice under s15"
   verdict: confirmed
   law: |-
@@ -431,6 +439,7 @@
   confidence: high
 
 - id: KI09
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: "Lotteries Act penalties are s62, not s57 (KI09, KI10)"
   verdict: confirmed
   law: |-
@@ -474,6 +483,7 @@
   confidence: high
 
 - id: KI11
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: "National Gambling Act: no closed list; gambling activity (s3), gambling game (s5) and licence rule (s8) (KI11, KI12)"
   verdict: confirmed
   law: |-
@@ -569,6 +579,7 @@
   confidence: high
 
 - id: KI13
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: "POPIA s35(1)(b): children's information may be processed where necessary for a right or obligation in law"
   verdict: confirmed
   law: |-

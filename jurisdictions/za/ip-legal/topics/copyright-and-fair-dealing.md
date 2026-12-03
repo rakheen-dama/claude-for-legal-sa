@@ -33,8 +33,8 @@ The Copyright Act 98 of 1978 protects **9 categories** of works. Copyright only 
 | Requirement | Detail |
 |---|---|
 | **Originality** | The work must originate with the author — not copied from another, and exhibiting at least a minimal degree of skill, labour, or effort (low threshold in SA, similar to UK approach) |
-| **Qualified person** | The author must be a qualified person — an SA citizen or resident, or a person domiciled in an SA Berne Convention country — at the time the work is made |
-| **First publication** | Where the author is not a qualified person, copyright subsists if the work is first published in SA or in another Berne Convention country |
+| **Qualified person** | When the work (or a substantial part) is made, the author, or one joint author, must be a qualified person: an individual who is an SA citizen or is domiciled or resident in SA, or a body incorporated under SA law (s3(1)). Citizens, domiciliaries, residents and bodies of Berne Convention countries are treated the same way by notice under s37(1) (GN 740 of 2017, GG 40996) |
+| **First publication** | Where the author is not a qualified person, copyright subsists if the work is first published in SA (films and computer programs: first published or made in SA) (s4(1)), or first published in a Berne Convention country (s37(1)(a); GN 740 of 2017) |
 | **Fixation** | Works must be reduced to material form (written, recorded, drawn, etc.) — ideas alone are not protected |
 
 ---
@@ -160,9 +160,9 @@ Secondary infringement includes importing, selling, letting, distributing, or po
 
 **No account of profits.** The remedy was removed from s24 by the Copyright Amendment Act 125 of 1992 and is not available. The infringer's benefit is relevant only to additional damages under s24(3)(b).
 
-### Criminal penalties (Copyright Act s25-27)
+### Criminal penalties (Copyright Act s27)
 
-Commercial copyright infringement is a criminal offence. Penalties include fines and imprisonment. Rights holders can lay criminal complaints in addition to pursuing civil remedies.
+Dealing in articles a person knows to be infringing copies (making for sale or hire, selling or hiring out, trade exhibition, importing other than for private use, or distributing) is an offence, as is knowingly causing an infringing public performance or rebroadcast (s27(1)-(5)). Penalties are a fine or imprisonment of up to three years on a first conviction (five years after that), or both, for each article (s27(6)). Rights holders can lay criminal complaints in addition to pursuing civil remedies.
 
 ---
 
@@ -177,9 +177,9 @@ SA recognises moral rights for authors:
 
 **Key rules:**
 - Moral rights **cannot be assigned** — they remain with the author regardless of copyright transfer
-- Moral rights can be **waived** by express written consent from the author
+- Section 20 does not provide for **waiver**, and no court has decided whether moral rights can be waived (the dtic's guide says they can; some academic writing disagrees). Rely on the author's written consent to the intended uses and modifications and an undertaking not to assert the rights
 - Even where the employer owns copyright under s21(1)(d), the employee-author retains moral rights
-- Include a moral rights waiver in all IP agreements and creative services contracts
+- Include that consent and non-assertion clause in all IP agreements and creative services contracts
 
 ---
 

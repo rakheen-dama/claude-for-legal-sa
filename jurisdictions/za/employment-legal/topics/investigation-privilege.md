@@ -79,20 +79,20 @@ South African law recognises that an attorney employed by an organisation, rathe
 
 ### Overview
 
-The Protected Disclosures Act 26 of 2000 (PDA) protects employees who make disclosures of information about improprieties in the workplace from **occupational detriment**. The PDA is South Africa's whistleblower protection statute.
+The Protected Disclosures Act 26 of 2000 (PDA) protects employees and, since 2017, **workers** (independent contractors, consultants and agents, and people placed with a client by a temporary employment service) who make disclosures of information about improprieties in the workplace from **occupational detriment**. The PDA is South Africa's whistleblower protection statute.
 
 ### Key principles during an investigation
 
 | Principle | Obligation |
 |---|---|
-| **No victimisation** | An employee who makes a protected disclosure may not be subjected to any occupational detriment by the employer. Occupational detriment includes disciplinary action, dismissal, suspension, demotion, harassment, intimidation, transfer against the employee's will, refusal of transfer or promotion, and any other adverse treatment. |
+| **No victimisation** | An employee or worker who makes a protected disclosure may not be subjected to any occupational detriment by his or her employer (PDA s3); where the employer acts with a client's authority or knowledge, employer and client are jointly and severally liable (s3A). Occupational detriment includes disciplinary action, dismissal, suspension, demotion, harassment, intimidation, transfer against the employee's will, refusal of transfer or promotion, and any other adverse treatment. |
 | **Preserve confidentiality** | The identity of the discloser must be protected to the extent reasonably possible. Investigation findings should not reveal the discloser's identity without consent. Where the disclosure leads to a disciplinary hearing, the employer must consider how to protect the discloser while still ensuring procedural fairness for the respondent. |
 | **Do not use the investigation to build a case against the discloser** | An investigation triggered by a protected disclosure must investigate the substance of the disclosure — not the discloser's conduct, motives, or performance. Using the investigation as a pretext to gather information to discipline or dismiss the discloser is a form of occupational detriment. |
 | **Good faith is still required (2017 amendment did not remove it)** | The Protected Disclosures Amendment Act 5 of 2017 kept the good-faith requirement. A disclosure to the employer (s6), to a member of Cabinet or an Executive Council (s7), to a listed or prescribed body (s8) or a general disclosure (s9) must be made in good faith. Sections 8 and 9 also require a reasonable belief that the information is substantially true, and s9 excludes disclosures made for personal gain (other than a reward payable under law). Only a disclosure to a legal adviser (s5) has no good-faith requirement. |
 
 ### What constitutes a protected disclosure
 
-A disclosure of information regarding any **impropriety** committed or about to be committed by the employer or an employee, including:
+A disclosure of information regarding any **impropriety** committed or about to be committed by the employer or an employee or worker of the employer, including:
 
 - Criminal offences.
 - Failure to comply with a legal obligation.

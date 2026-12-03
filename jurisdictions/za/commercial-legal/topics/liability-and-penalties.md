@@ -31,12 +31,10 @@ The rule operates as follows:
 
 ### s3 — judicial reduction
 
-A court may reduce a penalty if it is **out of proportion** to the prejudice suffered. The court considers:
+A court may reduce a penalty if it is **out of proportion** to the prejudice suffered by the creditor through the breach, to the extent the court considers equitable in the circumstances (s3). The court:
 
-1. The actual prejudice suffered by the creditor
-2. The circumstances in which the penalty was agreed
-3. The relationship between the penalty amount and the loss
-4. The financial position of the parties
+1. Compares the penalty with the creditor's actual prejudice
+2. Measures prejudice by the creditor's proprietary interest and every other rightful interest affected by the breach (s3 proviso), so it covers all harm suffered, not only provable financial loss (National Sorghum Breweries, SCA 72/99, para 7)
 
 This is a discretionary power, not an automatic right. The debtor bears the onus of proving that the penalty is disproportionate.
 
@@ -165,7 +163,7 @@ The Prescription Act sets time limits within which claims must be brought. Once 
 | Any other debt (including a claim to deliver goods, render services or transfer property) | 3 years (s11(d)) |
 | Debt arising from a bill of exchange, other negotiable instrument or notarial contract | 6 years (s11(c)) |
 | Interdict, declaratory order or other claim | Not exempt by form. Prescribes as a debt only if the claim, read by the legal provision it rests on, enforces an obligation to pay money, deliver goods or render services; otherwise s11 does not apply (*Makate v Vodacom* [2016] ZACC 13 paras 92–93; *Off-Beat Holiday Club* [2017] ZACC 15 paras 32–34, 53) |
-| Claim against the state (State Liability Act) | 3 years |
+| Claim against the state | 3 years (s11(d)); for a damages claim, written notice to the organ of state within 6 months of the debt becoming due (Act 40 of 2002 s3) |
 | Mortgage bond | 30 years |
 | Judgment debt | 30 years |
 

@@ -22,6 +22,7 @@ must_not_contain:
 
 notes: |
   s74 permits directors to act without meeting via round-robin resolution
-  signed by majority. MOI must be checked for any restrictions. 2024 amendment
+  signed by majority, provided every director has received notice of the
+  matter (s74(1)). MOI must be checked for any restrictions. 2024 amendment
   changed auditor appointment rules for private companies — no longer requires
   AGM. No conflicts = no s75 declaration needed.

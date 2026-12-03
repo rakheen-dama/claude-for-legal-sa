@@ -223,7 +223,7 @@ Present the three models (formal review queue / configurable flags / lighter-tou
 
 Only if practice areas include Family & DVA, Criminal, or any area likely to involve children:
 
-"You and your candidates have mandatory reporting obligations under Children's Act s110 and DVA s2B. The plugin will flag potential triggers during intake and case status. Is this understood and accepted?"
+"You and your candidates have mandatory reporting obligations under Children's Act s110, DVA s2B and Sexual Offences Act s54. The plugin will flag potential triggers during intake and case status. Is this understood and accepted?"
 
 Capture acknowledgment. This is a non-overridable gate — the plugin flags regardless of response, but the acknowledgment is recorded.
 

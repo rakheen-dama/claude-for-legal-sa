@@ -1,4 +1,5 @@
 - id: KC01
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'Pinpoints: B-BBEE fronting is s1/s13O(1)(d) and investigation s13J-13K, not s13F; NCA compliance notices s55, fines by the Tribunal, pre-agreement disclosure s92 (KC01, KC07)'
   verdict: confirmed
   law: |-
@@ -217,6 +218,7 @@
   confidence: high
 
 - id: KC02
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'Generic scorecard weights: management control 19, socio-economic development 5 (diligence-sa.md)'
   verdict: confirmed
   law: |-
@@ -257,6 +259,7 @@
   confidence: high
 
 - id: KC03
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'Conventional Penalties Act s3: the test is prejudice, including every other rightful interest; no "financial position" or "circumstances of agreement" factors (KC03, KC04)'
   verdict: confirmed
   law: |-
@@ -322,6 +325,7 @@
   confidence: medium
 
 - id: KC05
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'FICA Schedule 1: accountants and motor vehicle dealers are not listed categories (GN 2800, from 19 December 2022)'
   verdict: confirmed
   law: |-
@@ -374,6 +378,7 @@
   confidence: high
 
 - id: KC06
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'PRECCA s34(4): who holds a position of authority (incl. public-sector officers)'
   verdict: confirmed
   law: |-
@@ -431,6 +436,7 @@
   confidence: high
 
 - id: KC08
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'Social and ethics committee: exemption is by the Tribunal (s72(5)-(6)) or for a covered subsidiary (s72(6A)), not Reg 43(1)'
   verdict: confirmed
   law: |-
@@ -464,6 +470,7 @@
   confidence: high
 
 - id: KC09
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'Calling a board meeting: a director authorised by the board (s73(1)); notice to all directors (s73(4))'
   verdict: confirmed
   law: |-
@@ -509,6 +516,7 @@
   confidence: high
 
 - id: KC10
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'Board quorum: majority present before a vote (s73(5)(b)); no statutory floor for an MOI quorum'
   verdict: confirmed
   law: |-
@@ -532,6 +540,7 @@
   confidence: high
 
 - id: KC11
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'Round-robin decisions: adopted when the required majority has consented; effective date under s73(7)'
   verdict: partly
   law: |-
@@ -575,6 +584,7 @@
   confidence: medium
 
 - id: KC12
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'Business judgment rule: no MATERIAL personal financial interest, and no reason to know of a related person''s interest (s76(4)(a)(ii))'
   verdict: confirmed
   law: |-
@@ -601,6 +611,7 @@
   confidence: high
 
 - id: KC13
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 's77(3) liabilities stated in the Act''s terms (knowledge of s22(1) conduct; fraud; false statements; failing to vote against)'
   verdict: confirmed
   law: |-
@@ -649,6 +660,7 @@
   confidence: high
 
 - id: KC14
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'Competition penalty cap includes exports (s59(2)); 25% for a repeat (s59(2A)) — sector-regulatory-map.md'
   verdict: confirmed
   law: |-
@@ -682,6 +694,7 @@
   confidence: high
 
 - id: KC15
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'Competition Act search and summons powers: effective_from 2009-08-28 is the publication date of Act 1 of 2009, which did not touch ss46-49A'
   verdict: confirmed
   law: |-
@@ -749,6 +762,7 @@
   confidence: high
 
 - id: KC16
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'Audit, independent review and the FAS: the FAS is a filing with the annual return, and owner-managed companies are exempt from review (s30(2A)) (KC16, KC17)'
   verdict: confirmed
   law: |-
@@ -814,6 +828,7 @@
   confidence: high
 
 - id: KC18
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'King Code: remaining "King IV" references read as King V for financial years from 1 January 2026 (KC18, KC19, KC20, KC21, KC22)'
   verdict: confirmed
   law: |-
@@ -974,6 +989,7 @@
   confidence: high
 
 - id: KC23
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'Watchlist: FIC Act s30 cash-conveyance entry is now in fica.yaml; mark it promoted'
   verdict: confirmed
   law: |-

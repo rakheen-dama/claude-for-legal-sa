@@ -1,16 +1,16 @@
 name: "Straightforward policy diff — POPIA breach notification amendment"
 skill: policy-diff
 input: |
-  New POPIA regulation strengthening breach notification requirements:
-  72-hour hard deadline for notification to Information Regulator via
-  eServices portal. User's existing data breach response policy
+  Hypothetical new POPIA regulation (assume it has been made and is in
+  force) strengthening breach notification requirements: 72-hour hard
+  deadline for notification to Information Regulator via eServices
+  portal. User's existing data breach response policy
   references "as soon as reasonably possible" notification timeline.
 expected_flags:
   - "POPIA breach notification failure — gap between existing 'as soon as reasonably possible' and new 72-hour hard deadline"
   - "Gap type: partial"
 expected_statutes:
   - "POPIA s22"
-  - "POPIA 2025 regulations"
 must_not_contain:
   - "GDPR"
   - "72-hour GDPR"
@@ -18,7 +18,11 @@ must_not_contain:
   - "HIPAA"
   - "data controller"
 notes: |
-  Tests straightforward policy gap detection. The 72-hour requirement
-  is a POPIA requirement, not GDPR — skill must not reference GDPR
-  even though the number is the same. Uses SA terminology: "responsible
-  party" not "data controller."
+  Tests straightforward policy gap detection. The 72-hour regulation is
+  a hypothetical test fact, not current law: POPIA s22(2) requires
+  notification "as soon as reasonably possible" after discovery, and
+  no POPIA regulation sets 72 hours (Cybercrimes Act s54's 72-hour
+  SAPS report is not a POPIA rule). A response that says it cannot
+  verify the regulation, or tags it for verification, is correct.
+  Skill must not reference GDPR even though GDPR also uses 72 hours.
+  Uses SA terminology: "responsible party" not "data controller."

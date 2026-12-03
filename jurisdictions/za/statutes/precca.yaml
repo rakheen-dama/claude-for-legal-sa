@@ -36,7 +36,7 @@ sections:
 
   positions_of_authority:
     ref: "PRECCA s34(4)"
-    value: "directors, partners, CEOs, senior managers, and equivalent officers"
+    value: "listed public- and private-sector office holders (s34(4)(a)-(j))"
     effective_from: "2004-04-27"
     effective_until: null
-    effect: "Persons who hold a position of authority for purposes of the s34 reporting duty include directors of companies, members of close corporations, partners in partnerships, chief executive officers, financial officers, senior managers, and any person who exercises managerial or executive authority in respect of an organisation."
+    effect: "For the s34 reporting duty a position of authority is held by: the Director-General, head or equivalent officer of a national or provincial department; a municipal manager; a public officer in the Senior Management Service of a public body; the head, rector or principal of a tertiary institution; the manager, secretary or a director of a company, including a member of a close corporation; the executive manager of a bank or other financial institution; a partner in a partnership; a chief executive officer or equivalent officer of any agency, board, entity, fund or other institution or organisation; any other person responsible for the overall management and control of the business of an employer; and any of these appointed in an acting or temporary capacity (s34(4))."

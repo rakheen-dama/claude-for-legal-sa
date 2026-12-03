@@ -30,11 +30,11 @@ sections:
     effect: "A credit agreement is reckless if the credit provider failed to conduct a proper assessment of the consumer's ability to afford the credit, or if the assessment disclosed that the consumer did not understand the risks and costs, or that the credit would make the consumer over-indebted, but the provider granted the credit regardless."
 
   ncr_enforcement:
-    ref: "NCA s150-151"
-    value: "NCR may issue compliance notices for contraventions of the Act"
+    ref: "NCA s55; s150(c), s151"
+    value: "NCR may issue compliance notices for contraventions of the Act; only the Tribunal imposes administrative fines"
     effective_from: "2007-06-01"
     effective_until: null
-    effect: "The National Credit Regulator may investigate complaints and contraventions of the Act, and issue compliance notices requiring a person to cease a contravention, take specified corrective steps, and pay an administrative fine."
+    effect: "The National Credit Regulator may investigate complaints and issue a compliance notice to a person it believes on reasonable grounds has failed to comply with the Act or is acting inconsistently with it, or to a registrant that has breached a condition of its registration; the notice sets out the steps required and the period for taking them (s55(1), (3)). If the notice is neither complied with nor objected to, the Regulator may refer the matter to the National Prosecuting Authority (if an offence) or to the National Consumer Tribunal for an appropriate order (s55(6)). Administrative fines are imposed only by the Tribunal (s150(c), s151)."
 
   administrative_fines:
     ref: "NCA s151"
@@ -60,11 +60,11 @@ sections:
     note: "Particularly relevant for fintech buy-now-pay-later (BNPL) products that may constitute credit agreements"
 
   credit_disclosure_plain_language:
-    ref: "NCA s63-66"
+    ref: "NCA s64, s92"
     value: "pre-agreement statements and quotations must be in plain language"
     effective_from: "2007-06-01"
     effective_until: null
-    effect: "Credit providers must deliver pre-agreement statements and quotations in plain language, enabling the consumer to understand the costs, risks, and obligations of the proposed credit agreement"
+    effect: "A credit provider may not enter into a credit agreement unless it has first given the consumer a pre-agreement statement and a quotation (s92(1)-(2)). Documents that must be delivered to a consumer must be in the prescribed form or, if none is prescribed, in plain language that an ordinary consumer can understand without undue effort (s64)."
 
   reckless_credit_assessment:
     ref: "NCA s80-81"

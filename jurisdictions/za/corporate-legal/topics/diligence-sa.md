@@ -33,7 +33,7 @@ The following table maps standard US due diligence categories to their South Afr
 | B-BBEE certificate validity | Target company; SANAS-accredited verification agency | **High** — expired certificate means unverified B-BBEE status; government contracts at risk |
 | Scorecard breakdown by element | Verification agency report | **High** — ownership element changes trigger scorecard recalculation |
 | Ownership element: direct vs indirect | Share register; shareholder agreements; trust deeds | **High** — indirect ownership requires flow-through calculation |
-| Fronting indicators | Shareholder agreements; side letters; management agreements | **Critical** — fronting is a criminal offence (B-BBEE Act s13F) |
+| Fronting indicators | Shareholder agreements; side letters; management agreements | **Critical** — fronting is a criminal offence (B-BBEE Act s13O(1)(d)) |
 | Sector code applicability | Industry classification; sector charter | **Medium** — wrong sector code invalidates scorecard |
 
 ### POPIA
@@ -101,14 +101,14 @@ The generic scorecard (Codes of Good Practice) comprises the following elements:
 | Element | Weighting | Key diligence issue |
 |---|---|---|
 | Ownership | 25 points | Direct/indirect HDP ownership; flow-through; new entrants vs continuing |
-| Management control | 23 points | Board and top management demographics |
+| Management control | 19 points | Board and top management demographics |
 | Skills development | 20 points | Training spend as % of payroll; learnerships |
 | Enterprise and supplier development | 40 points (combined) | Procurement from QSEs/EMEs; enterprise development contributions |
-| Socio-economic development | 12 points | CSI spend as % of NPAT |
+| Socio-economic development | 5 points | CSI spend as % of NPAT |
 
 ### Fronting indicators
 
-The B-BBEE Act s13F and the Codes of Good Practice identify the following fronting practices:
+The B-BBEE Act (s1, 'fronting practice') and the Codes of Good Practice identify the following fronting practices:
 
 1. **Nominee arrangements** — BEE shareholder has no genuine participation in governance or economic benefits.
 2. **Side agreements** — agreements that guarantee returns to the BEE shareholder while eliminating downside risk, or that give the non-BEE party a call option to reacquire the BEE shareholding.
@@ -133,7 +133,7 @@ Fronting is a **criminal offence** carrying fines up to **10% of annual turnover
 The **Conventional Penalties Act 15 of 1962** governs penalty clauses in contracts.
 
 - A conventional penalty clause (also known as a "penalty stipulation") is a clause providing for payment of a specified sum or for forfeiture of a specified benefit upon breach.
-- Section 3 empowers the court to **reduce** a penalty if it is out of proportion to the prejudice suffered by the creditor. The court considers the actual loss suffered, not the theoretical maximum.
+- Section 3 empowers the court to **reduce** a penalty if it is out of proportion to the prejudice suffered by the creditor. Prejudice includes the creditor's proprietary interest and every other rightful interest affected by the breach (s3 proviso), not only financial loss; the debtor must prove the actual prejudice.
 - **Diligence implication:** flag all conventional penalty clauses in material contracts and assess whether the penalty amounts are proportionate to likely breach scenarios. Disproportionate penalties may be unenforceable.
 
 ### Restraint of trade

@@ -28,8 +28,8 @@ sections:
     gazette_date: "2026-07-20"
 
   no_legal_representation:
-    ref: "Small Claims Courts Act s7"
-    value: "No party to proceedings may be assisted or represented by any person acting for or in expectation of any fee, commission or reward"
+    ref: "Small Claims Courts Act s7(2), (4)"
+    value: "A party must appear in person and may not be represented by any person during the proceedings (a juristic person is represented by its duly nominated director or other officer)"
     effective_from: null
     effective_until: null
     effect: "Legal representation is not permitted in Small Claims Court. Clinics may advise and prepare documents but candidates may not appear on behalf of the client."

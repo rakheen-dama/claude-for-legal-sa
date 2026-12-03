@@ -30,7 +30,7 @@ POPIA s21 establishes the framework for the relationship between a responsible p
 |---|---|---|
 | Written contract required | POPIA s21(1) | A responsible party must, in terms of a written contract, ensure the operator establishes and maintains security measures under s19 |
 | Processing on instruction only | POPIA s20(a) | The operator may process PI only with the knowledge or authorisation of the responsible party |
-| Operator treated as responsible party for security | POPIA s21(1) read with s19 | The operator must secure the integrity and confidentiality of PI as if it were a responsible party for purposes of s19 |
+| Security duty stays with the responsible party | POPIA s19 read with s21(1) | The s19 duty to secure the integrity and confidentiality of PI rests on the responsible party; for PI processed by an operator it is met through the written contract requiring the operator to establish and maintain the s19 measures. POPIA does not treat the operator as a responsible party for s19 |
 | Breach notification | POPIA s21(2) | The operator must notify the responsible party immediately where there are reasonable grounds to believe that personal information has been accessed or acquired by an unauthorised person |
 | Cross-border transfer | POPIA s72 | If the operator is in a foreign country, s72 safeguards must be in place |
 | Direct marketing restrictions | POPIA s69 | Operator processing PI for direct marketing must comply with s69 |
@@ -186,7 +186,7 @@ If an operator processes PI on behalf of a responsible party for direct marketin
 
 1. **Consent responsibility:** The responsible party must ensure valid consent exists before instructing the operator to conduct direct marketing (s69(1))
 2. **Opt-out ≠ consent:** Per April 2025 regulations, the mere absence of an opt-out does not constitute consent — explicit consent is required
-3. **One-message rule:** A responsible party may instruct an operator to send one communication to request consent, provided the data subject has not previously objected (s69(2))
+3. **One-message rule:** A responsible party may instruct an operator to send one communication to request consent, provided the data subject has not previously withheld such consent (s69(2))
 4. **Existing customer exception:** Marketing of similar products/services to existing customers who have not objected is permitted under s69(3)
 5. **Recording of telemarketing:** If the operator conducts telemarketing, calls must be recorded and recordings made available to data subjects free of charge (April 2025 regulations)
 

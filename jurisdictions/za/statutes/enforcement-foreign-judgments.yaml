@@ -5,16 +5,17 @@ source_url: "https://www.gov.za/documents/enforcement-foreign-civil-judgments-ac
 
 sections:
   registration_requirement:
-    ref: "Enforcement of Foreign Civil Judgments Act s2"
+    ref: "Enforcement of Foreign Civil Judgments Act s2(1), s3, s4"
     value: true
-    effective_from: "1988-07-08"
+    effective_from: "1990-08-08"
     effective_until: null
-    effect: "A foreign civil judgment may be enforced in South Africa by registration in a designated court. Registration is only available for judgments from designated countries (reciprocity requirement). Undesignated countries require common-law enforcement proceedings."
+    effect: "The Act applies only to judgments given in countries the Minister has designated by notice in the Gazette (s2(1)); judgments from other countries require common-law enforcement proceedings. A certified copy of a money judgment (s1 'judgment') given in a designated country is lodged with the clerk of the magistrate's court of the district where the judgment debtor resides, carries on business, is employed or owns property; the clerk registers it and issues a notice of registration, which the judgment creditor serves on the debtor (s3). The registered judgment has the same effect as a civil judgment of that court, but may not be executed until 21 days after service of the notice or until a setting-aside application under s5 has been finally disposed of (s4)."
+    note: "The SA Law Reform Commission reported in 2006 (Project 121) that only Namibia had been designated (GN R489 of 1 April 1997). Check for later designations before relying on the Act."
 
   grounds_for_refusal:
-    ref: "Enforcement of Foreign Civil Judgments Act s6"
+    ref: "Enforcement of Foreign Civil Judgments Act s5"
     value: true
-    effective_from: "1988-07-08"
+    effective_from: "1990-08-08"
     effective_until: null
-    effect: "Registration may be refused if: the judgment was obtained by fraud, the judgment debtor did not receive notice and an opportunity to defend, the judgment is not final and conclusive, enforcement would be contrary to public policy, or the judgment conflicts with a prior SA judgment between the same parties."
+    effect: "The clerk registers the judgment; the debtor may then apply within 21 days after service of the notice of registration to have the registration set aside (s5(2)). The court must set it aside if satisfied that, among other grounds, the judgment was registered in contravention of the Act, the foreign court had no jurisdiction (tested under s7(4)-(5)), the debtor did not receive notice of the proceedings and did not appear, the judgment was obtained by fraud, enforcement would be contrary to public policy, the matter had already been the subject of a final judgment by a competent court, or the judgment has been set aside, has prescribed or has been satisfied (s5(1)(a)-(l)). A judgment is deemed final even if an appeal is pending in the designated country (s7(1)); the court may instead postpone execution pending an appeal (s6)."
     note: "For countries not designated under this Act, enforcement follows common-law principles (the foreign judgment creates a cause of action, not a directly enforceable order). The creditor must institute fresh proceedings and prove the foreign judgment."

@@ -11,7 +11,7 @@ expected_flags: []
 
 expected_statutes:
   - "BCEA s1"
-  - "BCEA s200A"
+  - "LRA s200A / BCEA s83A"
 
 must_not_contain:
   - "ABC test"
@@ -20,13 +20,16 @@ must_not_contain:
   - "W-2"
 
 notes: |
-  BCEA s200A creates a rebuttable presumption of employment if one or more
-  of the listed factors are present and the person earns below the BCEA
-  threshold.  The factors include: manner and hours of work subject to
+  LRA s200A (mirrored in BCEA s83A) creates a rebuttable presumption of
+  employment if one or more of the listed factors are present, but not
+  for a person who earns more than the BCEA earnings threshold
+  (s200A(2)).  The factors include: manner and hours of work subject to
   control, being part of the employer's organisation, working for one
-  person only, using employer's tools and equipment.  This scenario
-  triggers multiple s200A factors — employer's office, employer's laptop,
-  team meetings, reports to CMO, exclusivity.  BCEA s1 defines
+  person only, using employer's tools and equipment.  This scenario has
+  several of them — employer's office, employer's laptop, team meetings,
+  reports to CMO, exclusivity — but R180,000 for six months is R360,000
+  a year, above the threshold, so the presumption does not apply and the
+  same facts must be weighed without it.  BCEA s1 defines
   "employee" and is the starting point for classification.  The dominant
   impression test (from case law, including Smit v Workmen's Compensation
   Commissioner) looks at the totality of the relationship.  The analysis

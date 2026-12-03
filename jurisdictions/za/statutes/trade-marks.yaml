@@ -51,7 +51,7 @@ sections:
     value: true
     effective_from: null
     effective_until: null
-    effect: "A mark entitled to protection under the Paris Convention as a well-known trade mark is protected even if unregistered in South Africa and even if the owner has no local business, provided the mark is well known in the relevant sector of the SA public. Allows infringement actions and opposition/cancellation of conflicting marks."
+    effect: "A mark is entitled to protection under the Paris Convention as a well-known trade mark if it is well known in South Africa as the mark of a national of a convention country, or of a person domiciled in, or with a real and effective industrial or commercial establishment in, a convention country, whether or not that person carries on business or has goodwill in South Africa (s35(1)); knowledge in the relevant sector of the public counts (s35(1A)). Registration is not required. The proprietor can restrain use in South Africa of a reproduction, imitation or translation of the mark on goods or services identical or similar to those for which it is well known, where the use is likely to cause deception or confusion (s35(3)). Refusal of a conflicting application is under s10(6)."
 
   defences:
     ref: "Trade Marks Act s34(2)"

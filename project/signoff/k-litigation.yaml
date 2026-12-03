@@ -1,4 +1,5 @@
 - id: KL01
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'Foreign Civil Judgments Act: registration s3, setting aside s5 within 21 days, in force 8 August 1990'
   verdict: confirmed
   law: The Act applies only to money judgments from countries the Minister has designated by notice (s2(1)). The clerk of the magistrate's court registers a certified copy of the judgment and issues a notice of registration, which the creditor serves on the debtor (s3); execution waits 21 days after service or until a setting-aside application is disposed of (s4(2)). The debtor may apply within 21 days after service to have the registration set aside on the grounds in s5(1)(a)-(l) (s5(2)); s6 is only a stay of execution pending an appeal. The Act commenced on 8 August 1990 (Proc R132, GG 12689), not 8 July 1988.
@@ -115,6 +116,7 @@
   confidence: high
 
 - id: KL02
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'MC deadlines table: plea is rule 17(1); rule 22 is set-down (merges KL04, KL06)'
   verdict: partly
   law: A defendant must deliver a plea (or exception or application to strike out) within 20 days after delivery of the notice of intention to defend to a combined summons, or within 20 days after service of the declaration (MCR 17(1)). Rule 22 is set-down of trial; withdrawing an admission in a pleading is done by amending the pleading under rule 55A (notice; if objected to, application for leave within 10 days; the court may grant leave at any stage before judgment). The notice of intention to defend pinpoint (rule 13) was already corrected by L05/ML items. The audit's further claim that no 07:00-19:00 service hours exist is wrong (see KL05).
@@ -167,6 +169,7 @@
   confidence: high
 
 - id: KL05
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'MC service hours are rule 9(2)(b) "as near as possible" 07:00-19:00; Sunday exceptions are rule 9(2)(a) and (c)'
   verdict: confirmed
   law: Since 1 November 2017 MCR 9(2)(b) says service shall be effected as near as possible between 7:00 and 19:00; it does not say that service outside those hours is irregular or may be set aside. Rule 9(2)(a) bars service on a Sunday or public holiday except as provided in paragraph (c), service by post, or on order of the court; under rule 9(2)(c) an interdict, a warrant of arrest and a warrant of attachment of property under s30bis of the Act may be executed on any day at any hour and at any place. Rule 9(3)(b) is a manner of service, not hours.
@@ -229,6 +232,7 @@
   confidence: high
 
 - id: KL03
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: Drop the unverified 'Hartzenberg rule'; state the Rule 35 relevance test (Rellams / Peruvian Guano)
   verdict: confirmed
   law: Rule 35(1) requires discovery of documents and tape recordings 'relating to any matter in question' in the action. The test, adopted in Rellams (Pty) Ltd v James Brown & Hamer Ltd 1983 (1) SA 556 (N) at 564A-B from Compagnie Financière et Commerciale du Pacifique v Peruvian Guano Co (1882) 11 QBD 55, is whether it is reasonable to suppose the document contains information which may, directly or indirectly, enable the requesting party to advance its own case or damage its adversary's. No 'Hartzenberg rule' or case 'Hartzenberg v SAR&H' on discovery was found.
@@ -294,6 +298,7 @@
   confidence: medium
 
 - id: KL07
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'PAJA s7(2)(c): exemption from internal remedies needs exceptional circumstances and the interest of justice'
   verdict: confirmed
   law: No court may review administrative action under PAJA until any internal remedy provided in any other law has been exhausted (s7(2)(a)); if not satisfied that it has, the court must direct the person to exhaust it first (s7(2)(b)). The court may, in exceptional circumstances and on application, exempt the person if it deems it in the interest of justice (s7(2)(c)).
@@ -323,6 +328,7 @@
   confidence: high
 
 - id: KL08
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'Interrogatories are Rule 38(3), (5) on a court-ordered commission, not Rule 35(1)-(5)'
   verdict: confirmed
   law: Rule 35(1)-(5) deal with discovery affidavits, further discovery, use of undisclosed documents and RAF/cession discovery. The Uniform Rules have no general interrogatory procedure in actions; examination by interrogatories and cross-interrogatories arises only where a court orders a witness's evidence to be taken on commission (Rule 38(3)) and directs that the examination be by interrogatories (Rule 38(5)); otherwise the commission takes oral evidence with cross-examination.
@@ -384,6 +390,7 @@
   confidence: high
 
 - id: KL09
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'Rule 35 steps: inspection is 35(6), further discovery 35(3), compel 35(7); 35(12) is documents referred to in pleadings'
   verdict: partly
   law: A party may by notice require a party who has made discovery to make the discovered documents available for inspection (Rule 35(6)). A party who believes there are further relevant documents may require them to be made available, or a statement on oath within 10 days that they are not in the party's possession (Rule 35(3)). If a party fails to make discovery or give inspection, the other may apply to court, which may order compliance and, failing that, dismiss the claim or strike out the defence (Rule 35(7)). Rule 35(12) lets a party call for documents referred to in the other party's pleadings or affidavits. The triage's '35(7)/(8)' is half right; rule 35(8) is particulars of documents to be used at trial, not a compel tool.
@@ -450,6 +457,7 @@
   confidence: high
 
 - id: KL10
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'Superior Courts Act s18: exceptional circumstances is s18(1)-(2); s18(3) adds irreparable (not irreversible) harm'
   verdict: confirmed
   law: A decision under appeal is suspended unless the court under exceptional circumstances orders otherwise (s18(1)); an interlocutory order is not suspended unless the court under exceptional circumstances orders otherwise (s18(2)). Under s18(3) the party seeking such an order must in addition prove on a balance of probabilities that it will suffer irreparable harm if the order is not made and that the other party will not suffer irreparable harm if it is.
@@ -499,6 +507,7 @@
   confidence: high
 
 - id: KL11
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'Regional courts try all offences except treason (MCA s89(2)), murder included; fine limit R600,000'
   verdict: confirmed
   law: A regional court has jurisdiction over all offences except treason (Magistrates' Courts Act s89(2)); a district court over all offences except treason, murder, rape and compelled rape (s89(1)). Regional courts may impose imprisonment up to 15 years (s92(1)(a)) and fines up to R600,000 (s92(1)(b); GN R63 of 2013, from 1 February 2013); R120,000 is the district-court limit. Since the Criminal Law (Sentencing) Amendment Act 38 of 2007, a regional court may also impose the minimum sentences in Criminal Law Amendment Act 105 of 1997 s51, including life imprisonment.
@@ -554,6 +563,7 @@
   confidence: high
 
 - id: KL12
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: 'Small Claims s7(2): parties appear in person and may not be represented by any person'
   verdict: confirmed
   law: A party to an action in a small claims court must appear in person and, subject to s7(4), may not be represented by any person during the proceedings (s7(2), substituted by Act 92 of 1986). A juristic person, which may only be a defendant, is represented by its duly nominated director or other officer (s7(4)). The 'fee, commission or reward' wording is not in the current Act.
@@ -590,6 +600,7 @@
   confidence: high
 
 - id: KL13
+  decision: "approved 2026-12-03 (practitioner); applied"
   title: "Prescription s15: no 'without culpable delay' requirement for service"
   verdict: confirmed
   law: Service on the debtor of process claiming payment interrupts prescription (s15(1)); the only statutory condition is that the interruption lapses unless the claim is successfully prosecuted to final judgment, or if the judgment is abandoned or set aside (s15(2)). Section 15 says nothing about service 'without culpable delay' after issue; what matters is that service takes place before prescription is completed.
