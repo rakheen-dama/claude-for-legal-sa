@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """List ZA statute files and watchlist items that are due for review.
 
-Usage: za-due.py [--as-of YYYY-MM-DD] [--strict] [--json]
+Usage: za-due.py [--as-of YYYY-MM-DD] [--strict] [--json] [--root DIR]
 
-A statute file is due on its `next_review` if set, otherwise on
+A statute file is due on the earlier of its `next_review` (if set) and
 `last_confirmed` plus its volatility window (the same windows
-validate-za-statutes.py uses for staleness). A watchlist item is due on its
-`next_check` if set, otherwise `last_checked` plus 90 days.
+validate-za-statutes.py uses for staleness). A watchlist item is due on the
+earlier of its `next_check` (if set) and `last_checked` plus 90 days. A
+far-future scheduled date therefore cannot hide staleness. The trigger shown
+is the one that sets the due date.
 
 Output is grouped OVERDUE (due before the as-of date), DUE WITHIN 30 DAYS
 (as-of date through as-of + 30 days) and an OK count (everything later).
@@ -29,8 +31,6 @@ from pathlib import Path
 import yaml
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-STATUTES_DIR = REPO_ROOT / "jurisdictions" / "za" / "statutes"
-WATCHLIST_PATH = REPO_ROOT / "jurisdictions" / "za" / "watchlist.yaml"
 
 WATCHLIST_WINDOW_DAYS = 90
 SOON_DAYS = 30
@@ -52,20 +52,25 @@ def _parse_date(val, what: str) -> date:
         raise ValueError(f"{what}: not a YYYY-MM-DD date: {val!r}")
 
 
-def statute_entries() -> list[dict]:
+def _earliest(scheduled, scheduled_trigger: str, age_due: date, age_trigger: str) -> tuple[date, str]:
+    """Due date and trigger: the scheduled date if set and not later than the age limit."""
+    if scheduled is not None and scheduled <= age_due:
+        return scheduled, scheduled_trigger
+    return age_due, age_trigger
+
+
+def statute_entries(root: Path) -> list[dict]:
     windows, default_window = _load_statute_windows()
     entries = []
-    for path in sorted(STATUTES_DIR.glob("*.yaml")):
+    for path in sorted((root / "jurisdictions" / "za" / "statutes").glob("*.yaml")):
         data = yaml.safe_load(path.read_text())
-        rel = str(path.relative_to(REPO_ROOT))
-        if data.get("next_review"):
-            due = _parse_date(data["next_review"], f"{rel} next_review")
-            trigger = data.get("review_trigger", "")
-        else:
-            confirmed = _parse_date(data.get("last_confirmed"), f"{rel} last_confirmed")
-            window = windows.get(data.get("volatility"), default_window)
-            due = confirmed + timedelta(days=window)
-            trigger = f"last_confirmed {data['last_confirmed']} + {window}-day window ({data.get('volatility', 'stable')})"
+        rel = str(path.relative_to(root))
+        confirmed = _parse_date(data.get("last_confirmed"), f"{rel} last_confirmed")
+        window = windows.get(data.get("volatility"), default_window)
+        scheduled = _parse_date(data["next_review"], f"{rel} next_review") if data.get("next_review") else None
+        due, trigger = _earliest(
+            scheduled, data.get("review_trigger", ""), confirmed + timedelta(days=window),
+            f"last_confirmed {data['last_confirmed']} + {window}-day window ({data.get('volatility', 'stable')})")
         entries.append({
             "kind": "statute", "name": rel, "due": due,
             "trigger": trigger, "source_url": data.get("source_url", ""),
@@ -73,18 +78,16 @@ def statute_entries() -> list[dict]:
     return entries
 
 
-def watchlist_entries() -> list[dict]:
-    data = yaml.safe_load(WATCHLIST_PATH.read_text())
+def watchlist_entries(root: Path) -> list[dict]:
+    data = yaml.safe_load((root / "jurisdictions" / "za" / "watchlist.yaml").read_text())
     entries = []
     for idx, item in enumerate(data["items"]):
         name = item["item"]
-        if item.get("next_check"):
-            due = _parse_date(item["next_check"], f"watchlist items[{idx}] next_check")
-            trigger = item.get("check_trigger", "")
-        else:
-            checked = _parse_date(item.get("last_checked"), f"watchlist items[{idx}] last_checked")
-            due = checked + timedelta(days=WATCHLIST_WINDOW_DAYS)
-            trigger = f"last_checked {item['last_checked']} + {WATCHLIST_WINDOW_DAYS} days"
+        checked = _parse_date(item.get("last_checked"), f"watchlist items[{idx}] last_checked")
+        scheduled = _parse_date(item["next_check"], f"watchlist items[{idx}] next_check") if item.get("next_check") else None
+        due, trigger = _earliest(
+            scheduled, item.get("check_trigger", ""), checked + timedelta(days=WATCHLIST_WINDOW_DAYS),
+            f"last_checked {item['last_checked']} + {WATCHLIST_WINDOW_DAYS} days")
         entries.append({
             "kind": "watchlist", "name": name, "due": due,
             "trigger": trigger, "source_url": item.get("source_url", ""),
@@ -114,6 +117,7 @@ def main() -> int:
     ap.add_argument("--as-of", metavar="YYYY-MM-DD", help="treat this date as today (default: today)")
     ap.add_argument("--strict", action="store_true", help="exit 1 if anything is overdue")
     ap.add_argument("--json", action="store_true", help="emit JSON instead of text")
+    ap.add_argument("--root", default=str(REPO_ROOT), help="repo root (default: this script's repo)")
     args = ap.parse_args()
 
     try:
@@ -123,7 +127,8 @@ def main() -> int:
         return 1
 
     try:
-        entries = statute_entries() + watchlist_entries()
+        root = Path(args.root)
+        entries = statute_entries(root) + watchlist_entries(root)
     except (ValueError, OSError, yaml.YAMLError, KeyError) as e:
         print(f"FAIL: {e}", file=sys.stderr)
         return 1

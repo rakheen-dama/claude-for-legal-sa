@@ -13,6 +13,18 @@ lines are skipped); a piece under 25 characters is extended with the next
 (or, at the end, previous) line so the match is meaningful. An edit with an
 empty `proposed` is a deletion: its `current` text must be ABSENT.
 
+Review metadata: for YAML paths (.yaml/.yml), lines whose key is one of
+last_checked, last_confirmed, next_check, next_review, check_trigger or
+review_trigger are dropped from `current` and `proposed` before the split, so
+a routine refresh that moves those dates does not fail the check. An edit that
+changed only such lines checks nothing.
+
+Item ids must be unique across all sheets; a duplicate id fails.
+
+Limitation: matching is against the whole file, not the place the edit was
+made. A piece whose text also occurs elsewhere in the same file can be deleted
+at its approved place without this check noticing.
+
 Exceptions are listed in project/signoff/superseded.yaml as
 {id, path, missing, superseded_by, reason}. `missing` is the leading text
 (30-40 characters, whitespace-normalised) of the one piece exempted; only
@@ -37,6 +49,8 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 
 MIN_LEN = 25
 SAME_APPROVAL = "same-approval"
+REVIEW_KEYS = ("last_checked", "last_confirmed", "next_check", "next_review", "check_trigger", "review_trigger")
+_REVIEW_KEY_RE = re.compile(r"^(\s*(?:-\s+)?)(?:" + "|".join(REVIEW_KEYS) + r")\s*:(.*)$")
 
 
 def norm(s):
@@ -67,9 +81,33 @@ def split_lines(text):
     return pieces
 
 
-def added_pieces(current, proposed):
+def drop_review_lines(text):
+    """Drop YAML lines whose key is a review-metadata key (and a block scalar's body)."""
+    out, block_indent = [], None
+    for line in (text or "").splitlines(keepends=True):
+        if block_indent is not None:
+            if not line.strip() or len(line) - len(line.lstrip()) > block_indent:
+                continue
+            block_indent = None
+        m = _REVIEW_KEY_RE.match(line)
+        if m:
+            if m.group(2).strip()[:1] in (">", "|"):
+                block_indent = len(m.group(1))
+            continue
+        out.append(line)
+    return "".join(out)
+
+
+def added_pieces(current, proposed, yaml_path=False):
     """Pieces that must be present. Returns (kind, [pieces]); kind is "added" or "deleted"."""
     current, proposed = current or "", proposed or ""
+    if yaml_path:
+        if not proposed.strip():
+            current = drop_review_lines(current)
+        else:
+            current, proposed = drop_review_lines(current), drop_review_lines(proposed)
+            if not proposed.strip():
+                return "added", []  # the edit changed review metadata only
     if not proposed.strip():
         return "deleted", [norm(current)] if norm(current) else []
     if current.strip() and norm(current) in norm(proposed):
@@ -86,7 +124,8 @@ def added_pieces(current, proposed):
 
 
 def load_items(signoff):
-    items = {}
+    """Items by id, and (id, sheet, first sheet) for every repeated id."""
+    items, duplicates = {}, []
     for sheet in sorted(signoff.glob("*.yaml")):
         if sheet.name == "superseded.yaml":
             continue
@@ -95,8 +134,11 @@ def load_items(signoff):
             continue
         for item in data:
             if isinstance(item, dict) and "id" in item:
+                if item["id"] in items:
+                    duplicates.append((item["id"], sheet.name, items[item["id"]][0]))
+                    continue
                 items[item["id"]] = (sheet.name, item)
-    return items
+    return items, duplicates
 
 
 def approved(item):
@@ -107,8 +149,10 @@ def run(root):
     signoff = root / "project" / "signoff"
     sup_file = signoff / "superseded.yaml"
     superseded = (yaml.safe_load(sup_file.read_text()) if sup_file.exists() else None) or []
-    items = load_items(signoff)
+    items, duplicates = load_items(signoff)
     problems = []  # (id, sheet, path, text, why)
+    for iid, sheet, first in duplicates:
+        problems.append((iid, sheet, "-", "", f"duplicate item id (first in {first}); ids must be unique across sheets"))
 
     exempt = {}  # (id, path, missing) -> fired count
     for s in superseded:
@@ -143,7 +187,8 @@ def run(root):
             if path not in cache:
                 f = root / path
                 cache[path] = norm(f.read_text()) if f.is_file() else None
-            kind, pieces = added_pieces(edit.get("current"), edit.get("proposed"))
+            kind, pieces = added_pieces(edit.get("current"), edit.get("proposed"),
+                                        yaml_path=path.endswith((".yaml", ".yml")))
             for piece in pieces:
                 checked += 1
                 text = cache[path]

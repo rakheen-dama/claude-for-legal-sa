@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           # The delivery validator's version check uses git merge-base HEAD origin/main.
           fetch-depth: 0
@@ -24,15 +24,29 @@ jobs:
       - name: Ensure origin/main exists
         run: git fetch origin main:refs/remotes/origin/main || git fetch origin main
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
       - name: Install PyYAML
         run: pip install pyyaml
 
-      - name: JSON sanity
-        run: python3 -c "import json,glob; [json.load(open(f)) for f in glob.glob('**/*.json', recursive=True)]"
+      - name: JSON parse (every tracked .json, including .claude-plugin/ and .mcp.json)
+        run: |
+          git ls-files -z '*.json' | python3 -c '
+          import json, sys
+          files = [f for f in sys.stdin.read().split("\0") if f]
+          bad = 0
+          for f in files:
+              try:
+                  with open(f, encoding="utf-8") as fh:
+                      json.load(fh)
+              except (OSError, ValueError) as e:
+                  print(f"FAIL: {f}: {e}")
+                  bad += 1
+          print(f"parsed {len(files) - bad}/{len(files)} JSON files")
+          sys.exit(1 if bad else 0)
+          '
 
       - name: Cookbook tool-scope lint
         run: python3 scripts/lint-tool-scope.py

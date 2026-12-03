@@ -158,6 +158,9 @@ authority: "Department of Employment and Labour"            # Governing body
 last_confirmed: "2025-03-01"                                # When the file was last edited or checked; not proof of verification
 source_url: "https://www.labour.gov.za/..."                 # Authoritative source for verification
 volatility: annual                                          # annual | statutory | stable (tunes staleness window)
+next_review: "2027-03-01"                                   # Optional: next scheduled review; due on the earlier of this
+                                                            #   and last_confirmed + window (scripts/za-due.py)
+review_trigger: "Annual earnings-threshold determination"   # Required with next_review: the event behind the date
 
 sections:
   earnings_threshold:                      # Closed entry — superseded; retained for temporal queries
@@ -311,6 +314,11 @@ python3 scripts/validate-za-watchlist.py    # Watchlist schema + statute refs
 python3 scripts/validate-za-delivery.py     # Check 7: links, ${CLAUDE_PLUGIN_ROOT} paths, template block, version bump
 bash scripts/test-za-install.sh             # Check 8: real install into a temp CLAUDE_CONFIG_DIR
 # Check 9: no readiness or verification claims in README, QUICKSTART, za/README and REVIEWER-GUIDE (grep inline)
+python3 scripts/test-za-due.py              # Check 10: due-date rule unit test (synthetic files)
+python3 scripts/za-due.py                   # Check 10: what is overdue or due within 30 days (informational;
+                                            #   fails on overdue only with test-za-overlays.sh --strict-due)
+python3 scripts/check-signoff-integrity.py  # Check 11: approved sign-off text still present; exceptions
+                                            #   only through project/signoff/superseded.yaml
 python3 scripts/test-za-eval-summary.py     # Check 12: eval PASS/NOTE/FAIL/SKIPPED gate on synthetic results
 ```
 
@@ -397,8 +405,12 @@ is left. A case directory holds:
 | `matches-notes` | `llm` (0.25) | the answer is consistent with the case `notes`; where they conflict, it fails only if the judge is confident the answer, not the notes, is wrong |
 
 **The case notes are a reference, not an authority.** They are a practitioner's summary
-and can be incomplete, out of date or wrong; at least one is (see the Task 3 smoke report
-for the employment termination case-01 severance note). That is why they feed only the
+and can be incomplete, out of date or wrong; at least one is. The note of
+`employment-legal/termination-review/case-01-misconduct-no-hearing.yaml` ties notice and
+severance to the BCEA earnings threshold ("Because the employee earns below the BCEA
+threshold, additional BCEA protections apply (e.g. notice periods, severance)"), but BCEA
+s37 (notice) and s41 (severance) do not depend on the threshold. The note is to be
+corrected through sign-off. That is why they feed only the
 low-weight `matches-notes` grader. A `matches-notes` failure is a prompt to compare the
 answer and the note by hand. Correct a wrong note through sign-off; never change law, or a
 note, just to make an eval pass.
@@ -503,6 +515,10 @@ Each item requires:
 | `affected_topics` | list | Affected topic overlay file names |
 | `source_url` | URL | Authoritative tracking URL |
 | `last_checked` | YYYY-MM-DD | Date status was last verified |
+
+Optional, set together: `next_check` (YYYY-MM-DD, the next scheduled event) and
+`check_trigger` (the event behind it). `scripts/za-due.py` treats an item as due on the
+earlier of `next_check` and `last_checked` plus 90 days.
 
 ### Promote-on-enactment rule
 

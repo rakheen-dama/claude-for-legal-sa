@@ -19,9 +19,9 @@ python3 scripts/za-due.py
 python3 scripts/validate-za-statutes.py --strict-staleness
 ```
 
-`za-due.py` lists every statute file and watchlist item that is overdue or due within 30 days, with its trigger text and source URL. Start from that list. A file is due on its `next_review` date if set, otherwise on `last_confirmed` plus its volatility window; a watchlist item is due on `next_check` if set, otherwise `last_checked` plus 90 days.
+`za-due.py` lists every statute file and watchlist item that is overdue or due within 30 days, with its trigger text and source URL. **Pick this pass's items from that list:** every OVERDUE entry must be refreshed, and DUE WITHIN 30 DAYS entries should be. A file is due on the earlier of its `next_review` date (if set) and `last_confirmed` plus its volatility window; a watchlist item is due on the earlier of its `next_check` (if set) and `last_checked` plus 90 days. The trigger line says which date applies.
 
-The script prints:
+`validate-za-statutes.py --strict-staleness` gives the age-only view of statute files and prints:
 - `OK: {file} ({n} sections)` — file passed schema validation
 - `WARN: {file}: last_confirmed {date} is {age} days old (volatility=…, window=…d)` — file's `last_confirmed` is older than the staleness window for its volatility level
 - With `--strict-staleness`: WARN lines remain, and a summary `FAIL: stale files detected and --strict-staleness is set` line is appended; exit code becomes 1
@@ -31,13 +31,12 @@ Staleness windows by `volatility` field:
 - `statutory` → 18 months (548 days)
 - `stable` or absent → 36 months (1096 days)
 
-List all stale files grouped by volatility bucket. Then open
-`jurisdictions/za/watchlist.yaml` and list any items whose `last_checked` is more
-than 90 days ago — those need a status check in Step 5.
+List the items `za-due.py` reported, statute files first, then watchlist items. Statute
+files go through Steps 2-4; watchlist items need a status check in Step 5.
 
 ## Step 2 — Research: verify values against authoritative sources
 
-For each stale statute file:
+For each statute file listed in Step 1:
 
 1. Read its `authority` and `source_url` fields.
 2. Query Perplexity (`mcp__perplexity__perplexity_search` or
@@ -73,6 +72,11 @@ Rules:
   - Confidence tag in `note`
 - Bump the file's `last_confirmed` date **only** for entries confirmed with a Gazette ref.
 - Add `volatility` at the top level if the field is missing.
+- After confirming the file, set its top-level `next_review` (YYYY-MM-DD) and
+  `review_trigger` (the event behind that date, e.g. the next MPC announcement or the
+  annual threshold notice) to the next scheduled event. `za-due.py` uses the earlier of
+  `next_review` and `last_confirmed` plus the volatility window, so a later date does not
+  postpone the review. Leave both unset if no event is scheduled.
 
 Illustrative example (close + append):
 
@@ -125,26 +129,55 @@ Also check `jurisdictions/za/evals/**/*.yaml`: if any eval's `expected_statutes`
 
 ## Step 5 — Watchlist pass: update status and promote enacted items
 
-For each item in `jurisdictions/za/watchlist.yaml`:
+For each watchlist item that `za-due.py` listed in Step 1:
 
-1. Update `last_checked` to today's date.
-2. Research current status via Perplexity if `last_checked` was more than 90 days ago.
-3. If a bill or consultation has progressed, update the `status` field.
-4. If an item is **enacted and commenced** (proclamation date confirmed in the
+1. Research its current status via Perplexity, scoped to its `source_url`.
+2. If a bill or consultation has progressed, update the `status` field.
+3. If an item is **enacted and commenced** (proclamation date confirmed in the
    Gazette — not just assented to): promote it into the relevant statute YAML using
    the close+append pattern (Step 3), then set the watchlist `status` to
    `"Enacted — promoted to {statute}.yaml (effective YYYY-MM-DD)"`.
    Do not delete the item; leave it as a closed record.
+4. After confirming the status, set `last_checked` to today's date and set `next_check`
+   (YYYY-MM-DD) and `check_trigger` to the next scheduled event named in the status
+   (hearing, comment close, expected tabling, MPC date), or `last_checked` plus 90 days
+   if none is named. `za-due.py` uses the earlier of `next_check` and `last_checked`
+   plus 90 days.
 
-## Step 6 — Exit gate: validate and produce the reviewer summary
+## Step 6 — Sign-off: replacing practitioner-approved text
+
+Check 11 of `test-za-overlays.sh` (`scripts/check-signoff-integrity.py`) fails if text a
+practitioner approved in `project/signoff/*.yaml` is no longer in the file it was applied
+to. Review-date lines (`last_checked`, `last_confirmed`, `next_check`, `next_review`,
+`check_trigger`, `review_trigger`) in YAML files are not checked, so a date-only refresh
+needs none of this. If a refresh replaces or removes approved text (a value, a status, a
+prose passage):
+
+1. Add an item to a sign-off sheet, `project/signoff/<sheet>.yaml`, with a new unique `id`
+   (ids must be unique across all sheets), the `edits` (`path`, `current`, `proposed`), the
+   `sources` with a `quote` from the authority that supports the change, and the
+   practitioner's `decision` (`approved YYYY-MM-DD (practitioner)`). Apply the edit only
+   after the decision is recorded.
+2. Add an entry to `project/signoff/superseded.yaml` for each earlier approved item whose
+   text the change replaces: `id` (the earlier item), `path`, `missing` (the leading 30-40
+   characters of the replaced text, whitespace-normalised), `superseded_by` (the new item's
+   id) and `reason`.
+3. Re-run `python3 scripts/check-signoff-integrity.py`. It must exit 0; it also fails on
+   an entry that no longer matches missing text, so remove stale entries.
+
+## Step 7 — Exit gate: validate and produce the reviewer summary
 
 ```bash
 bash scripts/test-za-overlays.sh
+python3 scripts/za-due.py --strict
 ```
 
-All nine checks must pass: statute schema, router cross-references, template
+All twelve checks must pass: statute schema, router cross-references, template
 completeness, US-concept leak check, watchlist validation, retired-literal check, overlay
-delivery, install test, and status wording.
+delivery, install test, status wording, what's due (`za-due.py` and its unit test),
+approved sign-off text (`check-signoff-integrity.py`), and the eval summary gate.
+`python3 scripts/za-due.py --strict` must also exit 0 (nothing overdue) before the
+refresh is closed; `test-za-overlays.sh` alone only reports overdue items.
 
 **Version bump.** Any overlay or statute edit needs a version bump in the `plugin.json` of
 every affected plugin, or installs will not receive it. An edit in `jurisdictions/za/statutes/`
@@ -175,4 +208,4 @@ per `jurisdictions/za/REVIEWER-GUIDE.md`. For each value changed:
 ```
 
 Post this summary to the PR description. The skill is not complete until
-`test-za-overlays.sh` passes and the reviewer summary is written.
+`test-za-overlays.sh` and `za-due.py --strict` pass and the reviewer summary is written.

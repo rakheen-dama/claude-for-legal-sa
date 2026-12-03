@@ -193,16 +193,23 @@ fi
 echo ""
 
 echo "--- 10. What's due (informational; fails on overdue only with --strict-due) ---"
+if ! python3 "$SCRIPT_DIR/test-za-due.py" >/dev/null; then
+    python3 "$SCRIPT_DIR/test-za-due.py" | grep '^FAIL' || true
+    echo "FAIL: za-due.py due-date rule (scripts/test-za-due.py)"
+    ERRORS=$((ERRORS + 1))
+fi
 if [ "$STRICT_DUE" -eq 1 ]; then
     if python3 "$SCRIPT_DIR/za-due.py" --strict; then
         echo "PASS: nothing overdue"
     else
-        echo "FAIL: overdue reviews (--strict-due)"
+        echo "FAIL: overdue reviews, or za-due.py could not run (--strict-due)"
         ERRORS=$((ERRORS + 1))
     fi
 else
-    DUE_OUT=$(python3 "$SCRIPT_DIR/za-due.py") && DUE_RC=0 || DUE_RC=$?
-    echo "$DUE_OUT" | grep -E '^(ZA review status|OVERDUE|DUE WITHIN|OK \()'
+    # Keep going under set -euo pipefail when za-due.py fails (e.g. a bad date):
+    # print its error, count the failure and still run checks 11-12 and the summary.
+    DUE_OUT=$(python3 "$SCRIPT_DIR/za-due.py" 2>&1) && DUE_RC=0 || DUE_RC=$?
+    echo "$DUE_OUT" | grep -E '^(ZA review status|OVERDUE|DUE WITHIN|OK \(|FAIL)' || true
     if [ "$DUE_RC" -ne 0 ]; then
         echo "FAIL: za-due.py could not run"
         ERRORS=$((ERRORS + 1))
