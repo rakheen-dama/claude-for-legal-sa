@@ -226,6 +226,13 @@ else
     echo "FAIL: approved sign-off text missing (see above)"
     ERRORS=$((ERRORS + 1))
 fi
+if python3 "$SCRIPT_DIR/test-check-signoff-integrity.py" >/dev/null; then
+    echo "PASS: integrity check unit test (order rule)"
+else
+    python3 "$SCRIPT_DIR/test-check-signoff-integrity.py" | grep '^FAIL' || true
+    echo "FAIL: integrity check unit test (scripts/test-check-signoff-integrity.py)"
+    ERRORS=$((ERRORS + 1))
+fi
 echo ""
 
 echo "--- 12. Eval gate (PASS / NOTE / FAIL / SKIPPED in za-eval-summary.py) ---"
