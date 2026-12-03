@@ -22,14 +22,19 @@ Status: Phase 0 done on branch `fix/za-overlay-delivery` except the open items b
 - [x] Batch 4: consistency follow-ups (18 items), signed off and applied 2026-12-02.
 - [x] Unrated changes and watchlist (63 items), signed off and applied 2026-12-02 (`project/signoff/unrated-sheet.md`).
 - [x] 63 MED rows, signed off and applied 2026-12-02 (`project/signoff/med-sheet.md`).
-- [ ] LOW rows and the knock-on notes in the sign-off sheets.
+- [ ] LOW rows and the knock-on notes in the sign-off sheets: K batch (branch `fix/za-low-rows`).
+  - [x] Triage 2026-12-03: 527 knock-on notes checked against main a999861; 79 still outstanding, about 46 coverage gaps deferred (`project/signoff/k-register.md`).
+  - [x] Register: 89 K items (8 LOW audit rows, 79 knock-ons, the termination-review eval note, the 72-hour evals).
+  - [ ] Six preparation agents (KE, KC, KL, KF, KP, KI) re-verify from primary text and write `project/signoff/k-*.yaml`.
+  - [ ] `check.py` renders `project/signoff/k-sheet.md`; trial apply; all checks pass; second opinions on open questions.
+  - [ ] Practitioner approval, then apply mechanically, bump versions, re-sync the Kazi mirror, open the PR.
 
 ## Phase 2: Evidence-based verification
 - [ ] Schema: each section needs `verified_against: {source, locator, quote, date, kind}`; `[Gazette — confirmed]` only with a quote.
 - [ ] `scripts/verify-za-quotes.py`: check quotes against a pinned lexifina commit for the allowlisted Acts; report "not covered" elsewhere, never "pass".
 - [x] Event-driven staleness (SARB MPC dates, NMW/threshold season, watchlist `next_check`), not age alone: `next_review`/`next_check` plus `scripts/za-due.py` (due on the earlier of the scheduled date and the age limit). Overdue fails only the weekly/manual `--strict-due` run of `za-checks`; PR and push runs only report it.
 - [x] Eval runner: `scripts/run-za-evals.sh` on `claude plugin eval` (paid, on demand only).
-- [ ] Fix the `employment-legal/termination-review` case-01 note through sign-off: it ties notice and severance to the BCEA earnings threshold; BCEA ss37 and 41 do not depend on it.
+- [ ] (K batch, KE01) Fix the `employment-legal/termination-review` case-01 note through sign-off: it ties notice and severance to the BCEA earnings threshold; BCEA ss37 and 41 do not depend on it.
 - [ ] Paid smoke re-run of the eval runner, awaiting approval (about $2.00-2.40).
 - [ ] `check-signoff-integrity.py` matches pieces against the whole file: a piece whose text also occurs elsewhere in the same file can be deleted at its approved place unnoticed.
 
