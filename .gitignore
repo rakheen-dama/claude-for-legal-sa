@@ -8,3 +8,6 @@
 !/.claude/skills/**
 __pycache__/
 *.pyc
+
+# Generated claude plugin eval suites (scripts/build-za-evals.py)
+*/evals-za/
