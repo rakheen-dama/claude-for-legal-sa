@@ -1,0 +1,65 @@
+- id: KW01
+  title: Watchlist entry for the LPC's postponed community service regulations 4A and 4B (from KF01)
+  verdict: confirmed
+  law: 'Regulations 4A and 4B under the Legal Practice Act (community service: at least 8 hours a year for candidate legal
+    practitioners, 40 hours for practising legal practitioners) were inserted by GN R3778 (GG 49104, 11 August 2023) and came
+    into operation on publication. The LPC postponed implementing them (5 December 2023, 2 December 2024) and on 21 July 2025
+    referred them back to the Department of Justice; no later notice was found. Prepared by the lead from KF01''s sources,
+    as KF01''s knock_on asks.'
+  edits:
+  - path: jurisdictions/za/watchlist.yaml
+    current: '    check_trigger: "LPC Rules comment deadline (14 December 2026), named in the status"'
+    proposed: |2-
+          check_trigger: "LPC Rules comment deadline (14 December 2026), named in the status"
+
+        - item: "LPA regulations 4A and 4B (community service hours): implementation postponed by the LPC and referred back to the Department of Justice (GN R3778, GG 49104, 11 August 2023)"
+          type: regulation
+          status: "In operation since 11 August 2023, but the LPC postponed implementation (notices of 5 December 2023 and 2 December 2024) and on 21 July 2025 referred the regulations back to the Department of Justice. No implementation date or amendment found"
+          expected_effect: >
+            Candidate legal practitioners would have to record at least 8 hours and practising legal
+            practitioners at least 40 hours of community service a year. Until the LPC announces an
+            implementation date or the regulations are amended, treat the hours as not yet enforced.
+          affected_statutes:
+            - lpa
+          affected_topics: []
+          source_url: "https://www.justice.gov.za/legislation/notices/2023/20230811-gg49104rg11614gon3778-LPA-Regulations.pdf"
+          last_checked: "2026-12-03"
+          next_check: "2027-03-03"
+          check_trigger: "No date announced; check LPC notices quarterly"
+  sources:
+  - title: GN R3778, GG 49104, 11 August 2023 (Legal Practice Act regulations amendment)
+    locator: reg 4B(2); commencement clause
+    url: https://www.justice.gov.za/legislation/notices/2023/20230811-gg49104rg11614gon3778-LPA-Regulations.pdf
+    file: k-cli/gon3778/gon3778.txt
+    quote: (2) A practising legal practitioner must render community service for at least 40 hours per annum.
+    currency: Gazetted regulation; KF01 found no later amendment.
+  - title: GN R3778 (same)
+    locator: commencement
+    url: https://www.justice.gov.za/legislation/notices/2023/20230811-gg49104rg11614gon3778-LPA-Regulations.pdf
+    file: k-cli/gon3778/gon3778.txt
+    quote: 4. These Regulations come into operation on the date of publication in the Government Gazette.
+    currency: As above.
+  - title: LPC notice, 5 December 2023
+    locator: postponement
+    url: https://www.derebus.org.za/wp-content/uploads/2023/12/Notice-to-legal-practitioners-and-candidate-legal-practitioners-Regulation-4A-4B.pdf
+    file: k-cli/lpcnotice/n20231205.txt
+    quote: resolved to extend the date on which it will implement Regulation 4A & 4B from 1 January 2024 to a date that will
+      be communicated
+    currency: Superseded in effect by the later notices below.
+  - title: LPC notice, 2 December 2024
+    locator: postponement
+    url: https://www.derebus.org.za/wp-content/uploads/2024/12/Notice-to-the-Legal-profession-2-December-2024.pdf
+    file: k-cli/lpcnotice/n20241202.txt
+    quote: the implementation of Regulations 4A and 4B, along with the application of the guidelines, originally set for 1
+      January 2025, will be postponed
+    currency: As above.
+  - title: LPC notice, 21 July 2025
+    locator: referral back
+    url: https://www.derebus.org.za/wp-content/uploads/2025/07/Notice-to-the-profession-Regulation-4A-AND-4B-21-July-2025.pdf
+    file: k-cli/lpcnotice/n20250721.txt
+    quote: The Council has therefore referred the matter back to the Department of Justice and Correctional Services for further
+      consideration.
+    currency: Latest notice KF01 found (searched to 3 December 2026).
+  knock_on:
+  - The quarterly next_check is a lead's choice (no scheduled event); za-due.py will list it from February 2027.
+  confidence: high

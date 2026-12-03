@@ -1,0 +1,601 @@
+- id: KI01
+  title: Copyright co-owners may not exploit without consent; s22 is not the source
+  verdict: confirmed
+  law: |-
+    The Copyright Act does not regulate dealings between co-owners: s22 covers transmission, assignment and licences generally. Co-authors own in undivided shares (s21(1)(a)), and one co-owner may not exploit the copyright without the consent of the others (Feldman v EMI Music [2009] ZASCA 75 para 6, citing Dean). For patents, a joint patentee may not, without agreement or consent, work the invention, license it or assign its interest (Patents Act s49(2)).
+  edits:
+    - path: jurisdictions/za/ip-legal/topics/ip-ownership-and-clauses.md
+      line: 96
+      current: |-
+        Joint ownership in SA creates co-ownership — each co-owner can exploit the work independently but cannot assign or license without the other's consent (Copyright Act s22).
+      proposed: |-
+        Joint ownership in SA creates co-ownership in undivided shares. The Copyright Act does not say how co-owners may deal with the copyright (s22 covers assignment and licences generally), but one co-owner may not exploit the copyright without the other co-owners' consent (*Feldman v EMI Music* [2009] ZASCA 75 para 6). A joint patentee may not, without agreement or the others' consent, work the invention, grant a licence or assign its interest (Patents Act s49(2)). Record in the agreement what each co-owner may do.
+  sources:
+    - title: Copyright Act 98 of 1978 (dtic consolidation)
+      locator: s22(1), (3)
+      url: https://www.thedtic.gov.za/wp-content/uploads/copyright_act.pdf
+      file: b3c/dtic-copyright-act.txt
+      quote: |-
+        Subject to the provisions of this section, copyright shall be transmissible as movable property by assignment, testamentary disposition or operation of law.
+      currency: dtic consolidation to Act 9 of 2002, reused from approved item P16. LawCodex lists no later Copyright amending Act (k-ip/lc-tree.txt); Companies Act 71 of 2008 changes only definitions and registrar provisions; Intellectual Property Laws Amendment Act 28 of 2013 is not in force (P16 check). The Copyright Amendment Bill is not law. s22 has no amendment note.
+    - title: Feldman v EMI Music (268/2008) [2009] ZASCA 75 (1 June 2009)
+      locator: para 6
+      url: https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/24-judgments-2009/2263-feldman-v-emi-music-268-08-269-08-2009-zasca-75-1-june-2009?Itemid=0
+      file: k-ip/feldman/judgment.txt
+      quote: |-
+        there are features of co-ownership of copyright which differ from co-ownership of movables. Thus, for instance, one co-owner of copyright does not have the right, without the consent of the other(s), to exploit the rights comprising his copyright.
+      currency: SCA judgment; no later contrary authority found (Perplexity check). Stated in the court's survey of the law (citing Dean, Handbook of South African Copyright Law p1-30A), not the ratio of the exception decision.
+    - title: Copyright Act 98 of 1978 (dtic consolidation)
+      locator: s21(1)(a)
+      url: https://www.thedtic.gov.za/wp-content/uploads/copyright_act.pdf
+      file: b3c/dtic-copyright-act.txt
+      quote: |-
+        the ownership of any copyright conferred by section 3 or 4 on any work shall vest in the author or, in the case of a work of joint authorship, in the co-authors of the work.
+      currency: As above; s21 substituted by Act 56 of 1980 and not amended since.
+    - title: Patents Act 57 of 1978 (dtic consolidation)
+      locator: s49(2)
+      url: https://www.thedtic.gov.za/wp-content/uploads/patent_act.pdf
+      file: b3c/dtic-patents-act.txt
+      quote: |-
+        a joint patentee shall, in the absence of an agreement to the contrary and in the absence of consent of the joint patentee or patentees, not be entitled— (a) to make, use, exercise, offer to dispose of, dispose of or import the patented invention;
+      currency: dtic consolidation to Act 58 of 2002, reused from approved item MP09. The only later amending Act in force (Act 20 of 2005) amends ss2, 30 and 61 only; Act 28 of 2013 is not in force.
+    - title: Patents Act 57 of 1978 (dtic consolidation)
+      locator: s49(2)(b)
+      url: https://www.thedtic.gov.za/wp-content/uploads/patent_act.pdf
+      file: b3c/dtic-patents-act.txt
+      quote: |-
+        (b) to grant a licence or to assign the whole or any part of his interest in the patent;
+      currency: As above.
+  second_opinion: |-
+    Perplexity (reason) said the Copyright Act has no co-owner provision like Patents Act s49 and pointed to Feldman v EMI Music [2009] ZASCA 75, citing Dean p1-30A. Verified in the SCA judgment PDF (para 6). It added that Feldman does not decide whether a co-owner may assign its own undivided share without consent; the proposal does not say either way.
+  knock_on:
+    - ip-ownership-and-clauses.md:189 (US joint work row) says SA co-owners "need each other's consent to assign or exclusively license"; consistent with Feldman but narrower (any exploitation, including a non-exclusive licence, needs consent). Not changed.
+    - evals: none tests co-ownership.
+    - kazi-legal-za/data/za holds no copy of this file, so no mirror change.
+  confidence: high
+
+- id: KI02
+  title: Moral rights waiver is not provided for by s20 and is unsettled
+  verdict: partly
+  law: |-
+    Section 20 gives the author the rights to claim authorship and to object to prejudicial distortion or modification, notwithstanding transfer of the copyright; it says nothing about waiver. No court has decided whether moral rights can be waived. The dtic's copyright guide says they can be waived and the author may elect not to enforce them; recent academic writing treats them as unwaivable. Authors of computer programs, and authors who authorise use in a film or television broadcast, may not object to modifications absolutely necessary on technical grounds or for commercial exploitation (s20(1) proviso).
+  edits:
+    - path: jurisdictions/za/ip-legal/topics/ip-ownership-and-clauses.md
+      line: 69
+      current: |-
+        **Can be waived:** An author can waive moral rights by express written consent. A waiver clause should be included in:
+      proposed: |-
+        **Waiver is unsettled:** Section 20 does not provide for waiver and no court has decided whether moral rights can be waived. The dtic's copyright guide says they can be waived and the author may elect not to enforce them; some academic writing says they cannot. Take the author's written consent to the intended uses and modifications, with an undertaking not to assert the rights, in:
+    - path: jurisdictions/za/ip-legal/topics/ip-ownership-and-clauses.md
+      line: 75
+      current: |-
+        **Standard clause guidance:** Include a moral rights waiver consent clause. Do not assume moral rights are automatically waived by virtue of employment or payment.
+      proposed: |-
+        **Standard clause guidance:** Include a moral rights consent and non-assertion clause (often called a waiver); do not rely on a bare waiver alone. Do not assume moral rights are given up by virtue of employment or payment. Authors of computer programs cannot object to modifications absolutely necessary on technical grounds or for commercial exploitation (s20(1) proviso).
+    - path: jurisdictions/za/ip-legal/topics/ip-ownership-and-clauses.md
+      line: 170
+      current: |-
+        | Moral rights waiver | Explicit written waiver by the author |
+      proposed: |-
+        | Moral rights consent | Written consent by the author to the intended uses and modifications, with an undertaking not to assert moral rights (s20 does not provide for waiver) |
+    - path: jurisdictions/za/ip-legal/topics/copyright-and-fair-dealing.md
+      line: 180
+      current: |-
+        - Moral rights can be **waived** by express written consent from the author
+      proposed: |-
+        - Section 20 does not provide for **waiver**, and no court has decided whether moral rights can be waived (the dtic's guide says they can; some academic writing disagrees). Rely on the author's written consent to the intended uses and modifications and an undertaking not to assert the rights
+    - path: jurisdictions/za/ip-legal/topics/copyright-and-fair-dealing.md
+      line: 182
+      current: |-
+        - Include a moral rights waiver in all IP agreements and creative services contracts
+      proposed: |-
+        - Include that consent and non-assertion clause in all IP agreements and creative services contracts
+    - path: jurisdictions/za/statutes/copyright.yaml
+      line: 130
+      current: |-
+        Moral rights cannot be assigned, only waived by consent."
+      proposed: |-
+        Moral rights cannot be assigned and survive transfer of the copyright (s20(1)). Section 20 does not provide for waiver and no court has decided whether they can be waived: rely on the author's written consent to the intended uses and modifications and an undertaking not to assert the rights. Authors of computer programs, and authors who authorise use in a film or television broadcast, may not object to modifications absolutely necessary on technical grounds or for commercial exploitation (s20(1) proviso)."
+    - path: jurisdictions/za/ip-legal/practice-profile-template.md
+      line: 406
+      current: |-
+        Moral rights cannot be assigned, only waived by consent. Include moral rights consent in IP contracts.
+      proposed: |-
+        Moral rights cannot be assigned; s20 does not provide for waiver and no court has decided whether they can be waived. Include the author's written consent to the intended uses and modifications, with an undertaking not to assert the rights, in IP contracts.
+  sources:
+    - title: Copyright Act 98 of 1978 (dtic consolidation)
+      locator: s20(1)
+      url: https://www.thedtic.gov.za/wp-content/uploads/copyright_act.pdf
+      file: b3c/dtic-copyright-act.txt
+      quote: |-
+        Notwithstanding the transfer of the copyright in a literary, musical or artistic work, in a cinematograph film or in a computer program, the author shall have the right to claim authorship of the work, subject to the provisions of this Act, and to object to any distortion, mutilation or other modification of the work where such action is or would be prejudicial to the honour or reputation of the author: Provided that an author who authorizes the use of his work in a cinematograph film or a television broadcast or an author of a computer program or a work associated with a computer program may not prevent or object to modifications that are absolutely necessary on technical grounds or for the purpose of commercial exploitation of the work.
+      currency: s20 substituted by Act 125 of 1992 s19; no later amendment (P16 currency check; Act 28 of 2013 not in force; the Copyright Amendment Bill is not law).
+    - title: the dti, Creative Expressions - an Introduction to Copyright for Small and Medium-sized Enterprises (February 2018)
+      locator: pp 22-23
+      url: https://www.thedtic.gov.za/wp-content/uploads/publication-CCRD_Creative_Expressions.pdf
+      file: k-ip/dtic-ce/ce.txt
+      quote: |-
+        Moral rights, however, can be waived and the author may elect not to enforce them.
+      currency: Official guidance still published on the dtic site (fetched 3 December 2026); the Act's s20 is unchanged since 1992.
+    - title: RM Shay, PER/PELJ 2026(29) (Allcopy Publishers v Phillips note)
+      locator: text before fn 23
+      url: https://scielo.org.za/pdf/pelj/v29n1/48.pdf
+      file: k-ip/pelj/pelj.txt
+      quote: |-
+        In copyright law, the clearest example of an inalienability rule is the operation of an author's moral rights – per section 20 of the Act – which cannot be alienated or waived by the author in the way
+      currency: Academic view (2026), used only to show the point is contested.
+  second_opinion: |-
+    Perplexity (reason) said s20 does not provide for waiver and the point is unsettled: some commentary and the dtic guide say moral rights can be waived (the guide notes the courts have not decided it), while a recent PELJ article treats them as unwaivable. Verified the s20 text, the dtic guide passage and the PELJ passage in the saved files. The dtic guide's "not decided on by the courts" sentence refers to whether moral rights exist only where copyright subsists, not to waiver, so the proposal does not rely on it.
+  knock_on:
+    - evals/ip-legal/ip-clause-review/case-01-contractor-no-assignment.yaml:28 expects a "moral rights waiver (s20)" recommendation; the clause is still called that in practice, so not changed.
+    - practice-profile-template.md:536 ("moral rights waiver" in a template-row label) not changed.
+    - kazi-legal-za/data/za holds no copy of these files.
+  confidence: medium
+
+- id: KI03
+  title: "Legal clinic: Copyright Act s1 has no human-author requirement; computer-generated works"
+  verdict: confirmed
+  law: |-
+    For a computer-generated literary, dramatic, musical or artistic work or computer program, the author is the person by whom the arrangements necessary for the creation of the work were undertaken (s1(1) "author" para (h)); juristic persons can also be qualified persons (s3(1)(b)). No SA court has applied para (h) to generative AI, so the copyright status of AI output is uncertain.
+  edits:
+    - path: jurisdictions/za/legal-clinic/topics/supervision-and-ethics.md
+      line: 130
+      current: |-
+        SA copyright law requires a human author (*Copyright Act 98 of 1978 s1*). The legal status of AI-generated work is uncertain,
+      proposed: |-
+        The Copyright Act has no express human-author rule: for a computer-generated work, the author is the person by whom the arrangements necessary for its creation were undertaken (*Copyright Act 98 of 1978 s1(1)*, "author" para (h)). No SA court has applied this to generative AI, so the legal status of AI-generated work is uncertain,
+  sources:
+    - title: Copyright Act 98 of 1978 (dtic consolidation)
+      locator: s1(1) "author" para (h)
+      url: https://www.thedtic.gov.za/wp-content/uploads/copyright_act.pdf
+      file: b3c/dtic-copyright-act.txt
+      quote: |-
+        (h) a literary, dramatic, musical or artistic work or computer program which is computer-generated, means the person by whom the arrangements necessary for the creation of the work were undertaken;
+      currency: Para (h) added by Act 125 of 1992 s1(d); no later amendment (P16 currency check).
+    - title: Copyright Act 98 of 1978 (dtic consolidation)
+      locator: s3(1)(b)
+      url: https://www.thedtic.gov.za/wp-content/uploads/copyright_act.pdf
+      file: b3c/dtic-copyright-act.txt
+      quote: |-
+        (b) in the case of a juristic person, a body incorporated under the laws of the Republic:
+      currency: s3(1) substituted by Act 125 of 1992 s3(a); no later amendment.
+  second_opinion: |-
+    Perplexity (ask) found no SA judgment applying s1(1) "author" para (h) to generative AI or deciding whether AI output is protected; it noted the 2021 DABUS grant was a patent. Consistent with the proposal ("no SA court has applied this").
+  knock_on:
+    - copyright-and-fair-dealing.md:192 and statutes/copyright.yaml:26 state para (h) correctly enough (the yaml omits "or computer program"); not changed.
+    - kazi-legal-za/data/za holds no copy of this file.
+  confidence: high
+
+- id: KI04
+  title: Copyright qualified person (s3(1)) and Berne-country works (s4, s37 notice)
+  verdict: confirmed
+  law: |-
+    A qualified person is an individual who is an SA citizen or is domiciled or resident in SA, or a body incorporated under SA law, at the time the work or a substantial part is made (s3(1)). Works first published in SA (or, for films and computer programs, made in SA) get copyright under s4(1). Berne Convention countries are brought in by Minister's notice under s37(1), currently GN 740 of 2017 (GG 40996), which applies s37(1) to citizens, domiciliaries, residents, bodies and first publication in those countries.
+  edits:
+    - path: jurisdictions/za/ip-legal/topics/copyright-and-fair-dealing.md
+      line: 36
+      current: |-
+        | **Qualified person** | The author must be a qualified person — an SA citizen or resident, or a person domiciled in an SA Berne Convention country — at the time the work is made |
+      proposed: |-
+        | **Qualified person** | When the work (or a substantial part) is made, the author, or one joint author, must be a qualified person: an individual who is an SA citizen or is domiciled or resident in SA, or a body incorporated under SA law (s3(1)). Citizens, domiciliaries, residents and bodies of Berne Convention countries are treated the same way by notice under s37(1) (GN 740 of 2017, GG 40996) |
+    - path: jurisdictions/za/ip-legal/topics/copyright-and-fair-dealing.md
+      line: 37
+      current: |-
+        | **First publication** | Where the author is not a qualified person, copyright subsists if the work is first published in SA or in another Berne Convention country |
+      proposed: |-
+        | **First publication** | Where the author is not a qualified person, copyright subsists if the work is first published in SA (films and computer programs: first published or made in SA) (s4(1)), or first published in a Berne Convention country (s37(1)(a); GN 740 of 2017) |
+  sources:
+    - title: Copyright Act 98 of 1978 (dtic consolidation)
+      locator: s3(1)
+      url: https://www.thedtic.gov.za/wp-content/uploads/copyright_act.pdf
+      file: b3c/dtic-copyright-act.txt
+      quote: |-
+        is at the time the work or a substantial part thereof is made, a qualified person, that is— (a) in the case of an individual, a person who is a South African citizen or is domiciled or resident in the Republic; or (b) in the case of a juristic person, a body incorporated under the laws of the Republic:
+      currency: s3(1) substituted by Act 125 of 1992; no later amendment (P16 currency check; Act 28 of 2013 not in force; the Copyright Amendment Bill is not law).
+    - title: Copyright Act 98 of 1978 (dtic consolidation)
+      locator: s4(1)(a), (f)
+      url: https://www.thedtic.gov.za/wp-content/uploads/copyright_act.pdf
+      file: b3c/dtic-copyright-act.txt
+      quote: |-
+        (a) being a literary, musical or artistic work or a sound recording, is first published in the Republic;
+      currency: As above.
+    - title: Copyright Act 98 of 1978 (dtic consolidation)
+      locator: s37(1)(a)-(c)
+      url: https://www.thedtic.gov.za/wp-content/uploads/copyright_act.pdf
+      file: b3c/dtic-copyright-act.txt
+      quote: |-
+        (b) in relation to persons who at a material time are citizens or subjects of that country as it applies in relation to persons who at such a time are South African citizens;
+      currency: As above; s37(1)(a) and (e) substituted by Act 125 of 1992.
+    - title: GN 740 of 2017, GG 40996 (21 July 2017), Copyright Act application to other countries
+      locator: notice and Schedule part 3 (Berne Convention)
+      url: https://www.gov.za/sites/default/files/gcis_document/201707/40996gon740.pdf
+      file: k-ip/gn740/gn740.txt
+      quote: |-
+        I herebydeclare that the provisions ofthe Act shall apply to thecountries specified in the Schedulehereto, in which the membercountries of the BerneConvention for the Protectionof Literary and Artistic Worksand the dates on which theybecame parties to the saidConvention are indicated, in themanner and to the extent asprovided in section 37(1) of thesaid Act.
+      currency: Took effect on publication (21 July 2017); no later s37 notice found (Perplexity named this and the earlier GN 136 of 1989, GG 11718). The quote keeps the PDF's run-together words.
+  second_opinion: |-
+    Perplexity (reason) named GN 740 of 2017 (GG 40996) as the current s37(1) notice for Berne countries, and GN 136 of 1989 (GG 11718) as an earlier one. Verified GN 740 in the gov.za PDF; GN 136 of 1989 not checked.
+  knock_on:
+    - statutes/copyright.yaml:55 and ip-legal/practice-profile-template.md:358 compress this as "qualified person (SA citizen or resident, or first publication in SA or a Berne Convention country)"; loose but not the domicile error. Not changed.
+    - kazi-legal-za/data/za holds no copy of this file.
+  confidence: high
+
+- id: KI05
+  title: Copyright criminal penalties are s27 (ss25-26 are civil)
+  verdict: confirmed
+  law: |-
+    Section 25 gives exclusive licensees rights of action and s26 is onus of proof. Section 27 makes it an offence to deal commercially in articles known to be infringing copies, to make or possess plates for making them, and knowingly to cause infringing performances, rebroadcasts or signal distribution (s27(1)-(5)). Penalty for each article: up to three years' imprisonment and a fine on a first conviction, five years on a later one (s27(6)).
+  edits:
+    - path: jurisdictions/za/ip-legal/topics/copyright-and-fair-dealing.md
+      line: 163
+      current: |-
+        ### Criminal penalties (Copyright Act s25-27)
+      proposed: |-
+        ### Criminal penalties (Copyright Act s27)
+    - path: jurisdictions/za/ip-legal/topics/copyright-and-fair-dealing.md
+      line: 165
+      current: |-
+        Commercial copyright infringement is a criminal offence. Penalties include fines and imprisonment.
+      proposed: |-
+        Dealing in articles a person knows to be infringing copies (making for sale or hire, selling or hiring out, trade exhibition, importing other than for private use, or distributing) is an offence, as is knowingly causing an infringing public performance or rebroadcast (s27(1)-(5)). Penalties are a fine or imprisonment of up to three years on a first conviction (five years after that), or both, for each article (s27(6)).
+  sources:
+    - title: Copyright Act 98 of 1978 (dtic consolidation)
+      locator: s27(1)
+      url: https://www.thedtic.gov.za/wp-content/uploads/copyright_act.pdf
+      file: b3c/dtic-copyright-act.txt
+      quote: |-
+        articles which he knows to be infringing copies of the work, shall be guilty of an offence.
+      currency: s27(1) substituted by Act 52 of 1984 and Act 61 of 1989; s27(6) substituted by Act 125 of 1992; no later amendment (P16 currency check).
+    - title: Copyright Act 98 of 1978 (dtic consolidation)
+      locator: s27(6)(a)
+      url: https://www.thedtic.gov.za/wp-content/uploads/copyright_act.pdf
+      file: b3c/dtic-copyright-act.txt
+      quote: |-
+        (a) in the case of a first conviction, to a fine not exceeding five thousand rand or to imprisonment for a period not exceeding three years or to both such fine and such imprisonment, for each article to which the offence relates;
+      currency: As above. The rand amounts are not repeated in the proposal.
+    - title: Copyright Act 98 of 1978 (dtic consolidation)
+      locator: s25(1)
+      url: https://www.thedtic.gov.za/wp-content/uploads/copyright_act.pdf
+      file: b3c/dtic-copyright-act.txt
+      quote: |-
+        An exclusive licensee and an exclusive sub-licensee shall have the same rights of action and be entitled to the same remedies as if the licence were an assignment
+      currency: As above.
+  knock_on:
+    - statutes/copyright.yaml:116 already says "Criminal penalties also apply for commercial infringement (s27)"; not changed.
+    - kazi-legal-za/data/za holds no copy of this file.
+  confidence: high
+
+- id: KI06
+  title: "Designs infringement: rights in s20(1), proceedings and relief in s35 (s21 is compulsory licences)"
+  verdict: partly
+  law: |-
+    Registration gives the proprietor the right to exclude others from making, importing, using or disposing of any article in the registered class embodying the registered design or one not substantially different from it (s20(1)). The registered proprietor sues (s35(1)) after notice to recorded licensees (s35(2)); relief is interdict, surrender of infringing products, damages or a reasonable royalty in lieu (s35(3)). Section 21 is compulsory licences for abuse. So s20 stays; s21 should go and s35 be added.
+  edits:
+    - path: jurisdictions/za/statutes/designs.yaml
+      line: 60
+      current: |2-
+            ref: "Designs Act s20-21"
+            value: true
+            effective_from: null
+            effective_until: null
+            effect: "The registered proprietor has the exclusive right to use the design. Infringement occurs when any person, without authority, uses the registered design for commercial purposes. Remedies include interdict, damages, reasonable royalty, and delivery up."
+      proposed: |2-
+            ref: "Designs Act s20(1), s35"
+            value: true
+            effective_from: null
+            effective_until: null
+            effect: "Registration gives the registered proprietor the right to exclude others from making, importing, using or disposing of any article included in the class in which the design is registered and embodying the registered design or a design not substantially different from it (s20(1)). The registered proprietor sues (s35(1)), after notice to every recorded licensee (s35(2)). Relief: interdict, surrender of infringing products, damages, or a reasonable royalty in lieu of damages (s35(3)). Section 21 deals with compulsory licences for abuse of rights."
+  sources:
+    - title: Designs Act 195 of 1993 (dtic consolidation)
+      locator: s20(1)
+      url: https://www.thedtic.gov.za/wp-content/uploads/designs_act.pdf
+      file: b3c/dtic-designs-act.txt
+      quote: |-
+        The effect of the registration of a design shall be to grant to the registered proprietor in the Republic, subject to the provisions of this Act, for the duration of the registration the right to exclude other persons from the making, importing, using or disposing of any article included in the class in which the design is registered and embodying the registered design or a design not substantially different from the registered design
+      currency: dtic consolidation including Act 38 of 1997, reused from approved item P21. LawCodex lists no later Designs amending Act (k-ip/lc-tree.txt); Companies Act 71 of 2008 changes only registrar provisions; Act 28 of 2013 is not in force.
+    - title: Designs Act 195 of 1993 (dtic consolidation)
+      locator: s35(1)-(3)
+      url: https://www.thedtic.gov.za/wp-content/uploads/designs_act.pdf
+      file: b3c/dtic-designs-act.txt
+      quote: |-
+        (3) A plaintiff in proceedings for infringement shall be entitled to relief by way of— (a) an interdict; (b) surrender of any infringing product or any article or product of which the infringing product forms an inseparable part; (c) damages; and
+      currency: As above; s35(3)(d) substituted by Act 38 of 1997 s78.
+    - title: Designs Act 195 of 1993 (dtic consolidation)
+      locator: s21(1)
+      url: https://www.thedtic.gov.za/wp-content/uploads/designs_act.pdf
+      file: b3c/dtic-designs-act.txt
+      quote: |-
+        Any interested person who can show that the rights in a registered design are being abused, may apply to the court in the prescribed manner for the granting of a compulsory licence in respect of the registered design.
+      currency: As above.
+  knock_on:
+    - The triage suggestion (ref to s35 only) would drop the rights provision; s20(1) is kept.
+    - Integrated circuit topography exceptions (s20(3)) and the notice-of-number defence (s35(6)) are not in the overlay; not added.
+    - kazi-legal-za/data/za holds no copy of this file.
+  confidence: high
+
+- id: KI07
+  title: Well-known marks (s35) are limited to convention-country proprietors and to identical or similar goods with likely confusion
+  verdict: confirmed
+  law: |-
+    A well-known mark under the Paris Convention is one well known in SA as the mark of a national of a convention country, or of a person domiciled in or with a real and effective industrial or commercial establishment in one, whether or not that person has business or goodwill in SA (s35(1)), judged by knowledge in the relevant sector of the public (s35(1A)). The proprietor may restrain use of a reproduction, imitation or translation of it on identical or similar goods or services where the use is likely to cause deception or confusion (s35(3)). Refusal of conflicting applications is s10(6) (approved item MP08).
+  edits:
+    - path: jurisdictions/za/statutes/trade-marks.yaml
+      line: 54
+      current: |-
+        effect: "A mark entitled to protection under the Paris Convention as a well-known trade mark is protected even if unregistered in South Africa and even if the owner has no local business, provided the mark is well known in the relevant sector of the SA public. Allows infringement actions and opposition/cancellation of conflicting marks."
+      proposed: |-
+        effect: "A mark is entitled to protection under the Paris Convention as a well-known trade mark if it is well known in South Africa as the mark of a national of a convention country, or of a person domiciled in, or with a real and effective industrial or commercial establishment in, a convention country, whether or not that person carries on business or has goodwill in South Africa (s35(1)); knowledge in the relevant sector of the public counts (s35(1A)). Registration is not required. The proprietor can restrain use in South Africa of a reproduction, imitation or translation of the mark on goods or services identical or similar to those for which it is well known, where the use is likely to cause deception or confusion (s35(3)). Refusal of a conflicting application is under s10(6)."
+    - path: jurisdictions/za/ip-legal/topics/trademarks.md
+      line: 88
+      current: |-
+        **Effect:** A mark entitled to protection under the Paris Convention as a well-known trade mark is protected in South Africa **even if it is not registered** and **even if the owner has no local business presence**, provided the mark is well known in the relevant sector of the SA public.
+      proposed: |-
+        **Effect:** A mark entitled to protection under the Paris Convention as a well-known trade mark is protected in South Africa **even if it is not registered** and **even if the owner has no local business or goodwill**, but only if it is well known in SA, judged by the relevant sector of the public (s35(1A)), as the mark of a national of a convention country or of a person domiciled in, or with a real and effective industrial or commercial establishment in, a convention country (s35(1)). The proprietor can restrain use of a reproduction, imitation or translation of the mark only on goods or services **identical or similar** to those for which it is well known, and only where the use is **likely to cause deception or confusion** (s35(3)). Against dissimilar goods, only a registered well-known mark helps (s34(1)(c)).
+  sources:
+    - title: Trade Marks Act 194 of 1993 (dtic consolidation)
+      locator: s35(1)
+      url: https://www.thedtic.gov.za/wp-content/uploads/trade_marks_act.pdf
+      file: b3c/dtic-trade-marks-act.txt
+      quote: |-
+        are to a mark which is well known in the Republic as being the mark of— (a) a person who is a national of a convention country; or (b) a person who is domiciled in, or has a real and effective industrial or commercial establishment in, a convention country, whether or not such person carries on business, or has any goodwill, in the Republic.
+      currency: dtic consolidation, reused from approved items P20 and MP08. LawCodex lists no later Trade Marks amending Act (k-ip/lc-tree.txt); Act 28 of 2013 is not in force.
+    - title: Trade Marks Act 194 of 1993 (dtic consolidation)
+      locator: s35(1A)
+      url: https://www.thedtic.gov.za/wp-content/uploads/trade_marks_act.pdf
+      file: b3c/dtic-trade-marks-act.txt
+      quote: |-
+        due regard shall be given to the knowledge of the trade mark in the relevant sector of the public, including knowledge which has been obtained as a result of the promotion of the trade mark.
+      currency: Inserted by Act 38 of 1997 s65(a); as above.
+    - title: Trade Marks Act 194 of 1993 (dtic consolidation)
+      locator: s35(3)
+      url: https://www.thedtic.gov.za/wp-content/uploads/trade_marks_act.pdf
+      file: b3c/dtic-trade-marks-act.txt
+      quote: |-
+        is entitled to restrain the use in the Republic of a trade mark which constitutes, or the essential part of which constitutes, a reproduction, imitation or translation of the well-known trade mark in relation to goods or services which are identical or similar to the goods or services in respect of which the trade mark is well known and where the use is likely to cause deception or confusion.
+      currency: As above.
+    - title: Trade Marks Act 194 of 1993 (dtic consolidation)
+      locator: s1 "convention country"
+      url: https://www.thedtic.gov.za/wp-content/uploads/trade_marks_act.pdf
+      file: b3c/dtic-trade-marks-act.txt
+      quote: |-
+        "convention country" means any country or group of countries in respect of which there is in force a proclamation under section 63
+      currency: As above.
+  knock_on:
+    - trademarks.md:90-93 ("What s35 enables" lists opposition and cancellation) and :95 ("substantial proportion" threshold, from case law, uncited) not changed.
+    - trademarks.md:76 clearance row (TMA s35, passing off) is consistent.
+    - kazi-legal-za/data/za holds no copy of these files.
+  confidence: high
+
+- id: KI08
+  title: "Merchandise Marks: flags and emblems are s14; SA national flag by Minister's notice under s15"
+  verdict: confirmed
+  law: |-
+    Section 14 bars use, in trade or on goods, of a mark containing a convention country's national flag (s14(1A)), the armorial bearings or other state emblem of SA or a convention country (s14(1B)), official control signs or hallmarks (s14(1C)) or international-organisation emblems and names (s14(1D)) without authorisation; contravention is an offence (s14(1E)). Section 14(2) covers unauthorised suggestions of presidential, state or provincial patronage. Section 15 lets the Minister prohibit by Gazette notice use of the SA national flag, former national flags and other marks; contravention is an offence (s15(3)). The dtic grants permission to use the SA flag under s15(1) and provincial coats of arms under s14(1B).
+  edits:
+    - path: jurisdictions/za/statutes/merchandise-marks.yaml
+      line: 22
+      current: |2-
+            ref: "Merchandise Marks Act s15"
+            value: "national flags, coats of arms, and official marks restricted"
+            effective_from: null
+            effective_until: null
+            effect: "The use of national flags, coats of arms, official emblems, and other protected marks or symbols on merchandise or in trade descriptions is restricted and requires authorisation; unauthorised use is a criminal offence."
+      proposed: |2-
+            ref: "Merchandise Marks Act s14, s15"
+            value: "national flags, coats of arms, and official marks restricted"
+            effective_from: null
+            effective_until: null
+            effect: "No person may use, in trade or on goods, a mark or trade mark consisting of or containing the national flag of a convention country (s14(1A)), the armorial bearings or another state emblem of the Republic or a convention country (s14(1B)), an official sign or hallmark indicating control and warranty (s14(1C)), or the emblem or name of an international organisation of which a convention country is a member (s14(1D)), or a heraldic imitation, without authorisation; contravention is an offence (s14(1E)). Suggesting without written authority that a business has presidential, state-department or provincial patronage, or supplies them, is an offence (s14(2)). The Minister may by Gazette notice prohibit, absolutely or conditionally, use of the SA national flag, any former national flag or other marks (s15(1)); contravention is an offence (s15(3)). The dtic grants permission to use the SA flag under s15(1)."
+  sources:
+    - title: Merchandise Marks Act 17 of 1941 (dtic consolidation)
+      locator: s14(1A)(a)
+      url: https://www.thedtic.gov.za/wp-content/uploads/merchandise_act.pdf
+      file: med-p/mma/mma.txt
+      quote: |-
+        No person may use a mark or trade mark which consists of or contains the national flag of a convention country, or an imitation from a heraldic point of view, without authorization of the competent authority of the convention country
+      currency: dtic consolidation to Act 61 of 2002, reused from approved item MP11. LawCodex lists no later Merchandise Marks amending Act (k-ip/lc-tree.txt); Act 28 of 2013 is not in force. s14(1A)-(1H) inserted by Act 50 of 2001.
+    - title: Merchandise Marks Act 17 of 1941 (dtic consolidation)
+      locator: s14(1B)
+      url: https://www.thedtic.gov.za/wp-content/uploads/merchandise_act.pdf
+      file: med-p/mma/mma.txt
+      quote: |-
+        No person may use a mark or trade mark which consists of or contains the armorial bearings or any other state emblem, of the Republic or a convention country, or an imitation from a heraldic point of view, without authorization of the competent authority of the Republic or convention country, as the case may be.
+      currency: As above.
+    - title: Merchandise Marks Act 17 of 1941 (dtic consolidation)
+      locator: s14(1E)
+      url: https://www.thedtic.gov.za/wp-content/uploads/merchandise_act.pdf
+      file: med-p/mma/mma.txt
+      quote: |-
+        Any person who contravenes or fails to comply with any provision of subsection (1A), (1B), (1C) or (ID) shall be guilty of an offence.
+      currency: As above.
+    - title: Merchandise Marks Act 17 of 1941 (dtic consolidation)
+      locator: s15(1), (3)
+      url: https://www.thedtic.gov.za/wp-content/uploads/merchandise_act.pdf
+      file: med-p/mma/mma.txt
+      quote: |-
+        The Minister may, after such investigation as he or she may think fit, by notice in the Gazette, prohibit either absolutely or conditionally the use of- (a) the National Flag, or any former National Flag, of the Republic; or
+      currency: s15(1) substituted by Act 38 of 1997 s11; as above.
+    - title: Notice 3777 of 2026, GG 54136 (13 February 2026), dtic invitation to comment on permission to use the national flag and a provincial coat of arms
+      locator: notice text
+      url: https://www.gov.za/sites/default/files/gcis_document/202602/54136gen3777.pdf
+      file: k-ip/gg54136/gen3777.txt
+      quote: |-
+        advertise for public comment in terms of section 15(1) and Section 14 (1) (B) of the Merchandise Marks Act 17 of 1941, to permit the use of the South African National Flag and the Provincial Coat of Arms
+      currency: Current dtic practice (February 2026); Notice 3779 of 2026 in the same Gazette uses s15(1) alone for the flag.
+  second_opinion: |-
+    Perplexity (ask) said the SA national flag is dealt with by Minister's notice under s15(1), and s14 covers convention-country flags and emblems, citing Notices 3777-3779 of 2026 (GG 54136). Verified in the Act and Notices 3777 and 3779.
+  knock_on:
+    - Value line kept so consumers see no change in the short value.
+    - product-legal/topics/advertising-and-claims.md Merchandise Marks section does not mention flags or emblems; not changed.
+    - kazi-legal-za/data/za holds no copy of this file.
+  confidence: high
+
+- id: KI09
+  title: "Lotteries Act penalties are s62, not s57 (KI09, KI10)"
+  verdict: confirmed
+  law: |-
+    Section 57 creates the general offences and s58 the National Lottery and sports pool offences. The penalty is in s62: a person convicted of an offence under the Act is liable to a fine or imprisonment, or both. The Act sets no maximum. No amending Act has changed s57 or s62.
+  edits:
+    - path: jurisdictions/za/statutes/lotteries.yaml
+      line: 29
+      current: |2-
+            ref: "Lotteries Act s57"
+            value: "fine or imprisonment for contraventions"
+            effective_from: null
+            effective_until: null
+            effect: "Any person convicted of a contravention of the Lotteries Act is liable to a fine or imprisonment, or both, as determined by the court."
+      proposed: |2-
+            ref: "Lotteries Act s62"
+            value: "fine or imprisonment, or both"
+            effective_from: null
+            effective_until: null
+            effect: "A person convicted of an offence under the Lotteries Act (including the general offences in s57 and the National Lottery and sports pool offences in s58) is liable to a fine or imprisonment, or both (s62). The Act states no maximum fine or term."
+  sources:
+    - title: Lotteries Act 57 of 1997, GG 18427 (14 November 1997)
+      locator: s62
+      url: https://www.gov.za/sites/default/files/gcis_document/201409/a57-97.pdf
+      file: b3b/lott/lott.txt
+      quote: |-
+        62. Any person convicted of an offence in terms of this Act shall be liable to a tine or 30 to imprisonment or to both a fine and imprisonment.
+      currency: As enacted ("tine" and "30" are OCR of "fine" and a margin line number). LawCodex lists Lotteries Amendment Acts 10 of 2000 (s14 only), 46 of 2001 (s54 only) and 32 of 2013 (ss1-33, 60 and transitional; k-ip/lc/ and b3b/lc-2013-32-lotteries-amendment.txt), and CPA Sch 1 Part C (s1 definition, s54 repeal). None amends s57 or s62.
+    - title: Lotteries Act 57 of 1997, GG 18427
+      locator: s57(1)
+      url: https://www.gov.za/sites/default/files/gcis_document/201409/a57-97.pdf
+      file: b3b/lott/lott.txt
+      quote: |-
+        shall, unless such lottery, promotional competition or sports pool is or has been authorised by or under this Act or any other law, be guilty of an offence.
+      currency: As above.
+  second_opinion: |-
+    Perplexity (ask) said the penalties are in s58. That is wrong: s58 creates National Lottery and sports pool offences; the Gazette text heads s62 "Penalties". It correctly said the 2013 Amendment Act refers to "penalties as contemplated in section 62" in a licensing context (verified in b3b/lc-2013-32-lotteries-amendment.txt).
+  knock_on:
+    - MP12 and P22 noted this; no other overlay file cites a Lotteries Act penalty section.
+    - Lotteries Act s56(b) still refers to "a promotional competition contemplated in section 54" (repealed); noted by P22, not changed.
+    - kazi-legal-za/data/za holds no copy of this file.
+  confidence: high
+
+- id: KI11
+  title: "National Gambling Act: no closed list; gambling activity (s3), gambling game (s5) and licence rule (s8) (KI11, KI12)"
+  verdict: confirmed
+  law: |-
+    Section 3 defines a gambling activity as placing or accepting bets or wagers (s4(1)) or totalisator bets (s4(2)), or making available or playing bingo or another gambling game (s5), or an amusement game where provincial law requires a licence. Section 1 defines a gambling game by reference to s5: played for consideration with the chance of a pay-out, the result determined by skill, chance or both (s5(1)); bookmaker bets outside casinos, totalisator bets and amusement games are not gambling games (s5(2)). Section 8 makes any gambling activity unlawful unless licensed, permitted social gambling or an informal bet. Lotteries are outside the Act (s2). There is no closed list of permitted games.
+  edits:
+    - path: jurisdictions/za/statutes/national-gambling.yaml
+      line: 8
+      current: |2-
+            ref: "National Gambling Act s1"
+            value: "a game or scheme for determining a winner by lot, chance, or both"
+            effective_from: null
+            effective_until: null
+            effect: "Defines a gambling game as any game, scheme, arrangement, system, or competition for determining a winner or allocation of a prize by lot, chance, or any other method of determining a result that includes an element of chance."
+      proposed: |2-
+            ref: "National Gambling Act s1 read with s5"
+            value: "a game played for consideration with a chance of a pay-out, whose result may be determined by skill, chance or both"
+            effective_from: null
+            effective_until: null
+            effect: "A gambling game is an activity played upon payment of any consideration, with the chance that the player might become entitled to or receive a pay-out, where the result might be determined by the skill of the player, the element of chance, or both; a bet placed in a casino on such an activity is included (s5(1)). A bet or wager with a bookmaker (other than in a casino), a totalisator bet and an amusement game are not gambling games (s5(2)). A pay-out is money or anything else of value won (s6)."
+    - path: jurisdictions/za/statutes/national-gambling.yaml
+      line: 15
+      current: |2-
+            ref: "National Gambling Act s3"
+            value: "only casinos, bingo, betting, limited payout machines, and the national lottery are permitted"
+            effective_from: null
+            effective_until: null
+            effect: "Establishes a closed list of permitted gambling activities in South Africa limited to casinos, bingo, betting, limited payout machines (LPMs), and the national lottery; any form of gambling not on this list is prohibited."
+      proposed: |2-
+            ref: "National Gambling Act s3, s8"
+            value: "a gambling activity is unlawful unless licensed, permitted social gambling, or an informal bet"
+            effective_from: null
+            effective_until: null
+            effect: "Gambling activities are placing or accepting a bet or wager (s4(1)) or a totalisator bet (s4(2)), and making available for play or playing bingo or another gambling game (s5), or an amusement game where provincial law requires it to be licensed (s3). No person may engage in, conduct or make available a gambling activity except a licensed gambling activity, social gambling licensed or permitted under provincial law, or an informal bet not intended to be enforceable (s8). Lotteries, including the national lottery, are regulated by the Lotteries Act, not this Act (s2)."
+    - path: jurisdictions/za/product-legal/topics/content-and-minors.md
+      line: 101
+      current: |-
+        The National Gambling Act establishes a closed list of permitted gambling activities in South Africa:
+      proposed: |-
+        The National Gambling Act has no list of permitted games. It defines gambling activities (bets and wagers, totalisator bets, bingo and other gambling games, and amusement games where provincial law requires a licence: s3) and makes any gambling activity unlawful unless it is licensed, permitted social gambling, or an informal bet (s8). The main licensed forms are:
+    - path: jurisdictions/za/product-legal/topics/content-and-minors.md
+      line: 108
+      current: |-
+        - National lottery (operated under the Lotteries Act by licence from the NLB).
+      proposed: |-
+        - National lottery and other lotteries (regulated by the Lotteries Act, not the National Gambling Act: NGA s2).
+    - path: jurisdictions/za/product-legal/topics/content-and-minors.md
+      line: 138
+      current: |-
+        1. **National Gambling Act** — is this gambling? (Closed list; if yes, requires provincial licence.)
+      proposed: |-
+        1. **National Gambling Act** — is this a gambling activity (s3)? A gambling game is played for consideration with a chance of a pay-out, the result decided by skill, chance or both (s5). If yes, it is unlawful without a licence (s8).
+  sources:
+    - title: National Gambling Act 7 of 2004, GG 26670 (12 August 2004)
+      locator: s3
+      url: https://www.gov.za/sites/default/files/gcis_document/201409/a7-04.pdf
+      file: b3b/nga/nga.txt
+      quote: |-
+        3. An activity is a gambling activity if it involves- (a) placing or accepting a bet or wager in terms of section 4(1); (b) placing or accepting a totalisator bet, in terms of section 4(2); or (c) making available for play, or playing- (i) bingo or another gambling game in terms of section 5; or (ii) an amusement game, to the extent that applicable provincial laws require such games to be licensed.
+      currency: In force 1 November 2004 (approved item P23). The only LawCodex-listed amending Act, National Gambling Amendment Act 10 of 2008, has never come into operation (P23); the 1999 "national-gambling-amendment" Act amended the repealed 1996 Act.
+    - title: National Gambling Act 7 of 2004, GG 26670
+      locator: s1 "gambling game"
+      url: https://www.gov.za/sites/default/files/gcis_document/201409/a7-04.pdf
+      file: b3b/nga/nga.txt
+      quote: |-
+        "gambling game" means any activity described as such in section 5;
+      currency: As above.
+    - title: National Gambling Act 7 of 2004, GG 26670
+      locator: s5(1)(a)
+      url: https://www.gov.za/sites/default/files/gcis_document/201409/a7-04.pdf
+      file: b3b/nga/nga.txt
+      quote: |-
+        (i) it is played upon payment of any consideration, with the chance that the person playing the game might become entitled to, or receive a pay-out; and (ii) the result might be determined by the skill of the player, the element of chance, or both;
+      currency: As above. The OCR scrambles s5(1)(b) and s5(2); they were read with P23's s5(2)(a) reading (bookmaker bets are not gambling games).
+    - title: National Gambling Act 7 of 2004, GG 26670
+      locator: s8
+      url: https://www.gov.za/sites/default/files/gcis_document/201409/a7-04.pdf
+      file: b3b/nga/nga.txt
+      quote: |-
+        Unlicensed gambling activities unlawful 8. Despite any other law, a person must not engage in, conduct or make available a
+      currency: As above. The sentence continues "gambling activity except- (a) a licensed gambling activity; (b) social gambling that is licensed or otherwise permitted in terms of any applicable provincial law; or (c) an informal bet" (OCR margin number 5 breaks the line).
+    - title: National Gambling Act 7 of 2004, GG 26670
+      locator: s2
+      url: https://www.gov.za/sites/default/files/gcis_document/201409/a7-04.pdf
+      file: b3b/nga/nga.txt
+      quote: |-
+        This Act does not apply to an activity that is regulated in terms of the Lotteries Act, 1997 (Act No. 57 of 1997).
+      currency: As above.
+  knock_on:
+    - Key name closed_list_permitted_forms kept for consumers; only ref, value and effect change. Consider renaming when the lead next touches consumers.
+    - national-gambling.yaml loot_box_and_gamification_risk (ref "s1 read with s3, s11"; note "against the s1 definition") should read s5; and content-and-minors.md loot-box table row "Chance | Outcome determined by chance" omits skill (s5(1)(a)(ii)). Not changed.
+    - content-and-minors.md:102-107 list items ("licensed by provincial boards") kept as examples under the new lead-in.
+    - kazi-legal-za/data/za holds no copy of these files.
+  confidence: high
+
+- id: KI13
+  title: "POPIA s35(1)(b): children's information may be processed where necessary for a right or obligation in law"
+  verdict: confirmed
+  law: |-
+    The s34 prohibition does not apply where processing is (a) with prior consent of a competent person, (b) necessary for the establishment, exercise or defence of a right or obligation in law, (c) necessary to comply with an obligation of international public law, (d) for historical, statistical or research purposes subject to the stated safeguards, or (e) of information deliberately made public by the child with a competent person's consent (s35(1)).
+  edits:
+    - path: jurisdictions/za/product-legal/topics/content-and-minors.md
+      line: 82
+      current: |-
+        - **Other grounds** — processing may also be permitted if necessary to comply with an obligation of international public law, for historical, statistical, or research purposes, or if the information was deliberately made public by the child with consent of a competent person.
+      proposed: |-
+        - **Other grounds** — processing may also be permitted if necessary for the establishment, exercise or defence of a right or obligation in law (s35(1)(b)), to comply with an obligation of international public law (s35(1)(c)), for historical, statistical, or research purposes where the s35(1)(d) safeguards are met, or if the information was deliberately made public by the child with consent of a competent person (s35(1)(e)).
+  sources:
+    - title: POPIA 4 of 2013 (LawCodex transcription of GG 37067)
+      locator: s35(1)(b)
+      url: https://github.com/LawCodex/za/blob/main/acts/2013/2013-4-protection-of-personal-information.md
+      file: b3b/lc-2013-4-protection-of-personal-information.txt
+      quote: |-
+        (b) necessary for the establishment, exercise or defence of a right or obligation in law;
+      currency: Same text in the Justice Department consolidation (b3a/popia-justice-2013-004.txt, downloaded 29 May 2025). No later amending Act found (approved batch 3 and MP01 checks).
+    - title: POPIA 4 of 2013 (Justice Department consolidation)
+      locator: s35(1)(b)-(c)
+      url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+      file: b3a/popia-justice-2013-004.txt
+      quote: |-
+        necessary for the establishment, exercise or defence of a right or obligation in law; necessary to comply with an obligation of international public law;
+      currency: As above.
+  knock_on:
+    - batch3-privacy P05 already corrected s35 in the privacy topics; this aligns product-legal.
+    - kazi-legal-za/data/za holds no copy of this file.
+  confidence: high

@@ -1,0 +1,631 @@
+- id: KL01
+  title: 'Foreign Civil Judgments Act: registration s3, setting aside s5 within 21 days, in force 8 August 1990'
+  verdict: confirmed
+  law: The Act applies only to money judgments from countries the Minister has designated by notice (s2(1)). The clerk of the magistrate's court registers a certified copy of the judgment and issues a notice of registration, which the creditor serves on the debtor (s3); execution waits 21 days after service or until a setting-aside application is disposed of (s4(2)). The debtor may apply within 21 days after service to have the registration set aside on the grounds in s5(1)(a)-(l) (s5(2)); s6 is only a stay of execution pending an appeal. The Act commenced on 8 August 1990 (Proc R132, GG 12689), not 8 July 1988.
+  edits:
+    - path: jurisdictions/za/statutes/enforcement-foreign-judgments.yaml
+      line: 7
+      current: |2-
+          registration_requirement:
+            ref: "Enforcement of Foreign Civil Judgments Act s2"
+            value: true
+            effective_from: "1988-07-08"
+            effective_until: null
+            effect: "A foreign civil judgment may be enforced in South Africa by registration in a designated court. Registration is only available for judgments from designated countries (reciprocity requirement). Undesignated countries require common-law enforcement proceedings."
+
+          grounds_for_refusal:
+            ref: "Enforcement of Foreign Civil Judgments Act s6"
+            value: true
+            effective_from: "1988-07-08"
+            effective_until: null
+            effect: "Registration may be refused if: the judgment was obtained by fraud, the judgment debtor did not receive notice and an opportunity to defend, the judgment is not final and conclusive, enforcement would be contrary to public policy, or the judgment conflicts with a prior SA judgment between the same parties."
+      proposed: |2-
+          registration_requirement:
+            ref: "Enforcement of Foreign Civil Judgments Act s2(1), s3, s4"
+            value: true
+            effective_from: "1990-08-08"
+            effective_until: null
+            effect: "The Act applies only to judgments given in countries the Minister has designated by notice in the Gazette (s2(1)); judgments from other countries require common-law enforcement proceedings. A certified copy of a money judgment (s1 'judgment') given in a designated country is lodged with the clerk of the magistrate's court of the district where the judgment debtor resides, carries on business, is employed or owns property; the clerk registers it and issues a notice of registration, which the judgment creditor serves on the debtor (s3). The registered judgment has the same effect as a civil judgment of that court, but may not be executed until 21 days after service of the notice or until a setting-aside application under s5 has been finally disposed of (s4)."
+            note: "The SA Law Reform Commission reported in 2006 (Project 121) that only Namibia had been designated (GN R489 of 1 April 1997). Check for later designations before relying on the Act."
+
+          grounds_for_refusal:
+            ref: "Enforcement of Foreign Civil Judgments Act s5"
+            value: true
+            effective_from: "1990-08-08"
+            effective_until: null
+            effect: "The clerk registers the judgment; the debtor may then apply within 21 days after service of the notice of registration to have the registration set aside (s5(2)). The court must set it aside if satisfied that, among other grounds, the judgment was registered in contravention of the Act, the foreign court had no jurisdiction (tested under s7(4)-(5)), the debtor did not receive notice of the proceedings and did not appear, the judgment was obtained by fraud, enforcement would be contrary to public policy, the matter had already been the subject of a final judgment by a competent court, or the judgment has been set aside, has prescribed or has been satisfied (s5(1)(a)-(l)). A judgment is deemed final even if an appeal is pending in the designated country (s7(1)); the court may instead postpone execution pending an appeal (s6)."
+  sources:
+    - title: Enforcement of Foreign Civil Judgments Act 32 of 1988 (Juta consolidation on justice.gov.za)
+      locator: s3(1)
+      url: https://www.justice.gov.za/legislation/acts/1988-032.pdf
+      file: k-lit/efcj-justice.txt
+      quote: |-
+        (1) Whenever a certified copy of a judgment given against any person by any court in
+        a designated country is lodged with a clerk of the court in the Republic, such clerk of the
+        court shall register such judgment in the prescribed manner in respect of-
+      currency: Consolidation 'as amended by' Act 75 of 1996 only (definition of 'judgment'). The gov.za Act page and the DIRCO copy (k-lit/efcj-dirco.txt) list no other amending Act; the as-enacted text (k-lit/lc-1988-32.txt) has the same ss3-6
+    - title: Enforcement of Foreign Civil Judgments Act 32 of 1988
+      locator: s4(2)
+      url: https://www.justice.gov.za/legislation/acts/1988-032.pdf
+      file: k-lit/efcj-justice.txt
+      quote: |-
+        registered in terms of section 3 shall not be executed before the expiration of 21 days
+        after service of the notice referred to in section 3 (2), or until an application in terms of
+        section 5 has been finally disposed of.
+      currency: As above
+    - title: Enforcement of Foreign Civil Judgments Act 32 of 1988
+      locator: s5(1), (2)
+      url: https://www.justice.gov.za/legislation/acts/1988-032.pdf
+      file: k-lit/efcj-justice.txt
+      quote: |-
+        (1) The registration of a judgment under section 3 shall, on the application of the
+        judgment debtor, be set aside if the court at which the judgment is registered is
+        satisfied-
+      currency: As above
+    - title: Enforcement of Foreign Civil Judgments Act 32 of 1988
+      locator: s5(2)
+      url: https://www.justice.gov.za/legislation/acts/1988-032.pdf
+      file: k-lit/efcj-justice.txt
+      quote: |-
+        (2) An application under subsection (1) shall be brought within 21 days after service
+        of the notice referred to in section 3 (2).
+      currency: As above
+    - title: Enforcement of Foreign Civil Judgments Act 32 of 1988
+      locator: s6
+      url: https://www.justice.gov.za/legislation/acts/1988-032.pdf
+      file: k-lit/efcj-justice.txt
+      quote: |-
+        competent jurisdiction or that the applicant is entitled and intends to appeal against the
+        judgment to a court of competent jurisdiction, it may, on such conditions as it may deem
+        fit, postpone the execution of the judgment.
+      currency: As above
+    - title: Enforcement of Foreign Civil Judgments Act 32 of 1988
+      locator: commencement
+      url: https://www.justice.gov.za/legislation/acts/1988-032.pdf
+      file: k-lit/efcj-justice.txt
+      quote: '[DATE OF COMMENCEMENT: 8 AUGUST 1990]'
+      currency: Commencement is fixed by proclamation under s12
+    - title: Enforcement of Foreign Civil Judgments Act 32 of 1988 (DIRCO copy)
+      locator: commencement note
+      url: https://www.dirco.gov.za/wp-content/uploads/2022/12/enforcementofforeignciviljudgmentsact.pdf
+      file: k-lit/efcj-dirco.txt
+      quote: |-
+        [Commencement Date: 8 August 1990]
+        [Proc. R132 / GG 12689 / 19900808]
+      currency: Government department copy (2022) naming the commencement proclamation; the proclamation itself was not opened
+    - title: SA Law Reform Commission, Project 121 Report (December 2006)
+      locator: summary; para 2.1.7 and fn 10
+      url: https://justice.gov.za/salrc/projects/0121/Report_prj121_2006dec.pdf
+      file: k-lit/salrc-prj121-2006.txt
+      quote: |-
+        countries designated by the Minister of Justice.  So far, only Namibia has been
+        designated.
+      currency: Official report of 2006; later designations were not searched, hence the 'check' wording in the note
+    - title: SA Law Reform Commission, Project 121 Report (December 2006)
+      locator: fn 10
+      url: https://justice.gov.za/salrc/projects/0121/Report_prj121_2006dec.pdf
+      file: k-lit/salrc-prj121-2006.txt
+      quote: 10  RGN 489/17881/2 of 1 April 1997.
+      currency: As above
+  second_opinion: |-
+    Perplexity (ask) gave Proc R132, GG 12689, 8 August 1990 for commencement (matches the DIRCO copy and the justice.gov.za consolidation), said only Namibia is designated, and said no amendment after Act 75 of 1996 (matches the gov.za Act page as reported and both consolidations). It gave the Namibia designation as GN R1393 of 1990; the SALRC report it cited says GN R489 of 1 April 1997, so its notice number was not used.
+  knock_on:
+    - commercial-legal/topics/dispute-resolution.md:233 says 'very few countries have been designated'; per SALRC 2006 only Namibia. Not changed (outside the audit row); could name Namibia
+    - Neither statute entry is mirrored in kazi-legal-za
+  confidence: high
+
+- id: KL02
+  title: 'MC deadlines table: plea is rule 17(1); rule 22 is set-down (merges KL04, KL06)'
+  verdict: partly
+  law: A defendant must deliver a plea (or exception or application to strike out) within 20 days after delivery of the notice of intention to defend to a combined summons, or within 20 days after service of the declaration (MCR 17(1)). Rule 22 is set-down of trial; withdrawing an admission in a pleading is done by amending the pleading under rule 55A (notice; if objected to, application for leave within 10 days; the court may grant leave at any stage before judgment). The notice of intention to defend pinpoint (rule 13) was already corrected by L05/ML items. The audit's further claim that no 07:00-19:00 service hours exist is wrong (see KL05).
+  edits:
+    - path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+      line: 92
+      current: |-
+        | Plea | 20 days after delivery of notice of intention to defend | MCR Rule 12(b) |
+      proposed: |-
+        | Plea | 20 days after delivery of notice of intention to defend (combined summons), or after service of the declaration (simple summons) | MCR Rule 17(1) |
+    - path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+      line: 99
+      current: |-
+        | Withdrawal of admission | Before close of pleadings, or by leave of court | MCR Rule 22 |
+      proposed: |-
+        | Withdrawal of admission in a pleading | By amending the pleading: notice of amendment (10 days for objection); if objected to, application for leave within 10 days; the court may grant leave at any stage before judgment | MCR Rule 55A(1)–(4), (10) |
+  sources:
+    - title: Magistrates' Courts Rules, GN R740, GG 33487, 23 August 2010
+      locator: rule 17(1)
+      url: https://www.justice.gov.za/legislation/rules/Rules-MagistrateCourts-GG33487-GNR740-20100823.pdf
+      file: lit/mcr2010.txt
+      quote: |-
+        17. (1) Where a defendant has delivered notice of intention to defend, the defendant shall within 20 days after the service upon him or her of
+        a declaration or within 20 days after delivery of such notice in respect of a combined summons, deliver a plea with or without a claim in
+      currency: GN R1055 of 2017 only added rule 17(7) (lit/n1055.txt); rule 17 is not among the rules amended by later notices on the Rules Board list (lit/rb-notices.txt) or by GN R6752 of 2025, GN R6974 of 2025 or GN R7530 of 2026 (all read). GN R2134 of 2022 (k-lit/gn2134-2022-ocr.txt) restates the 20 days in rule 5(1)(b)
+    - title: Magistrates' Courts Rules, GN R740 of 2010
+      locator: rule 22(1) and heading
+      url: https://www.justice.gov.za/legislation/rules/Rules-MagistrateCourts-GG33487-GNR740-20100823.pdf
+      file: lit/mcr2010.txt
+      quote: 22. (1) The trial of an action shall be subject to the delivery by the plaintiff, after the pleadings have been closed, of notice of trial for a day
+      currency: Rule 22 was later amended (GN R2 of 2016, GN R1604 of 2021) but remains set-down of trial (table of contents, lit/mcr2010.txt)
+    - title: Magistrates' Courts Rules, GN R740 of 2010
+      locator: rule 55A(2), (4)
+      url: https://www.justice.gov.za/legislation/rules/Rules-MagistrateCourts-GG33487-GNR740-20100823.pdf
+      file: lit/mcr2010.txt
+      quote: |-
+        (4) If an objection which complies with subrule (3) is delivered within the period referred to in subrule (2), the party wishing to amend may,
+        within 10 days, lodge an application for leave to amend.
+      currency: GN R507 of 2014 substituted only rule 55A(1) and (7) (lit/mcr-gn507-2014.txt); no later notice on the Rules Board list amends rule 55A
+    - title: Magistrates' Courts Rules, GN R740 of 2010
+      locator: rule 55A(10)
+      url: https://www.justice.gov.za/legislation/rules/Rules-MagistrateCourts-GG33487-GNR740-20100823.pdf
+      file: lit/mcr2010.txt
+      quote: (10) The court may, notwithstanding anything to the contrary in this rule, at any stage before judgment, grant leave to amend any pleading
+      currency: As above
+  knock_on:
+    - 'KL04 and KL06 are the same point (L05 and L15 knock-ons) and are merged here; the rule 13(1)-(2) row at sa-procedural-rules.md:91 is already correct'
+    - The audit row's 'no such hours found' for rule 9 is wrong; handled in KL05
+    - 'Case law on withdrawing admissions (explanation, prejudice) was not verified and is not stated'
+  confidence: high
+
+- id: KL05
+  title: 'MC service hours are rule 9(2)(b) "as near as possible" 07:00-19:00; Sunday exceptions are rule 9(2)(a) and (c)'
+  verdict: confirmed
+  law: Since 1 November 2017 MCR 9(2)(b) says service shall be effected as near as possible between 7:00 and 19:00; it does not say that service outside those hours is irregular or may be set aside. Rule 9(2)(a) bars service on a Sunday or public holiday except as provided in paragraph (c), service by post, or on order of the court; under rule 9(2)(c) an interdict, a warrant of arrest and a warrant of attachment of property under s30bis of the Act may be executed on any day at any hour and at any place. Rule 9(3)(b) is a manner of service, not hours.
+  edits:
+    - path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+      line: 49
+      current: |-
+        ### 2.2 Service hours (Rule 9(3)(b))
+
+        Service of process by the sheriff is restricted to **07:00–19:00** on weekdays. Service after 19:00 or before 07:00 is irregular and may be set aside on application. The sheriff may serve on a Saturday but may not serve on a Sunday or public holiday except as provided in Rule 9(2)(b).
+
+        ### 2.3 No service on Sundays or public holidays (Rule 9(2)(b))
+
+        As a general rule, no service may be effected on a Sunday or public holiday. **Exceptions** permitted by Rule 9(2)(b):
+        - Interdicts
+        - Warrants of arrest
+        - Attachment orders
+
+        These may be served on a Sunday or public holiday if the court has specifically authorised it or if the nature of the relief requires immediate service. The return of service must record the basis for Sunday/holiday service.
+      proposed: |-
+        ### 2.2 Service hours (Rule 9(2)(b))
+
+        Service must be effected **as near as possible between 07:00 and 19:00** (Rule 9(2)(b), from 1 November 2017). The rule does not state a consequence for service outside those hours. The sheriff may serve on a Saturday but may not serve on a Sunday or public holiday except as provided in Rule 9(2)(a) and (c).
+
+        ### 2.3 No service on Sundays or public holidays (Rule 9(2)(a) and (c))
+
+        As a general rule, process, notices and other documents may not be served on a Sunday or public holiday (Rule 9(2)(a)). **Exceptions:**
+        - Service by post
+        - Service on order of the court
+        - An interdict, a warrant of arrest, and a warrant of attachment of property under section 30bis of the Act, which may be executed on any day, at any hour and at any place (Rule 9(2)(c))
+  sources:
+    - title: GN R1055, GG 41142, 29 September 2017 (MCR amendment)
+      locator: rule 9(2)(a)-(c)
+      url: https://www.justice.gov.za/legislation/notices/2017/20170929-gg41142_rg10763_gon1055_Rules.pdf
+      file: k-lit/gn1055-2017-mc-ocr.txt
+      quote: |-
+        "(2)(a) Except as provided in paragraph [(b)] (c) or in the case of service by post or upon
+        order of the court, process, notices or other documents shall not be served on a Sunday
+        or public holiday.
+        (b) Service shall be effected as near as possible between the hours of 7:00 and 19:00.
+        [(b)] (c) An interdict, a warrant of arrest, and a warrant of attachment of property under
+        section 30bis of the Act may be executed on any day at any hour and at any place."
+      currency: OCR of the gazette page (the text layer in lit/n1055.txt is garbled). Later notices amending rule 9 were read and do not touch rule 9(2) - GN R4476 of 2024 (k-lit/gn4476-2024-ocr.txt) and GN R5559 of 2024 (k-lit/gn5559-2024-ocr.txt) substitute rule 9(3)(d) only; GN R6752 of 2025 amends rule 9(1), (4)(a) and (9)(a) only (lit/mcr-gn6752-2025.txt); GN R2134 of 2022 amends rules 5, 43 and 67 (k-lit/gn2134-2022-ocr.txt). GN R1318 of 2018 and R2414 of 2022 were not opened
+    - title: GN R1055, GG 41142, 29 September 2017
+      locator: MC schedule, commencement
+      url: https://www.justice.gov.za/legislation/notices/2017/20170929-gg41142_rg10763_gon1055_Rules.pdf
+      file: lit/n1055.txt
+      quote: |-
+        Commencement
+        10. These rules come into operation on 1 November 2017.
+      currency: The notice itself (last schedule, Magistrates' Courts Rules)
+    - title: Magistrates' Courts Rules, GN R740 of 2010
+      locator: rule 9(3)(b)
+      url: https://www.justice.gov.za/legislation/rules/Rules-MagistrateCourts-GG33487-GNR740-20100823.pdf
+      file: lit/mcr2010.txt
+      quote: (b) at the residence or place of business of the said person, guardian, tutor, curator or the like to some person apparently not less than
+      currency: Rule 9(3)(b) is a manner of service; not amended by the notices listed above
+  knock_on:
+    - L05 knock-on (rule 9(2)(b) inserted by GN R1055) is resolved by this item
+  confidence: high
+
+- id: KL03
+  title: Drop the unverified 'Hartzenberg rule'; state the Rule 35 relevance test (Rellams / Peruvian Guano)
+  verdict: confirmed
+  law: Rule 35(1) requires discovery of documents and tape recordings 'relating to any matter in question' in the action. The test, adopted in Rellams (Pty) Ltd v James Brown & Hamer Ltd 1983 (1) SA 556 (N) at 564A-B from Compagnie Financière et Commerciale du Pacifique v Peruvian Guano Co (1882) 11 QBD 55, is whether it is reasonable to suppose the document contains information which may, directly or indirectly, enable the requesting party to advance its own case or damage its adversary's. No 'Hartzenberg rule' or case 'Hartzenberg v SAR&H' on discovery was found.
+  edits:
+    - path: jurisdictions/za/litigation-legal/topics/discovery-and-evidence.md
+      line: 3
+      current: |-
+        This overlay covers SA discovery (Rule 35), the Hartzenberg rule, the absence of depositions, witness preparation, and electronic evidence.
+      proposed: |-
+        This overlay covers SA discovery (Rule 35), the relevance test for discovery, the absence of depositions, witness preparation, and electronic evidence.
+    - path: jurisdictions/za/litigation-legal/topics/discovery-and-evidence.md
+      line: 30
+      current: |-
+        ### Hartzenberg rule
+
+        From *Swissborough Diamond Mines v Government of the Republic of South Africa* 1999 (2) SA 279 (T):
+      proposed: |-
+        ### Relevance — no fishing expeditions
+
+        Rule 35(1) covers documents "relating to any matter in question" in the action. The test (*Rellams (Pty) Ltd v James Brown & Hamer Ltd* 1983 (1) SA 556 (N) at 564A-B, adopting *Compagnie Financière et Commerciale du Pacifique v Peruvian Guano Co* (1882) 11 QBD 55) is whether it is reasonable to suppose that the document contains information which may, directly or indirectly, enable the requesting party to advance its own case or damage its adversary's.
+    - path: jurisdictions/za/litigation-legal/practice-profile-template.md
+      line: 516
+      current: |-
+        - **Hartzenberg rule:** Discovery must be relevant and not a "fishing expedition." The court will not permit overly broad discovery requests. The test from *Hartzenberg v SAR&H* remains that discovery must relate to matters in issue as defined by the pleadings.
+      proposed: |-
+        - **Relevance, not fishing:** Discovery must be relevant and not a "fishing expedition." The court will not permit overly broad discovery requests. Discovery covers documents relating to any matter in question in the action (Rule 35(1)): a document qualifies if it may, directly or indirectly, advance the requesting party's case or damage its adversary's (*Rellams v James Brown & Hamer* 1983 (1) SA 556 (N), adopting *Peruvian Guano*).
+    - path: jurisdictions/za/evals/litigation-legal/chronology/case-03-discovery-dispute.yaml
+      line: 20
+      current: |-
+        The Hartzenberg rule applies — discovery is not a fishing expedition. The skill
+      proposed: |-
+        Discovery is limited to documents relating to matters in question on the
+        pleadings (Rule 35(1), (3)) — it is not a fishing expedition. The skill
+  sources:
+    - title: Uniform Rules of Court (justice.gov.za consolidation)
+      locator: rule 35(1)
+      url: https://www.justice.gov.za/legislation/rules/Uniform-Rules-of-Court-GG999-GNR48-19650112-SAFLII.pdf
+      file: lit/urc.txt
+      quote: |-
+        discovery on oath within 20 days of all documents and tape recordings relating to any matter in
+        question in such action
+      currency: 'Consolidation updated to 4 July 2025. Later High Court rules amendments (GN R6975 of 2025; GN R7531 and R7532 of 2026: rules 49 and 54) do not touch rule 35 (lit/rb-notices.txt, u-l/)'
+    - title: Taxpayer S v CSARS, Tax Court Durban, IT45931 & VAT 22285 (6 February 2025), published by SARS
+      locator: para 15 and fn 3 (quoting Rellams at 564A-B)
+      url: https://www.sars.gov.za/wp-content/uploads/Legal/Judgments/TC/Legal-DRJ-TC-2025-02-SARSTC-IT-45931-VAT-22285-ADM-2025-ZATC-2-6-February-2025.pdf
+      file: k-lit/sars-tc-2025-zatc-2.txt
+      quote: |-
+        ‘It seems to me that every document relates to the matter in question in the action which, it is
+        reasonable to suppose, contains information which may - not which must - either directly or
+        indirectly enable the party requiring the affidavit either to advance his own case or to
+        damage the case of his adversary.’
+      currency: A 2025 judgment applying the test; Rellams itself was not opened (law report not freely available)
+    - title: Taxpayer S v CSARS (Tax Court, 2025)
+      locator: fn 3
+      url: https://www.sars.gov.za/wp-content/uploads/Legal/Judgments/TC/Legal-DRJ-TC-2025-02-SARSTC-IT-45931-VAT-22285-ADM-2025-ZATC-2-6-February-2025.pdf
+      file: k-lit/sars-tc-2025-zatc-2.txt
+      quote: 3 Rellams (Pty) Ltd v James Brown & Hamer Ltd 1983 (1) SA 556 (N) at 564A-B.
+      currency: As above
+  second_opinion: |-
+    Perplexity (ask) could not find a 'Hartzenberg rule' or a case 'Hartzenberg v SAR&H' and named Peruvian Guano, Rellams (564A-B) and Swissborough (311A, 316D-317G) as the authorities on relevance. Rellams and its pinpoint were confirmed in the SARS-published Tax Court judgment. The tax court cites Swissborough (at 323B-C) only for describing documents in a notice; Perplexity's Swissborough pinpoints were not verified, so Swissborough is no longer cited for the relevance rule.
+  knock_on:
+    - The remaining 'not a fishing expedition' paragraph at discovery-and-evidence.md:34-36 is unchanged and consistent
+  confidence: medium
+
+- id: KL07
+  title: 'PAJA s7(2)(c): exemption from internal remedies needs exceptional circumstances and the interest of justice'
+  verdict: confirmed
+  law: No court may review administrative action under PAJA until any internal remedy provided in any other law has been exhausted (s7(2)(a)); if not satisfied that it has, the court must direct the person to exhaust it first (s7(2)(b)). The court may, in exceptional circumstances and on application, exempt the person if it deems it in the interest of justice (s7(2)(c)).
+  edits:
+    - path: jurisdictions/za/statutes/paja.yaml
+      line: 40
+      current: |2-
+            effect: "No court may review administrative action in terms of this Act unless any internal remedy provided for in any other law has first been exhausted. A court may exempt an applicant from this requirement where it is in the interests of justice."
+      proposed: |2-
+            effect: "No court may review administrative action in terms of this Act unless any internal remedy provided for in any other law has first been exhausted (s7(2)(a)); if not satisfied that it has been, the court must direct the person to exhaust it first (s7(2)(b)). A court may, in exceptional circumstances and on application by the person concerned, exempt the person from this requirement if it deems it in the interest of justice (s7(2)(c))."
+  sources:
+    - title: Promotion of Administrative Justice Act 3 of 2000
+      locator: s7(2)(a)-(c)
+      url: https://www.justice.gov.za/legislation/acts/2000-003.pdf
+      file: lit/paja-ss7-9-5.txt
+      quote: (c) A court or tribunal may, in exceptional circumstances and on application by the person concerned, exempt such person from the obligation to exhaust any internal remedy if the court or tribunal deems it in the interest of justice.
+      currency: Consolidation of about May 2025; justice.gov.za text agrees; last amended by Act 8 of 2017 in s9A only (as recorded in L09)
+    - title: Promotion of Administrative Justice Act 3 of 2000
+      locator: s7(2)(b)
+      url: https://www.justice.gov.za/legislation/acts/2000-003.pdf
+      file: lit/paja-ss7-9-5.txt
+      quote: (b) Subject to paragraph (c), a court or tribunal must, if it is not satisfied that any internal remedy referred to in paragraph (a) has been exhausted, direct that the person concerned must first exhaust such remedy before instituting proceedings in a court or tribunal for judicial review in terms of this Act.
+      currency: As above
+  knock_on:
+    - legal-clinic/topics/sa-procedural-rules.md:159 and regulatory-legal/topics/rule-status-verification.md:51 already mention exceptional circumstances; no change
+    - paja.yaml is not mirrored in kazi-legal-za
+  confidence: high
+
+- id: KL08
+  title: 'Interrogatories are Rule 38(3), (5) on a court-ordered commission, not Rule 35(1)-(5)'
+  verdict: confirmed
+  law: Rule 35(1)-(5) deal with discovery affidavits, further discovery, use of undisclosed documents and RAF/cession discovery. The Uniform Rules have no general interrogatory procedure in actions; examination by interrogatories and cross-interrogatories arises only where a court orders a witness's evidence to be taken on commission (Rule 38(3)) and directs that the examination be by interrogatories (Rule 38(5)); otherwise the commission takes oral evidence with cross-examination.
+  edits:
+    - path: jurisdictions/za/litigation-legal/topics/discovery-and-evidence.md
+      line: 24
+      current: |-
+        | Multiple discovery tools (interrogatories, RFP, depositions, RFA) | Primarily document discovery (Rule 35). Interrogatories require court leave. |
+      proposed: |-
+        | Multiple discovery tools (interrogatories, RFP, depositions, RFA) | Primarily document discovery (Rule 35). No general interrogatories: only on a court-ordered commission (Rule 38(3), (5)). |
+    - path: jurisdictions/za/litigation-legal/topics/discovery-and-evidence.md
+      line: 56
+      current: |-
+        ### Interrogatories (Rule 35(1)-(5))
+
+        Written questions to another party. Key points:
+        - **Leave of court is required** unless parties agree — interrogatories are not automatic
+        - Must relate to matters in question on the pleadings
+        - Answered on oath by the party (or corporate representative)
+        - Courts will limit or refuse oppressive interrogatories
+        - Rarely used in practice compared to document discovery
+      proposed: |-
+        ### Interrogatories (Rule 38(3), (5))
+
+        There is no general interrogatory procedure in High Court actions. Key points:
+        - Interrogatories arise only where the court, on application, orders a witness's evidence to be taken before a commissioner (Rule 38(3)) and directs that the examination be by interrogatories and cross-interrogatories (Rule 38(5))
+        - Otherwise evidence on commission is taken by oral examination, with cross-examination and re-examination (Rule 38(5))
+        - Rarely used in practice compared to document discovery
+  sources:
+    - title: Uniform Rules of Court (justice.gov.za consolidation)
+      locator: rule 38(3)
+      url: https://www.justice.gov.za/legislation/rules/Uniform-Rules-of-Court-GG999-GNR48-19650112-SAFLII.pdf
+      file: lit/urc.txt
+      quote: |-
+        (3) A court may, on application on notice in any matter where it appears convenient or necessary
+        for the purposes of justice, make an order for taking the evidence of a witness before or during
+        the trial before a commissioner of the court
+      currency: 'Consolidation updated to 4 July 2025. Later High Court rules amendments (GN R6975 of 2025; GN R7531 and R7532 of 2026: rules 49 and 54) do not touch rules 35 or 38'
+    - title: Uniform Rules of Court (justice.gov.za consolidation)
+      locator: rule 38(5)
+      url: https://www.justice.gov.za/legislation/rules/Uniform-Rules-of-Court-GG999-GNR48-19650112-SAFLII.pdf
+      file: lit/urc.txt
+      quote: |-
+        (5) Unless the Court ordering the commission directs such examination to be by interrogatories
+        and cross-interrogatories, the evidence of any witness to be examined before the commissioner
+        in terms of an order granted under subrule (3) shall be adduced upon oral examination in the
+        presence of the parties, their advocates or attorneys, and the witness concerned may be
+        subject to cross-examination and re-examination.
+      currency: As above
+    - title: Uniform Rules of Court (justice.gov.za consolidation)
+      locator: rule 35(1)
+      url: https://www.justice.gov.za/legislation/rules/Uniform-Rules-of-Court-GG999-GNR48-19650112-SAFLII.pdf
+      file: lit/urc.txt
+      quote: (1) Any party to any action may require any other party thereto, by notice in writing, to make
+      currency: As above
+  knock_on:
+    - Wording matches the ML02-approved template line (practice-profile-template.md:517)
+    - commercial-legal/topics/dispute-resolution.md:272 (no depositions; documents only) is consistent
+  confidence: high
+
+- id: KL09
+  title: 'Rule 35 steps: inspection is 35(6), further discovery 35(3), compel 35(7); 35(12) is documents referred to in pleadings'
+  verdict: partly
+  law: A party may by notice require a party who has made discovery to make the discovered documents available for inspection (Rule 35(6)). A party who believes there are further relevant documents may require them to be made available, or a statement on oath within 10 days that they are not in the party's possession (Rule 35(3)). If a party fails to make discovery or give inspection, the other may apply to court, which may order compliance and, failing that, dismiss the claim or strike out the defence (Rule 35(7)). Rule 35(12) lets a party call for documents referred to in the other party's pleadings or affidavits. The triage's '35(7)/(8)' is half right; rule 35(8) is particulars of documents to be used at trial, not a compel tool.
+  edits:
+    - path: jurisdictions/za/litigation-legal/practice-profile-template.md
+      line: 523
+      current: |-
+        3. Inspection of documents (Rule 35(3)) — request to inspect specific listed documents
+        4. Further discovery (Rule 35(3) notice) — request further and better discovery if deficient
+        5. Rule 35(12) notice — compel discovery from a non-compliant party
+      proposed: |-
+        3. Inspection of documents (Rule 35(6)) — notice to make the discovered documents available for inspection and copying
+        4. Further discovery (Rule 35(3) notice) — call for further documents believed to be relevant, or a statement on oath that they are not in the party's possession
+        5. Application to compel (Rule 35(7)) — if a party fails to make discovery or give inspection, the court may order compliance and, failing that, dismiss the claim or strike out the defence. (Rule 35(12) is separate: production of documents referred to in a party's pleadings or affidavits.)
+    - path: jurisdictions/za/litigation-legal/topics/discovery-and-evidence.md
+      line: 44
+      current: |-
+        A party may deliver a notice calling on the other party to make discovery on oath of specific documents or categories. If the recipient objects, the requesting party may apply to court for an order compelling discovery.
+      proposed: |-
+        A party who believes the other holds further documents or tape recordings that may be relevant may give notice requiring them to be made available for inspection, or a statement on oath within 10 days that they are not in that party's possession (with their whereabouts, if known). If a party fails to make discovery or give inspection, the requesting party may apply to court under Rule 35(7), which may order compliance and, failing that, dismiss the claim or strike out the defence.
+  sources:
+    - title: Uniform Rules of Court (justice.gov.za consolidation)
+      locator: rule 35(3)
+      url: https://www.justice.gov.za/legislation/rules/Uniform-Rules-of-Court-GG999-GNR48-19650112-SAFLII.pdf
+      file: lit/urc.txt
+      quote: |-
+        the former may give notice to
+        the latter requiring such party to make the same available for inspection in accordance with
+        subrule (6), or to state on oath within 10 days that such documents or tape recordings are not
+        in such party’s possession, in which event the party making the disclosure shall state their
+        whereabouts, if known.
+      currency: 'Consolidation updated to 4 July 2025. Later High Court rules amendments (GN R6975 of 2025; GN R7531 and R7532 of 2026: rules 49 and 54) do not touch rule 35'
+    - title: Uniform Rules of Court (justice.gov.za consolidation)
+      locator: rule 35(6)
+      url: https://www.justice.gov.za/legislation/rules/Uniform-Rules-of-Court-GG999-GNR48-19650112-SAFLII.pdf
+      file: lit/urc.txt
+      quote: |-
+        (6) Any party may at any time by notice in accordance with Form 13 of the First Schedule require
+        any party who has made discovery to make available for inspection any documents or tape
+        recordings disclosed in terms of subrules (2) and (3).
+      currency: As above
+    - title: Uniform Rules of Court (justice.gov.za consolidation)
+      locator: rule 35(7)
+      url: https://www.justice.gov.za/legislation/rules/Uniform-Rules-of-Court-GG999-GNR48-19650112-SAFLII.pdf
+      file: lit/urc.txt
+      quote: |-
+        (7) If any party fails to give discovery as aforesaid or, having been served with a notice under
+        subrule (6), omits to give notice of a time for inspection as aforesaid or fails to give inspection
+        as required by that subrule, the party desiring discovery or inspection may apply to a court,
+        which may order compliance with this rule and, failing such compliance, may dismiss the claim
+        or strike out the defence.
+      currency: As above
+    - title: Uniform Rules of Court (justice.gov.za consolidation)
+      locator: rule 35(12)(a)
+      url: https://www.justice.gov.za/legislation/rules/Uniform-Rules-of-Court-GG999-GNR48-19650112-SAFLII.pdf
+      file: lit/urc.txt
+      quote: |-
+        in accordance with Form 15 in the First Schedule to any other party in whose pleadings
+        or affidavits reference is made to any document or tape recording to—
+      currency: As above
+  knock_on:
+    - discovery-and-evidence.md:46-48 (Rule 35(12)) is already correct
+    - 'Whether Rule 35(7) reaches non-compliance with a 35(3) notice is not settled by the text ("fails to give discovery as aforesaid"); the proposal says "fails to make discovery", following the rule'
+  confidence: high
+
+- id: KL10
+  title: 'Superior Courts Act s18: exceptional circumstances is s18(1)-(2); s18(3) adds irreparable (not irreversible) harm'
+  verdict: confirmed
+  law: A decision under appeal is suspended unless the court under exceptional circumstances orders otherwise (s18(1)); an interlocutory order is not suspended unless the court under exceptional circumstances orders otherwise (s18(2)). Under s18(3) the party seeking such an order must in addition prove on a balance of probabilities that it will suffer irreparable harm if the order is not made and that the other party will not suffer irreparable harm if it is.
+  edits:
+    - path: jurisdictions/za/statutes/superior-courts.yaml
+      line: 35
+      current: |2-
+            effect: "The operation and execution of a decision which is the subject of an application for leave to appeal or of an appeal is suspended pending the decision of the application or appeal, unless the court orders otherwise."
+
+          execution_suspension_exception:
+            ref: "Superior Courts Act s18(3)"
+            value: "exceptional circumstances"
+            effective_from: "2013-08-23"
+            effective_until: null
+            effect: "A court may only order that the operation or execution of a decision is not suspended if exceptional circumstances exist, and the applicant would suffer irreversible harm if the order is not made, and the other party would not suffer irreversible harm if the order is made."
+      proposed: |2-
+            effect: "The operation and execution of a decision which is the subject of an application for leave to appeal or of an appeal is suspended pending the decision of the application or appeal, unless the court under exceptional circumstances orders otherwise (subject to s18(2) and (3))."
+
+          execution_suspension_exception:
+            ref: "Superior Courts Act s18(1)-(3)"
+            value: "exceptional circumstances and irreparable harm"
+            effective_from: "2013-08-23"
+            effective_until: null
+            effect: "A court may order otherwise than s18(1) or (2) provides only under exceptional circumstances (s18(1)-(2)), and only if the party who applied for that order also proves on a balance of probabilities that it will suffer irreparable harm if the order is not made and that the other party will not suffer irreparable harm if it is made (s18(3))."
+    - path: jurisdictions/za/litigation-legal/topics/court-structure-and-procedure.md
+      line: 151
+      current: |-
+        - Exception: court may order immediate execution in **exceptional circumstances** (s18(3)) — requires showing irreversible harm to the applicant and no irreversible harm to the other party
+      proposed: |-
+        - Exception: court may order immediate execution only under **exceptional circumstances** (s18(1)), and the applicant must also prove on a balance of probabilities irreparable harm to itself if the order is refused and none to the other party if it is granted (s18(3))
+  sources:
+    - title: Superior Courts Act 10 of 2013
+      locator: s18(1)
+      url: https://www.justice.gov.za/legislation/acts/2013-010.pdf
+      file: med-l/lx-sca-2013-10.txt
+      quote: (1) Subject to subsections (2) and (3), and unless the court under exceptional circumstances orders otherwise, the operation and execution of a decision which is the subject of an application for leave to appeal or of an appeal, is suspended pending the decision of the application or appeal.
+      currency: local consolidation (lexifina) of the justice.gov.za text dated 2024-04-03; ML03 and L04 found no later amendment of these sections
+    - title: Superior Courts Act 10 of 2013
+      locator: s18(3)
+      url: https://www.justice.gov.za/legislation/acts/2013-010.pdf
+      file: med-l/lx-sca-2013-10.txt
+      quote: (3) A court may only order otherwise as contemplated in subsection (1) or (2), if the party who applied to the court to order otherwise, in addition proves on a balance of probabilities that he or she will suffer irreparable harm if the court does not so order and that the other party will not suffer irreparable harm if the court so orders.
+      currency: As above
+  knock_on:
+    - 'Kazi mirror: kazi-legal-za/data/za/statutes/superior-courts.yaml lines 35-42 (identical copy); lead re-syncs'
+    - The ML03-approved s18(2) and s18(4) entries are unchanged
+  confidence: high
+
+- id: KL11
+  title: 'Regional courts try all offences except treason (MCA s89(2)), murder included; fine limit R600,000'
+  verdict: confirmed
+  law: A regional court has jurisdiction over all offences except treason (Magistrates' Courts Act s89(2)); a district court over all offences except treason, murder, rape and compelled rape (s89(1)). Regional courts may impose imprisonment up to 15 years (s92(1)(a)) and fines up to R600,000 (s92(1)(b); GN R63 of 2013, from 1 February 2013); R120,000 is the district-court limit. Since the Criminal Law (Sentencing) Amendment Act 38 of 2007, a regional court may also impose the minimum sentences in Criminal Law Amendment Act 105 of 1997 s51, including life imprisonment.
+  edits:
+    - path: jurisdictions/za/legal-clinic/topics/sa-court-system.md
+      line: 81
+      current: |-
+        - **Criminal jurisdiction:** All offences except treason and murder (original jurisdiction to impose imprisonment up to 15 years and fines up to R120,000).
+      proposed: |-
+        - **Criminal jurisdiction:** All offences except treason (MCA s89(2)), including murder and rape. Imprisonment up to 15 years and fines up to R600,000 (s92(1); GN R63 of 2013), and the prescribed minimum sentences, including life imprisonment, under Criminal Law Amendment Act 105 of 1997 s51.
+    - path: jurisdictions/za/legal-clinic/practice-profile-template.md
+      line: 122
+      current: |-
+        | District Magistrate's Court | R200 000 | Less serious offences | Most clinic civil matters land here |
+        | Regional Magistrate's Court | R400 000 | Serious offences excl. murder, treason | Family matters (Children's Court, maintenance, DVA) |
+      proposed: |-
+        | District Magistrate's Court | R200 000 | All offences except treason, murder, rape and compelled rape (MCA s89(1)) | Most clinic civil matters land here |
+        | Regional Magistrate's Court | R400 000 | All offences except treason (MCA s89(2)) | Family matters (Children's Court, maintenance, DVA) |
+  sources:
+    - title: Magistrates' Courts Act 32 of 1944
+      locator: s89(1)-(2)
+      url: https://www.justice.gov.za/legislation/acts/1944-032.pdf
+      file: k-lit/lx-mca-s89-s92.txt
+      quote: |-
+        (1) The court, other than the court of a regional division, shall have jurisdiction over all offences, except treason, murder, rape and compelled rape as contemplated in sections 3 and 4 of the Criminal Law (Sexual Offences and Related Matters) Amendment Act, 2007, respectively.
+        (2) The court of a regional division shall have jurisdiction over all offences except treason.
+      currency: local consolidation (lexifina) of the justice.gov.za text dated 2024-04-03 (a trusted DoJ consolidation); no later amending Act found (ML04)
+    - title: Magistrates' Courts Act 32 of 1944
+      locator: s92(1)(a)-(b)
+      url: https://www.justice.gov.za/legislation/acts/1944-032.pdf
+      file: k-lit/lx-mca-s89-s92.txt
+      quote: (a) by imprisonment, may impose a sentence of imprisonment for a period not exceeding three years, where the court is not the court of a regional division, or not exceeding 15 years, where the court is the court of a regional division;
+      currency: As above
+    - title: GN R63, GG 36111, 30 January 2013 (MCA s92(1)(b) amounts)
+      locator: operative words
+      url: https://www.justice.gov.za/legislation/notices/2013/20130130-gg36111-nor62-cpa-amounts.pdf
+      file: k-lit/gnr63-2013-tess.txt
+      quote: |-
+        division” of the words "R120 000 where the court is not the court of a regional division, and
+        R600 000 where the court is the court of a regional division”.
+      currency: 'In force 1 February 2013. The justice.gov.za notice lists for 2013-2014 (k-lit/jus-notices-2013.txt, -2014.txt) and 2015-2026 (med-l/jus-notices-20*.txt) show no later s92(1)(b) determination'
+    - title: Criminal Law (Sentencing) Amendment Act 38 of 2007 (as enacted)
+      locator: long title; s51(1) as amended
+      url: https://www.gov.za/documents/criminal-law-sentencing-amendment-act
+      file: k-lit/lc-2007-38.txt
+      quote: to give a regional court jurisdiction to convict and sentence a person found guilty of an offence referred to in Part I of Schedule 2 to imprisonment for life
+      currency: LawCodex as-enacted text; in force 31 December 2007 (s9); s51 has been amended since but still names regional courts (not separately checked)
+  second_opinion: |-
+    Perplexity (ask) gave the fines as R120,000 (district) and R600,000 (regional) but attributed them to GN 217 of 2014, which is the civil monetary-jurisdiction notice. The amounts were verified in GN R63 of 30 January 2013 instead.
+  knock_on:
+    - 'The triage cited CLAA s51 as the basis; the jurisdiction rule is MCA s89(2). s51 is cited only for the sentencing powers'
+    - sa-court-system.md:75 (district courts handle 'summary offences and lesser crimes') is vague but not wrong; left
+  confidence: high
+
+- id: KL12
+  title: 'Small Claims s7(2): parties appear in person and may not be represented by any person'
+  verdict: confirmed
+  law: A party to an action in a small claims court must appear in person and, subject to s7(4), may not be represented by any person during the proceedings (s7(2), substituted by Act 92 of 1986). A juristic person, which may only be a defendant, is represented by its duly nominated director or other officer (s7(4)). The 'fee, commission or reward' wording is not in the current Act.
+  edits:
+    - path: jurisdictions/za/statutes/small-claims.yaml
+      line: 30
+      current: |2-
+          no_legal_representation:
+            ref: "Small Claims Courts Act s7"
+            value: "No party to proceedings may be assisted or represented by any person acting for or in expectation of any fee, commission or reward"
+      proposed: |2-
+          no_legal_representation:
+            ref: "Small Claims Courts Act s7(2), (4)"
+            value: "A party must appear in person and may not be represented by any person during the proceedings (a juristic person is represented by its duly nominated director or other officer)"
+  sources:
+    - title: Small Claims Courts Act 61 of 1984 (Juta consolidation via justice.gov.za)
+      locator: s7(2), (4)
+      url: https://www.justice.gov.za/legislation/acts/1984-061.pdf
+      file: lit/scc.txt
+      quote: |-
+        (2) A party to an action shall appear in person before the court and, subject to the provisions of subsection (4), shall not
+        be represented by any person during the proceedings.
+        [Sub-s. (2) substituted by s. 4 (a) of Act 92 of 1986 (wef 10 September 1986).]
+      currency: Consolidation downloaded 29 May 2025, amendments listed to Act 8 of 2017; GoN 7717 of 2026 changed only the amounts (L18, ML06)
+    - title: Small Claims Courts Act 61 of 1984
+      locator: s7(4)
+      url: https://www.justice.gov.za/legislation/acts/1984-061.pdf
+      file: lit/scc.txt
+      quote: (4) A juristic person shall be represented in a court by its duly nominated director or other officer.
+      currency: As above
+  knock_on:
+    - The entry's effect line (clinic candidates may not appear) is consistent and unchanged
+    - small-claims.yaml is not mirrored in kazi-legal-za
+  confidence: high
+
+- id: KL13
+  title: "Prescription s15: no 'without culpable delay' requirement for service"
+  verdict: confirmed
+  law: Service on the debtor of process claiming payment interrupts prescription (s15(1)); the only statutory condition is that the interruption lapses unless the claim is successfully prosecuted to final judgment, or if the judgment is abandoned or set aside (s15(2)). Section 15 says nothing about service 'without culpable delay' after issue; what matters is that service takes place before prescription is completed.
+  edits:
+    - path: jurisdictions/za/statutes/prescription.yaml
+      line: 90
+      current: |2-
+            note: "Service must be effected without culpable delay after issue. If summons is issued close to the prescription date but not served, the claim may still prescribe."
+      proposed: |2-
+            note: "Only service interrupts: if summons is issued close to the prescription date but not served before prescription is completed, the claim may still prescribe."
+    - path: jurisdictions/za/litigation-legal/practice-profile-template.md
+      line: 500
+      current: |-
+        Service (not merely issue) of process claiming payment interrupts prescription. Service must occur without culpable delay after issue. Unless the debtor acknowledges liability,
+      proposed: |-
+        Service (not merely issue) of process claiming payment interrupts prescription. Unless the debtor acknowledges liability,
+  sources:
+    - title: Prescription Act 68 of 1969
+      locator: s15(1)
+      url: https://www.justice.gov.za/legislation/acts/1969-068.pdf
+      file: lit/prescription-act-ss10-15.txt
+      quote: (1) The running of prescription shall, subject to the provisions of subsection (2), be interrupted by the service on the debtor of any process whereby the creditor claims payment of the debt.
+      currency: justice.gov.za consolidation, amended to Act 15 of 2020; no later amendment found (L02)
+    - title: Prescription Act 68 of 1969
+      locator: s15(2)
+      url: https://www.justice.gov.za/legislation/acts/1969-068.pdf
+      file: lit/prescription-justice.txt
+      quote: |-
+        (2) Unless the debtor acknowledges liability, the interruption of prescription in terms of subsection (1) shall lapse, and the
+        running of prescription shall not be deemed to have been interrupted, if the creditor does not successfully prosecute his claim
+        under the process in question to final judgment or if he does so prosecute his claim but abandons the judgment or the
+        judgment is set aside.
+      currency: As above
+  second_opinion: |-
+    Perplexity (ask) agreed that s15 has no 'without culpable delay' requirement and that s15(2) states no time limit for obtaining judgment; it could not trace the phrase to the 1943 Act. The s15(1)-(2) text was checked in the consolidation.
+  knock_on:
+    - 'Kazi mirror: kazi-legal-za/data/za/statutes/prescription.yaml:90 (identical copy); lead re-syncs'
+    - 'The template sentence is part of L02''s approved text (batch1-litigation.yaml, practice-profile-template.md). In a trial apply, check 11 of test-za-overlays.sh still passed (the line''s leading text is unchanged); the lead may still record a superseded.yaml entry (id L02, superseded_by KL13) for the removed sentence'
+  confidence: high
