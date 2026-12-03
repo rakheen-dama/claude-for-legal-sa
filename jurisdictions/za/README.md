@@ -56,6 +56,17 @@ The ~50 YAML files in `statutes/` carry temporally-versioned threshold values (m
 
 To refresh stale statute values: run `/za-statute-refresh`. To check staleness without refreshing: `python3 scripts/validate-za-statutes.py`.
 
+## How This Stays Current
+
+Statute files carry an optional `next_review` date and `review_trigger`; watchlist items carry `next_check` and `check_trigger`. `python3 scripts/za-due.py` lists what is overdue or due within 30 days.
+
+The `za-checks` workflow (`.github/workflows/za-checks.yml`) runs:
+
+- on every pull request and push to `main`: schema validation, tool-scope lint, the Kazi knowledge sync check and `scripts/test-za-overlays.sh`. Overdue reviews are shown but do not fail these runs.
+- every Monday at 06:00 UTC, and on manual dispatch: the same checks plus `--strict-due`, which fails if any review date has passed.
+
+A red weekly run means a review is overdue. To clear it: run `/za-statute-refresh`, update the value with a sign-off sheet, then set the next `next_review` or `next_check` date. The paid eval run (`scripts/run-za-evals.sh`) is on demand only and never runs in CI.
+
 ## Research Connectors (Deferred)
 
 No live SA research connectors are included in this release. The CourtListener, Trellis, and Descrybe connectors in the upstream plugins are US-only and will not return SA case law.

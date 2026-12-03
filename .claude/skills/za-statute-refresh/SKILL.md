@@ -15,8 +15,11 @@ the watchlist current. Run on a feature branch before raising a PR.
 ## Step 1 — Report: identify stale files and overdue watchlist items
 
 ```bash
+python3 scripts/za-due.py
 python3 scripts/validate-za-statutes.py --strict-staleness
 ```
+
+`za-due.py` lists every statute file and watchlist item that is overdue or due within 30 days, with its trigger text and source URL. Start from that list. A file is due on its `next_review` date if set, otherwise on `last_confirmed` plus its volatility window; a watchlist item is due on `next_check` if set, otherwise `last_checked` plus 90 days.
 
 The script prints:
 - `OK: {file} ({n} sections)` — file passed schema validation
