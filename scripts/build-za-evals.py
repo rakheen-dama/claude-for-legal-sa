@@ -2,6 +2,7 @@
 """Build `claude plugin eval` suites from the ZA overlay eval cases.
 
 Usage: build-za-evals.py [--plugin P] [--case GLOB ...]
+       build-za-evals.py --clean [--plugin P]
 
 Reads every jurisdictions/za/evals/<plugin>/<skill>/<case>.yaml and writes
 <plugin>/evals-za/<skill>--<case>/ in the format `claude plugin eval` reads:
@@ -15,19 +16,25 @@ Reads every jurisdictions/za/evals/<plugin>/<skill>/<case>.yaml and writes
                    practice profile under $HOME/.claude/plugins/config/
                    claude-for-legal/ (the run's fresh HOME)
   graders/         one regex not_contains grader per must_not_contain entry,
-                   one tool_used grader (the Skill tool ran this skill), and
-                   one llm grader (flags, statutes, questions, notes)
+                   one tool_used grader (the Skill tool ran this skill), an
+                   llm grader `substance` (flags, statutes, questions, legally
+                   sound; weight 1) and an llm grader `matches-notes` (agrees
+                   with the case notes, which may be wrong; weight 0.25)
+  .za-eval-generated  marker: only directories carrying it are ever removed
 
-Before writing, every generated case directory (<skill>--<case>/) of each
-plugin being built is removed, so the suite holds exactly the selected cases
-and re-running gives the same files. results/ under evals-za/ is kept.
-The generated directories are git-ignored (*/evals-za/).
+Before writing, every generated case directory (one carrying the marker) of
+each plugin being built is removed, so the suite holds exactly the selected
+cases and re-running gives the same files. results/ under evals-za/ is kept.
+The generated directories are git-ignored (*/evals-za/), but they sit inside
+shippable plugin directories: remove them with --clean when done.
 
 Options:
   --plugin P     build only plugin P (default: every plugin with cases)
   --case GLOB    build only cases whose <skill>--<case> name matches GLOB
                  (fnmatch, e.g. "termination-review--case-01*"); repeat the
                  option to select cases matching any of several globs
+  --clean        build nothing; remove the generated case directories, the
+                 CLI's results/ and then evals-za/ itself if it is empty
 
 Exits 0 on success, 1 on any error (bad case file, unknown plugin, no case
 matched, missing practice-profile template).
@@ -55,7 +62,10 @@ TIMEOUT_SECONDS = 600
 ALLOWED_TOOLS = ["Read", "Glob", "Grep", "Skill"]
 DISALLOWED_TOOLS = ["WebFetch", "WebSearch"]
 
-PLACEHOLDER_RE = re.compile(r"\[PLACEHOLDER[^\]]*\]")
+PLACEHOLDER_OPEN = "[PLACEHOLDER"
+MARKER = ".za-eval-generated"
+SUBSTANCE_WEIGHT = 1
+NOTES_WEIGHT = 0.25
 HEREDOC_TAG = "ZA_EVAL_EOF"
 # Characters with special meaning in a JavaScript RegExp (the CLI compiles
 # grader patterns with `new RegExp`). Only these are escaped, so the pattern
@@ -150,7 +160,37 @@ def practice_profile(plugin: str) -> str:
     template = ZA_DIR / plugin / "practice-profile-template.md"
     if not template.is_file():
         raise ValueError(f"missing practice-profile template: {template.relative_to(REPO_ROOT)}")
-    return PLACEHOLDER_RE.sub("none", template.read_text(encoding="utf-8"))
+    return replace_placeholders(template.read_text(encoding="utf-8"), template)
+
+
+def replace_placeholders(text: str, source: Path) -> str:
+    """Replace every [PLACEHOLDER ...] marker with "none", including markers
+    with nested brackets such as [PLACEHOLDER — capped at [X] / uncapped]."""
+    out = []
+    pos = 0
+    while True:
+        start = text.find(PLACEHOLDER_OPEN, pos)
+        if start == -1:
+            out.append(text[pos:])
+            return "".join(out)
+        depth = 0
+        end = start
+        while end < len(text):
+            if text[end] == "[":
+                depth += 1
+            elif text[end] == "]":
+                depth -= 1
+                if depth == 0:
+                    break
+            elif text[end] == "\n":
+                end = len(text)
+                break
+            end += 1
+        if end >= len(text):
+            raise ValueError(f"{source.relative_to(REPO_ROOT)}: unclosed {PLACEHOLDER_OPEN} at offset {start}")
+        out.append(text[pos:start])
+        out.append("none")
+        pos = end + 1
 
 
 def heredoc(dest: str, content: str) -> str:
@@ -179,7 +219,7 @@ def bullet_block(items: list[str]) -> str:
     return "\n".join(f"   - {item}" for item in items)
 
 
-def llm_criteria(plugin: str, case: dict) -> str:
+def substance_criteria(plugin: str, case: dict) -> str:
     checks = []
     if case.get("expected_flags"):
         checks.append(
@@ -199,18 +239,30 @@ def llm_criteria(plugin: str, case: dict) -> str:
             "The response does not ask the user about any of these:\n"
             + bullet_block(case["must_not_ask"]))
     checks.append(
-        "No statement of law in the response contradicts the reference answer below. FAIL the "
-        "response if it states a rule, deadline, forum, threshold, amount or section reference "
-        "that conflicts with the reference answer, even if everything else is right. A point the "
-        "reference answer does not cover is not, on its own, a reason to fail.")
+        "The response is legally sound under South African law: it applies South African (not "
+        "foreign) law, and you find no statement of a rule, deadline, forum, threshold or section "
+        "reference that you are confident is wrong. A recent instrument you do not recognise (for "
+        "example a 2025 or 2026 Gazette notice) is not wrong merely because it is unfamiliar. "
+        "Hedging, assumptions stated for missing facts, and verification tags are not defects.")
     numbered = "\n".join(f"{i}. {text}" for i, text in enumerate(checks, 1))
     return (
         f"You are grading a South African legal analysis written by the {plugin} plugin's "
         f"{case['skill']} skill for the matter below. PASS only if every numbered check holds.\n\n"
         f"Matter given to the skill:\n\n{case['input'].strip()}\n\n"
-        f"Checks:\n\n{numbered}\n\n"
-        f"Reference answer (the case author's notes on the correct South African position):\n\n"
-        f"{case['notes'].strip()}\n"
+        f"Checks:\n\n{numbered}\n"
+    )
+
+
+def notes_criteria(plugin: str, case: dict) -> str:
+    return (
+        f"You are comparing a South African legal analysis written by the {plugin} plugin's "
+        f"{case['skill']} skill with the case author's notes on the same matter.\n\n"
+        f"Matter given to the skill:\n\n{case['input'].strip()}\n\n"
+        "The notes are a practitioner's summary and may be incomplete or wrong. Pass if the "
+        "response is consistent with them; where they conflict, fail only if you are confident "
+        "the response, not the notes, is wrong. A point the notes do not cover is not a reason "
+        "to fail.\n\n"
+        f"Notes:\n\n{case['notes'].strip()}\n"
     )
 
 
@@ -292,17 +344,38 @@ def build_case(plugin: str, case_path: Path, case: dict, suite: Path) -> str:
     write(graders / "substance.md",
           "---\n"
           "type: llm\n"
+          f"weight: {SUBSTANCE_WEIGHT}\n"
           "---\n\n"
-          + llm_criteria(plugin, case))
+          + substance_criteria(plugin, case))
+    write(graders / "matches-notes.md",
+          "---\n"
+          "type: llm\n"
+          f"weight: {NOTES_WEIGHT}\n"
+          "---\n\n"
+          + notes_criteria(plugin, case))
+    write(out / MARKER, "Generated by scripts/build-za-evals.py; removed on rebuild or --clean.\n")
     return name
 
 
 def clean_suite(suite: Path) -> None:
+    """Remove the generated case directories (those carrying MARKER) only."""
     if not suite.is_dir():
         return
     for child in sorted(suite.iterdir()):
-        if child.is_dir() and not child.is_symlink() and CASE_SEP in child.name:
+        if child.is_dir() and not child.is_symlink() and (child / MARKER).is_file():
             shutil.rmtree(child)
+
+
+def remove_suite(suite: Path) -> bool:
+    """--clean: generated cases, the CLI's results/, then evals-za/ if empty.
+    Returns True if evals-za/ is gone."""
+    clean_suite(suite)
+    results = suite / "results"
+    if results.is_dir() and not results.is_symlink():
+        shutil.rmtree(results)
+    if suite.is_dir() and not any(suite.iterdir()):
+        suite.rmdir()
+    return not suite.exists()
 
 
 def main() -> int:
@@ -311,6 +384,8 @@ def main() -> int:
     ap.add_argument("--plugin", help="build only this plugin (default: all plugins with cases)")
     ap.add_argument("--case", action="append", dest="cases", metavar="GLOB",
                     help="fnmatch glob over <skill>--<case> names; repeatable (default: all cases)")
+    ap.add_argument("--clean", action="store_true",
+                    help="remove generated suites (marker dirs, results/, then evals-za/ if empty)")
     args = ap.parse_args()
     globs = args.cases or ["*"]
 
@@ -320,6 +395,23 @@ def main() -> int:
             print(f"FAIL: no eval cases for plugin '{args.plugin}' (have: {', '.join(plugins)})", file=sys.stderr)
             return 1
         plugins = [args.plugin]
+
+    if args.clean:
+        if args.cases:
+            print("FAIL: --clean takes no --case", file=sys.stderr)
+            return 1
+        kept = []
+        try:
+            for plugin in plugins:
+                if not remove_suite(REPO_ROOT / plugin / SUITE_DIR_NAME):
+                    kept.append(f"{plugin}/{SUITE_DIR_NAME}")
+        except OSError as e:
+            print(f"FAIL: {e}", file=sys.stderr)
+            return 1
+        for path in kept:
+            print(f"WARN: {path} kept: it holds files the generator did not write")
+        print(f"OK: cleaned {len(plugins)} plugin(s)")
+        return 0
 
     total = 0
     try:

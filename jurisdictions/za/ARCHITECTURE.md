@@ -349,71 +349,103 @@ Each case specifies:
 #### Running the cases with `claude plugin eval` (paid)
 
 The cases are data; `scripts/build-za-evals.py` turns them into suites that
-`claude plugin eval` runs against the plugin as it sits in the working tree:
+`claude plugin eval` runs against a copy of the plugin in its installed shape:
 
 ```bash
-# Free: build the suites and let the CLI validate them without running anything
-python3 scripts/build-za-evals.py                    # all 171 cases -> <plugin>/evals-za/
-claude plugin eval ./employment-legal --eval-dir evals-za --trust-plugin --scaffold \
-  --ablation none --runs 1 --no-publish --max-cost-usd 0   # parses every case; "✗" = invalid
+# Free dry run: build, stage and let the CLI validate every case without running any
+bash scripts/run-za-evals.sh all --max-cost-usd 0      # "✗" lines in the .log = invalid case
 
 # Paid: build and run (one plugin, some cases, or everything)
 bash scripts/run-za-evals.sh employment-legal --case 'termination-review--*' --max-cost-usd 5
 bash scripts/run-za-evals.sh all --case 'termination-review--case-01*' \
   --case 'dsar-response--case-01*' --max-cost-usd 3
+
+# Build only (to inspect the files), then remove the generated suites again
+python3 scripts/build-za-evals.py --case 'termination-review--case-01*'
+python3 scripts/build-za-evals.py --clean
 ```
 
 `build-za-evals.py [--plugin P] [--case GLOB ...]` writes one directory per case,
-`<plugin>/evals-za/<skill>--<case>/` (git-ignored; rebuilt from scratch on every run, so
-the suite holds exactly the selected cases):
+`<plugin>/evals-za/<skill>--<case>/`, marked with a `.za-eval-generated` file. The
+directories are git-ignored, and each build first removes every marked directory, so
+the suite holds exactly the selected cases. Only marked directories are ever removed.
+`--clean` removes them, the CLI's `results/` and then `evals-za/` itself if nothing else
+is left. A case directory holds:
 
 - `prompt.md`: "Use the `<plugin>` `<skill>` skill on the following matter." plus the
   case `input`; 1 run, 25 turns, 600 s; tools `Read, Glob, Grep, Skill` (WebFetch and
-  WebSearch withheld, so the answer comes from the overlay, not the web). An
-  `append_system_prompt` says no user will answer, the scaffolded profiles are the
-  configuration, and `none` fields are deliberately empty. Without it the skills read the
-  profile as a blank setup and stop before doing the work.
+  WebSearch withheld, so the answer comes from the overlay, not the web).
+  `append_system_prompt` says that no user will answer, that the scaffolded profiles are
+  the configuration and that `none` fields are empty on purpose. **This deliberately
+  bypasses the skills' setup gate** ("if the profile is missing or has placeholders, stop and
+  run cold-start"). Without it every skill stops before doing the work. So the evals test
+  the analysis, not the setup gate or the cold-start flow.
 - `setup.sh` (the case's `scaffold_script`): writes a fictional South African
-  `company-profile.md` and the plugin's ZA practice profile (the template with every
-  `[PLACEHOLDER…]` set to `none`) under the run's fresh `$HOME/.claude/plugins/config/
-  claude-for-legal/`, where the skills read them. The CLI gives every run a new HOME
-  and config dir, and passes that HOME to the scaffold.
+  `company-profile.md` and the plugin's ZA practice profile under the run's fresh
+  `$HOME/.claude/plugins/config/claude-for-legal/`, where the skills read them. The
+  practice profile is the template with every `[PLACEHOLDER…]` (including ones with nested
+  brackets) set to `none`. The CLI gives every run a new HOME and config dir, and passes that
+  HOME to the scaffold.
 - `graders/`: what a case checks.
 
-| Grader | Type | Passes when |
+| Grader | Type (weight) | Passes when |
 |---|---|---|
-| `must-not-contain-NN-*` | `regex`, `not_contains`, case-insensitive | the final answer never contains that `must_not_contain` term (one grader per term) |
-| `skill-invoked` | `tool_used` | the run called the Skill tool with this skill |
-| `substance` | `llm` (judge: the CLI default, Haiku) | the answer raises every `expected_flags` issue, relies on every `expected_statutes` source (substance, not wording), asks the `expected_questions` and none of `must_not_ask`, and states no law that contradicts `notes` |
+| `must-not-contain-NN-*` | `regex`, `not_contains`, case-insensitive (1 each) | the final answer never contains that `must_not_contain` term (one grader per term) |
+| `skill-invoked` | `tool_used` (1) | the run called the Skill tool with this skill |
+| `substance` | `llm` (1) | the answer raises every `expected_flags` issue, relies on every `expected_statutes` source (substance, not wording), asks the `expected_questions` and none of `must_not_ask`, and is legally sound under South African law. It does not see the case notes. |
+| `matches-notes` | `llm` (0.25) | the answer is consistent with the case `notes`; where they conflict, it fails only if the judge is confident the answer, not the notes, is wrong |
 
-`run-za-evals.sh [plugin|all] [--case GLOB ...] [--max-cost-usd N]` builds, copies each
-plugin that has built cases with its overlay symlinks dereferenced (as the installer does) to
-`logs/za-evals/<timestamp>/stage/<plugin>/`, and runs the copy. Running the in-repo plugin
-directly does not work: the eval sandbox refuses reads that resolve outside the plugin under
-test, so the skills cannot read the overlay through the links and stop. The copy runs with
-`--ablation none` (no no-plugin baseline arm), `--scaffold`,
-`--trust-plugin`, `--runs 1` and `--no-publish`, the model left to the CLI default. N
-(default 5) is the budget for the whole call: each plugin gets what is left, and because the
-CLI checks its ceiling before each run starts, the overrun is at most one run. It prints a
-line per case (score, cost, every grader's verdict) and writes the JSON, the CLI's
-`aggregate-result.json` and its HTML report under `logs/za-evals/<timestamp>/`
-(git-ignored). Exit 0 only if every case passed every grader.
+**The case notes are a reference, not an authority.** They are a practitioner's summary
+and can be incomplete, out of date or wrong; at least one is (see the Task 3 smoke report
+for the employment termination case-01 severance note). That is why they feed only the
+low-weight `matches-notes` grader. A `matches-notes` failure is a prompt to compare the
+answer and the note by hand. Correct a wrong note through sign-off; never change law, or a
+note, just to make an eval pass.
+
+`run-za-evals.sh [plugin|all] [--case GLOB ...] [--max-cost-usd N] [--judge-model M]
+[--keep-suites]` works in three steps:
+
+1. **Build** the suites.
+2. **Stage and run.** For each plugin with built cases, copy the plugin and its suite into a
+   `mktemp -d` directory with the overlay symlinks dereferenced, as the installer does. Run
+   `claude plugin eval` on the copy, then delete it (the copy is also removed on exit).
+   Running the in-repo plugin directly does not work: the eval sandbox refuses reads that
+   resolve outside the plugin under test, so the skills cannot read the overlay through the
+   links and stop.
+3. **Clean up.** Remove the generated suites from the plugin directories, unless
+   `--keep-suites` is given.
+
+The CLI flags are `--ablation none` (no no-plugin baseline arm), `--scaffold`,
+`--trust-plugin`, `--runs 1` and `--no-publish`, plus:
+
+- **Agent model:** the CLI default.
+- **Judge model:** `--judge-model sonnet` by default; override with `--judge-model`. The
+  CLI's own default judge is Haiku. The CLI's authoring guidance is to use a sonnet-tier or
+  larger judge, because small judges miss nuance, and the judge should not be the agent's
+  model.
+- **Budget:** N (default 5) covers the whole call. Each plugin gets what is left, and because
+  the CLI checks its ceiling before each run starts, the overrun is at most one run.
+  `--max-cost-usd 0` is the free dry run.
+
+The script prints a line per case (score, cost, each grader's verdict). It keeps only
+`<plugin>.json`, `<plugin>.log` and `<plugin>.html` (the CLI's report) under
+`logs/za-evals/<timestamp>/` (git-ignored). It exits 0 only if every case passed every
+grader, including `matches-notes`, so read which grader failed.
 
 Costs and limits:
 
-- Each case is a real Claude Code session on your own credential plus a judge call
-  (Haiku; under one cent). In the 2026-12-03 smoke runs a case cost $0.29–$0.64; the one
-  run that loaded the overlay and did the full review cost $0.63. Budget about $0.60 a
-  case, so all 171 cases cost roughly $100. Run single plugins or `--case` subsets.
+- Each case is a real Claude Code session on your own credential plus judge calls.
+  In the 2026-12-03 smoke runs, a case's agent run cost $0.29–$0.64. The one run that
+  loaded the overlay and did the full review cost $0.63; its Haiku judge cost under one
+  cent. Two Sonnet graders with three votes each add roughly $0.05–$0.15 a case
+  (estimate). Budget about $0.75 a case, so all 171 cases cost roughly $130. Run single
+  plugins or `--case` subsets.
 - The plugins' MCP servers (Slack, Google Drive, …) are not started: there are no
   mocks, so a skill falls back to its no-integration path.
-- The judge is Haiku, and the results record only its votes, not its reasons. It can miss
-  nuance: read the answer in the report (`<plugin>/report.html`, "Evidence") before
-  treating a `substance` failure as an overlay error, and correct law only through the
-  sign-off process, never to make an eval pass.
-- A failing `substance` grader can mean the overlay is wrong, the skill ignored it, or the
-  case `notes` are wrong. The notes are the reference answer, so a note that is out of date
-  makes a correct answer fail.
+- The results record the judge's votes, not its reasons. Read the answer in the report
+  (`<plugin>.html`, "Evidence") before treating a failure as an overlay error.
+- A failing `substance` grader can mean the overlay is wrong, the skill ignored it, or
+  the judge erred; a failing `matches-notes` can also mean the note is wrong.
 
 ### Expert review
 
