@@ -116,7 +116,7 @@ Notes:
 
 **Also affects:** Not changed, unverified: practice-profile-template.md:106 ties the "IO must be in the Republic" rule to s55, and popia.yaml:152 says the head "is personally liable" for not registering; neither is in s55. Both need the Information Regulator's Guidance Note on Information Officers checked.; privacy-legal cold-start SKILL.md:231 and enforcement-and-compliance.md:177 say the CEO is the default IO without a pinpoint; acceptable.; Shipped template: needs a privacy-legal version bump when applied.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 

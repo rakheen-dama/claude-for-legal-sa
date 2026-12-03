@@ -102,7 +102,7 @@ The deliverable should read like a partner wrote it. The meta-commentary goes in
 **IO registration status:** [PLACEHOLDER — registered on eServices portal / registration in progress / not yet registered]
 **Deputy IO:** [PLACEHOLDER — name / not designated]
 **Dual duties:** The IO holds responsibilities under both POPIA (s55–s56) and PAIA (s17). Ensure the IO is registered for both functions on the eServices portal.
-**CEO default:** For private bodies that have not designated an IO, the head of the organisation is deemed the IO by default (POPIA s55(1)).
+**CEO default:** For a private body, the IO is its head: for a company, the CEO or equivalent officer, or a person that officer duly authorises (POPIA s1, definition of 'information officer', read with PAIA s1, definition of 'head').
 **Multinational note:** The designated IO must be a person in the Republic. For multinational organisations with SA operations, the IO must be based in South Africa — a foreign-based group privacy officer does not satisfy s55.
 
 ---
