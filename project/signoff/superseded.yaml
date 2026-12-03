@@ -82,3 +82,8 @@
   missing: "status: \"Commenced 1 July 2026 (Proc 317,"
   superseded_by: KC23
   reason: KC23 (k-commercial) recorded that the FICA s30 cash-conveyance entry has been promoted to fica.yaml, as UW07 asked.
+- id: P07
+  path: jurisdictions/za/evals/privacy-legal/dsar-response/case-01-standard-access.yaml
+  missing: "- \"Confirmation is free of charge; only a"
+  superseded_by: EV01
+  reason: EV01 (ev-evals) made the written-estimate expectation conditional on a fee being charged (s23(3)) and recorded that none has been prescribed.

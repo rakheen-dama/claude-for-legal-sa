@@ -406,18 +406,18 @@ is left. A case directory holds:
 | `matches-notes` | `llm` (0.25) | the answer is consistent with the case `notes`; where they conflict, it fails only if the judge is confident the answer, not the notes, is wrong |
 
 **The case notes are a reference, not an authority.** They are a practitioner's summary
-and can be incomplete, out of date or wrong; at least one is. The note of
-`employment-legal/termination-review/case-01-misconduct-no-hearing.yaml` ties notice and
-severance to the BCEA earnings threshold ("Because the employee earns below the BCEA
-threshold, additional BCEA protections apply (e.g. notice periods, severance)"), but BCEA
-s37 (notice) and s41 (severance) do not depend on the threshold. The note is to be
-corrected through sign-off. That is why they feed only the
+and can be incomplete, out of date or wrong. For example, the note of
+`employment-legal/termination-review/case-01-misconduct-no-hearing.yaml` tied notice and
+severance to the BCEA earnings threshold, though BCEA s37 and s41 do not depend on it
+(corrected by KE01, 2026-12-03). The `expected_flags` and `expected_statutes` can be wrong
+too: `privacy-legal/dsar-response/case-01` expected "POPIA s18" (corrected by EV01). That is
+why the notes feed only the
 low-weight `matches-notes` grader. A `matches-notes` failure is a prompt to compare the
 answer and the note by hand. Correct a wrong note through sign-off; never change law, or a
 note, just to make an eval pass.
 
 `run-za-evals.sh [plugin|all] [--case GLOB ...] [--max-cost-usd N] [--judge-model M]
-[--keep-suites]` works in three steps:
+[--keep-suites] [--no-reasons]` works in three steps:
 
 1. **Build** the suites.
 2. **Stage and run.** For each plugin with built cases, copy the plugin and its suite into a
@@ -440,8 +440,18 @@ The CLI flags are `--ablation none` (no no-plugin baseline arm), `--scaffold`,
   the CLI checks its ceiling before each run starts, the overrun is at most one run.
   `--max-cost-usd 0` is the free dry run.
 
-The script keeps only `<plugin>.json`, `<plugin>.log` and `<plugin>.html` (the CLI's report)
-under `logs/za-evals/<timestamp>/` (git-ignored).
+The script keeps only `<plugin>.json`, `<plugin>.log`, `<plugin>.html` (the CLI's report)
+and `<plugin>.reasons.md` under `logs/za-evals/<timestamp>/` (git-ignored).
+
+**Why a case failed.** The CLI records an llm grader's votes ("judge votes: FAIL FAIL FAIL")
+but not its reasons. After each plugin, unless `--no-reasons` or a dry run,
+`scripts/za-eval-reasons.py` re-asks the judge model, with no tools, to apply the same
+criteria to the same answer and give a verdict and reason per check, quoting any statement it
+thinks is wrong. It writes `<plugin>.reasons.md`. It is a fresh sample, so it can disagree
+with the original votes: treat it as the likely reasoning and check any claimed error in
+primary text. It spends from the same budget, at most $0.50 a plugin (about $0.04 per failed
+grader in the 2026-12-03 test). `scripts/test-za-eval-reasons.py` (check 12) tests it with a
+fake judge.
 
 **Pass and fail.** The CLI scores a case as the weighted share of graders that passed, and
 by default fails any case below 1.0. With a variable number of regex graders, no single

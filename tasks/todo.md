@@ -35,7 +35,9 @@ Status: Phase 0 done on branch `fix/za-overlay-delivery` except the open items b
 - [x] Event-driven staleness (SARB MPC dates, NMW/threshold season, watchlist `next_check`), not age alone: `next_review`/`next_check` plus `scripts/za-due.py` (due on the earlier of the scheduled date and the age limit). Overdue fails only the weekly/manual `--strict-due` run of `za-checks`; PR and push runs only report it.
 - [x] Eval runner: `scripts/run-za-evals.sh` on `claude plugin eval` (paid, on demand only).
 - [x] (K batch, KE01) Fix the `employment-legal/termination-review` case-01 note through sign-off: it ties notice and severance to the BCEA earnings threshold; BCEA ss37 and 41 do not depend on it.
-- [ ] Paid smoke re-run of the eval runner, awaiting approval (about $2.00-2.40).
+- [x] Paid smoke re-run (2026-12-03, $2.73): 3 FAIL on `substance`. Re-judged with reasons: employment answer omits the LRA s188 cite; litigation answer likely failed on recent law the judge does not know (Act 40 "debt", 10.50% rate; both sourced overlay entries); privacy case expectations were wrong (fixed, EV01). Runner now writes `<plugin>.reasons.md` for failed cases.
+- [ ] EV02 (awaiting approval): privacy template cites POPIA s55(1) for the head being the IO; the source is s1 with PAIA s1 ("head").
+- [ ] Wider eval run, plugin by plugin, each with approval.
 - [x] `check-signoff-integrity.py` matched pieces against the whole file: a piece whose text also occurs elsewhere in the same file could be deleted at its approved place unnoticed. Now each edit's pieces must appear in approved order, so a duplicated piece is pinned between its neighbours (unit test `scripts/test-check-signoff-integrity.py`, run in check 11). Remaining gap: an edit's first and last piece are pinned on one side only.
 
 ## Phase 3: Coverage
