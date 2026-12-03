@@ -74,7 +74,7 @@ This file is the house-level frame every matter is triaged against. Risk calibra
 | Head of HR | [PLACEHOLDER] | | All employment-related litigation |
 | Head of Comms | [PLACEHOLDER] | | Matters with media / reputational risk |
 | CISO | [PLACEHOLDER] | | Data incidents, POPIA litigation, regulator inquiries on security |
-| Board litigation / audit committee chair | [PLACEHOLDER] | | Critical matters, King IV reporting items |
+| Board litigation / audit committee chair | [PLACEHOLDER] | | Critical matters, King Code reporting items (King V; King IV for earlier years) |
 | Company secretary | [PLACEHOLDER] | | JSE SENS announcements, board reporting |
 
 ### This counsel
@@ -497,7 +497,7 @@ The canonical column maps to the cross-plugin severity floor described in `## Sh
 **Knowledge requirement (s12(3)):** Prescription does not begin to run until the creditor has knowledge of the identity of the debtor and of the facts from which the debt arises. The "minimum facts" approach from *Truter v Deysel* applies: prescription runs once the creditor knows enough to sustain a cause of action.
 
 **Interruption:**
-- **By service of process (s15):** Service (not merely issue) of process claiming payment interrupts prescription. Service must occur without culpable delay after issue. Unless the debtor acknowledges liability, the interruption lapses retroactively if the claim is not prosecuted to final judgment, or the judgment is abandoned or set aside (s15(2)); if it is, prescription runs afresh when the judgment becomes executable (s15(4)).
+- **By service of process (s15):** Service (not merely issue) of process claiming payment interrupts prescription. Unless the debtor acknowledges liability, the interruption lapses retroactively if the claim is not prosecuted to final judgment, or the judgment is abandoned or set aside (s15(2)); if it is, prescription runs afresh when the judgment becomes executable (s15(4)).
 - **By acknowledgement of liability (s14):** Prescription runs afresh from the date of acknowledgement (express or by conduct such as part payment).
 
 **Delay (s13):** Completion of prescription may be delayed (not interrupted) by impediments such as minority, mental incapacity, superior force, the debtor being outside the Republic, marriage between the parties, or a pending arbitration. If the period would be completed before, on, or within one year after the impediment ceases, it is completed only one year after that day.
@@ -513,16 +513,16 @@ The canonical column maps to the cross-plugin severity floor described in `## Sh
 **Core differences from US discovery:**
 - **List-based, not request-based:** Discovery is by way of a discovery affidavit listing all documents relevant to the matter (Uniform Rules Rule 35). There are no US-style "requests for production" targeting specific categories.
 - **No depositions:** South Africa does not have a deposition procedure. Oral evidence is taken at trial. Witness statements may be exchanged before trial under Rule 36 or by agreement, but there is no right to examine a witness under oath before trial.
-- **Hartzenberg rule:** Discovery must be relevant and not a "fishing expedition." The court will not permit overly broad discovery requests. The test from *Hartzenberg v SAR&H* remains that discovery must relate to matters in issue as defined by the pleadings.
+- **Relevance, not fishing:** Discovery must be relevant and not a "fishing expedition." The court will not permit overly broad discovery requests. Discovery covers documents relating to any matter in question in the action (Rule 35(1)): a document qualifies if it may, directly or indirectly, advance the requesting party's case or damage its adversary's (*Rellams v James Brown & Hamer* 1983 (1) SA 556 (N), adopting *Peruvian Guano*).
 - **Interrogatories are rare:** There is no general interrogatory procedure in High Court actions; examination by interrogatories arises where the court orders evidence on commission and so directs (Rule 38(3), (5)). Rule 35(14) is a different tool: a call on another party to produce a specified document for purposes of pleading.
 - **Pre-trial conference (Rule 37):** A mandatory (in practice) conference to narrow issues, agree facts, exchange documents, and set trial parameters. Often more important than discovery in shaping the trial.
 
 **Discovery process:**
 1. Close of pleadings
 2. Discovery affidavit (Rule 35(1)-(2)) — list all relevant documents, with privilege schedule
-3. Inspection of documents (Rule 35(3)) — request to inspect specific listed documents
-4. Further discovery (Rule 35(3) notice) — request further and better discovery if deficient
-5. Rule 35(12) notice — compel discovery from a non-compliant party
+3. Inspection of documents (Rule 35(6)) — notice to make the discovered documents available for inspection and copying
+4. Further discovery (Rule 35(3) notice) — call for further documents believed to be relevant, or a statement on oath that they are not in the party's possession
+5. Application to compel (Rule 35(7)) — if a party fails to make discovery or give inspection, the court may order compliance and, failing that, dismiss the claim or strike out the defence. (Rule 35(12) is separate: production of documents referred to in a party's pleadings or affidavits.)
 6. Pre-trial conference (Rule 37)
 
 **Non-party document production:** No discovery procedure against non-parties. Use a subpoena duces tecum (Rule 38(1)), which needs no court application: the document must be lodged with the registrar within 10 days of receipt unless privilege is claimed, and the parties may then inspect and copy it (Rule 38(1)(b)). Rule 35(14) applies only between parties.
@@ -588,14 +588,14 @@ The canonical column maps to the cross-plugin severity floor described in `## Sh
 
 ### Materiality thresholds
 
-*Drives the `materiality:` field in `_log.yaml` — `provisioned | disclosed | monitored | none`. This whole sub-section is **in-house-only**. If your `## Practice role` is `firm-associate` or `solo`, IAS 37 / JSE SENS / King IV framing does not apply — leave this section omitted or replace with the solo equivalents ("case-value read" for plaintiff, "exposure read" for defendant) captured in the solo path. The cold-start interview writes the right shape for your role; you should not be filling in IAS 37 as a solo practitioner.*
+*Drives the `materiality:` field in `_log.yaml` — `provisioned | disclosed | monitored | none`. This whole sub-section is **in-house-only**. If your `## Practice role` is `firm-associate` or `solo`, IAS 37 / JSE SENS / King Code framing does not apply — leave this section omitted or replace with the solo equivalents ("case-value read" for plaintiff, "exposure read" for defendant) captured in the solo path. The cold-start interview writes the right shape for your role; you should not be filling in IAS 37 as a solo practitioner.*
 
 | Trigger | Threshold | Action |
 |---|---|---|
 | Provision required (IAS 37 — in-house only) | [PLACEHOLDER — e.g., "present obligation from past event, probable outflow, reliably estimable"] | Provision booked; finance notified |
 | Contingent liability disclosure (IAS 37 — in-house only) | [PLACEHOLDER — e.g., "possible obligation, or present obligation where outflow not probable or not reliably estimable"] | Notes to financial statements; finance + auditors notified |
 | JSE SENS announcement (JSE-listed only) | [PLACEHOLDER — e.g., "any matter constituting price-sensitive information that a reasonable investor would consider material"] | SENS announcement drafted with company secretary; legal privilege considerations assessed |
-| King IV board / audit committee report (in-house only) | [PLACEHOLDER — e.g., "any matter with exposure > R10M OR reputational risk OR regulatory investigation"] | Quarterly integrated report input; urgent escalation if status shifts |
+| King Code board / audit committee report (in-house only) | [PLACEHOLDER — e.g., "any matter with exposure > R10M OR reputational risk OR regulatory investigation"] | Quarterly integrated report input; urgent escalation if status shifts |
 | GC-only escalation (in-house only) | [PLACEHOLDER — e.g., "new matter > R2M, regulator inquiry, class action threat, constitutional litigation"] | Brief within 48 hours |
 
 ### Settlement authority ladder
@@ -706,7 +706,7 @@ The canonical column maps to the cross-plugin severity floor described in `## Sh
 
 ### Board / audit committee memo
 
-**Format:** [PLACEHOLDER — e.g., bullet summary + risk table + ask + provision status + next steps, aligned with King IV governance reporting]
+**Format:** [PLACEHOLDER — e.g., bullet summary + risk table + ask + provision status + next steps, aligned with King Code (King V) governance reporting]
 **Tone:** [PLACEHOLDER — e.g., "Plain English. No hedging without a reason. Every number has a source. Aligned with integrated reporting style."]
 **Cadence:** [PLACEHOLDER — e.g., quarterly portfolio memo for audit committee + urgent escalation memos]
 
@@ -797,8 +797,8 @@ There is no separate "work product" doctrine. The US distinction between "ordina
 
 | Doc | Location / pointer | Notes |
 |---|---|---|
-| Risk framework memo (King IV aligned) | [PLACEHOLDER] | IAS 37 provision methodology |
-| Board/audit committee reporting template | [PLACEHOLDER] | King IV format, integrated reporting |
+| Risk framework memo (King Code aligned) | [PLACEHOLDER] | IAS 37 provision methodology |
+| Board/audit committee reporting template | [PLACEHOLDER] | King Code format (King V Disclosure Framework from 2026), integrated reporting |
 | Sample IAS 37 provision assessment | [PLACEHOLDER] | Replaces US GAAP reserve memo |
 | Outside counsel guidelines (SA) | [PLACEHOLDER] | Attorney + advocate fee structure, tariff reference |
 | Legal hold template (SA-adapted) | [PLACEHOLDER] | Common-law preservation, ECTA s16, POPIA |
@@ -815,7 +815,7 @@ This is living. Update when:
 - Outside counsel bench changes (new instructing firm, new briefed counsel)
 - New dispute patterns emerge
 - Insurance renewals change coverage
-- King IV board reporting format changes
+- King Code board reporting format changes (King V replaced King IV for financial years from 1 January 2026)
 - Prescription periods are checked and confirmed against current law
 - Magistrates' Courts monetary jurisdiction limits are updated by Gazette
 - Contingency Fees Act caps are confirmed current

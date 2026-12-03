@@ -228,7 +228,7 @@ If the user seems knowledgeable and time permits, ask the nice-to-have questions
 9. "Is the company TRP-regulated? (For private companies: have 10%+ of shares been transferred between unrelated parties in the last 24 months?)"
 10. "Is a company secretary appointed?"
 11. "Who is the auditor / audit firm?"
-12. "Does the company apply King IV? (Mandatory if JSE-listed/SOC, voluntarily, or not applied?)"
+12. "Does the company apply the King Code (King V for financial years starting on or after 1 January 2026; King IV before)? (Mandatory if JSE-listed/SOC, voluntarily, or not applied?)"
 
 #### SA Part 2: Seed documents
 

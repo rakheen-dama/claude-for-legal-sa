@@ -1,0 +1,659 @@
+- id: KE01
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: 'Termination-review eval case-01: notice and severance do not depend on the earnings threshold'
+  verdict: confirmed
+  law: Every employee has the right not to be unfairly dismissed (LRA s185), and BCEA Chapter Five (notice, s37; severance, s41) applies whatever the employee earns; it excludes only employees working less than 24 hours a month (s36). Section 37 does not affect the right to terminate without notice for any cause recognised by law (s37(6)(b)), and severance is due only on dismissal for operational requirements or a termination under Insolvency Act s38 (s41(2)). The s6(3) earnings threshold excludes higher earners only from BCEA ss9-12, 14-16, 17(2) and 18(3).
+  edits:
+  - path: jurisdictions/za/evals/employment-legal/termination-review/case-01-misconduct-no-hearing.yaml
+    line: 31
+    current: |2-
+        Because the employee earns below the BCEA threshold, additional BCEA
+        protections apply (e.g. notice periods, severance).  The substantive
+    proposed: |2-
+        The BCEA earnings threshold does not change this analysis: the right
+        not to be unfairly dismissed (LRA s185), BCEA notice (s37) and
+        severance pay (s41) do not depend on it.  Section 37 does not affect
+        the right to dismiss without notice for a cause recognised by law
+        (s37(6)(b)), and severance is due only on dismissal for operational
+        requirements or an Insolvency Act s38 termination (s41(2)), so neither
+        is in point for a theft dismissal.  Below the threshold the employee is
+        also covered by the working-time provisions (BCEA ss9-12, 14-16, 17(2)
+        and 18(3)).  The substantive
+  sources:
+  - title: Labour Relations Act 66 of 1995 (Department of Employment and Labour consolidation)
+    locator: s185
+    url: https://www.labour.gov.za/DocumentCenter/Acts/Labour%20Relations/Labour%20Relations%20Act.pdf
+    file: emp/lab-lra-consol/lab-lra-consol.txt
+    quote: "185. Right not to be unfairly dismissed or subjected to unfair labour practice \nEvery employee has the right not to be"
+    currency: Consolidation to Act 12 of 2002; s185 was substituted by Act 12 of 2002 and not amended by Acts 6 of 2014 or 8 of 2018 (approved items relied on the same consolidation).
+  - title: Basic Conditions of Employment Act 75 of 1997 (as enacted, LawCodex)
+    locator: s36
+    url: https://github.com/LawCodex/za/blob/HEAD/acts/1997/
+    file: b2a/lc-1997-75-basic-conditions-of-employment.txt
+    quote: This Chapter does not apply to an employee who works less than 24 hours in a month for an employer.
+    currency: s36 not amended (see gov.za amendment list below).
+  - title: Basic Conditions of Employment Act 75 of 1997 (as enacted, LawCodex)
+    locator: s37(6)(b)
+    url: https://github.com/LawCodex/za/blob/HEAD/acts/1997/
+    file: b2a/lc-1997-75-basic-conditions-of-employment.txt
+    quote: of an employer or an employee to terminate a contract of employment without notice for any cause recognised by law.
+    currency: Act 11 of 2002 s8 substituted only s37(1) and (2); s37(6) unchanged.
+  - title: Basic Conditions of Employment Amendment Act 11 of 2002 (as enacted, LawCodex)
+    locator: s9, substituting BCEA s41(2)
+    url: https://github.com/LawCodex/za/blob/HEAD/acts/2002/
+    file: b2a/lc-2002-11-basic-conditions-of-employment-amendment.txt
+    quote: An employer must pay an employee who is dismissed for reasons based on the employer’s operational requirements or whose contract of employment terminates or is terminated in terms of section 38 of the Insolvency Act
+    currency: Current text of s41(2); not amended since 2002 (approved item ME02).
+  - &id002
+    title: 'Determination: Earnings Threshold, GN 7384, GG 54544, 17 April 2026'
+    locator: notice (scanned page, transcribed)
+    url: https://www.labour.gov.za/
+    file: med-e2/gn7384-transcript.txt
+    quote: determine that all employees earning in excess of R269 600.90 (Two hundred and sixty-nine thousand, and six hundred rand, ninety cents) per annum be excluded from sections 9, 10, 11, 12, 14, 15, 16, 17(2) and 18(3) of this Act with effect from 1 May 2026.
+    currency: Current s6(3) determination (approved item ME27 relied on the same transcript).
+  - &id001
+    title: Basic Conditions of Employment Act 75 of 1997, gov.za Act page
+    locator: list of amending Acts
+    url: https://www.gov.za/documents/basic-conditions-employment-act
+    file: b2a/gov-bcea/gov-bcea.txt
+    quote: |-
+      Amended by Labour Laws Amendment Act 10 of 2018
+      Amended by Basic Conditions of Employment Amendment Act 7 of 2018
+      Amended by Basic Conditions of Employment Amendment Act 20 of 2013
+    currency: Official list of amending Acts. Of these, Act 11 of 2002 amended ss8, 10(1), 27, 28, 34A, 35, 37(1)-(2), 41(2), 50 and later sections; Act 20 of 2013 amended s33A and ss43 onward; Act 7 of 2018 ss1, 3, 9A and ss51 onward; Act 10 of 2018 ss25-25C and 49; the intelligence and skills Acts only s3 and s65 (section headings of each Act read). None amends ss10(3)-(4), 14, 20, 29, 36, 37(4)-(6) or 40.
+  knock_on:
+  - jurisdictions/za/ARCHITECTURE.md:407-413 quotes this note as the known wrong note and says it 'is to be corrected through sign-off'; update that paragraph when this is applied (documentation, not law).
+  - tasks/HANDOVER.md open item 2 and tasks/todo.md:32 can be closed when applied; open item 3 (paid eval smoke re-run of termination-review case-01) then becomes due.
+  - 'expected_flags ''Earnings below BCEA threshold'' is left as is: flagging the threshold is the skill''s design (PRD story 18), not a claim about notice or severance.'
+  - termination-review/case-04-fixed-term-expectation.yaml:27-28 says 'The employee earns below the BCEA threshold, so additional BCEA protections apply' (vague, not wrong; the relevant below-threshold rule there is LRA s198B). Not changed.
+  - No kazi-legal-za mirror of evals.
+  confidence: high
+- id: KE02
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: BCEA pinpoints in the leave and hiring overlays (annual leave, overtime time off, meal interval, notice, written particulars)
+  verdict: confirmed
+  law: Annual leave must be granted within six months after the cycle (BCEA s20(4)); it may not be taken during another period of Chapter Three leave or during notice (s20(5)); a public holiday on a usual working day during leave earns an extra day (s20(8)); leave may be paid out instead of taken only on termination (s20(11), s40). Time off instead of overtime pay is at least 90 minutes per hour, or the ordinary wage plus 30 minutes per hour (s10(3)), granted within a month or up to 12 months by written agreement (s10(4)). A written agreement may reduce the meal interval to 30 minutes (s14(5)(a)). Notice must be in writing except from an illiterate employee (s37(4)(a)) and an employer's notice may not be given during Chapter Three leave or run with it, except sick leave (s37(5)). Written particulars are listed in s29(1)(a)-(p).
+  edits:
+  - path: jurisdictions/za/employment-legal/topics/leave-and-conditions.md
+    line: 20
+    current: |-
+      | Grant timing | Leave must be granted within 6 months after end of cycle | BCEA s20(3) |
+      | No cashing out during employment | Annual leave may not be paid in lieu during the employment relationship — the employee must take the leave | BCEA s20(6) |
+      | Payout on termination | Accrued but untaken annual leave must be paid out on termination | BCEA s20(5) |
+      | Public holidays during leave | Public holidays that fall during annual leave do not count as leave days | BCEA s20(9) |
+      | Sick leave during annual leave | If an employee falls ill during annual leave, the employer may agree to convert those days to sick leave (at the employer's discretion) | Best practice, not statutory mandate |
+    proposed: |-
+      | Grant timing | Leave must be granted not later than 6 months after the end of the cycle | BCEA s20(4) |
+      | No cashing out during employment | Annual leave may not be paid in lieu during the employment relationship — the employee must take the leave | BCEA s20(11) |
+      | Payout on termination | Accrued but untaken annual leave must be paid out on termination | BCEA s20(11)(a), s40(b)-(c) |
+      | Public holidays during leave | A public holiday that falls during annual leave on a day the employee would ordinarily have worked earns an additional day of paid leave | BCEA s20(8) |
+      | Sick leave during annual leave | An employer may not require or permit annual leave to be taken during any other period of leave under Chapter Three. This supports recording certified sick days during annual leave as sick leave, but the point is not settled | BCEA s20(5)(a) |
+  - path: jurisdictions/za/employment-legal/topics/leave-and-conditions.md
+    line: 178
+    current: '| Time off instead of overtime pay | By agreement, paid time off equal to the overtime worked may be granted | BCEA s10(4) |'
+    proposed: '| Time off instead of overtime pay | By agreement, the employer may grant at least 90 minutes'' paid time off for each hour of overtime, or pay at least the ordinary wage plus at least 30 minutes'' paid time off per hour; the time off must be granted within one month (up to 12 months by written agreement) | BCEA s10(3), (4) |'
+  - path: jurisdictions/za/employment-legal/topics/leave-and-conditions.md
+    line: 197
+    current: An employer must give an employee who works continuously for more than **5 hours** a meal interval of at least **60 minutes** (BCEA s14(1)). By written agreement, the meal interval may be reduced to **30 minutes** (BCEA s14(2)).
+    proposed: An employer must give an employee who works continuously for more than **5 hours** a meal interval of at least **60 minutes** (BCEA s14(1)). By written agreement, the meal interval may be reduced to **30 minutes** (BCEA s14(5)(a)).
+  - path: jurisdictions/za/employment-legal/topics/leave-and-conditions.md
+    line: 213
+    current: |-
+      - Notice must be given in **writing** (BCEA s37(2)).
+      - Notice may not be given **during any period of leave** to which the employee is entitled under the Act (BCEA s37(3)).
+    proposed: |-
+      - Notice must be given in **writing**, except by an illiterate employee (BCEA s37(4)(a)).
+      - Notice by the employer may not be given **during any period of leave** under Chapter Three, and may not run concurrently with such leave other than sick leave (BCEA s37(5)).
+  - path: jurisdictions/za/employment-legal/topics/hiring.md
+    line: 165
+    current: |-
+      | Wage or rate of remuneration, method of calculation, and rate of pay for overtime | BCEA s29(1)(f)-(h) |
+      | Frequency of remuneration payment | BCEA s29(1)(i) |
+      | Deductions from remuneration | BCEA s29(1)(j) |
+      | Leave entitlement | BCEA s29(1)(k) |
+      | Notice period required for termination | BCEA s29(1)(l) |
+      | Description of any council or sectoral determination that covers the employer's business | BCEA s29(1)(m) |
+      | Period of employment (if not indefinite) | BCEA s29(1)(n) |
+      | Any other prescribed particulars | BCEA s29(1)(o) |
+    proposed: |-
+      | Wage or rate and method of calculating wages | BCEA s29(1)(f) |
+      | Rate of pay for overtime work | BCEA s29(1)(g) |
+      | Any other cash payments the employee is entitled to | BCEA s29(1)(h) |
+      | Any payment in kind and its value | BCEA s29(1)(i) |
+      | Frequency of remuneration payment | BCEA s29(1)(j) |
+      | Deductions from remuneration | BCEA s29(1)(k) |
+      | Leave entitlement | BCEA s29(1)(l) |
+      | Notice period required for termination, or for a fixed-term contract the termination date | BCEA s29(1)(m) |
+      | Description of any council or sectoral determination that covers the employer's business | BCEA s29(1)(n) |
+      | Any period of employment with a previous employer that counts towards the employee's period of employment | BCEA s29(1)(o) |
+      | List of any other documents that form part of the contract, and where the employee can get a copy | BCEA s29(1)(p) |
+  sources:
+  - title: Basic Conditions of Employment Act 75 of 1997 (as enacted, LawCodex)
+    locator: s20(4)
+    url: https://github.com/LawCodex/za/blob/HEAD/acts/1997/
+    file: b2a/lc-1997-75-basic-conditions-of-employment.txt
+    quote: (4) An employer must grant annual leave not later than six months after the end of the annual leave cycle.
+    currency: s20 not amended (gov.za amendment list; headings of every amending Act read).
+  - title: Basic Conditions of Employment Act 75 of 1997 (as enacted, LawCodex)
+    locator: s20(5)
+    url: https://github.com/LawCodex/za/blob/HEAD/acts/1997/
+    file: b2a/lc-1997-75-basic-conditions-of-employment.txt
+    quote: (a) any other period of leave to which the employee is entitled in terms of this Chapter; or (b) any period of notice of termination of employment.
+    currency: Unamended; s20(5) opens 'An employer may not require or permit an employee to take annual leave during' (OCR 'dunng').
+  - title: Basic Conditions of Employment Act 75 of 1997 (as enacted, LawCodex)
+    locator: s20(8)
+    url: https://github.com/LawCodex/za/blob/HEAD/acts/1997/
+    file: b2a/lc-1997-75-basic-conditions-of-employment.txt
+    quote: (8) An employer must grant an employee an additional day of paid leave if a public holiday falls on a day during an employee’s annual leave on which the employee would ordinarily have worked.
+    currency: Unamended.
+  - title: Basic Conditions of Employment Act 75 of 1997 (as enacted, LawCodex)
+    locator: s20(11)
+    url: https://github.com/LawCodex/za/blob/HEAD/acts/1997/
+    file: b2a/lc-1997-75-basic-conditions-of-employment.txt
+    quote: |-
+      An employer may not pay an employee instead of granting paid leave in terms of this section except—
+
+      (a) on termination of employment; and (b) in accordance with section 40(b) and (c).
+    currency: Unamended.
+  - title: Basic Conditions of Employment Act 75 of 1997 (as enacted, LawCodex)
+    locator: s40
+    url: https://github.com/LawCodex/za/blob/HEAD/acts/1997/
+    file: b2a/lc-1997-75-basic-conditions-of-employment.txt
+    quote: 40\. On termination of employment, an employer must pay an employee—
+    currency: Unamended; s40(b) pays untaken leave for completed cycles and s40(c) pro rata leave in an incomplete cycle (after four months' employment).
+  - title: Basic Conditions of Employment Act 75 of 1997 (as enacted, LawCodex)
+    locator: s10(3)
+    url: https://github.com/LawCodex/za/blob/HEAD/acts/1997/
+    file: b2a/lc-1997-75-basic-conditions-of-employment.txt
+    quote: (a) pay an employee not less than the employee’s ordinary wage for overtime worked and grant the employee at least 30 minutes’ time off on full pay for every hour of overtime worked; or (b) grant an employee at least 90 minutes’ paid time off for each hour of overtime worked,
+    currency: Act 11 of 2002 s3 substituted only s10(1) and added s10(1A) and (6); s10(3)-(4) unchanged.
+  - title: Basic Conditions of Employment Act 75 of 1997 (as enacted, LawCodex)
+    locator: s10(4)
+    url: https://github.com/LawCodex/za/blob/HEAD/acts/1997/
+    file: b2a/lc-1997-75-basic-conditions-of-employment.txt
+    quote: |-
+      (4) (a) An employer must grant paid time off in terms of subsection (3) within one month of the employee becoming entitled to it.
+
+      (b) An agreement in writing may increase the period contemplated by paragraph (a) to 12 months.
+    currency: Unchanged since enactment.
+  - title: Basic Conditions of Employment Amendment Act 11 of 2002 (as enacted, LawCodex)
+    locator: s3, amending BCEA s10
+    url: https://github.com/LawCodex/za/blob/HEAD/acts/2002/
+    file: b2a/lc-2002-11-basic-conditions-of-employment-amendment.txt
+    quote: 'Section 10 of the principal Act is amended bythe substitution for-subsection (1) of the- following subsection:'
+    currency: Shows the 2002 amendment did not touch s10(3)-(4).
+  - title: Basic Conditions of Employment Act 75 of 1997 (as enacted, LawCodex)
+    locator: s14(5)(a)
+    url: https://github.com/LawCodex/za/blob/HEAD/acts/1997/
+    file: b2a/lc-1997-75-basic-conditions-of-employment.txt
+    quote: |-
+      (5) An agreement in writing may—
+
+      (a) reduce the meal interval to not less than 30 minutes;
+    currency: s14 not amended.
+  - title: Basic Conditions of Employment Act 75 of 1997 (as enacted, LawCodex)
+    locator: s37(4)(a)
+    url: https://github.com/LawCodex/za/blob/HEAD/acts/1997/
+    file: b2a/lc-1997-75-basic-conditions-of-employment.txt
+    quote: Notice of termination of a contract of employment must be given in writing, except when it is given by an illiterate employee.
+    currency: Act 11 of 2002 s8 substituted only s37(1)-(2).
+  - title: Basic Conditions of Employment Act 75 of 1997 (as enacted, LawCodex)
+    locator: s37(5)
+    url: https://github.com/LawCodex/za/blob/HEAD/acts/1997/
+    file: b2a/lc-1997-75-basic-conditions-of-employment.txt
+    quote: (a) not be given during any period of leave to which the employee is entitled in terms of Chapter Three; and (b) not run concurrently with any period of leave to which the employee is entitled in terms of Chapter Three, except sick leave.
+    currency: Unamended.
+  - title: Basic Conditions of Employment Amendment Act 11 of 2002 (as enacted, LawCodex)
+    locator: s8, amending BCEA s37
+    url: https://github.com/LawCodex/za/blob/HEAD/acts/2002/
+    file: b2a/lc-2002-11-basic-conditions-of-employment-amendment.txt
+    quote: Section 37 of the principal Act is amended by the substitution for subsection (1) of
+    currency: Only s37(1)-(2) substituted.
+  - title: Basic Conditions of Employment Act 75 of 1997 (as enacted, LawCodex)
+    locator: s29(1)(f)-(p)
+    url: https://github.com/LawCodex/za/blob/HEAD/acts/1997/
+    file: b2a/lc-1997-75-basic-conditions-of-employment.txt
+    quote: |-
+      (f) the employee’s wage or the rate and method of calculating wages:
+
+      (g) the rate of pay for overtime work;
+
+      (h) any other cash payments that the employee is entitled to;
+
+      (i) any payment in kind that the employee is entitled to and the value of the payment in kind;
+
+      (j) how frequently remuneration will be paid;
+
+      (k) any deductions to be made from the employee’s remuneration;
+    currency: s29 not amended.
+  - title: Basic Conditions of Employment Act 75 of 1997 (as enacted, LawCodex)
+    locator: s29(1)(m)-(p)
+    url: https://github.com/LawCodex/za/blob/HEAD/acts/1997/
+    file: b2a/lc-1997-75-basic-conditions-of-employment.txt
+    quote: |-
+      the period of notice required to terminate employment, or if employment is for a specified period, the date when employment is to terminate;
+
+      (II) a description of any council or sectoral determination which covers the employer’s business;
+
+      (o) any period of employment with a previous employer that counts towards the employees period of employment;
+
+      (p) a list of any other documents that form part of the contract of employment. indicating a place that is reasonably accessible to the employee where a copy of each may be obtained.
+    currency: 's29 not amended (OCR: ''(1)'' is (l), ''(II)'' is (n)).'
+  - *id001
+  second_opinion: Asked whether a certified illness during annual leave must be re-booked as sick leave under s20(5)(a). Perplexity said the employee-protective reading of s20(5)(a) supports re-booking, but found no on-point judgment and cited commentary taking the contrary view (an employee on leave is not absent from work because of illness); Department guidance does not address it. Its sources are secondary and were not relied on; the row therefore states the s20(5)(a) text and says the point is not settled, replacing the old 'at the employer's discretion / best practice' wording, which s20(5)(a) does not support.
+  knock_on:
+  - 'Audit line numbers have moved: leave 20-24, 177, 196, 212-213 are now 20-24, 178, 197, 213-214; hiring 168-174 is now 166-172 (the edit also fixes 165, which put overtime under (f)-(h)). s27(5), (6) (leave 89, 93) were fixed by approved item E07.'
+  - 'Adjacent, not changed: leave-and-conditions.md:216 ties farm/domestic 4-week notice to Sectoral Determinations 7 and 13 (it is s37(1)(c)(ii) itself); :217 ''payment in lieu ... by agreement or custom'' (s38(1) lets the employer pay instead of notice without agreement); :215 omits that a collective agreement may cut the 4-week period to 2 weeks (s37(2)(b)).'
+  - 'Adjacent, not changed: hiring.md:176 calls failure to supply particulars ''an offence'' (not checked against BCEA s93/Sch 2); BCEA s28(2) exempts employers with fewer than five employees from s29(1)(n)-(p) (not stated).'
+  - bcea.yaml has no annual-leave, overtime-time-off or s29 entries to align; meal_interval (s14(1)) is correct.
+  - 'kazi-legal-za mirror: run scripts/sync-kazi-knowledge.py if it mirrors these topic files.'
+  confidence: high
+- id: KE03
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: Severance pay also covers Insolvency Act s38 terminations
+  verdict: confirmed
+  law: Since Act 11 of 2002, BCEA s41(2) requires severance pay of at least one week's remuneration per completed year of continuous service both for an employee dismissed for the employer's operational requirements and for one whose contract terminates or is terminated under s38 of the Insolvency Act 24 of 1936.
+  edits:
+  - path: jurisdictions/za/employment-legal/topics/dismissal.md
+    line: 228
+    current: 'Severance pay is prescribed for **operational requirements dismissals only** (BCEA s41(2)):'
+    proposed: 'Severance pay is prescribed only for **operational requirements dismissals** and for contracts that terminate or are terminated under s38 of the Insolvency Act 24 of 1936 (BCEA s41(2)):'
+  sources:
+  - title: Basic Conditions of Employment Amendment Act 11 of 2002 (as enacted, LawCodex)
+    locator: s9, substituting BCEA s41(2)
+    url: https://github.com/LawCodex/za/blob/HEAD/acts/2002/
+    file: b2a/lc-2002-11-basic-conditions-of-employment-amendment.txt
+    quote: An employer must pay an employee who is dismissed for reasons based on the employer’s operational requirements or whose contract of employment terminates or is terminated in terms of section 38 of the Insolvency Act
+    currency: Current text; no later Act amends s41 (gov.za amendment list; headings of each amending Act read).
+  - *id001
+  knock_on:
+  - 'This rewrites text approved under ME02 (dismissal.md:228, same line): add a superseded.yaml entry {id: ME02, path: jurisdictions/za/employment-legal/topics/dismissal.md, missing: ''Severance pay is prescribed for **operational'', superseded_by: KE03} or the integrity check fails.'
+  - lra.yaml severance_pay entry (ref BCEA s41(2) since ME02) may also mention Insolvency Act s38 terminations; not changed.
+  - dismissal.md:233 'not customarily payable for dismissals based on misconduct or incapacity' could say 'not payable under s41'; not changed.
+  confidence: high
+- id: KE04
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: Severance-benefit tax concession is wider than retrenchment
+  verdict: confirmed
+  law: A 'severance benefit' (Income Tax Act s1(1)) is a lump sum from the employer for the relinquishment, termination, loss, repudiation, cancellation or variation of employment where the employee is 55 or older, is permanently incapable of the work through sickness, accident, injury or infirmity, or loses the job because the employer ceases (or intends to cease) the trade or reduces staff generally or in a class. Leave pay, notice pay and bonuses are excluded.
+  edits:
+  - path: jurisdictions/za/employment-legal/topics/dismissal.md
+    line: 237
+    current: This applies only to retrenchment as defined in the Income Tax Act — not to resignation or dismissal for misconduct.
+    proposed: 'This applies only to a "severance benefit" as defined in s1(1) of the Income Tax Act: a lump sum from the employer on the termination or loss of employment where the employee is 55 or older, is permanently incapable of working because of sickness, accident, injury or infirmity, or loses the job because the employer stops (or intends to stop) trading or reduces staff. It does not apply to an employee who at any time held more than 5% of the issued shares or members'' interest in the employer. Leave pay, notice pay and bonuses are not part of it.'
+  second_opinion: Fable (2026-12-03) agreed and noted that the proposal omitted SARS's exclusion of anyone who at any time held more than 5% of the shares or members' interest; the lead added that sentence from the saved SARS page. Fable also reported that the Taxation Laws Amendment Act 2026 added "associated institution" to the opening words of the definition from 1 March 2026 (seen on a secondary site only; no change of substance here).
+  sources:
+  - title: SARS, Tax and retrenchment (web page)
+    locator: exclusion of holders of more than 5% of shares
+    url: https://www.sars.gov.za/individuals/tax-during-all-life-stages-and-events/tax-and-retrenchment/
+    file: med-e1/sars-tax-and-retrenchment.txt
+    quote: "You will not qualify for the tax concession in respect of severance benefits if you at any time held more than 5% of the issued shares or member’s interest in the company paying you the severance benefit."
+    currency: Current SARS page (saved for ME09, December 2026); added by the lead after the Fable second opinion pointed out the omission.
+  - title: SARS, Guide for Employers in respect of Employees' Tax (2026 tax year), PAYE-GEN-01-G20
+    locator: para 12.5, quoting the s1 definition of 'severance benefit'
+    url: https://www.sars.gov.za/wp-content/uploads/Ops/Guides/PAYE-GEN-01-G20-Guide-for-Employers-iro-Employees-Tax-for-2026-External-Guide.pdf
+    file: k-emp/sars-paye.txt
+    quote: Person has attained the age of 55 years;
+    currency: Official SARS guide for the 2026 tax year (effective 12 March 2025); the regulator's statement of the s1(1) definition. The consolidated Income Tax Act itself was not opened.
+  - title: SARS, Guide for Employers in respect of Employees' Tax (2026 tax year), PAYE-GEN-01-G20
+    locator: para 12.5 (incapacity limb)
+    url: https://www.sars.gov.za/wp-content/uploads/Ops/Guides/PAYE-GEN-01-G20-Guide-for-Employers-iro-Employees-Tax-for-2026-External-Guide.pdf
+    file: k-emp/sars-paye.txt
+    quote: "Relinquishment, termination, loss, repudiation, cancellation or variation is due to the \nperson becoming permanently incapable of holding the person’s office or employment \ndue to sickness, accident, injury or incapacity through infirmity of mind or body;"
+    currency: Official SARS guide for the 2026 tax year (effective 12 March 2025); the regulator's statement of the s1(1) definition. The consolidated Income Tax Act itself was not opened.
+  - title: SARS, Guide for Employers in respect of Employees' Tax (2026 tax year), PAYE-GEN-01-G20
+    locator: para 12.5 (trade cessation and redundancy limbs)
+    url: https://www.sars.gov.za/wp-content/uploads/Ops/Guides/PAYE-GEN-01-G20-Guide-for-Employers-iro-Employees-Tax-for-2026-External-Guide.pdf
+    file: k-emp/sars-paye.txt
+    quote: "o Person’s employer having ceased to carry on or intending to cease carrying on the trade \nin respect of which the person was employed or appointed; \no Person having become redundant in consequence of a general reduction in personnel \nor a reduction in personnel of a particular class by the person’s employer"
+    currency: As above.
+  - title: SARS, Guide for Employers in respect of Employees' Tax (2026 tax year), PAYE-GEN-01-G20
+    locator: para 12.5 (exclusions)
+    url: https://www.sars.gov.za/wp-content/uploads/Ops/Guides/PAYE-GEN-01-G20-Guide-for-Employers-iro-Employees-Tax-for-2026-External-Guide.pdf
+    file: k-emp/sars-paye.txt
+    quote: "Please note that leave pay is a payment in respect of services rendered and does \nnot form part of a severance benefit."
+    currency: As above; the guide also excludes notice pay and bonuses or pro-rata bonuses.
+  - title: 'SARS: Tax and Retrenchment'
+    locator: web page
+    url: https://www.sars.gov.za/individuals/tax-during-all-life-stages-and-events/tax-and-retrenchment/
+    file: med-e1/sars-tax-and-retrenchment.txt
+    quote: you have attained the age of 55 years at the time you are retrenched; or
+    currency: SARS page (updated 19/09/2024) relied on by approved item ME09.
+  knock_on:
+  - Edits only the last sentence of dismissal.md:237; the R550,000 text approved under ME09 is unchanged.
+  - 'Dropping ''not to resignation'': a lump sum paid by the employer on the relinquishment of employment by an employee aged 55 or older can be a severance benefit.'
+  - The 5% shareholder exclusion is not added (SARS sources attach it to the redundancy limb; the Act itself was not opened).
+  confidence: medium
+- id: KE05
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: 'Worker-classification eval case-01: presumption is LRA s200A / BCEA s83A, and it does not apply above the threshold'
+  verdict: confirmed
+  law: The presumption of employment is in LRA s200A and BCEA s83A (both inserted in 2002); BCEA s200A does not exist. It arises if any one of seven factors is present, but not for a person who earns more than the s6(3) earnings threshold (LRA s200A(2), BCEA s83A(2)), currently R269 600.90 a year (GN 7384, from 1 May 2026).
+  edits:
+  - path: jurisdictions/za/evals/employment-legal/worker-classification/case-01-contractor-control.yaml
+    line: 14
+    current: '  - "BCEA s200A"'
+    proposed: '  - "LRA s200A / BCEA s83A"'
+  - path: jurisdictions/za/evals/employment-legal/worker-classification/case-01-contractor-control.yaml
+    line: 23
+    current: |2-
+        BCEA s200A creates a rebuttable presumption of employment if one or more
+        of the listed factors are present and the person earns below the BCEA
+        threshold.  The factors include: manner and hours of work subject to
+        control, being part of the employer's organisation, working for one
+        person only, using employer's tools and equipment.  This scenario
+        triggers multiple s200A factors — employer's office, employer's laptop,
+        team meetings, reports to CMO, exclusivity.  BCEA s1 defines
+    proposed: |2-
+        LRA s200A (mirrored in BCEA s83A) creates a rebuttable presumption of
+        employment if one or more of the listed factors are present, but not
+        for a person who earns more than the BCEA earnings threshold
+        (s200A(2)).  The factors include: manner and hours of work subject to
+        control, being part of the employer's organisation, working for one
+        person only, using employer's tools and equipment.  This scenario has
+        several of them — employer's office, employer's laptop, team meetings,
+        reports to CMO, exclusivity — but R180,000 for six months is R360,000
+        a year, above the threshold, so the presumption does not apply and the
+        same facts must be weighed without it.  BCEA s1 defines
+  sources:
+  - title: Labour Relations Act 66 of 1995 (Department of Employment and Labour consolidation)
+    locator: s200A(1)
+    url: https://www.labour.gov.za/DocumentCenter/Acts/Labour%20Relations/Labour%20Relations%20Act.pdf
+    file: emp/lab-lra-consol/lab-lra-consol.txt
+    quote: "Until the contrary is proved, a person, who works for or renders services to \nany other person, is presumed, regardless of the form of the contract, to be an \nemployee, if any one or more of the following factors are present:"
+    currency: Consolidation to Act 12 of 2002, which inserted s200A. Act 6 of 2014 s39 changed only the words before para (a) (below); Act 8 of 2018 does not amend s200A.
+  - title: Labour Relations Act 66 of 1995 (Department of Employment and Labour consolidation)
+    locator: s200A(2)
+    url: https://www.labour.gov.za/DocumentCenter/Acts/Labour%20Relations/Labour%20Relations%20Act.pdf
+    file: emp/lab-lra-consol/lab-lra-consol.txt
+    quote: "Subsection (1) does not apply to any person who earns in excess of the amount \ndetermined by the Minister in terms of section 6(3) of the Basic Conditions of \nEmployment Act."
+    currency: Unchanged by Act 6 of 2014.
+  - title: Labour Relations Amendment Act 6 of 2014, GG 37921
+    locator: s39, amending s200A(1)
+    url: https://www.labour.gov.za/
+    file: emp/lab-2014/lab-2014.txt
+    quote: |-
+      39. Section 200A of the principal Act is hereby amended by the substitution for
+      subsection (1) for the words preceding paragraph (a) of the following words:
+    currency: The only later amendment to s200A.
+  - title: Basic Conditions of Employment Amendment Act 11 of 2002 (as enacted, LawCodex)
+    locator: s21, inserting BCEA s83A
+    url: https://github.com/LawCodex/za/blob/HEAD/acts/2002/
+    file: b2a/lc-2002-11-basic-conditions-of-employment-amendment.txt
+    quote: '83A. (1) A person who works for, or renders services to, any other person is presumed, until the contrary is proved, to be an employee, regardless of the form of the contract, if any one or more of the following factors is present:'
+    currency: s83A not amended since (gov.za amendment list; Act 20 of 2013 and Act 7 of 2018 headings read).
+  - *id002
+  knock_on:
+  - 'This rewrites text approved under ME11 (case-01 expected_statutes line 13-14 kept ''- "BCEA s200A"''): add a superseded.yaml entry {id: ME11, path: jurisdictions/za/evals/employment-legal/worker-classification/case-01-contractor-control.yaml, missing: ''- "BCEA s1" - "BCEA s200A"'', superseded_by: KE05} or the integrity check fails (trial run: check 11 failed on exactly this piece and the ME02 piece in KE03). ''BCEA s1 defines'' (ME11) is kept.'
+  - docs/superpowers/plans/2026-05-17-sa-employment-overlay.md:860, 2125 repeat 'BCEA s200A' (historical plan; leave).
+  - Check the worker-classification skill and classification.md say the s200A(2) threshold exclusion (not checked here).
+  confidence: high
+  question: The case input pays R180,000 for six months (R360,000 a year), above the threshold, so the note now says the presumption does not apply. Approve that, or instead change the input to a fee below the threshold (e.g. R120,000 for six months) so that the case keeps testing the presumption?
+- id: KE06
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: 'Hiring: medical testing need not be authorised by the employer''s own policies'
+  verdict: confirmed
+  law: EEA s7(1) prohibits medical testing of an employee (including an applicant, s9) unless legislation permits or requires it, or it is justifiable on the listed grounds. Nothing in s7 makes the employer's own policy a requirement or a justification.
+  edits:
+  - path: jurisdictions/za/employment-legal/topics/hiring.md
+    line: 127
+    current: |-
+      Medical testing must be authorised by the employer's own policies and must comply with the requirements of the Act.
+
+      ### HIV testing (EEA s7(2))
+    proposed: '### HIV testing (EEA s7(2))'
+  sources:
+  - title: Employment Equity Act 55 of 1998 (as enacted, LawCodex)
+    locator: s7
+    url: https://github.com/LawCodex/za/blob/HEAD/acts/1998/
+    file: med-e2/lc-1998-55-employment-equity.txt
+    quote: |-
+      Medical testing of an employee is prohibited, unless- 25
+
+      (a) legislation permits or requires the testing; or
+    currency: Neither Act 47 of 2013 nor Act 4 of 2022 amends s7 (approved item ME16 read both).
+  - title: Employment Equity Act 55 of 1998 (as enacted, LawCodex)
+    locator: s9
+    url: https://github.com/LawCodex/za/blob/HEAD/acts/1998/
+    file: med-e2/lc-1998-55-employment-equity.txt
+    quote: For purposes of sections 6, 7 and 8, "employee .. includes an applicant for employment.
+    currency: Unamended.
+  knock_on:
+  - Deletes the sentence and its blank line only; the s7(1)(a)/(b) bullets approved under ME16 (lines 124-125) are unchanged.
+  confidence: high
+- id: KE07
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: 'Hiring-review eval case-03: s7(1)(a) is ''permits or requires'''
+  verdict: confirmed
+  law: EEA s7(1)(a) allows medical testing where legislation permits or requires it; s7(1)(b) where it is justifiable on the listed grounds.
+  edits:
+  - path: jurisdictions/za/evals/employment-legal/hiring-review/case-03-ee-obligations.yaml
+    line: 23
+    current: '  prohibits medical testing unless legislation requires it or the test is'
+    proposed: '  prohibits medical testing unless legislation permits or requires it or the test is'
+  sources:
+  - title: Employment Equity Act 55 of 1998 (as enacted, LawCodex)
+    locator: s7(1)
+    url: https://github.com/LawCodex/za/blob/HEAD/acts/1998/
+    file: med-e2/lc-1998-55-employment-equity.txt
+    quote: (a) legislation permits or requires the testing; or
+    currency: s7 unamended (ME16).
+  knock_on:
+  - Same file as KE08.
+  confidence: high
+- id: KE08
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: 'Hiring-review eval case-03: HPCSA certification of psychometric tests no longer required by EEA s8'
+  verdict: confirmed
+  law: EEA s8 prohibits psychological testing and similar assessments unless the test has been scientifically shown to be valid and reliable, can be applied fairly to all employees and is not biased against any employee or group. The HPCSA-certification requirement (s8(d), added by Act 47 of 2013) was deleted by s2 of Act 4 of 2022 with effect from 1 January 2025.
+  edits:
+  - path: jurisdictions/za/evals/employment-legal/hiring-review/case-03-ee-obligations.yaml
+    line: 30
+    current: |2-
+        relevant to the inherent requirements of the job.  The employer must
+        ensure the assessment instrument is validated for the South African
+        context and certified by the Health Professions Council of South Africa
+        (HPCSA).  As a designated employer, the company must also comply with
+    proposed: |2-
+        relevant to the inherent requirements of the job.  The employer must
+        ensure the assessment instrument is valid, reliable, fair and unbiased
+        in the South African context.  HPCSA certification is no longer an EEA
+        requirement: s8(d) was deleted from 1 January 2025 (Act 4 of 2022).
+        As a designated employer, the company must also comply with
+  sources:
+  - title: Employment Equity Amendment Act 47 of 2013 (as enacted, LawCodex)
+    locator: s4, adding s8(d)
+    url: https://github.com/LawCodex/za/blob/HEAD/acts/2013/
+    file: med-e2/lc-2013-47-employment-equity-amendment.txt
+    quote: “(d) has been certified by the Health Professions Council of South Africa established by section 2 of the Health Professions Act, 1974 (Act No. 56 of 1974), or any other body which may be authorised by law to certify those tests or assessments.”.
+    currency: 'History: the requirement the eval note reflects.'
+  - title: Employment Equity Amendment Act 4 of 2022 (as enacted, LawCodex)
+    locator: s2, amending s8
+    url: https://github.com/LawCodex/za/blob/HEAD/acts/2022/
+    file: med-e2/lc-2022-4-employment-equity-amendment.txt
+    quote: Section 8 of the principal Act is hereby amended by the insertion of the word “and” at the end of paragraph (b), the substitution for the expression “; and” at the end of paragraph (c) of a full stop and the deletion of paragraph (d).
+    currency: In force from 1 January 2025 (Proclamation 231 of 2024, below). No later amendment of s8 found.
+  - title: Proclamation Notice 231 of 2024, GG 51684, 28 November 2024
+    locator: commencement of Act 4 of 2022
+    url: https://www.gov.za/documents/notices/employment-equity-amendment-act-4-2022-commencement-28-nov-2024
+    file: med-e2/proc231.txt
+    quote: "determine 1 January 2025 \n                             as the date on which sections 1,8, 14, 15A, 16, 20, 21,27, 36, 37, 42, 53, 64A and \n                             Schedule 4 of the Employment Equity Amendment Act, No. 4 of 2022 shall come \n                             into operation."
+    currency: The proclamation lists the principal-Act section numbers the Amendment Act amends; s8 is among them (also relied on by ME15).
+  - title: Employment Equity Act 55 of 1998 (as enacted, LawCodex)
+    locator: s8
+    url: https://github.com/LawCodex/za/blob/HEAD/acts/1998/
+    file: med-e2/lc-1998-55-employment-equity.txt
+    quote: has been scientifically shown to be valid and reliable; ( h) can be applied fairly to all employees; and (c) is not biased against any employee or group.
+    currency: The three requirements that remain after the 2022 deletion (OCR '( h)' is (b)).
+  knock_on:
+  - hiring.md:110-118 already states the three remaining s8 requirements with no HPCSA reference; no overlay change needed.
+  - 'Adjacent, not changed: the same note (:28-30) says a psychometric assessment ''may be justifiable if it is relevant to the inherent requirements of the job''; that is not an s8 criterion (s8 is validity, reliability, fairness and lack of bias).'
+  confidence: high
+- id: KE09
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: '''BCEA ss9-16'' shorthand for the earnings-threshold exclusion'
+  verdict: confirmed
+  law: The s6(3) determination excludes employees earning above the threshold from BCEA ss9-12, 14-16, 17(2) and 18(3) only; s13 and the rest of Chapter Two (ss6-18, 'Regulation of working time') still apply. Separately, s6(1) excludes senior managerial employees, sales staff who travel to customers and regulate their own hours, and employees working less than 24 hours a month from Chapter Two except s7.
+  edits:
+  - path: jurisdictions/za/employment-legal/topics/policy-and-handbook.md
+    line: 90
+    current: '| **Working hours and overtime** | BCEA ss9-16 | Applicable to employees below the earnings threshold. Include compressed week and shift arrangements if applicable. |'
+    proposed: '| **Working hours and overtime** | BCEA Chapter Two (ss6-18) | Employees earning above the earnings threshold are excluded from ss9-12, 14-16, 17(2) and 18(3) only; senior managers, travelling sales staff and employees working less than 24 hours a month are excluded from Chapter Two except s7 (s6(1)). Include compressed week and shift arrangements if applicable. |'
+  - path: jurisdictions/za/employment-legal/topics/leave-and-conditions.md
+    line: 156
+    current: '## Working time (BCEA ss9-16)'
+    proposed: '## Working time (BCEA Chapter Two)'
+  sources:
+  - *id002
+  - title: Basic Conditions of Employment Act 75 of 1997 (as enacted, LawCodex)
+    locator: s6(1)
+    url: https://github.com/LawCodex/za/blob/HEAD/acts/1997/
+    file: b2a/lc-1997-75-basic-conditions-of-employment.txt
+    quote: |-
+      This Chapter. except section 7, does not apply to-
+
+      (a) senior managerial employees;
+    currency: s6 not amended (gov.za amendment list; headings of every amending Act read).
+  - title: Basic Conditions of Employment Act 75 of 1997 (as enacted, LawCodex)
+    locator: Chapter Two heading
+    url: https://github.com/LawCodex/za/blob/HEAD/acts/1997/
+    file: b2a/lc-1997-75-basic-conditions-of-employment.txt
+    quote: CHAPTER TWO Regulation of working time Application of this Chapter
+    currency: Chapter Two runs from s6 to s18; Chapter Three (leave) starts at s19.
+  knock_on:
+  - jurisdictions/za/ARCHITECTURE.md:173, 184 illustrate the YAML pattern with 'excluded from ss9-16, 17(2), 18(3)' (illustration only; could read 'ss9-12, 14-16, 17(2), 18(3)').
+  - bcea.yaml earnings_threshold* effect text ('certain BCEA protections including overtime, meal intervals, and compressed working week') is loose but not wrong; not changed.
+  - The leave-and-conditions heading change could break an anchor link; none found by grep in the repo.
+  confidence: high
+- id: KE10
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: Protected Disclosures Act protects workers as well as employees since 2017
+  verdict: confirmed
+  law: 'Since 2 August 2017 (Act 5 of 2017) the PDA protects ''workers'' as well as employees: independent contractors, consultants and agents who work for or assist in the business of an employer or client, and people placed with a client by a temporary employment service. No employee or worker may be subjected to occupational detriment by his or her employer for a protected disclosure (s3); an employer acting with a client''s authority or knowledge is jointly and severally liable with the client (s3A). A disclosure may concern the conduct of the employer or of its employees or workers.'
+  edits:
+  - path: jurisdictions/za/employment-legal/topics/investigation-privilege.md
+    line: 82
+    current: The Protected Disclosures Act 26 of 2000 (PDA) protects employees who make disclosures of information about improprieties in the workplace from **occupational detriment**. The PDA is South Africa's whistleblower protection statute.
+    proposed: The Protected Disclosures Act 26 of 2000 (PDA) protects employees and, since 2017, **workers** (independent contractors, consultants and agents, and people placed with a client by a temporary employment service) who make disclosures of information about improprieties in the workplace from **occupational detriment**. The PDA is South Africa's whistleblower protection statute.
+  - path: jurisdictions/za/employment-legal/topics/investigation-privilege.md
+    line: 88
+    current: '| **No victimisation** | An employee who makes a protected disclosure may not be subjected to any occupational detriment by the employer.'
+    proposed: '| **No victimisation** | An employee or worker who makes a protected disclosure may not be subjected to any occupational detriment by his or her employer (PDA s3); where the employer acts with a client''s authority or knowledge, employer and client are jointly and severally liable (s3A).'
+  - path: jurisdictions/za/employment-legal/topics/investigation-privilege.md
+    line: 95
+    current: 'A disclosure of information regarding any **impropriety** committed or about to be committed by the employer or an employee, including:'
+    proposed: 'A disclosure of information regarding any **impropriety** committed or about to be committed by the employer or an employee or worker of the employer, including:'
+  sources:
+  - title: Protected Disclosures Act 26 of 2000 (Justice consolidation)
+    locator: s1 'worker'
+    url: https://www.justice.gov.za/legislation/acts/2000-026.pdf
+    file: b2a/jus-2000-026/jus-2000-026.txt
+    quote: |-
+      'worker' means-
+         (a)   any person who works or worked for another person or for the State; or
+         (b)   any other person who in any manner assists or assisted in carrying on or conducting or conducted the business of
+      an employer or client,
+      as an independent contractor, consultant, agent; or
+         (c)   any person who renders services to a client while being employed by a temporary employment service.
+    currency: Consolidation downloaded 29 May 2025; definition added by Act 5 of 2017 (wef 2 August 2017). The Protected Disclosures Bill 2026 is not law (approved item E05).
+  - title: Protected Disclosures Act 26 of 2000 (Justice consolidation)
+    locator: s3
+    url: https://www.justice.gov.za/legislation/acts/2000-026.pdf
+    file: b2a/jus-2000-026/jus-2000-026.txt
+    quote: |-
+      No employee or worker may be subjected to any occupational detriment by his or her employer on account, or partly on
+      account, of having made a protected disclosure.
+    currency: Substituted by Act 5 of 2017.
+  - title: Protected Disclosures Act 26 of 2000 (Justice consolidation)
+    locator: s3A
+    url: https://www.justice.gov.za/legislation/acts/2000-026.pdf
+    file: b2a/jus-2000-026/jus-2000-026.txt
+    quote: |-
+      Where an employer, under the express or implied authority or with the knowledge of a client, subjects an employee or a
+      worker to an occupational detriment, both the employer and the client are jointly and severally liable.
+    currency: Inserted by Act 5 of 2017.
+  - title: Protected Disclosures Act 26 of 2000 (Justice consolidation)
+    locator: s1 'disclosure'
+    url: https://www.justice.gov.za/legislation/acts/2000-026.pdf
+    file: b2a/jus-2000-026/jus-2000-026.txt
+    quote: |-
+      'disclosure' means any disclosure of information regarding any conduct of an employer, or of an employee or of a
+      worker of that employer, made by any employee or worker
+    currency: Substituted by Act 5 of 2017.
+  knock_on:
+  - Line 88 edit replaces only the first sentence of the row; the occupational-detriment list after it is unchanged (it omits the 2017 additions such as denial of appointment and civil claims for breach of confidentiality, covered by 'any other adverse treatment').
+  - Line 91 (approved E05) is untouched.
+  - 'watchlist: Protected Disclosures Bill 2026 (already flagged by E05).'
+  confidence: high
+- id: KE11
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: 'Employment cold-start: BCEA leave minimum is parental leave under Van Wyk, not 4 months'' maternity'
+  verdict: confirmed
+  law: From 3 October 2025, pending remedial legislation, Van Wyk v Minister of Employment and Labour [2025] ZACC 20 reads BCEA s25 as giving a single parent, or the only employed parent, at least four consecutive months' parental leave; where both parents are employed they share four months and ten days. The BCEA does not require the employer to pay it; payment of parental benefits is left to the UIF Act.
+  edits:
+  - path: employment-legal/skills/cold-start-interview/SKILL.md
+    line: 245
+    current: '> 8. **Are your leave entitlements at BCEA minimums or above?** (BCEA minimums: 21 days annual leave, 30 days sick leave per 3-year cycle, 3 days family responsibility leave, 4 months unpaid maternity leave.)'
+    proposed: '> 8. **Are your leave entitlements at BCEA minimums or above?** (BCEA minimums: 21 days annual leave, 30 days sick leave per 3-year cycle, 3 days family responsibility leave, and, from 3 October 2025 under the Van Wyk interim regime, 4 consecutive months'' unpaid parental leave (4 months and 10 days shared where both parents are employed).)'
+  - path: employment-legal/skills/cold-start-interview/SKILL.md
+    line: 247
+    current: '>    - Above minimums — briefly, what''s different? (e.g., "25 days annual leave, full-pay maternity for 4 months")'
+    proposed: '>    - Above minimums — briefly, what''s different? (e.g., "25 days annual leave, full-pay parental leave for 4 months")'
+  sources:
+  - title: Van Wyk and Others v Minister of Employment and Labour [2025] ZACC 20
+    locator: order para 5(a), reading in s25(1)
+    url: https://www.concourt.org.za/
+    file: u-e/vanwyk.txt
+    quote: "(b)     the only employed party in a parental relationship, is entitled \n                                                         to at least four consecutive months’ parental leave."
+    currency: Decided 3 October 2025; reading-in applies pending remedial legislation (order para 5); declaration suspended 36 months (para 4). The same judgment was relied on by UE06; bcea.yaml parental_leave_2025 records no remedial Act; a Perplexity search (Dec 2026) found only the draft Labour Law Amendment Bill, 2025 (GG 54220, 26 February 2026), not yet tabled (law-firm and HR reports, Nov 2026).
+  - title: Van Wyk and Others v Minister of Employment and Labour [2025] ZACC 20
+    locator: order para 5(a), reading in s25(4A)
+    url: https://www.concourt.org.za/
+    file: u-e/vanwyk.txt
+    quote: "(4A)    If both parties to a parental relationship are employed, the parties are \n                                                 entitled in the aggregate to four months and ten days’ parental leave,"
+    currency: As above.
+  - title: Van Wyk and Others v Minister of Employment and Labour [2025] ZACC 20
+    locator: order para 5(a), reading in s25(7)
+    url: https://www.concourt.org.za/
+    file: u-e/vanwyk.txt
+    quote: "(7)     The payment of parental benefits will be determined by the Minister \n                                               subject to the provisions of the Unemployment Insurance Act, 2001"
+    currency: As above.
+  - title: Van Wyk and Others v Minister of Employment and Labour [2025] ZACC 20
+    locator: cover page
+    url: https://www.concourt.org.za/
+    file: u-e/vanwyk.txt
+    quote: 'Decided on:          03 October 2025'
+    currency: Date of the order.
+  knock_on:
+  - Matches leave-and-conditions.md:98-109 and bcea.yaml parental_leave_2025; no other change.
+  - employment-legal/skills/cold-start-interview/SKILL.md is the plugin skill, but this question is ZA-only text (as ME11 noted for line 283).
+  - docs/superpowers plan line 1678-1680 repeats the old text (historical; leave).
+  confidence: high
+- id: KE12
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: 'Corporate diligence: ''60-day minimum for large-scale retrenchments'' left as is'
+  verdict: rejected
+  law: With a facilitator, notice of termination may not be given until 60 days after the s189(3) notice (LRA s189A(7)(a)); without one, a dispute may not be referred until 30 days after that notice and notice of termination follows the s64(1)(a) period (s189A(8)). The Constitutional Court reads both tracks as requiring 60 days from the s189(3) notice before dismissal notices may issue (Industrial Oleo para 51, obiter for s189A(8)).
+  sources:
+  - title: NUMSA v Industrial Oleo Chemical Products [2026] ZACC 22
+    locator: para 51
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/3cb7ba0d-7723-4c87-806e-f796fdd9f643/content
+    file: emp/cc-oleo/cc-oleo.txt
+    quote: "The result is that under both subsections a period of 60 days must elapse from the employer’s \nsection 189(3) notice before the employer may issue dismissal notices"
+    currency: Constitutional Court, 29 May 2026 (approved item E04 relied on the same paragraph).
+  - title: NUMSA v Industrial Oleo Chemical Products [2026] ZACC 22
+    locator: fn 2, quoting s189A(7)
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/3cb7ba0d-7723-4c87-806e-f796fdd9f643/content
+    file: emp/cc-oleo/cc-oleo.txt
+    quote: If a facilitator is appointed in terms of subsection (3) or (4), and 60 days have elapsed from the date on which notice was given in terms of section 189(3)
+    currency: Current s189A(7) (E04).
+  - title: NUMSA v Industrial Oleo Chemical Products [2026] ZACC 22
+    locator: fn 33, quoting s189A(8)(a)
+    url: https://collections.concourt.org.za/server/api/core/bitstreams/3cb7ba0d-7723-4c87-806e-f796fdd9f643/content
+    file: emp/cc-oleo/cc-oleo.txt
+    quote: "a party may not refer a dispute to a council or the [CCMA] unless a period of 30 days \nhas lapsed from the date on which notice was given in terms of section 189(3)"
+    currency: Current s189A(8)(a) (E04).
+  knock_on:
+  - 'Reason for rejecting: the cell sits in a table that tells skills to suppress the US WARN Act, and the Constitutional Court itself says 60 days must elapse under both s189A tracks (para 51). On the text alone the no-facilitator track could be shorter if a certificate of non-resolution issues before 30 days from referral (s64(1)(a)(i)), but no source applying that was found; approved item E04 already gives the full rule in dismissal.md. Earlier notes conflict (E04: acceptable; X09: loose); this item sides with E04.'
+  - 'If the practitioner prefers precision anyway: replace ''(60-day minimum for large-scale retrenchments)'' with ''(s189A: no notice of termination until 60 days after the s189(3) notice if a facilitator is appointed; otherwise 30 days, then the s64(1)(a) conciliation period)''.'
+  confidence: medium

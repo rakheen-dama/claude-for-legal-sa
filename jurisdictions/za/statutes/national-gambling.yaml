@@ -5,18 +5,18 @@ source_url: "https://www.gov.za/documents/national-gambling-act"
 
 sections:
   gambling_game_definition:
-    ref: "National Gambling Act s1"
-    value: "a game or scheme for determining a winner by lot, chance, or both"
+    ref: "National Gambling Act s1 read with s5"
+    value: "a game played for consideration with a chance of a pay-out, whose result may be determined by skill, chance or both"
     effective_from: null
     effective_until: null
-    effect: "Defines a gambling game as any game, scheme, arrangement, system, or competition for determining a winner or allocation of a prize by lot, chance, or any other method of determining a result that includes an element of chance."
+    effect: "A gambling game is an activity played upon payment of any consideration, with the chance that the player might become entitled to or receive a pay-out, where the result might be determined by the skill of the player, the element of chance, or both; a bet placed in a casino on such an activity is included (s5(1)). A bet or wager with a bookmaker (other than in a casino), a totalisator bet and an amusement game are not gambling games (s5(2)). A pay-out is money or anything else of value won (s6)."
 
   closed_list_permitted_forms:
-    ref: "National Gambling Act s3"
-    value: "only casinos, bingo, betting, limited payout machines, and the national lottery are permitted"
+    ref: "National Gambling Act s3, s8"
+    value: "a gambling activity is unlawful unless licensed, permitted social gambling, or an informal bet"
     effective_from: null
     effective_until: null
-    effect: "Establishes a closed list of permitted gambling activities in South Africa limited to casinos, bingo, betting, limited payout machines (LPMs), and the national lottery; any form of gambling not on this list is prohibited."
+    effect: "Gambling activities are placing or accepting a bet or wager (s4(1)) or a totalisator bet (s4(2)), and making available for play or playing bingo or another gambling game (s5), or an amusement game where provincial law requires it to be licensed (s3). No person may engage in, conduct or make available a gambling activity except a licensed gambling activity, social gambling licensed or permitted under provincial law, or an informal bet not intended to be enforceable (s8). Lotteries, including the national lottery, are regulated by the Lotteries Act, not this Act (s2)."
 
   online_gambling_prohibition:
     ref: "National Gambling Act s11"

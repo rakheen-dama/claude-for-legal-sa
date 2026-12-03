@@ -153,7 +153,7 @@ Penalties from different regulators are independent and cumulative:
 |---|---|---|
 | NCC / Consumer Tribunal | R1m or 10% annual turnover | CPA s112 |
 | Information Regulator | Administrative fine up to R10m (s109); on conviction, fine (by ratio, currently up to R400 000) or imprisonment up to 10 years, or both (s107(a)) | POPIA s107, s109; Adjustment of Fines Act s1(1)(a) |
-| Competition Commission / Tribunal | Up to 10% of annual turnover | Competition Act s59 |
+| Competition Commission / Tribunal | Up to 10% of annual turnover in, and exports from, SA (25% for a repeat) | Competition Act s59(2), (2A) |
 | NCR | De-registration + agreement void | NCA s57, s89 |
 | FSCA | Unlimited administrative penalties | Financial Sector Regulation Act s167 |
 | Criminal prosecution | Fines + imprisonment | Lotteries Act, Cybercrimes Act |

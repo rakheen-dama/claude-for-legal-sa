@@ -128,7 +128,7 @@ The audit requirement depends on the entity type and its **public interest score
 | State-owned company (SOC Ltd) | **Mandatory** audited AFS |
 | Company holding assets in a fiduciary capacity for unrelated persons above R5m | **Mandatory** audited AFS (Reg 28(2)(a)) |
 | Company with PI score of 350 or more, or at least 100 with internally compiled AFS | **Mandatory** audited AFS (Reg 28(2)(c)) |
-| Private company with PI score ≤ threshold | Independently reviewed AFS **or** FAS (CoR30.2) |
+| Any other company (no audit required by the Act, Reg 28 or the MOI, and none done voluntarily) | Independently reviewed AFS (Reg 29), unless every holder of, or of a beneficial interest in, its securities is also a director (s30(2A)); that exemption does not apply where Reg 28 requires an audit |
 | Close corporation | Depends on turnover and Reg 28 |
 
 ### Public interest score (Reg 26)
@@ -142,7 +142,7 @@ The PI score is calculated as:
 
 ### Financial Accountability Supplement (FAS)
 
-For entities below the audit threshold, the alternative to audited AFS is the **FAS** (Form CoR30.2). The FAS is a self-assessment form completed by the entity confirming basic financial information. It does not require independent verification.
+The **FAS** (Form CoR 30.2) is a filing with the annual return, not an alternative to an audit or independent review. A company required to be audited files its audited AFS with the annual return (Reg 30(2)); any other company may file audited or reviewed AFS instead (Reg 30(3)), and if it does not, must file the FAS (Reg 30(4)). The FAS is a self-assessment form completed by the entity confirming basic financial information. It does not require independent verification.
 
 ### 2024 Amendment — access to company records (NOT YET IN FORCE)
 

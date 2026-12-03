@@ -242,9 +242,9 @@ If the primary jurisdiction is NOT South Africa, continue with the US interview 
 
 **Leave and conditions:**
 
-> 8. **Are your leave entitlements at BCEA minimums or above?** (BCEA minimums: 21 days annual leave, 30 days sick leave per 3-year cycle, 3 days family responsibility leave, 4 months unpaid maternity leave.)
+> 8. **Are your leave entitlements at BCEA minimums or above?** (BCEA minimums: 21 days annual leave, 30 days sick leave per 3-year cycle, 3 days family responsibility leave, and, from 3 October 2025 under the Van Wyk interim regime, 4 consecutive months' unpaid parental leave (4 months and 10 days shared where both parents are employed).)
 >    - At BCEA minimums
->    - Above minimums — briefly, what's different? (e.g., "25 days annual leave, full-pay maternity for 4 months")
+>    - Above minimums — briefly, what's different? (e.g., "25 days annual leave, full-pay parental leave for 4 months")
 
 > 9. **Does your leave year run on the calendar year, employment anniversary, or something else?**
 

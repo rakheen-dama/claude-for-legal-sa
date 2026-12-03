@@ -265,13 +265,13 @@ The Competition Commission assesses the effect of every merger on the greater sp
 A replacement BEE shareholder is often included as a **condition precedent** to the transaction. Due diligence must verify:
 
 - The proposed replacement BEE shareholder qualifies as an HDP entity.
-- The ownership arrangement does not constitute **fronting** under B-BBEE Act s13F.
+- The ownership arrangement does not constitute **fronting** (B-BBEE Act s1, 'fronting practice'; offence under s13O(1)(d)).
 - The economic interest and voting rights of the BEE shareholder are genuine and meaningful.
 - There are no side agreements that dilute the BEE shareholder's interest or shift economic risk disproportionately.
 
 ### Fronting indicators
 
-The B-BBEE Act 46 of 2013, s13F, prohibits fronting practices. Indicators include:
+The B-BBEE Act 53 of 2003, as amended by Act 46 of 2013, makes knowingly engaging in a fronting practice an offence (s13O(1)(d)). Indicators include:
 
 - Nominee or token arrangements where the BEE shareholder has no meaningful participation.
 - Side agreements that guarantee returns to the BEE shareholder while eliminating downside risk.

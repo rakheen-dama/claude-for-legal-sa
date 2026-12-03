@@ -114,7 +114,7 @@ Before the LPC will recommend admission, a candidate attorney must demonstrate (
 
 ## 4. Community Service Obligations
 
-The LPA introduced mandatory community service for legal practitioners and candidates, effective from 1 January 2024.
+Regulations 4A and 4B under the LPA (GN R3778, GG 49104, made under s94(1)(j) read with s29) introduced mandatory community service for candidates and legal practitioners. They came into operation on publication on 11 August 2023. The LPC has postponed implementing them (notices of 5 December 2023 and 2 December 2024) and in July 2025 referred them back to the Department of Justice; confirm the LPC's current position before treating the hours as enforced.
 
 ### 4.1 Annual Requirements
 

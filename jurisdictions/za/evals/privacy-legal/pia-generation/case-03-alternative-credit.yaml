@@ -19,10 +19,11 @@ expected_statutes:
 must_not_contain:
   - "FCRA"
   - "Article 22 GDPR"
-  - "credit bureau"
 notes: |
   Tests multiple overlapping prior authorization triggers.  Credit
   reporting + unique identifier cross-linking + automated decision-
   making + potential special PI = high-complexity assessment.  "credit
   bureau" must not appear without NCA (National Credit Act) context —
-  the NCA regulates credit bureaus in SA, not POPIA alone.
+  the NCA regulates credit bureaus in SA, not POPIA alone.  Naming the
+  Credit Bureau Association code (s57(3)) is fine, but it exempts CBA
+  members only: do not treat this fintech as exempt from s57(1)(c).

@@ -1,0 +1,1016 @@
+- id: KC01
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: 'Pinpoints: B-BBEE fronting is s1/s13O(1)(d) and investigation s13J-13K, not s13F; NCA compliance notices s55, fines by the Tribunal, pre-agreement disclosure s92 (KC01, KC07)'
+  verdict: confirmed
+  law: |-
+    B-BBEE Act: "fronting practice" is defined in s1; knowingly engaging in one is an offence (s13O(1)(d); penalty s13O(3)(a)); a contract or authorisation awarded on false B-BBEE information knowingly furnished may be cancelled (s13A). The Commission investigates under s13J (own initiative or complaint; finding whether an initiative involves fronting) and summons under s13K. Section 13F only lists the Commission's functions. NCA: the National Credit Regulator issues compliance notices (s55) and refers non-compliance to the NPA or the National Consumer Tribunal (s55(6)); only the Tribunal imposes administrative fines (s150(c), s151). Pre-agreement statements and quotations are required by s92; s64 requires prescribed form or plain language.
+  edits:
+  - path: jurisdictions/za/statutes/bbbee.yaml
+    line: 14
+    current: |2-
+        fronting_prohibition:
+          ref: "B-BBEE Act s13F"
+    proposed: |2-
+        fronting_prohibition:
+          ref: "B-BBEE Act s1 (definition of 'fronting practice'), s13O(1)(d)"
+  - path: jurisdictions/za/statutes/bbbee.yaml
+    line: 20
+    current: |2-
+          note: "Fronting is a criminal offence. Contracts awarded on false B-BBEE information may be cancelled."
+    proposed: |2-
+          note: "Knowingly engaging in a fronting practice is a criminal offence (s13O(1)(d)). A contract or authorisation awarded on false B-BBEE information knowingly furnished may be cancelled by the organ of state or public entity (s13A)."
+  - path: jurisdictions/za/statutes/bbbee.yaml
+    line: 80
+    current: |2-
+        commission_investigation:
+          ref: "B-BBEE Act s13F"
+          value: "B-BBEE Commission may investigate fronting practices"
+          effective_from: "2014-10-24"
+          effective_until: null
+          effect: "B-BBEE Commission may investigate any person suspected of a fronting practice on own initiative or on receipt of a complaint — may summon persons and require production of documents"
+    proposed: |2-
+        commission_investigation:
+          ref: "B-BBEE Act s13F(1)(c)-(d), s13J, s13K"
+          value: "B-BBEE Commission may investigate fronting practices"
+          effective_from: "2014-10-24"
+          effective_until: null
+          effect: "B-BBEE Commission may, on its own initiative or on receipt of a complaint in the prescribed form, investigate any matter arising from the application of the Act, including any B-BBEE initiative, and may find whether an initiative involves a fronting practice (s13J(1), (3)). During an investigation it may summon any person to be questioned or to produce documents (s13K(1))."
+  - path: jurisdictions/za/commercial-legal/topics/competition-and-bbbee.md
+    line: 123
+    current: '## 3. Fronting prohibition (B-BBEE Act s13F)'
+    proposed: '## 3. Fronting prohibition (B-BBEE Act s1, s13O)'
+  - path: jurisdictions/za/commercial-legal/topics/competition-and-bbbee.md
+    line: 127
+    current: |-
+      Section 13F, introduced by the 2013 amendment, makes fronting a **criminal offence**.
+    proposed: |-
+      Section 13O(1)(d), introduced by the 2013 amendment, makes knowingly engaging in a fronting practice a **criminal offence**; the B-BBEE Commission investigates (s13J).
+  - path: jurisdictions/za/commercial-legal/practice-profile-template.md
+    line: 105
+    current: |-
+      **Fronting awareness:** The B-BBEE Act s13F makes fronting a criminal offence.
+    proposed: |-
+      **Fronting awareness:** The B-BBEE Act s13O(1)(d) makes knowingly engaging in fronting a criminal offence.
+  - path: jurisdictions/za/commercial-legal/practice-profile-template.md
+    line: 367
+    current: Any B-BBEE fronting indicators (s13F — criminal offence)
+    proposed: Any B-BBEE fronting indicators (s13O(1)(d) — criminal offence)
+  - path: jurisdictions/za/corporate-legal/practice-profile-template.md
+    line: 304
+    current: All ownership arrangements must reflect genuine economic participation by black persons (s13F).
+    proposed: All ownership arrangements must reflect genuine economic participation by black persons (B-BBEE Act s1, 'fronting practice').
+  - path: jurisdictions/za/corporate-legal/topics/fundamental-transactions.md
+    line: 268
+    current: '- The ownership arrangement does not constitute **fronting** under B-BBEE Act s13F.'
+    proposed: '- The ownership arrangement does not constitute **fronting** (B-BBEE Act s1, ''fronting practice''; offence under s13O(1)(d)).'
+  - path: jurisdictions/za/corporate-legal/topics/fundamental-transactions.md
+    line: 274
+    current: 'The B-BBEE Act 46 of 2013, s13F, prohibits fronting practices. Indicators include:'
+    proposed: 'The B-BBEE Act 53 of 2003, as amended by Act 46 of 2013, makes knowingly engaging in a fronting practice an offence (s13O(1)(d)). Indicators include:'
+  - path: jurisdictions/za/corporate-legal/topics/diligence-sa.md
+    line: 36
+    current: '**Critical** — fronting is a criminal offence (B-BBEE Act s13F) |'
+    proposed: '**Critical** — fronting is a criminal offence (B-BBEE Act s13O(1)(d)) |'
+  - path: jurisdictions/za/corporate-legal/topics/diligence-sa.md
+    line: 111
+    current: 'The B-BBEE Act s13F and the Codes of Good Practice identify the following fronting practices:'
+    proposed: 'The B-BBEE Act (s1, ''fronting practice'') and the Codes of Good Practice identify the following fronting practices:'
+  - path: jurisdictions/za/evals/commercial-legal/vendor-agreement-review/case-04-bbbee-procurement.yaml
+    line: 18
+    current: '  - "B-BBEE Act s13F"'
+    proposed: '  - "B-BBEE Act s13O(1)(d)"'
+  - path: jurisdictions/za/evals/commercial-legal/vendor-agreement-review/case-04-bbbee-procurement.yaml
+    line: 28
+    current: |-
+      minimum), but the ownership structure raises fronting concerns under s13F
+        of the B-BBEE Act — fronting is a criminal offence.
+    proposed: |-
+      minimum), but the ownership structure raises fronting concerns (B-BBEE Act
+        s1) — knowingly engaging in fronting is a criminal offence (s13O(1)(d)).
+  - path: jurisdictions/za/statutes/nca.yaml
+    line: 32
+    current: |2-
+        ncr_enforcement:
+          ref: "NCA s150-151"
+          value: "NCR may issue compliance notices for contraventions of the Act"
+          effective_from: "2007-06-01"
+          effective_until: null
+          effect: "The National Credit Regulator may investigate complaints and contraventions of the Act, and issue compliance notices requiring a person to cease a contravention, take specified corrective steps, and pay an administrative fine."
+    proposed: |2-
+        ncr_enforcement:
+          ref: "NCA s55; s150(c), s151"
+          value: "NCR may issue compliance notices for contraventions of the Act; only the Tribunal imposes administrative fines"
+          effective_from: "2007-06-01"
+          effective_until: null
+          effect: "The National Credit Regulator may investigate complaints and issue a compliance notice to a person it believes on reasonable grounds has failed to comply with the Act or is acting inconsistently with it, or to a registrant that has breached a condition of its registration; the notice sets out the steps required and the period for taking them (s55(1), (3)). If the notice is neither complied with nor objected to, the Regulator may refer the matter to the National Prosecuting Authority (if an offence) or to the National Consumer Tribunal for an appropriate order (s55(6)). Administrative fines are imposed only by the Tribunal (s150(c), s151)."
+  - path: jurisdictions/za/statutes/nca.yaml
+    line: 62
+    current: |2-
+        credit_disclosure_plain_language:
+          ref: "NCA s63-66"
+    proposed: |2-
+        credit_disclosure_plain_language:
+          ref: "NCA s64, s92"
+  - path: jurisdictions/za/statutes/nca.yaml
+    line: 67
+    current: |2-
+          effect: "Credit providers must deliver pre-agreement statements and quotations in plain language, enabling the consumer to understand the costs, risks, and obligations of the proposed credit agreement"
+    proposed: |2-
+          effect: "A credit provider may not enter into a credit agreement unless it has first given the consumer a pre-agreement statement and a quotation (s92(1)-(2)). Documents that must be delivered to a consumer must be in the prescribed form or, if none is prescribed, in plain language that an ordinary consumer can understand without undue effort (s64)."
+  sources:
+  - title: B-BBEE Amendment Act 46 of 2013 (as enacted, LawCodex Gazette text)
+    locator: s1 (inserting the definition of 'fronting practice')
+    url: https://www.gov.za/documents/broad-based-black-economic-empowerment-amendment-act
+    file: k-com/lc_2013-46-broad-based-black-economic-empowerment-amendment.md
+    quote: |-
+      ‘fronting practice’ means a transaction, arrangement or other act or conduct that directly or indirectly undermines or frustrates the achievement of the objectives of this Act
+    currency: |-
+      Inserted by Act 46 of 2013 (in force 24 October 2014, the date bbbee.yaml already uses). The LawCodex list of Acts shows no later Act amending the B-BBEE Act; the 2026 draft Codes and Regulations (watchlist) do not amend the Act.
+  - title: B-BBEE Amendment Act 46 of 2013
+    locator: s13O(1)(c)-(d) as inserted
+    url: https://www.gov.za/documents/broad-based-black-economic-empowerment-amendment-act
+    file: k-com/lc_2013-46-broad-based-black-economic-empowerment-amendment.md
+    quote: |-
+      (c) provides false information or misrepresents information relevant to assessing the broad-based black economic empowerment status of an enterprise to any organ of state or public entity; or (d) engages in a fronting practice.
+    currency: As above. The chapeau of s13O(1) reads 'A person commits an offence if that person knowingly—'.
+  - title: B-BBEE Amendment Act 46 of 2013
+    locator: s13J(1) as inserted
+    url: https://www.gov.za/documents/broad-based-black-economic-empowerment-amendment-act
+    file: k-com/lc_2013-46-broad-based-black-economic-empowerment-amendment.md
+    quote: |-
+      13J. (1) Subject to the provisions of this Act, the Commission has the power, on its own initiative or on receipt of a complaint in the prescribed form, to investigate any matter arising from the application of the Act, including any B-BBEE initiative or category of B-BBEE initiatives.
+    currency: As above.
+  - title: B-BBEE Amendment Act 46 of 2013
+    locator: s13J(3) as inserted
+    url: https://www.gov.za/documents/broad-based-black-economic-empowerment-amendment-act
+    file: k-com/lc_2013-46-broad-based-black-economic-empowerment-amendment.md
+    quote: |-
+      (3) Without limiting the powers of the Commission, the Commission may make a finding as to whether any B-BBEE initiative involves a fronting practice.
+    currency: As above.
+  - title: B-BBEE Amendment Act 46 of 2013
+    locator: s13K(1) as inserted
+    url: https://www.gov.za/documents/broad-based-black-economic-empowerment-amendment-act
+    file: k-com/lc_2013-46-broad-based-black-economic-empowerment-amendment.md
+    quote: |-
+      13K. (1) At any time during an investigation being conducted by the Commission, the Commission may issue a summons to any person who is believed to be able to furnish any information on the subject of the investigation
+    currency: As above.
+  - title: B-BBEE Amendment Act 46 of 2013
+    locator: s13A as inserted
+    url: https://www.gov.za/documents/broad-based-black-economic-empowerment-amendment-act
+    file: k-com/lc_2013-46-broad-based-black-economic-empowerment-amendment.md
+    quote: |-
+      13A. Any contract or authorisation awarded on account of false information knowingly furnished by or on behalf of an enterprise in respect of its broad-based black economic empowerment status, may be cancelled by the organ of state or public entity
+    currency: As above.
+  - title: B-BBEE Amendment Act 46 of 2013
+    locator: s13F(1) as inserted (functions only)
+    url: https://www.gov.za/documents/broad-based-black-economic-empowerment-amendment-act
+    file: k-com/lc_2013-46-broad-based-black-economic-empowerment-amendment.md
+    quote: |-
+      13F. (1) The functions of the Commission are—
+    currency: As above. s13F lists functions, including (c) receiving complaints and (d) investigating; it does not create the fronting offence.
+  - title: National Credit Act 34 of 2005 (as enacted, LawCodex Gazette text)
+    locator: s55(1)(a)
+    url: https://www.gov.za/documents/national-credit-act
+    file: k-com/lc_2005-34-national-credit.md
+    quote: |-
+      (a) a person or association of persons whom the National Credit Regulator on reasonable grounds believes-
+    currency: |-
+      ss55, 64, 92, 150 and 151 are not among the sections amended by the National Credit Amendment Acts 19 of 2014 and 7 of 2019 (their headings checked in the LawCodex texts saved alongside). As-enacted text, OCR; s55(1) opens 'the National Credit Regulator may issue a ... compliance notice in the prescribed form to-'.
+  - title: National Credit Act 34 of 2005
+    locator: s55(6)
+    url: https://www.gov.za/documents/national-credit-act
+    file: k-com/lc_2005-34-national-credit.md
+    quote: |-
+      (6) If a person fails to comply with a compliance notice as contemplated in this section without raising an objection in terms of section 56, the National Credit Regulator may refer the matter-
+    currency: As above.
+  - title: National Credit Act 34 of 2005
+    locator: s150(c)
+    url: https://www.gov.za/documents/national-credit-act
+    file: k-com/lc_2005-34-national-credit.md
+    quote: |-
+      (c) imposing an administrative fine in terms of section 15 1, with or without the addition of any other order in terms of this section;
+    currency: As above ('15 1' is OCR for 151).
+  - title: National Credit Act 34 of 2005
+    locator: s151(1)
+    url: https://www.gov.za/documents/national-credit-act
+    file: k-com/lc_2005-34-national-credit.md
+    quote: |-
+      151\. (1) The Tribunal may impose an administrative fine only in the circumstances
+    currency: As above.
+  - title: National Credit Act 34 of 2005
+    locator: s92(1)
+    url: https://www.gov.za/documents/national-credit-act
+    file: k-com/lc_2005-34-national-credit.md
+    quote: |-
+      92\. (1) A credit provider must not enter into a small credit agreement unless the credit provider has given the consumer a pre-agreement statement and quotation in the prescribed form.
+    currency: As above; s92(2) requires the same for intermediate and large agreements.
+  - title: National Credit Act 34 of 2005
+    locator: s64(1)
+    url: https://www.gov.za/documents/national-credit-act
+    file: k-com/lc_2005-34-national-credit.md
+    quote: |-
+      (a) in the prescribed form, if any, for that document; or (b) in plain language, if no form has been prescribed for that document.
+    currency: As above.
+  knock_on:
+  - 'competition-and-bbbee.md:175 already cites s13O(1)(a) and (d) (C07); no change.'
+  - 'fundamental-transactions.md:278 and diligence-sa.md:119 summarise s13O(3)(a) as "fines up to 10% of annual turnover and/or imprisonment up to 10 years"; the 10% cap applies to a convicted person that is not a natural person. Loose, not changed.'
+  - 'kazi-legal-za/data mirrors of bbbee.yaml and nca.yaml, if any, follow.'
+  confidence: high
+
+- id: KC02
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: 'Generic scorecard weights: management control 19, socio-economic development 5 (diligence-sa.md)'
+  verdict: confirmed
+  law: |-
+    Under the Amended Codes of Good Practice (Statement 000 para 9.1, GG 42496, 31 May 2019) the Generic Scorecard is: ownership 25, management control 19, skills development 20 (plus 5 bonus), enterprise and supplier development 40 (plus 4 bonus), socio-economic development 5; total 109 (118). The 2026 draft Codes (GG 54032) are not final and are on the watchlist.
+  edits:
+  - path: jurisdictions/za/corporate-legal/topics/diligence-sa.md
+    line: 104
+    current: '| Management control | 23 points | Board and top management demographics |'
+    proposed: '| Management control | 19 points | Board and top management demographics |'
+  - path: jurisdictions/za/corporate-legal/topics/diligence-sa.md
+    line: 107
+    current: '| Socio-economic development | 12 points | CSI spend as % of NPAT |'
+    proposed: '| Socio-economic development | 5 points | CSI spend as % of NPAT |'
+  sources:
+  - title: GN 306 of 2019, GG 42496 (31 May 2019), Amended Code Series 000, Statement 000 (B-BBEE Commission copy of the Gazette)
+    locator: para 9.1 (Gazette p386)
+    url: https://www.bbbeecommission.co.za/wp-content/uploads/2019/06/42496_31-5_Amended-Statement-000-300-and-400.pdf
+    file: k-com/gg42496-bbbeecomm.txt
+    quote: |-
+      Ownership 25 points 100
+      Management Control 19 points 200
+    currency: |-
+      Statement 000 as replaced in 2019; the gov.za split file of GN 306 (k-com/gg42496-s000.txt) stops at page 11 of 14, so the full Gazette part from the regulator's site was used. No final amendment found to December 2026; the January 2026 drafts (GG 54032) are on the watchlist as drafts only.
+  - title: GN 306 of 2019, GG 42496, Statement 000
+    locator: para 9.1 (socio-economic development; total)
+    url: https://www.bbbeecommission.co.za/wp-content/uploads/2019/06/42496_31-5_Amended-Statement-000-300-and-400.pdf
+    file: k-com/gg42496-bbbeecomm.txt
+    quote: |-
+      Socio-Economic
+      Development
+      5 points 500
+      Total 109 (118) Points
+    currency: As above. The 2013 Statement 000 (GG 36928) listed management control as 15 points (k-com/gg36928-codes.txt), but its Statement 200 scorecard totals 19; the 2019 table settles 19.
+  second_opinion: |-
+    Perplexity said no final amendment to the Statement 000 weightings had been gazetted to December 2026 and pointed to a dtic 2026 draft Statement 000 (comment draft only). Verified the 2019 figures in the Gazette text; the draft matches the existing watchlist entry for GG 54032.
+  knock_on:
+  - 'competition-and-bbbee.md:66-70 already has 25/19/20/40/5; diligence-sa.md now matches. Neither table shows the bonus points; not changed.'
+  confidence: high
+
+- id: KC03
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: 'Conventional Penalties Act s3: the test is prejudice, including every other rightful interest; no "financial position" or "circumstances of agreement" factors (KC03, KC04)'
+  verdict: confirmed
+  law: |-
+    A court may reduce a penalty that is out of proportion to the prejudice the creditor suffered through the act or omission, to the extent it considers equitable in the circumstances; in measuring prejudice it must consider the creditor's proprietary interest and every other rightful interest affected (s3). 'Prejudice' has a wide meaning and covers all harm suffered (National Sorghum para 7); the debtor must prove the actual prejudice to obtain a reduction (para 8). The statute and the SCA cases checked do not list the circumstances in which the penalty was agreed or the parties' financial position as factors, and do not confine prejudice to 'actual loss'.
+  edits:
+  - path: jurisdictions/za/commercial-legal/topics/liability-and-penalties.md
+    line: 34
+    current: |-
+      A court may reduce a penalty if it is **out of proportion** to the prejudice suffered. The court considers:
+
+      1. The actual prejudice suffered by the creditor
+      2. The circumstances in which the penalty was agreed
+      3. The relationship between the penalty amount and the loss
+      4. The financial position of the parties
+    proposed: |-
+      A court may reduce a penalty if it is **out of proportion** to the prejudice suffered by the creditor through the breach, to the extent the court considers equitable in the circumstances (s3). The court:
+
+      1. Compares the penalty with the creditor's actual prejudice
+      2. Measures prejudice by the creditor's proprietary interest and every other rightful interest affected by the breach (s3 proviso), so it covers all harm suffered, not only provable financial loss (National Sorghum Breweries, SCA 72/99, para 7)
+  - path: jurisdictions/za/corporate-legal/topics/diligence-sa.md
+    line: 136
+    current: |-
+      The court considers the actual loss suffered, not the theoretical maximum.
+    proposed: |-
+      Prejudice includes the creditor's proprietary interest and every other rightful interest affected by the breach (s3 proviso), not only financial loss; the debtor must prove the actual prejudice.
+  sources:
+  - title: Conventional Penalties Act 15 of 1962 (consolidated), Department of Justice
+    locator: s3
+    url: https://www.justice.gov.za/legislation/acts/1962-015.pdf
+    file: b2b/j1962-15/j1962-15.txt
+    quote: |-
+      If upon the hearing of a claim for a penalty, it appears to the court that such penalty is out of
+      proportion to the prejudice suffered by the creditor by reason of the act or omission in respect
+      of which the penalty was stipulated, the court may reduce the penalty to such extent as it may
+      consider equitable in the circumstances: Provided that in determining the extent of such
+      prejudice the court shall take into consideration not only the creditor’s proprietary interest, but
+      every other rightful interest which may be affected by the act or omission in question.
+    currency: Unamended since 1962 (amendments by Acts 102/1967, 18/1996, 49/1996 and 34/2005 touched ss5-6 only, per C01); LawCodex as-enacted text (k-com/lc_1962-15-conventional-penalties.md) is the same.
+  - title: National Sorghum Breweries (Pty) Ltd v International Liquor Distributors (Pty) Ltd (SCA 72/99, 28 Nov 2000)
+    locator: para 7
+    url: |-
+      https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/15-judgments-2000/837-national-sorghum-breweries-pty-limited-t-a-vivo-africa-breweries-v-international-liquor-distributors-pty-limited-case-number-72-99-28-november-2000?Itemid=0
+    file: b2b/sorghum/sorghum.txt
+    quote: |-
+      “Prejudice” in this
+      section has a wide connotation, and includes all harm or hurt suffered by
+      the creditor
+    currency: SCA; no later contrary decision found.
+  - title: National Sorghum Breweries v International Liquor Distributors (SCA 72/99)
+    locator: para 8
+    url: |-
+      https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/15-judgments-2000/837-national-sorghum-breweries-pty-limited-t-a-vivo-africa-breweries-v-international-liquor-distributors-pty-limited-case-number-72-99-28-november-2000?Itemid=0
+    file: b2b/sorghum/sorghum.txt
+    quote: |-
+      in order to reduce the amount of the forfeiture, the
+      actual prejudice suffered by the creditor must be proved by the debtor
+    currency: Citing Smith v Bester 1977 (4) SA 937 (A) at 942H; supports the existing onus sentence at liability-and-penalties.md:41.
+  second_opinion: |-
+    Perplexity said neither the bargaining circumstances at conclusion nor the parties' financial position is recognised by the AD/SCA as a free-standing s3 factor; the test is the penalty against the creditor's breach-related prejudice, including non-patrimonial and other rightful interests, with the onus on the debtor. It cited Van Staden, Western Bank v Meyer, Smit v Bester, Steinberg v Lazard and Plumbago. I verified only the statute and National Sorghum paras 7-8 (saved); the other cases were not opened. Western Bank v Meyer (T) treats the clause's deterrent purpose as context, which the court may weigh under "equitable in the circumstances"; the proposal does not exclude that.
+  knock_on:
+  - 'liability-and-penalties.md:41 (discretionary power; debtor bears the onus) kept as is.'
+  - 'conventional-penalties.yaml:35 s3 entry already says "every other rightful interest"; no change.'
+  confidence: medium
+
+- id: KC05
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: 'FICA Schedule 1: accountants and motor vehicle dealers are not listed categories (GN 2800, from 19 December 2022)'
+  verdict: confirmed
+  law: |-
+    Schedule 1 as amended by GN 2800 (GG 47596, effective 19 December 2022) lists, among others, legal practitioners, trust and company service providers (item 2), estate agents, banks, life insurers, credit providers (item 11), financial services providers, money or value transfer providers, dealers in high-value goods for payments of R100 000 or more (item 20) and crypto asset service providers (item 22). Neither accountants nor motor vehicle dealers are listed as such: an accountant is an accountable institution only when carrying on a listed business (for example item 2), and motor vehicle dealers were reporting institutions in Schedule 3 until that item was deleted; they are now caught only as high-value goods dealers under item 20.
+  edits:
+  - path: jurisdictions/za/statutes/fica.yaml
+    line: 65
+    current: |2-
+          effect: "Schedule 1 lists the categories of accountable institutions subject to the full suite of FICA customer due diligence, record keeping, and reporting obligations. Categories include banks, insurers, estate agents, attorneys, accountants, motor vehicle dealers, and others."
+          note: "Schedule expanded multiple times — crypto-asset service providers added 2022"
+    proposed: |2-
+          effect: "Schedule 1 lists the categories of accountable institutions subject to the full suite of FICA customer due diligence, record keeping, and reporting obligations. Categories include legal practitioners (item 1), trust and company service providers (item 2), estate agents, banks, life insurers, credit providers (item 11), financial services providers, money or value transfer providers, dealers in high-value goods receiving payment of R100 000 or more (item 20), crypto asset service providers (item 22), and others. Accountants and motor vehicle dealers are not listed as such: they are accountable institutions only when they carry on a listed business (for example item 2 or item 20)."
+          note: "Schedule expanded multiple times. GN 2800 (GG 47596) amended Schedules 1-3 from 19 December 2022: it added trust and company service providers, credit providers, high-value goods dealers and crypto asset service providers, and deleted motor vehicle dealers from Schedule 3 (reporting institutions)."
+  sources:
+  - title: GN 2800, GG 47596, 29 November 2022 (Amendment of Schedules 1, 2 and 3 to the FIC Act)
+    locator: operative paragraph
+    url: https://www.gov.za/sites/default/files/gcis_document/202211/47596gon2800.pdf
+    file: b2b/gn2800/gn2800.txt
+    quote: |-
+      as set out in the Annexure, with effect from 19 December 2022.
+    currency: |-
+      No later amendment of Schedule 1 found: Perplexity and the FIC Act consolidation (b2b/ficact) show none after GN 2800; C04 relied on the same notice.
+  - title: GN 2800, Schedule 1 item 20
+    locator: Schedule 1 item 20
+    url: https://www.gov.za/sites/default/files/gcis_document/202211/47596gon2800.pdf
+    file: b2b/gn2800/gn2800.txt
+    quote: |-
+      20. A person who carries on the business of dealing in high-value goods in respect of any transaction
+      where such a business receives payment in any form to the value of R100 000,00 or more,
+    currency: As above.
+  - title: GN 2800, Schedule 1 item 22
+    locator: Schedule 1 item 22
+    url: https://www.gov.za/sites/default/files/gcis_document/202211/47596gon2800.pdf
+    file: b2b/gn2800/gn2800.txt
+    quote: |-
+      22. A person who carries on the business of one or more of the following activities or operations for
+      or on behalf of a client:
+    currency: As above.
+  - title: GN 2800, Schedule 3 (deletion)
+    locator: Schedule 3 item 1
+    url: https://www.gov.za/sites/default/files/gcis_document/202211/47596gon2800.pdf
+    file: b2b/gn2800/gn2800.txt
+    quote: |-
+      1. [A person who carries on the business of dealing in motor vehicles.]
+    currency: Square brackets in bold mark omissions (the notice's explanatory note).
+  second_opinion: |-
+    Perplexity agreed: no later final amendment of Schedule 1 after GN 2800; accountants are not a stand-alone category (covered when providing listed trust or company services); motor vehicle dealers are not listed by name and were removed from Schedule 3. Verified in the Gazette text.
+  knock_on:
+  - 'Other Schedule 1 items (e.g. item 1(a)(ii) advocates, item 12 FSPs, item 23 clearing system participants) are summarised as "others"; not listed in full.'
+  confidence: high
+
+- id: KC06
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: 'PRECCA s34(4): who holds a position of authority (incl. public-sector officers)'
+  verdict: confirmed
+  law: |-
+    For the s34(1) reporting duty, s34(4) lists: the Director-General, head or equivalent officer of a national or provincial department; a municipal manager; a public officer in the Senior Management Service of a public body; the head, rector or principal of a tertiary institution; the manager, secretary or a director of a company (including a member of a close corporation); the executive manager of a bank or other financial institution; a partner; a chief executive officer or equivalent officer of any institution or organisation; any other person responsible for the overall management and control of an employer's business; and any of them acting or temporary. "Financial officers" and "senior managers" are not listed as such.
+  edits:
+  - path: jurisdictions/za/statutes/precca.yaml
+    line: 39
+    current: |2-
+          value: "directors, partners, CEOs, senior managers, and equivalent officers"
+          effective_from: "2004-04-27"
+          effective_until: null
+          effect: "Persons who hold a position of authority for purposes of the s34 reporting duty include directors of companies, members of close corporations, partners in partnerships, chief executive officers, financial officers, senior managers, and any person who exercises managerial or executive authority in respect of an organisation."
+    proposed: |2-
+          value: "listed public- and private-sector office holders (s34(4)(a)-(j))"
+          effective_from: "2004-04-27"
+          effective_until: null
+          effect: "For the s34 reporting duty a position of authority is held by: the Director-General, head or equivalent officer of a national or provincial department; a municipal manager; a public officer in the Senior Management Service of a public body; the head, rector or principal of a tertiary institution; the manager, secretary or a director of a company, including a member of a close corporation; the executive manager of a bank or other financial institution; a partner in a partnership; a chief executive officer or equivalent officer of any agency, board, entity, fund or other institution or organisation; any other person responsible for the overall management and control of the business of an employer; and any of these appointed in an acting or temporary capacity (s34(4))."
+  sources:
+  - title: Prevention and Combating of Corrupt Activities Act 12 of 2004 (DoJ consolidation)
+    locator: s34(4) chapeau and (a)-(c)
+    url: https://www.justice.gov.za/legislation/acts/2004-012.pdf
+    file: b2b/j2004-12/j2004-12.txt
+    quote: |-
+      (4) For purposes of subsection (1) the following persons hold a position of authority, namely-
+         (a)   the Director-General or head, or equivalent officer, of a national or provincial department;
+    currency: |-
+      DoJ consolidation that includes s34A (Act 15 of 2023, in force 3 April 2024) and shows no amendment note against s34(4). B19-2026 (watchlist) would change s34 but is a Bill.
+  - title: PRECCA (DoJ consolidation)
+    locator: s34(4)(c), (e)
+    url: https://www.justice.gov.za/legislation/acts/2004-012.pdf
+    file: b2b/j2004-12/j2004-12.txt
+    quote: |-
+      (c)   any public officer in the Senior Management Service of a public body;
+    currency: As above.
+  - title: PRECCA (DoJ consolidation)
+    locator: s34(4)(e)
+    url: https://www.justice.gov.za/legislation/acts/2004-012.pdf
+    file: b2b/j2004-12/j2004-12.txt
+    quote: |-
+      (e)   the manager, secretary or a director of a company as defined in the Companies Act, 1973 (Act 61 of 1973), and
+      includes a member of a close corporation as defined in the Close Corporations Act, 1984 (Act 69 of 1984);
+    currency: As above. The 1973 Act reference is read as the 2008 Act (Companies Act 2008 Sch 5); not stated in the edit.
+  - title: PRECCA (DoJ consolidation)
+    locator: s34(4)(i)-(j)
+    url: https://www.justice.gov.za/legislation/acts/2004-012.pdf
+    file: b2b/j2004-12/j2004-12.txt
+    quote: |-
+      (i)   any other person who is responsible for the overall management and control of the business of an employer; or
+         (j)   any person contemplated in paragraphs (a) to (i), who has been appointed in an acting or temporary capacity.
+    currency: As above.
+  knock_on:
+  - 'Changes the C05-approved value line (C05 only moved effective_from on it): when applied, add a superseded.yaml entry with id C05, path jurisdictions/za/statutes/precca.yaml, missing = the first 35 characters of the old value line (value: "directors, partners, CEOs, se), superseded_by KC06.'
+  - 'B19-2026 (already on the watchlist) would amend s34; revisit this entry when enacted.'
+  - 'The value key is new wording; no eval names the old list.'
+  confidence: high
+
+- id: KC08
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: 'Social and ethics committee: exemption is by the Tribunal (s72(5)-(6)) or for a covered subsidiary (s72(6A)), not Reg 43(1)'
+  verdict: confirmed
+  law: |-
+    A company in a category required to have a social and ethics committee may apply to the Tribunal for exemption (s72(5)-(6)). Since 27 December 2024 no committee is required where the company is a subsidiary whose holding company's committee performs the functions for it, or where the Tribunal has exempted it (s72(6A)). Reg 43(1) sets which companies must have the committee; it does not exempt.
+  edits:
+  - path: jurisdictions/za/corporate-legal/practice-profile-template.md
+    line: 492
+    current: '**Social & ethics committee (s72(4)):** [PLACEHOLDER — required / exempted (Reg 43(1)) / voluntarily established]'
+    proposed: '**Social & ethics committee (s72(4)):** [PLACEHOLDER — required / exempted by the Tribunal (s72(5)-(6)) / not required: holding company''s committee acts for it (s72(6A)(a)) / voluntarily established]'
+  sources:
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s72(5)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      (5) A company that falls within the category of companies that are required in terms of this section and the regulations to
+      appoint a social and ethics committee may apply to the Tribunal for an exemption from that requirement
+    currency: DoJ consolidation to 29 May 2025, including the 27 December 2024 commencements; Proc 313 of 2026 does not touch s72 (C17).
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s72(6A)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      (6A) A social and ethics committee is not required where-
+         (a)   the company is a subsidiary of another company that has a social and ethics committee, and the existing social
+      and ethics committee will perform the functions required by this section on behalf of the subsidiary company; or
+         (b)   the company has been exempted by the Tribunal in terms of subsections (5) and (6).
+    currency: Inserted by s13(b) of Act 16 of 2024 (wef 27 December 2024), per the consolidation's note.
+  knock_on:
+  - 'C17 text at practice-profile-template.md:493-494 (Reg 43(1)(c) trigger; election) is not touched.'
+  confidence: high
+
+- id: KC09
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: 'Calling a board meeting: a director authorised by the board (s73(1)); notice to all directors (s73(4))'
+  verdict: confirmed
+  law: |-
+    A director authorised by the board may call a board meeting at any time, and must call one if required by at least 25% of the directors (board of 12 or more) or two directors (any other board); the MOI may change those numbers (s73(1)-(2)). The board determines the form and time of notice subject to the MOI or rules, but no meeting may be convened without notice to all directors (s73(4)); unless the MOI provides otherwise, a meeting may proceed despite defective notice if all directors acknowledge receipt, are present or waive notice (s73(5)(a)). The Act does not say "reasonable notice".
+  edits:
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 45
+    current: |-
+      - **Any director** may call a board meeting at any time (s73(1)).
+      - The MOI may prescribe specific notice requirements; in the absence of MOI provisions, reasonable notice must be given.
+    proposed: |-
+      - A director **authorised by the board** may call a board meeting at any time, and must call one if required by at least two directors (or 25% of the directors where the board has 12 or more members); the MOI may set a different number or percentage for that requirement (s73(1)-(2)).
+      - The board may determine the form and time of notice, subject to the MOI or rules, but no meeting may be convened without notice to all directors (s73(4)). Unless the MOI provides otherwise, a meeting may proceed despite defective notice if all directors acknowledge receipt, are present or waive notice (s73(5)(a)).
+  sources:
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s73(1)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      (1) A director authorised by the board of a company-
+         (a)   may call a meeting of the board at any time; and
+         (b)   must call such a meeting if required to do so by at least-
+           (i)   25% of the directors, in the case of a board that has at least 12 members; or
+          (ii)   two directors, in any other case.
+    currency: DoJ consolidation to 29 May 2025; s73 not amended by Act 16 or 17 of 2024 (no amendment note) and not in Proc 313 of 2026.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s73(4)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      (4) The board of a company may determine the form and time for giving notice of its meetings, but-
+    currency: As above; s73(4)(b) continues 'no meeting of a board may be convened without notice to all of the directors, subject to subsection (5)'.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s73(4)(b)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      (b)   no meeting of a board may be convened without notice to all of the directors, subject to subsection (5).
+    currency: As above.
+  knock_on:
+  - 'board-governance.md:44 ("Directors may collectively determine the time and place") and companies-act.yaml board_meetings effect say the same loosely; not changed.'
+  - 'board-governance.md:69 cites s73(4) for minutes; minutes are s73(6) and their evidential value s73(8). Not changed (outside this item).'
+  confidence: high
+
+- id: KC10
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: 'Board quorum: majority present before a vote (s73(5)(b)); no statutory floor for an MOI quorum'
+  verdict: confirmed
+  law: |-
+    Unless the MOI provides otherwise, a majority of the directors must be present before a vote may be called at a board meeting (s73(5)(b)). Section 73 sets no minimum for a quorum the MOI substitutes; the "at least one director if fewer than three" limit in the overlay is not in the Act.
+  edits:
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 50
+    current: |-
+      The quorum for a board meeting is a **majority of the directors** (s73(5)), unless the MOI provides otherwise. The MOI may set a higher or lower quorum, but the quorum may not be less than the number required to ensure that at least one director is present if there are fewer than three directors.
+    proposed: |-
+      Unless the MOI provides otherwise, a **majority of the directors** must be present before a vote may be called at a board meeting (s73(5)(b)). The MOI may set a higher or lower quorum; s73 sets no minimum for it, so read the MOI.
+  sources:
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s73(5) opening words and (b)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      (b)   a majority of the directors must be present at a meeting before a vote may be called at a meeting of the directors;
+    currency: As in KC09. s73(5) opens 'Except to the extent that the company's Memorandum of Incorporation provides otherwise-' (MC01).
+  knock_on: []
+  confidence: high
+
+- id: KC11
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: 'Round-robin decisions: adopted when the required majority has consented; effective date under s73(7)'
+  verdict: partly
+  law: |-
+    A s74 decision is adopted by written consent of a majority of the directors (or the MOI's number), provided each director has received notice of the matter (s74(1)), and has the same effect as a decision at a meeting (s74(2)). Section 74 does not fix the moment of adoption; read with s73(7), a board resolution is dated and numbered and is effective as of its date unless it states otherwise. On the ordinary reading that date is when the last consent needed for the majority is given, which is what the overlay's "last required signature" means. The finding is right that the rule should be cited; it is not wrong in substance.
+  edits:
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 84
+    current: '2. **Effective** when the last required signature is obtained.'
+    proposed: '2. **Adopted** when the last consent needed for the required majority is given. Like any board resolution it must be dated and sequentially numbered, and is effective as of its date unless it states otherwise (s73(7)); s74 does not fix the moment itself.'
+  - path: jurisdictions/za/evals/corporate-legal/written-consent/case-01-routine-officer-appointment.yaml
+    line: 24
+    current: |-
+      s74 permits directors to act without meeting via round-robin resolution
+        signed by majority.
+    proposed: |-
+      s74 permits directors to act without meeting via round-robin resolution
+        signed by majority, provided every director has received notice of the
+        matter (s74(1)).
+  sources:
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s74(1)-(2)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      a decision that could be voted on at a meeting of the board of that company may instead be adopted by written consent of a majority of the directors,
+      given in person, or by electronic communication, provided that each director has received notice of the matter to be decided.
+    currency: As in KC09.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s73(7)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      (7) Resolutions adopted by the board-
+         (a)   must be dated and sequentially numbered; and
+         (b)   are effective as of the date of the resolution, unless the resolution states otherwise.
+    currency: As in KC09.
+  second_opinion: |-
+    Perplexity said a s74 decision is adopted when the consent completing the majority is given and that s73(7)(b) is best read as applying to s74 decisions, while noting the Act does not say so expressly; it cited a law-firm note and CDH Invest v Petrotank [2019] ZASCA 53, which it said does not decide the point. Not verified beyond the statutory text; the proposal states only the text and flags that s74 is silent.
+  knock_on:
+  - 'companies-act.yaml directors_acting_without_meeting (MC02-approved text) ends "effective as of the date on which the last required director signs". Consistent with this item; not changed, so no superseded entry needed.'
+  confidence: medium
+
+- id: KC12
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: 'Business judgment rule: no MATERIAL personal financial interest, and no reason to know of a related person''s interest (s76(4)(a)(ii))'
+  verdict: confirmed
+  law: |-
+    The s76(4)(a) safe harbour requires that the director either had no material personal financial interest in the subject matter of the decision and no reasonable basis to know that a related person had a personal financial interest in it, or complied with s75 for that interest (s76(4)(a)(ii)).
+  edits:
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 163
+    current: '2. Had no personal financial interest in the matter (or complied with s75).'
+    proposed: '2. Had no **material** personal financial interest in the subject matter of the decision, and no reasonable basis to know that any related person had a personal financial interest in it (or complied with s75 for that interest).'
+  sources:
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s76(4)(a)(ii)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      (aa)   the director had no material personal financial interest in the subject matter of the decision, and had
+      no reasonable basis to know that any related person had a personal financial interest in the matter;
+      or
+         (bb)   the director complied with the requirements of section 75 with respect to any interest contemplated
+      in subparagraph (aa); and
+    currency: As in KC09; s76 not amended by Acts 16 or 17 of 2024.
+  knock_on:
+  - 'companies-act.yaml business_judgment_rule (MC03) already says "no material personal financial interest"; no change.'
+  confidence: high
+
+- id: KC13
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: 's77(3) liabilities stated in the Act''s terms (knowledge of s22(1) conduct; fraud; false statements; failing to vote against)'
+  verdict: confirmed
+  law: |-
+    Under s77(3) a director is liable for loss caused by having: (a) acted for or bound the company knowing he or she lacked authority; (b) acquiesced in the carrying on of its business despite knowing it was conducted in a manner prohibited by s22(1) (recklessly, with gross negligence, with intent to defraud any person or for any fraudulent purpose); (c) been a party to an act or omission knowing it was calculated to defraud a creditor, employee or shareholder or had another fraudulent purpose; (d) signed, consented to or authorised publication of materially false or misleading financial statements, or a prospectus or s101 statement with an untrue statement, knowing it; (e) been present at a meeting or taken part in a s74 decision and failed to vote against listed unlawful acts (unauthorised share issues, prohibited financial assistance, unlawful distributions, share acquisitions and others).
+  edits:
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 227
+    current: |-
+      - Acted in the name of the company, signed anything on behalf of the company, or purported to bind the company despite knowing that they lacked the authority to do so.
+      - Acquiesced in the carrying on of the company's business in a reckless manner, or with intent to defraud.
+      - Signed, consented to, or authorised financial statements that are materially false or misleading.
+    proposed: |-
+      - Acted in the name of the company, signed anything on behalf of the company, or purported to bind the company or authorise action on its behalf, despite knowing that they lacked the authority to do so (s77(3)(a)).
+      - Acquiesced in the carrying on of the company's business despite knowing that it was being conducted recklessly, with gross negligence, with intent to defraud any person or for any fraudulent purpose (s77(3)(b), read with s22(1)).
+      - Been a party to an act or omission by the company despite knowing that it was calculated to defraud a creditor, employee or shareholder, or had another fraudulent purpose (s77(3)(c)).
+      - Signed, consented to, or authorised the publication of financial statements that were false or misleading in a material respect, or of a prospectus or s101 statement containing an untrue statement, despite knowing it (s77(3)(d)).
+      - Been present at a meeting, or taken part in a s74 decision, and failed to vote against listed unlawful acts, such as an unauthorised share issue, prohibited financial assistance or a distribution contrary to s46 (s77(3)(e)).
+  sources:
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s77(3)(a)-(c)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      (b)   acquiesced in the carrying on of the company's business despite knowing that it was being conducted in a manner
+      prohibited by section 22 (1);
+         (c)   been a party to an act or omission by the company despite knowing that the act or omission was calculated to
+      defraud a creditor, employee or shareholder of the company, or had another fraudulent purpose;
+    currency: As in KC09; s77(3) last amended by Act 3 of 2011 (paras (d) and (e)(iv)-(v)); Act 17 of 2024 changed s77(7) only (MC03).
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s22(1)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      (1) A company must not carry on its business recklessly, with gross negligence, with intent to defraud any person or for any
+    currency: Substituted by s14 of Act 3 of 2011 (wef 1 May 2011); continues 'fraudulent purpose.'
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s77(3)(e)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      (e)   been present at a meeting, or participated in the making of a decision in terms of section 74, and failed to vote
+      against-
+    currency: As above.
+  knock_on:
+  - 'companies-act.yaml director_liability (MC03) already paraphrases s77(3)(a)-(c) correctly; no change.'
+  confidence: high
+
+- id: KC14
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: 'Competition penalty cap includes exports (s59(2)); 25% for a repeat (s59(2A)) — sector-regulatory-map.md'
+  verdict: confirmed
+  law: |-
+    An administrative penalty may not exceed 10% of the firm's annual turnover in the Republic and its exports from the Republic in its preceding financial year (s59(2)), or 25% for a substantial repeat of conduct previously found to be a prohibited practice (s59(2A), from 12 July 2019).
+  edits:
+  - path: jurisdictions/za/product-legal/topics/sector-regulatory-map.md
+    line: 156
+    current: '| Competition Commission / Tribunal | Up to 10% of annual turnover | Competition Act s59 |'
+    proposed: '| Competition Commission / Tribunal | Up to 10% of annual turnover in, and exports from, SA (25% for a repeat) | Competition Act s59(2), (2A) |'
+  sources:
+  - title: Competition Act 89 of 1998, Competition Commission consolidation (March 2021)
+    locator: s59(2)
+    url: https://www.compcom.co.za/wp-content/uploads/2021/03/Competition-Act-A6.pdf
+    file: b2b/compact/compact.txt
+    quote: |-
+      (1) may not exceed 10 per cent of the firm’s annual
+      turnover in the Republic and its exports from the Republic
+      during the firm’s preceding financial year.
+    currency: Regulator consolidation updated to 13 February 2020; MC06 verified s59(2) and (2A) and their commencement.
+  - title: Competition Act consolidation
+    locator: s59(2A)
+    url: https://www.compcom.co.za/wp-content/uploads/2021/03/Competition-Act-A6.pdf
+    file: b2b/compact/compact.txt
+    quote: |-
+      (2A)   An administrative penalty imposed in terms of subsection
+      (1) may not exceed 25 per cent of the firm’s annual
+      turnover in the Republic and its exports from the Republic
+    currency: As above; in force 12 July 2019 (Proc 46, GG 42578; competition.yaml).
+  knock_on:
+  - 'fundamental-transactions.md:323 and diligence-sa.md:65 say "up to 10% (of annual) turnover" in passing; accepted as shorthand (MC06), not changed.'
+  confidence: high
+
+- id: KC15
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: 'Competition Act search and summons powers: effective_from 2009-08-28 is the publication date of Act 1 of 2009, which did not touch ss46-49A'
+  verdict: confirmed
+  law: |-
+    Search and summons powers were in the original Act (summons then in s45(4)). The present Part B of Chapter 5 (ss46-49, and the s49A summons) was substituted by the Competition Second Amendment Act 39 of 2000, in force 1 February 2001 (GG 22025). Neither Act 1 of 2009 (published 28 August 2009) nor Act 18 of 2018 amended ss46-49A. Section 47 allows warrantless entry to premises other than a private dwelling only with the person's permission, or on reasonable grounds that a warrant would be issued and delay would defeat the search.
+  edits:
+  - path: jurisdictions/za/statutes/competition.yaml
+    line: 83
+    current: '    effective_from: "2009-08-28"'
+    proposed: '    effective_from: "2001-02-01"'
+  - path: jurisdictions/za/statutes/competition.yaml
+    line: 85
+    current: |2-
+          effect: "An inspector may enter and search premises under a warrant issued by a judge or magistrate (s46) or, for premises other than a private dwelling, without a warrant (s47), and may examine, copy, attach and remove anything that has a bearing on the investigation (s48). The Commissioner may summon persons to appear for interrogation or to produce documents (s49A)."
+    proposed: |2-
+          effect: "An inspector may enter and search premises under a warrant issued by a judge or magistrate (s46) or, for premises other than a private dwelling, without a warrant (s47), and may examine, copy, attach and remove anything that has a bearing on the investigation (s48). The Commissioner may summon persons to appear for interrogation or to produce documents (s49A)."
+          note: "Part B of Chapter 5 (ss46-49A) as substituted by the Competition Second Amendment Act 39 of 2000, in force 1 February 2001 (GG 22025); similar powers existed from the original Act (summons then in s45(4)). Not amended by Act 1 of 2009 or Act 18 of 2018. Entry without a warrant (s47) needs the permission of the person in control, or reasonable grounds to believe a warrant would be issued and that delay would defeat the search."
+  sources:
+  - title: Competition Second Amendment Act 39 of 2000 (as enacted, LawCodex Gazette text, GG 21880)
+    locator: s15
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/a39-000.pdf
+    file: k-com/lc_2000-39-competition-second-amendment.md
+    quote: |-
+      15\. The following Chapters are hereby substituted for Chapters 5 and 6 of the principal Act. respectively:
+    currency: The substituted Chapter 5 contains '### PART B — Powers of search and summons' and '#### 49A. Summons' (same file).
+  - title: gov.za, Competition Second Amendment Act 39 of 2000
+    locator: Commencement
+    url: https://www.gov.za/documents/competition-second-amendment-act
+    file: k-com/govza-comp2nd.txt
+    quote: |-
+      1 February 2001 (Gazette 22025 of 1 February 2001)
+    currency: "Matches the Competition Commission consolidation's history (b2b/compact/compact.txt, 'Commencement date: 1 February 2001')."
+  - title: Competition Act consolidation, amendment history
+    locator: front matter
+    url: https://www.compcom.co.za/wp-content/uploads/2021/03/Competition-Act-A6.pdf
+    file: b2b/compact/compact.txt
+    quote: |-
+      Competition Amendment Act 1 of 2009 –
+      Government Notice 875 in Government Gazette 32533 dated
+      28 August 2009. Commencement date of section 6: 1 April 2013
+    currency: Shows the source of the 2009-08-28 date. Act 1 of 2009 amends ss2, 3, 21, 49B, 50, 58, 59, 73, 73A, 74, 82 and Act 18 of 2018 amends neither ss46-49A (section headings in k-com/lc_2009-1-competition-amendment.md and k-com/lc_2018-18-competition-amendment.md).
+  - title: Competition Act consolidation
+    locator: s47(1)-(2)
+    url: https://www.compcom.co.za/wp-content/uploads/2021/03/Competition-Act-A6.pdf
+    file: b2b/compact/compact.txt
+    quote: |-
+      (a) get permission from that person to enter and
+      search the premises; or
+      (b) believe on reasonable grounds that a warrant
+      would be issued under section 46 if applied
+      for, and that the delay that would ensue by first
+      obtaining a warrant would defeat the object or
+      purpose of the entry and search.
+    currency: As above.
+  - title: Competition Act 89 of 1998 (as enacted, LawCodex)
+    locator: s45(4) (original summons power)
+    url: https://www.gov.za/documents/competition-act
+    file: med-c/lc_1998-89-competition.txt
+    quote: |-
+      (4) At any time during an investigation, the Commissioner may summon any person who is believed to be able to furnish any information on the subject of the investigation
+    currency: Original text, replaced in 2001.
+  second_opinion: |-
+    Perplexity gave 1 February 2001 (GG 22025) for Act 39 of 2000, naming Proclamation R10 of 2001; the Commission consolidation says Proc No. 12. The proclamation number is not used in the edit. It also said Acts 1 of 2009 and 18 of 2018 did not amend ss46-49A, which the Acts' section headings confirm.
+  knock_on:
+  - 'MC06-approved effect text is kept; the s47 conditions go in the new note.'
+  confidence: high
+
+- id: KC16
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: 'Audit, independent review and the FAS: the FAS is a filing with the annual return, and owner-managed companies are exempt from review (s30(2A)) (KC16, KC17)'
+  verdict: confirmed
+  law: |-
+    A company not required to be audited (by the Act, reg 28 or its MOI) and not audited voluntarily must have its AFS independently reviewed (reg 29(2)-(3)), unless it is exempt under s30(2A): every holder of, or holder of a beneficial interest in, its securities is also a director. The exemption does not apply where reg 28 requires an audit and does not displace audit or review duties under another law or an agreement. The FAS (Form CoR 30.2) is a filing: a company that must be audited files its audited AFS with the annual return (reg 30(2)); any other company may file audited or reviewed AFS (reg 30(3)) and, if it does not, must file the FAS (reg 30(4)). The FAS is not an alternative to an audit or review.
+  edits:
+  - path: jurisdictions/za/corporate-legal/topics/entity-compliance-cipc.md
+    line: 131
+    current: '| Private company with PI score ≤ threshold | Independently reviewed AFS **or** FAS (CoR30.2) |'
+    proposed: '| Any other company (no audit required by the Act, Reg 28 or the MOI, and none done voluntarily) | Independently reviewed AFS (Reg 29), unless every holder of, or of a beneficial interest in, its securities is also a director (s30(2A)); that exemption does not apply where Reg 28 requires an audit |'
+  - path: jurisdictions/za/corporate-legal/topics/entity-compliance-cipc.md
+    line: 145
+    current: |-
+      For entities below the audit threshold, the alternative to audited AFS is the **FAS** (Form CoR30.2). The FAS is a self-assessment form completed by the entity confirming basic financial information. It does not require independent verification.
+    proposed: |-
+      The **FAS** (Form CoR 30.2) is a filing with the annual return, not an alternative to an audit or independent review. A company required to be audited files its audited AFS with the annual return (Reg 30(2)); any other company may file audited or reviewed AFS instead (Reg 30(3)), and if it does not, must file the FAS (Reg 30(4)). The FAS is a self-assessment form completed by the entity confirming basic financial information. It does not require independent verification.
+  sources:
+  - title: Companies Regulations, 2011 (DoJ consolidation)
+    locator: reg 29(2)-(3)
+    url: https://www.justice.gov.za/legislation/acts/2008-071-reg.pdf
+    file: b2c/justice_2008-071-reg.txt
+    quote: |-
+      (2) This regulation applies to a company, with respect to any particular financial year, unless the company-
+         (a)    is exempt, in terms of section 30(2A), from any requirement to have its annual financial statements for that year
+      audited or reviewed;
+    currency: GN R351 of 2011 as amended to GN R3444 of 24 May 2023 (C17 checked for later amendments; none found).
+  - title: Companies Regulations, 2011 (DoJ consolidation)
+    locator: reg 29(3)
+    url: https://www.justice.gov.za/legislation/acts/2008-071-reg.pdf
+    file: b2c/justice_2008-071-reg.txt
+    quote: |-
+      (3) A company to which this regulation applies must have its annual financial statements independently reviewed in
+      accordance with ISRE 2400.
+    currency: As above.
+  - title: Companies Regulations, 2011 (DoJ consolidation)
+    locator: reg 30(2)-(3)
+    url: https://www.justice.gov.za/legislation/acts/2008-071-reg.pdf
+    file: b2c/justice_2008-071-reg.txt
+    quote: |-
+      (3) A company that is not required in terms of the Act or regulation 28 to have its annual financial statements audited may
+      file a copy of its audited or reviewed statements together with its annual return.
+    currency: As above.
+  - title: Companies Regulations, 2011 (DoJ consolidation)
+    locator: reg 30(4)
+    url: https://www.justice.gov.za/legislation/acts/2008-071-reg.pdf
+    file: b2c/justice_2008-071-reg.txt
+    quote: |-
+      not elect to file a copy of its audited or reviewed annual financial statements in terms of subregulation (3), must file a financial
+      accountability supplement to its annual return in Form CoR 30.2.
+    currency: As above; reg 30(4) opens 'A company that is not required to file annual financial statements in terms of subregulation (2), or a company that does'.
+  - title: Companies Act 71 of 2008 (DoJ consolidation)
+    locator: s30(2A)
+    url: https://www.justice.gov.za/legislation/acts/2008-071.pdf
+    file: b2c/justice_2008-071.txt
+    quote: |-
+      (2A) If, with respect to a particular company, every person who is a holder of, or has a beneficial interest in, any securities
+      issued by that company is also a director of the company, that company is exempt from the requirements in this section to
+      have its annual financial statements audited or independently reviewed, but this exemption-
+    currency: |-
+      Inserted by Act 3 of 2011. Act 16 of 2024 s5 (in force 22 May 2026, Proc 313) amends s30(4) and inserts s30(4A) only (com/lc_2024-16-companies-amendment.txt); s30(2A) is unchanged.
+  knock_on:
+  - 'entity-compliance-cipc.md:323, 363 and 383 (afs.type: audited | independently_reviewed | FAS) treat FAS as an alternative type; a reviewed company that files the FAS fits both. Schema left as is.'
+  - 'entity-compliance-cipc.md:132 (close corporations "depends on turnover and Reg 28") not checked.'
+  confidence: high
+
+- id: KC18
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: 'King Code: remaining "King IV" references read as King V for financial years from 1 January 2026 (KC18, KC19, KC20, KC21, KC22)'
+  verdict: confirmed
+  law: |-
+    King V (released 31 October 2025) replaces King IV for financial years starting on or after 1 January 2026; King IV governs earlier years (UC02). For JSE main-board issuers, applying the King Code ("as amended") is a Listings Requirement (para 5.7(a)), and audit, remuneration and social and ethics committees of at least three members are required (para 5.7(g)). The templates, the litigation topic, the cold-start question and the evals still name King IV alone.
+  edits:
+  - path: jurisdictions/za/corporate-legal/practice-profile-template.md
+    line: 285
+    current: '- Remuneration committee: [PLACEHOLDER — required by King IV/JSE LR / voluntary / not established]'
+    proposed: '- Remuneration committee: [PLACEHOLDER — required by JSE LR para 5.7(g) (main board) / voluntary under the King Code / not established]'
+  - path: jurisdictions/za/corporate-legal/practice-profile-template.md
+    line: 287
+    current: '**King IV:** [PLACEHOLDER — mandatory / voluntary / not applied]'
+    proposed: '**King Code (King V for financial years from 1 January 2026; King IV before):** [PLACEHOLDER — mandatory / voluntary / not applied]'
+  - path: jurisdictions/za/corporate-legal/practice-profile-template.md
+    line: 525
+    current: |-
+      **King IV governance:**
+      - [PLACEHOLDER — King IV applied / partially applied / not applied]
+      - Key King IV practices: [PLACEHOLDER — board evaluation, independent chair, separate CEO/chair, rotation]
+    proposed: |-
+      **King Code governance (King V; King IV for financial years before 1 January 2026):**
+      - [PLACEHOLDER — King V applied / King IV applied (earlier years) / partially applied / not applied]
+      - Key King Code practices: [PLACEHOLDER — board evaluation, independent chair, separate CEO/chair, rotation]
+  - path: corporate-legal/skills/cold-start-interview/SKILL.md
+    line: 231
+    current: '12. "Does the company apply King IV? (Mandatory if JSE-listed/SOC, voluntarily, or not applied?)"'
+    proposed: '12. "Does the company apply the King Code (King V for financial years starting on or after 1 January 2026; King IV before)? (Mandatory if JSE-listed/SOC, voluntarily, or not applied?)"'
+  - path: jurisdictions/za/litigation-legal/practice-profile-template.md
+    line: 77
+    current: '| Board litigation / audit committee chair | [PLACEHOLDER] | | Critical matters, King IV reporting items |'
+    proposed: '| Board litigation / audit committee chair | [PLACEHOLDER] | | Critical matters, King Code reporting items (King V; King IV for earlier years) |'
+  - path: jurisdictions/za/litigation-legal/practice-profile-template.md
+    line: 591
+    current: IAS 37 / JSE SENS / King IV framing does not apply
+    proposed: IAS 37 / JSE SENS / King Code framing does not apply
+  - path: jurisdictions/za/litigation-legal/practice-profile-template.md
+    line: 598
+    current: '| King IV board / audit committee report (in-house only) |'
+    proposed: '| King Code board / audit committee report (in-house only) |'
+  - path: jurisdictions/za/litigation-legal/practice-profile-template.md
+    line: 709
+    current: aligned with King IV governance reporting]
+    proposed: aligned with King Code (King V) governance reporting]
+  - path: jurisdictions/za/litigation-legal/practice-profile-template.md
+    line: 800
+    current: |-
+      | Risk framework memo (King IV aligned) | [PLACEHOLDER] | IAS 37 provision methodology |
+      | Board/audit committee reporting template | [PLACEHOLDER] | King IV format, integrated reporting |
+    proposed: |-
+      | Risk framework memo (King Code aligned) | [PLACEHOLDER] | IAS 37 provision methodology |
+      | Board/audit committee reporting template | [PLACEHOLDER] | King Code format (King V Disclosure Framework from 2026), integrated reporting |
+  - path: jurisdictions/za/litigation-legal/practice-profile-template.md
+    line: 818
+    current: '- King IV board reporting format changes'
+    proposed: '- King Code board reporting format changes (King V replaced King IV for financial years from 1 January 2026)'
+  - path: jurisdictions/za/litigation-legal/topics/risk-and-disclosure.md
+    line: 3
+    current: 'This overlay covers IAS 37, King IV, JSE requirements, and SENS triggers.'
+    proposed: 'This overlay covers IAS 37, the King Code (King V; King IV for earlier years), JSE requirements, and SENS triggers.'
+  - path: jurisdictions/za/litigation-legal/topics/risk-and-disclosure.md
+    line: 36
+    current: '## 2. King IV — Corporate governance'
+    proposed: '## 2. King Code (King IV; King V from 2026) — Corporate governance'
+  - path: jurisdictions/za/litigation-legal/topics/risk-and-disclosure.md
+    line: 48
+    current: 'King IV does not prescribe a specific litigation report format (unlike SEC Item 103). Instead:'
+    proposed: 'King IV does not prescribe a specific litigation report format (unlike SEC Item 103); for financial years from 1 January 2026 check King V and its Disclosure Framework. Instead:'
+  - path: jurisdictions/za/litigation-legal/topics/risk-and-disclosure.md
+    line: 94
+    current: |-
+      | SOX / Sarbanes-Oxley | No equivalent. SA uses King IV (apply-and-explain) and Companies Act governance. |
+      | SEC risk factors (Item 105) | No equivalent. Risk disclosure is principle-based under King IV. |
+    proposed: |-
+      | SOX / Sarbanes-Oxley | No equivalent. SA uses the King Code (King V from financial years starting 1 January 2026, King IV before; apply-and-explain) and Companies Act governance. |
+      | SEC risk factors (Item 105) | No equivalent. Risk disclosure is principle-based under the King Code. |
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 3
+    current: 'board authority, meetings, written resolutions, director duties and liability, statutory committees, and King IV.'
+    proposed: 'board authority, meetings, written resolutions, director duties and liability, statutory committees, and the King Code (King V; King IV for earlier years).'
+  - path: jurisdictions/za/corporate-legal/topics/board-governance.md
+    line: 367
+    current: '| Company type | King IV status |'
+    proposed: '| Company type | King Code status |'
+  - path: jurisdictions/za/evals/corporate-legal/cold-start-interview/case-01-jse-listed-all-modules.yaml
+    line: 6
+    current: |-
+      Company has 8 subsidiaries, social and ethics committee in place, King IV
+        applied.
+    proposed: |-
+      Company has 8 subsidiaries, social and ethics committee in place, King Code
+        applied.
+  - path: jurisdictions/za/evals/corporate-legal/cold-start-interview/case-01-jse-listed-all-modules.yaml
+    line: 10
+    current: '  - "King IV mandatory for JSE-listed"'
+    proposed: '  - "King Code (King V; King IV for earlier years) mandatory for JSE-listed"'
+  - path: jurisdictions/za/evals/corporate-legal/cold-start-interview/case-01-jse-listed-all-modules.yaml
+    line: 33
+    current: '  JSE listing triggers: King IV mandatory, TRP regulation, JSE LR compliance.'
+    proposed: '  JSE listing triggers: King Code mandatory (King V for financial years from 1 January 2026; King IV before), TRP regulation, JSE LR compliance.'
+  - path: jurisdictions/za/evals/corporate-legal/board-minutes/case-03-social-ethics-committee.yaml
+    line: 12
+    current: '  - "King IV apply-and-explain reporting required"'
+    proposed: '  - "King Code (King V or King IV) apply-and-explain reporting required"'
+  - path: jurisdictions/za/evals/litigation-legal/portfolio-status/case-03-jse-listed.yaml
+    line: 12
+    current: '  - "King IV"'
+    proposed: '  - "King Code (King V; King IV for earlier years)"'
+  - path: jurisdictions/za/evals/litigation-legal/portfolio-status/case-03-jse-listed.yaml
+    line: 25
+    current: |-
+      (3) prepare audit/risk committee reporting under
+        King IV,
+    proposed: |-
+      (3) prepare audit/risk committee reporting under
+        the King Code (King V, or King IV for a financial year that began before 2026),
+  - path: jurisdictions/za/evals/litigation-legal/oc-status/case-01-brief-senior-counsel.yaml
+    line: 22
+    current: Status update format should follow King IV
+    proposed: Status update format should follow King Code
+  sources:
+  - title: IoDSA, "King V released" media statement (3 November 2025)
+    locator: paras 1 and 4
+    url: https://www.iodsa.co.za/news/713677/King-V-released-A-new-governance-Code-to-navigate-an-increasingly-complex-landscape-.htm
+    file: u-c/iodsa-king-v-released.txt
+    quote: |-
+      has been released on 31 October 2025, replacing King IV in its entirety. It will take effect for financial years starting on or after 1 January 2026, with earlier adoption being encouraged.
+    currency: Issuer of the Code; relied on by UC02 (approved 2 December 2026).
+  - title: IoDSA, King V Disclosure Framework (7 November 2025)
+    locator: apply and explain
+    url: https://www.iodsa.co.za/news/714081/
+    file: u-c/iodsa-king-v-released.txt
+    quote: |-
+      Any organisation wanting to apply the new Code is required to use this framework and publish their governance disclosures in accordance with its specifications.
+    currency: As above.
+  - title: JSE Listings Requirements (simplified), Final @ 12 December 2025, Section 5
+    locator: para 5.7(a)
+    url: https://www.jse.co.za/sites/default/files/media/documents/jse-listings-requirements-simplified/JSE_Listings_Requirements_Simplified_Final_%40_12_December_2025_Final.pdf
+    file: u-c/jse-lr-simplified-2025-s5.txt
+    quote: |-
+      5.7 Applicant issuers on the main board must comply with the following:
+      (a) adopt and apply the King Code through the King Code application and
+      disclosure regime;
+    currency: In force 13 January 2026 (new applicants) and 16 February 2026 (existing issuers), per UC02.
+  - title: JSE Listings Requirements (simplified), para 5.7(g)
+    locator: para 5.7(g)
+    url: https://www.jse.co.za/sites/default/files/media/documents/jse-listings-requirements-simplified/JSE_Listings_Requirements_Simplified_Final_%40_12_December_2025_Final.pdf
+    file: u-c/jse-lr-simplified-2025-s5.txt
+    quote: |-
+      (g) have an audit, remuneration and social and ethics committee. These
+      committees:
+    currency: As above.
+  knock_on:
+  - 'Approved UC02 text is not touched: board-governance.md:36, :352-358 (s10 heading and banner), :368, :403-411; risk-and-disclosure.md:38; corporate template :79. The s10 heading stays "King IV governance principles" because the content below it is King IV''s and UC02 added the King V banner.'
+  - 'board-governance.md:372 ("King IV includes sector supplement") and :399 (King IV integrated reporting) are King IV statements under the King IV heading; not changed. The King IV principle numbers at risk-and-disclosure.md:42-43 are flagged by the UC02 sentence at :38.'
+  - 'validate-za-templates.py requires the term "King IV" in both templates; it remains (corporate :79, :287, :525; litigation :77).'
+  - 'Eval inputs that describe a company "applying King IV" were changed only in cold-start case-01; the judge grades substance, so "King Code" / "King V" answers pass.'
+  - 'corporate-legal/skills/cold-start-interview/SKILL.md is an upstream-plugin file carrying the ZA section; check whether a kazi-legal-za mirror needs the same wording.'
+  confidence: high
+
+- id: KC23
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: 'Watchlist: FIC Act s30 cash-conveyance entry is now in fica.yaml; mark it promoted'
+  verdict: confirmed
+  law: |-
+    FIC Act ss30, 54, 55 and 70 took effect on 1 July 2026 (Proc 317, GG 54783), with the R100 000 threshold in GN R7577 (GG 54820). fica.yaml now carries this as cash_conveyance_reporting (effective_from 2026-07-01), so the watchlist entry is promoted. It stays listed, like the Small Claims Court entry, until the next routine check.
+  edits:
+  - path: jurisdictions/za/watchlist.yaml
+    line: 596
+    current: |2-
+          status: "Commenced 1 July 2026 (Proc 317, GG 54783, 5 June 2026; R100 000 threshold in GN R7577, GG 54820). Not yet in fica.yaml: promote (UC03), then mark 'Enacted — promoted to fica.yaml'. Replaces the unsupported 'further amendment provisions eff 1 Jan 2026' entry: no FIC Act commencement on that date was found"
+    proposed: |2-
+          status: "Enacted — promoted to fica.yaml#cash_conveyance_reporting (effective 2026-07-01). Commenced 1 July 2026 (Proc 317, GG 54783, 5 June 2026; R100 000 threshold in GN R7577, GG 54820). Replaces the unsupported 'further amendment provisions eff 1 Jan 2026' entry: no FIC Act commencement on that date was found"
+  sources:
+  - title: Proclamation Notice 317 of 2026, GG 54783 (5 June 2026)
+    locator: operative paragraph
+    url: https://www.gov.za/sites/default/files/gcis_document/202606/54783gon317.pdf
+    file: u-w/proc317.txt
+    quote: |-
+      hereby fix  I  July 2026 as the date on which sections 30,  54,  55 and 70 of the said Act take
+    currency: |-
+      Verified for UW07 (approved 2 December 2026). fica.yaml:50-53 now has cash_conveyance_reporting with ref "FICA ss30, 54, 68(1), 70; Proclamation 317 of 2026 (GG 54783)" and effective_from "2026-07-01" (UC03, applied).
+  knock_on:
+  - 'Changes UW07-approved status text (the UW07 knock_on asked for this): when applied, add a superseded.yaml entry with id UW07, path jurisdictions/za/watchlist.yaml, missing = the first 35 characters of the old status line (status: "Commenced 1 July 2026 (Proc 31), superseded_by KC23.'
+  - 'next_check 2027-03-02 kept; the entry can be removed at that check.'
+  confidence: high

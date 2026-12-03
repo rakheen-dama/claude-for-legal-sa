@@ -282,9 +282,9 @@ The log is per-plugin, not per-matter, so a cite verified for one matter doesn't
 **Statutory committees:**
 - Audit committee (s94): [PLACEHOLDER — required / not required / voluntarily established]
 - Social & ethics committee (s72(4)): [PLACEHOLDER — required / exempted / voluntarily established]
-- Remuneration committee: [PLACEHOLDER — required by King IV/JSE LR / voluntary / not established]
+- Remuneration committee: [PLACEHOLDER — required by JSE LR para 5.7(g) (main board) / voluntary under the King Code / not established]
 
-**King IV:** [PLACEHOLDER — mandatory / voluntary / not applied]
+**King Code (King V for financial years from 1 January 2026; King IV before):** [PLACEHOLDER — mandatory / voluntary / not applied]
 
 ---
 
@@ -301,7 +301,7 @@ The log is per-plugin, not per-matter, so a cite verified for one matter doesn't
 - Competition Commission "greater spread of ownership" condition
 - Government contract B-BBEE minimums at risk if level drops
 
-**Fronting risk:** All ownership arrangements must reflect genuine economic participation by black persons (s13F). Nominee arrangements, side agreements diluting economic interest, or structures where black persons do not meaningfully participate constitute fronting — a criminal offence.
+**Fronting risk:** All ownership arrangements must reflect genuine economic participation by black persons (B-BBEE Act s1, 'fronting practice'). Nominee arrangements, side agreements diluting economic interest, or structures where black persons do not meaningfully participate constitute fronting — a criminal offence.
 
 ---
 
@@ -489,7 +489,7 @@ When a skill doesn't know which matter is active and workspaces are enabled, it 
 **Board composition:** [PLACEHOLDER — executive / non-executive / independent split, lead independent director]
 **Committees:** [PLACEHOLDER — Audit (s94) / Social & Ethics (s72(4)) / Remuneration / Nominations / Risk / other]
 
-**Social & ethics committee (s72(4)):** [PLACEHOLDER — required / exempted (Reg 43(1)) / voluntarily established]
+**Social & ethics committee (s72(4)):** [PLACEHOLDER — required / exempted by the Tribunal (s72(5)-(6)) / not required: holding company's committee acts for it (s72(6A)(a)) / voluntarily established]
 - Required if public interest score above 500 in any two of the previous five years (Reg 43(1)(c)), or a listed public or state-owned company
 - Public/SOC: elected at each AGM (s72(9A)(a)); other companies: appointed annually by the board (s72(9A)(b))
 
@@ -522,9 +522,9 @@ When a skill doesn't know which matter is active and workspaces are enabled, it 
 - Signature block: [PLACEHOLDER — chairperson only / chairperson + company secretary]
 - Seed documents: [PLACEHOLDER — list of uploaded minutes used to learn format]
 
-**King IV governance:**
-- [PLACEHOLDER — King IV applied / partially applied / not applied]
-- Key King IV practices: [PLACEHOLDER — board evaluation, independent chair, separate CEO/chair, rotation]
+**King Code governance (King V; King IV for financial years before 1 January 2026):**
+- [PLACEHOLDER — King V applied / King IV applied (earlier years) / partially applied / not applied]
+- Key King Code practices: [PLACEHOLDER — board evaluation, independent chair, separate CEO/chair, rotation]
 
 **Annual governance cycle items:**
 - [PLACEHOLDER — e.g., annual financial statements approval, auditor appointment (s90), audit committee election (s94), social & ethics committee election (public/SOC, s72(9A)(a)) and report, solvency and liquidity tests, annual return filing]

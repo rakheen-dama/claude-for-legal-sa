@@ -1,0 +1,1030 @@
+- id: KF01
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: Trust records retention is LPC rule 54.9.1; community service regulations 4A and 4B commenced on 11 August 2023, not 1 January 2024
+  verdict: confirmed
+  law: |-
+    A firm must retain its accounting records and client files for at least seven years from the last entry (LPC rule 54.9.1); rule 54.10 is the separate duty to update and balance the records monthly. Regulations 4A and 4B (8 hours a year for candidate legal practitioners, 40 hours a year for practising legal practitioners) were inserted by GN R3778 (GG 49104, 11 August 2023) and came into operation on publication. The LPC has postponed implementing them (notices of 5 December 2023 and 2 December 2024) and on 21 July 2025 referred them back to the Department of Justice; no later notice was found.
+  edits:
+    - path: jurisdictions/za/statutes/lpc-rules.yaml
+      line: 123
+      current: |2-
+        trust_records_retention:
+            ref: "LPC Rule 54.10"
+      proposed: |2-
+        trust_records_retention:
+            ref: "LPC Rules 54.9.1, 54.10"
+    - path: jurisdictions/za/statutes/lpa.yaml
+      line: 25
+      current: |2-
+            ref: "LPA s29, Regulation 4B"
+            value: 40
+            unit: "hours per calendar year"
+            effective_from: "2024-01-01"
+            effective_until: null
+            effect: "Practising legal practitioners must complete 40 hours of community service or pro bono legal services per calendar year to maintain good standing with the LPC."
+            gazette_date: "2023-08-11"
+      proposed: |2-
+            ref: "LPA s29, Regulation 4B"
+            value: 40
+            unit: "hours per calendar year"
+            effective_from: "2023-08-11"
+            effective_until: null
+            effect: "Practising legal practitioners must complete 40 hours of community service or pro bono legal services per calendar year to maintain good standing with the LPC."
+            gazette_date: "2023-08-11"
+            note: "Regulation 4B was inserted by GN R3778 (GG 49104, 11 August 2023; republished unchanged as GN R3882, GG 49193, 25 August 2023) and came into operation on publication. The LPC postponed implementing regulations 4A and 4B (notices of 5 December 2023 and 2 December 2024) and on 21 July 2025 referred them back to the Department of Justice. Confirm the LPC's current position before treating the hours as enforced."
+    - path: jurisdictions/za/statutes/lpa.yaml
+      line: 34
+      current: |2-
+            ref: "LPA s29, Regulation 4A"
+            value: 8
+            unit: "hours per calendar year"
+            effective_from: "2024-01-01"
+      proposed: |2-
+            ref: "LPA s29, Regulation 4A"
+            value: 8
+            unit: "hours per calendar year"
+            effective_from: "2023-08-11"
+    - path: jurisdictions/za/statutes/lpa.yaml
+      line: 37
+      current: |2-
+            effect: "Candidate legal practitioners must complete 8 hours of community service per calendar year as a component of practical vocational training. Must be supervised by principal."
+            gazette_date: "2023-08-11"
+      proposed: |2-
+            effect: "Candidate legal practitioners must complete 8 hours of community service per calendar year as a component of practical vocational training. Must be supervised by principal."
+            gazette_date: "2023-08-11"
+            note: "Inserted by GN R3778 (GG 49104, 11 August 2023), in operation on publication. Implementation by the LPC postponed since December 2023; see community_service_practitioners."
+    - path: jurisdictions/za/legal-clinic/topics/clinic-regulatory-framework.md
+      line: 117
+      current: |2-
+        The LPA introduced mandatory community service for legal practitioners and candidates, effective from 1 January 2024.
+      proposed: |2-
+        Regulations 4A and 4B under the LPA (GN R3778, GG 49104, made under s94(1)(j) read with s29) introduced mandatory community service for candidates and legal practitioners. They came into operation on publication on 11 August 2023. The LPC has postponed implementing them (notices of 5 December 2023 and 2 December 2024) and in July 2025 referred them back to the Department of Justice; confirm the LPC's current position before treating the hours as enforced.
+  sources:
+    - title: South African Legal Practice Council Rules, GenN 401, GG 41781, 20 July 2018 (justice.gov.za)
+      locator: rule 54.9.1
+      url: https://www.justice.gov.za/legislation/notices/2018/20180720-gg41781_gen401_LPArules.pdf
+      file: k-cli/lpcrules/gen401.txt
+      quote: |-
+        54.9 A firm shall retain its accounting records, and all files and documents relating to
+        matters dealt with by the firm on behalf of clients:
+        54.9.1 for at least seven years from the date of the last entry recorded in each
+        particular book or other document of record or file;
+      currency: 'Gazetted rules as published. Justice notice lists 2018-2025 show amendments to rule 54.14.16 (2023) but none to 54.9 or 54.10; a 2026 IRBA guide (search result) still quotes rule 54.9.1 at seven years. lpc.org.za refused automated download (403), so the LPC consolidation was not opened.'
+    - title: Same
+      locator: rule 54.10
+      url: https://www.justice.gov.za/legislation/notices/2018/20180720-gg41781_gen401_LPArules.pdf
+      file: k-cli/lpcrules/gen401.txt
+      quote: |-
+        54.10 A firm shall update and balance its accounting records monthly and shall be
+        deemed to comply with this rule if, inter alia, its accounting records have been
+        written up by the last day of the following month.
+      currency: As above.
+    - title: GN R3778, GG 49104, 11 August 2023 (Legal Practice Act regulations amendment)
+      locator: reg 4B(2); item 4 (commencement)
+      url: https://www.justice.gov.za/legislation/notices/2023/20230811-gg49104rg11614gon3778-LPA-Regulations.pdf
+      file: k-cli/gon3778/gon3778.txt
+      quote: |-
+        (2) A practising legal practitioner must render community service
+        for at least 40 hours per annum.
+      currency: GN R3882 (GG 49193, 25 August 2023) republished the same text (compared line by line, k-cli/gon3882/gon3882.txt). No later amendment of regulation 4A or 4B in the Justice notice lists for 2024 and 2025; the 2026 list page returned 404.
+    - title: Same
+      locator: item 4, Commencement
+      url: https://www.justice.gov.za/legislation/notices/2023/20230811-gg49104rg11614gon3778-LPA-Regulations.pdf
+      file: k-cli/gon3778/gon3778.txt
+      quote: |-
+        4. These Regulations come into operation on the date of publication in the
+        Government Gazette.
+      currency: As above.
+    - title: LPC notice to legal practitioners and candidate legal practitioners, 5 December 2023 (LPC letterhead, hosted by De Rebus)
+      locator: Council resolution of 25 November 2023
+      url: https://www.derebus.org.za/wp-content/uploads/2023/12/Notice-to-legal-practitioners-and-candidate-legal-practitioners-Regulation-4A-4B.pdf
+      file: k-cli/lpcnotice/n20231205.txt
+      quote: |-
+        resolved to extend the date on which it
+        will implement Regulation 4A & 4B from 1 January 2024 to a date that will be communicated
+      currency: The LPC's own notice; lpc.org.za refused automated download.
+    - title: LPC notice to the legal profession, 2 December 2024
+      locator: postponement
+      url: https://www.derebus.org.za/wp-content/uploads/2024/12/Notice-to-the-Legal-profession-2-December-2024.pdf
+      file: k-cli/lpcnotice/n20241202.txt
+      quote: |-
+        the implementation of Regulations 4A and 4B, along with the
+        application of the guidelines, originally set for 1 January 2025, will be postponed
+      currency: Superseded in part by the 21 July 2025 notice below.
+    - title: LPC notice, Guidelines - Regulations 4A and 4B (Community Service), 21 July 2025
+      locator: referral to the Department
+      url: https://www.derebus.org.za/wp-content/uploads/2025/07/Notice-to-the-profession-Regulation-4A-AND-4B-21-July-2025.pdf
+      file: k-cli/lpcnotice/n20250721.txt
+      quote: |-
+        The Council has therefore referred the matter back to the Department of Justice and Correctional Services for further
+        consideration.
+      currency: De Rebus's list of LPC notices (saved as k-cli/lpcnotice/lpc-notices.txt, entries to 16 October 2026) shows no later notice on community service.
+  second_opinion: |-
+    Perplexity (ask, search) agreed that GN R3778 commenced on publication and found the LPC's December 2023 extension; it also surfaced a 3 September 2025 LPC notice (Studocu copy only, not opened) saying practitioners are exempt for 2024 and 2025, and an LPC report to the Minister (22 May 2026) describing 2025 "operationalization". Neither was verified in an official copy, so neither is relied on. On retention it found LPC/IRBA material quoting rule 54.9.1 (seven years); checked against the gazetted rules.
+  knock_on:
+    - 'kazi-legal-za/data/za/statutes/lpa.yaml and lpc-rules.yaml mirror these files: run python3 scripts/sync-kazi-knowledge.py after applying.'
+    - 'Not changed: clinic-regulatory-framework.md:123-125 cite "LPA s29(1)" and "LPC Guidelines reg 8.2.1" for the hours and a full-time clinic staff exemption; :208 cites an "LPC Practice Note on Community Service (January 2024)"; clinic-client-access.md:135 cites "LPC Guidelines Regulation 8.2.1". The hours are in regs 4A(2) and 4B(2); the LPC said on 21 July 2025 it will not publish guidelines, so these references look unsupported.'
+    - 'Not changed: lpa.yaml effect "to maintain good standing with the LPC" is not in reg 4B.'
+    - 'Watchlist need: LPC / Department of Justice outcome on regulations 4A and 4B (implementation date or amendment).'
+  confidence: high
+
+- id: KF02
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: Legal Aid SA means test (merges KF02, KF17) - 2026 amounts confirmed by Legal Aid SA; income is measured after tax, not gross
+  verdict: partly
+  law: |-
+    To qualify for legal aid, the applicant's gross monthly income less tax and net assets must fall within the means test (Legal Aid SA Regulations, GN R745 of 2017, reg 27(1)). In criminal matters the applicant's own net income counts; in civil matters the household's income after tax counts where the applicant has a spouse or is a member of a household (reg 27(2)-(4)). A higher combined asset limit applies where the applicant or household owns immovable property and lives in it (reg 27(5)-(6)). SASSA grants are not counted (reg 28(1)). The amounts rise each 1 April by CPI (reg 27(7), GN R680 of 2021). Legal Aid SA's own site confirms the 2026 figures UL07 applied: R9,400 (individual) and R10,200 (household) a month after tax, assets R173,300 / R812,800.
+  edits:
+    - path: jurisdictions/za/legal-clinic/topics/clinic-client-access.md
+      line: 13
+      current: |2-
+        - Eligibility is determined by a two-part test: household income (gross monthly income of the applicant and contributing household members) and assets (excluding a primary residence below a threshold)
+      proposed: |2-
+        - Eligibility is determined by a two-part test: monthly income **after income tax** (the applicant's own income in criminal matters; in civil matters the household's income where the applicant has a spouse or is a member of a household) and net assets, with a higher asset limit where the applicant or household owns the immovable property they live in (Legal Aid SA Regulations reg 27(1)-(6)). SASSA grants are not counted as income (reg 28(1))
+    - path: jurisdictions/za/statutes/legal-aid-sa.yaml
+      line: 36
+      current: |2-
+          means_test:
+            ref: "Legal Aid SA Regulations"
+            value: "Household income and asset thresholds determine eligibility"
+            effective_from: "2017-07-26"
+            effective_until: null
+            effect: "Legal aid applicants must meet a means test based on household income and assets. Thresholds are updated periodically by regulation."
+      proposed: |2-
+          means_test:
+            ref: "Legal Aid SA Regulations regs 27-28 (GN R745 of 2017, as amended by GN R680 of 2021)"
+            value: "Monthly income after income tax and net assets must fall within the means test thresholds"
+            effective_from: "2017-08-22"
+            effective_until: null
+            effect: "To qualify for legal aid in civil or criminal matters, the applicant's gross monthly income less tax and net assets must fall within the means test (reg 27(1)). In criminal matters the applicant's own net income counts, whether or not the applicant has a spouse or household; in civil matters the household's income after tax counts where the applicant has a spouse or is a member of a household (reg 27(2)-(4)). A higher asset limit applies where the applicant or household owns immovable property and lives in it (reg 27(5)-(6)). SASSA grants are not counted as income; maintenance and child support received are (reg 28(1)-(2)). The amounts increase each 1 April in line with CPI, rounded to the next R100 (reg 27(7))."
+  sources:
+    - title: Legal Aid SA, "How it works" (legal-aid.co.za), means test section
+      locator: Legal aid for individuals
+      url: https://legal-aid.co.za/how-it-works/
+      file: k-cli/la-how-it-works.txt
+      quote: |-
+        If you are employed, you must earn less than
+        R9,400.00
+        per month
+        after tax has been taken off.
+      currency: Legal Aid SA's live page, fetched 3 December 2026; figures match the 1 April 2026 revision.
+    - title: Same
+      locator: Legal aid for households
+      url: https://legal-aid.co.za/how-it-works/
+      file: k-cli/la-how-it-works.txt
+      quote: |-
+        R10,200.00
+        per month
+        . Again, we will only look at the amount that the household receives after tax has been taken off.
+      currency: As above.
+    - title: Same
+      locator: assets
+      url: https://legal-aid.co.za/how-it-works/
+      file: k-cli/la-how-it-works.txt
+      quote: |-
+        R812,800.00
+        . You must also only have the one house and you must live in it.
+      currency: As above (the page gives R173,300.00 for a household that does not own a house).
+    - title: Legal Aid South Africa Act Regulations, GN R745, GG 41005, 26 July 2017
+      locator: reg 27(1)
+      url: https://www.gov.za/sites/default/files/gcis_document/201707/41005rg10743gon745.pdf
+      file: k-cli/laregs2017/gon745.txt
+      quote: |-
+        applicant’s gross monthly income less tax and net assets must fall within the parameters set by
+        the means test contemplated in subregulations (2), (3), (4), (5) and (6) before legal aid may be
+        granted.
+      currency: Reg 27(1)-(6) not substituted by GN R498 of 2019 (amounts only, per Legal Aid SA's consolidation in search results) or GN R680 of 2021 (adds reg 27(7) only). No later amendment found in the Justice notice lists 2022-2025.
+    - title: Same
+      locator: reg 27(2)
+      url: https://www.gov.za/sites/default/files/gcis_document/201707/41005rg10743gon745.pdf
+      file: k-cli/laregs2017/gon745.txt
+      quote: |-
+        (2) An applicant who applies for legal aid for a criminal case and has a net
+        monthly income, after deduction of income tax, of R5 500 a month, or less, may qualify for legal
+        aid in that criminal case irrespective of whether the applicant has a spouse or is a member of a
+        household.
+      currency: Amount since raised (CPI, reg 27(7)); the after-tax basis is unchanged.
+    - title: Same
+      locator: reg 27(4)
+      url: https://www.gov.za/sites/default/files/gcis_document/201707/41005rg10743gon745.pdf
+      file: k-cli/laregs2017/gon745.txt
+      quote: |-
+        spouse or the applicant is a member of a household and whose household has a monthly
+        income, after deduction of income tax, of R6 000 a month or less, may qualify for legal aid for
+        that civil matter.
+      currency: As above.
+    - title: Same
+      locator: reg 27(6)
+      url: https://www.gov.za/sites/default/files/gcis_document/201707/41005rg10743gon745.pdf
+      file: k-cli/laregs2017/gon745.txt
+      quote: |-
+        owns immovable property and has net immovable assets and movable assets in value of up to
+        R500 000, may qualify for legal aid for a civil or criminal matter: Provided that the legal aid
+        applicant or the member of a household must physically reside in the immovable property
+      currency: As above.
+    - title: Same
+      locator: reg 28(1)
+      url: https://www.gov.za/sites/default/files/gcis_document/201707/41005rg10743gon745.pdf
+      file: k-cli/laregs2017/gon745.txt
+      quote: |-
+        28. (1) A grant paid by the South African Social Security Agency is not taken into
+        account in the calculation of income for purposes of the means test.
+      currency: As above.
+    - title: Same
+      locator: reg 40 (commencement)
+      url: https://www.gov.za/sites/default/files/gcis_document/201707/41005rg10743gon745.pdf
+      file: k-cli/laregs2017/gon745.txt
+      quote: |-
+        40. These regulations come into operation on 22 August 2017.
+      currency: Commencement clause.
+    - title: GN R680, GG 44936, 6 August 2021 (Legal Aid SA Regulations amendment)
+      locator: item 8, inserting reg 27(7)
+      url: https://www.justice.gov.za/legislation/notices/2021/20210806-gg44936rg11320gon680-LASA.pdf
+      file: k-cli/laregs2021/gon680.txt
+      quote: |-
+        “(7) The amounts contemplated in subregulations (2), (3), (4), (5) and (6) will
+        increase annually on 1 April on the basis of the Consumer Price Index, rounded off to the next
+        100.”.
+      currency: In force; no later amendment of reg 27 found.
+    - title: Legal Aid SA media statement, 2 April 2024 (amended means test)
+      locator: summary of thresholds
+      url: https://legal-aid.co.za/wp-content/uploads/2024/05/MEDIA-STATEMENT_Amended-Means-Test_effective-1-April-2024.pdf
+      file: k-cli/la2024/ms2024.txt
+      quote: |-
+        Legal Aid SA considers what applicants
+        earn, after tax, and own:
+      currency: Earlier year's statement, cited only for the after-tax basis.
+  second_opinion: |-
+    Perplexity search located the 2017 Regulations (gov.za), the 2021 amendment (justice.gov.za) and Legal Aid SA's own consolidation; all three show "gross monthly income less tax" / "after deduction of income tax". Verified in the saved gazette texts. Legal Aid SA's live page also gives R13,625 a month after tax for land matters, which the overlay does not mention.
+  knock_on:
+    - 'UL07 text (clinic-client-access.md:14 and legal-aid-sa.yaml means_test_thresholds_2026) is confirmed by Legal Aid SA''s own page and is not changed. Optional: replace the SAnews ref in means_test_thresholds_2026 with https://legal-aid.co.za/how-it-works/ and add the land-matters limit (R13,625); that would need a superseded.yaml entry for UL07.'
+    - 'legal-aid-sa.yaml civil_legal_aid_criteria also gives effective_from 2017-07-26 (gazette date); the Regulations commenced on 22 August 2017 (reg 40). Not changed.'
+    - 'No eval asserts gross income; no kazi mirror of legal-aid-sa.yaml.'
+  confidence: high
+
+- id: KF03
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: Asylum seeker visa, not permit; right to work is endorsed only after assessment (merges KF03, KF04)
+  verdict: confirmed
+  law: |-
+    Since 1 January 2020 (Refugees Amendment Act 11 of 2017) s22 provides for an asylum seeker visa allowing the holder to sojourn in the Republic temporarily, subject to conditions, extendable while the application is pending (s22(1), (4)); "asylum seeker permit" was replaced by "asylum seeker visa" throughout (s32 of Act 11 of 2017). The right to work is not automatic: it may not be endorsed if the applicant can sustain themselves and dependants for at least four months or is offered shelter and basic necessities by UNHCR or a charity (s22(6)-(8)); an assessment must precede any right to seek employment (Refugees Regulations reg 12(5)); the employer must lodge a letter of employment within 14 days, and the endorsement must be revoked if employment is not proved after six months (s22(9), (11)). Extension is under the Refugees Act, not the Immigration Act.
+  edits:
+    - path: jurisdictions/za/legal-clinic/topics/clinic-practice-areas.md
+      line: 211
+      current: |2-
+        4. Refugees Act s22: an **asylum seeker permit** (Section 22 permit) is issued pending determination; the permit authorises the holder to remain in South Africa and to seek employment
+      proposed: |2-
+        4. Refugees Act s22: an **asylum seeker visa** (Section 22 visa; a "permit" before 1 January 2020) is issued pending determination; it allows the holder to sojourn in South Africa temporarily, subject to its conditions, and may be extended until the application is decided (s22(1), (4)). The right to work is not automatic: it is endorsed only after an assessment of whether the applicant can sustain themselves and their dependants, and not if they can or if UNHCR or a charity provides shelter and basic necessities (s22(6)–(8); Refugees Regulations reg 12(5)); the employer must lodge a letter of employment within 14 days, and the right is revoked if employment is not proved after six months (s22(9), (11))
+    - path: jurisdictions/za/legal-clinic/practice-profile-template.md
+      line: 221
+      current: |2-
+        | Asylum seeker permit renewal | [path or "build from scratch"] | Immigration Act 13 of 2002 |
+      proposed: |2-
+        | Asylum seeker visa extension | [path or "build from scratch"] | Refugees Act 130 of 1998 s22(4) |
+  sources:
+    - title: Refugees Amendment Act 11 of 2017 (as enacted, GG 41343)
+      locator: s18, substituting s22(1)
+      url: https://www.gov.za/documents/acts/refugees-amendment-act-11-2017-english-afrikaans-18-dec-2017
+      file: lit/lc/2017-11-refugees-amendment.txt
+      quote: |-
+        22\. (1) An asylum seeker whose application in terms of section 21(1) has not been adjudicated, is entitled to be issued with an asylum seeker visa, in the prescribed form, allowing the applicant to sojourn in the Republic temporarily, subject to such conditions as may be imposed, which are not in conflict with the Constitution or international law.
+      currency: Scalabrini [2023] ZACC 45 struck down only s22(12)-(13); Scalabrini [2026] ZACC 30 struck down ss4(1)(f), (h), (i) and 21(1B) (per its summary in L07 and Perplexity); neither touches s22(1)-(11).
+    - title: Same
+      locator: s22(4)
+      url: https://www.gov.za/documents/acts/refugees-amendment-act-11-2017-english-afrikaans-18-dec-2017
+      file: lit/lc/2017-11-refugees-amendment.txt
+      quote: |-
+        (4) The visa referred to in subsection (1) may, pending the decision on the application in terms of section 21, from time to time be extended for such period as may be required.
+      currency: As above.
+    - title: Same
+      locator: s22(8)
+      url: https://www.gov.za/documents/acts/refugees-amendment-act-11-2017-english-afrikaans-18-dec-2017
+      file: lit/lc/2017-11-refugees-amendment.txt
+      quote: |-
+        (8) The right to work in the Republic may not be endorsed on the asylum seeker visa of any applicant who—
+
+        (a) is able to sustain himself or herself and his or her dependants, as contemplated in subsection (6);
+      currency: As above.
+    - title: Same
+      locator: s22(11)
+      url: https://www.gov.za/documents/acts/refugees-amendment-act-11-2017-english-afrikaans-18-dec-2017
+      file: lit/lc/2017-11-refugees-amendment.txt
+      quote: |-
+        (11) The Director-General must revoke any right to work as endorsed on an asylum seeker visa if the holder thereof is unable to prove that he or she is employed after a period of six months from the date on which such right was endorsed.
+      currency: As above.
+    - title: Same
+      locator: s32(a), substitution of "asylum seeker permit"
+      url: https://www.gov.za/documents/acts/refugees-amendment-act-11-2017-english-afrikaans-18-dec-2017
+      file: lit/lc/2017-11-refugees-amendment.txt
+      quote: |-
+        (a) “asylum seeker permit”, wherever it occurs, of the phrase “asylum seeker visa”;
+      currency: As above.
+    - title: Same
+      locator: s33, commencement
+      url: https://www.gov.za/documents/acts/refugees-amendment-act-11-2017-english-afrikaans-18-dec-2017
+      file: lit/lc/2017-11-refugees-amendment.txt
+      quote: |-
+        comes into operation immediately after the commencement of the Refugees Amendment Act, 2008 (Act No. 33 of 2008) and the Refugees Amendment Act, 2011 (Act No. 12 of 2011).
+      currency: Act 33 of 2008 commenced on 1 January 2020 (Proclamation R60 of 2019, below); gov.za's Act page gives 1 January 2020 for Act 11 of 2017.
+    - title: Proclamation R60 of 2019, GG 42932, 27 December 2019
+      locator: commencement of Act 33 of 2008
+      url: https://www.gov.za/sites/default/files/gcis_document/201912/42932rg11024p60.pdf
+      file: lit/refugees-p60-ocr.txt
+      quote: |-
+        2008), I hereby determine 1 January 2020 as the date on which the said Act
+        come into operation.
+      currency: OCR of gazette page image (saved for L07).
+    - title: Refugees Regulations, GN R1707, GG 42932, 27 December 2019
+      locator: reg 12(5)
+      url: https://www.gov.za/sites/default/files/gcis_document/202001/42932rg11024gon1707.pdf
+      file: lit/refugee-regs.txt
+      quote: |-
+        (5) Prior to issuing any right to seek employment to any asylum seeker, an assessment
+        contemplated in section 22(6) of the Act must be completed
+      currency: In force; the High Court set aside reg 9 (abandonment), not reg 12 (Scalabrini [2023] ZACC 45, per Perplexity; not separately verified).
+  second_opinion: |-
+    Perplexity (reason) said s22(6)-(11) and reg 12 remain in force and that Scalabrini [2023] ZACC 45 (12 December 2023) confirmed the invalidity of s22(12)-(13) (deemed abandonment for late renewal) retrospective to 1 January 2020; a concourt.org.za search result shows that order. Not relied on for the edits, which rest on the Act's text.
+  knock_on:
+    - 'clinic-practice-areas.md:219 still says "Section 22 permit not renewed, resulting in unlawful presence and risk of deportation". The word should be visa, and since Scalabrini [2023] ZACC 45 a late renewal no longer deems the application abandoned (s22(12)-(13) invalid from 1 January 2020). Not changed; needs its own check.'
+    - 'Eval research-start/case-02 (refugee appeal) does not mention permit or work rights: no change.'
+  confidence: high
+
+- id: KF05
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: Template says reporting duties override legal professional privilege; no statute or ruling says so
+  verdict: confirmed
+  law: |-
+    Children's Act s110(1) lists legal practitioners among mandatory reporters; Sexual Offences Act s54(1) binds any person; DVA s2B binds any adult. None of them mentions legal professional privilege. Section 110(3)(b) and s54(2)(b) protect good-faith reporters from liability, and DVA s2B(3)(a) does so "despite any law, policy or code of conduct prohibiting the disclosure of personal information". No South African judgment or LPC ruling was found deciding whether these duties override privilege, so the question is open; client instructions and confidentiality alone do not excuse a report.
+  edits:
+    - path: jurisdictions/za/legal-clinic/practice-profile-template.md
+      line: 164
+      current: |2-
+        The obligation to report overrides client confidentiality and legal professional privilege in the circumstances prescribed by the statute.*
+      proposed: |2-
+        Client instructions and confidentiality do not excuse a report the statute requires. Whether a reporting duty also overrides legal professional privilege (where the only source of the knowledge is a privileged communication) is unsettled: none of these provisions mentions privilege and no ruling was found, so the supervising legal practitioner decides.*
+  sources:
+    - title: Children's Act 38 of 2005 (Justice/Juta consolidation)
+      locator: s110(1)
+      url: https://www.justice.gov.za/legislation/acts/2005-038%20childrensact.pdf
+      file: b2a/jus-2005-03820childrensact/jus-2005-03820childrensact.txt
+      quote: |-
+        (1) Any correctional official, dentist, homeopath, immigration official, labour inspector, legal practitioner, medical
+      currency: Consolidation downloaded May 2025 (saved for batch 2).
+    - title: Same
+      locator: s110(3)(b)
+      url: https://www.justice.gov.za/legislation/acts/2005-038%20childrensact.pdf
+      file: b2a/jus-2005-03820childrensact/jus-2005-03820childrensact.txt
+      quote: |-
+        (b)   who makes a report in good faith is not liable to civil action on the basis of the report.
+      currency: As above.
+    - title: Criminal Law (Sexual Offences and Related Matters) Amendment Act 32 of 2007 (Justice consolidation)
+      locator: s54(2)(b)
+      url: https://www.justice.gov.za/legislation/acts/2007-032.pdf
+      file: b2a/jus-2007-032/jus-2007-032.txt
+      quote: |-
+        (b) A person who in good faith reports such reasonable belief or suspicion shall not be liable to any civil or criminal
+        proceedings by reason of making such report.
+      currency: s54 as substituted by Act 13 of 2021 from 31 July 2022 (L11).
+    - title: Domestic Violence Act 116 of 1998 (Justice consolidation)
+      locator: s2B(3)(a)
+      url: https://www.justice.gov.za/legislation/acts/1998-116.pdf
+      file: b2a/jus-1998-116/jus-1998-116.txt
+      quote: |-
+        (a) who makes the report in good faith, is not liable to civil, criminal or disciplinary action on the basis of
+        the report, despite any law, policy or code of conduct prohibiting the disclosure of personal
+        information
+      currency: s2B inserted by Act 14 of 2021 from 14 April 2023 (Proc 117 of 2023).
+  second_opinion: |-
+    Perplexity (reason) found no South African judgment or LPC guidance on whether these reporting duties override legal professional privilege, and called the point unsettled; it noted the rule that a statute abrogates privilege only by express words or necessary implication (Thint v NDPP [2008] ZACC 13 discusses privilege but not this question). It cited LPC Code of Conduct paras 3.6 and 57.2-57.3 (privilege "according to law"); the Code was not opened, so it is not relied on. Verified: none of the three provisions mentions privilege.
+  knock_on:
+    - 'Not in this finding: template :160 (Children''s Act s110) describes the trigger as "reasonable belief that a child has been abused, neglected, deliberately neglected, or exploited"; s110(1) requires a conclusion on reasonable grounds that a child has been abused in a manner causing physical injury, sexually abused or deliberately neglected, and binds listed professionals (including legal practitioners). Worth its own item.'
+  confidence: medium
+
+- id: KF06
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: DVA s2B duty to report stated loosely in the template and clinic-practice-areas
+  verdict: confirmed
+  law: |-
+    Since 14 April 2023 an adult who knows, or believes or suspects on reasonable grounds, that an act of domestic violence has been committed against a child, a person with a disability or an older person must report it as soon as possible to a social worker or SAPS (DVA s2B(1)), in the prescribed form and giving reasons (s2B(2)). A good-faith reporter is not liable to civil, criminal or disciplinary action (s2B(3)(a)); failure to report is an offence (s2B(4)). The duty does not cover domestic violence against other adults.
+  edits:
+    - path: jurisdictions/za/legal-clinic/practice-profile-template.md
+      line: 161
+      current: |2-
+        | Domestic violence | Domestic Violence Act 116 of 1998, s2B | Any person who has knowledge or reasonable belief that domestic violence is being committed | Report to the South African Police Service. Health care providers have additional duties under the DVA regulations. |
+      proposed: |2-
+        | Domestic violence against a child, a person with a disability or an older person | Domestic Violence Act 116 of 1998, s2B | An adult who knows, or believes or suspects on reasonable grounds, that an act of domestic violence has been committed against a child, a person with a disability or an older person | Report as soon as possible to a social worker or the South African Police Service, in the prescribed form and giving reasons. Failure to report is an offence. Health care providers have additional duties under the DVA regulations. |
+    - path: jurisdictions/za/legal-clinic/topics/clinic-practice-areas.md
+      line: 43
+      current: |2-
+        - DVA s2B: any person who suspects domestic violence has been committed against a child, person with disabilities, or older person must immediately report this to a social worker or a member of SAPS; failure to report is an offence
+      proposed: |2-
+        - DVA s2B (from 14 April 2023): an **adult** who knows, or believes or suspects on reasonable grounds, that an act of domestic violence has been committed against a child, a person with a disability or an older person **must** report it as soon as possible to a social worker or SAPS, in the prescribed form and giving reasons; a good-faith report attracts no civil, criminal or disciplinary liability, and failure to report is an offence
+    - path: jurisdictions/za/statutes/dva.yaml
+      line: 74
+      current: |2-
+            ref: "DVA s2B"
+            value: "Adult who knows or reasonably believes child, older person, or disabled person is experiencing DV must report to social worker or SAPS"
+            effective_from: null
+            effective_until: null
+            effect: "Mandatory reporting obligation for domestic violence against children, older persons, or persons with disability. Must report to a social worker or SAPS as soon as possible."
+      proposed: |2-
+            ref: "DVA s2B"
+            value: "Adult who knows, or believes or suspects on reasonable grounds, that DV has been committed against a child, older person, or person with a disability must report to a social worker or SAPS"
+            effective_from: "2023-04-14"
+            effective_until: null
+            effect: "Mandatory reporting obligation for domestic violence against children, older persons, or persons with disability. Must report to a social worker or SAPS as soon as possible, in the prescribed form and giving reasons (s2B(2)). A good-faith reporter is not liable to civil, criminal or disciplinary action (s2B(3)(a)); failure to report is an offence (s2B(4))."
+  sources:
+    - title: Domestic Violence Act 116 of 1998 (Justice consolidation)
+      locator: s2B(1)
+      url: https://www.justice.gov.za/legislation/acts/1998-116.pdf
+      file: b2a/jus-1998-116/jus-1998-116.txt
+      quote: |-
+        those contemplated in section 2A (2), an adult person who knows, or believes or suspects on reasonable grounds,
+        that an act of domestic violence has been committed against a child, a person with a disability or an older person,
+        must report such knowledge, belief or suspicion as soon as possible, to a social worker or the South African Police
+        Service.
+      currency: Consolidation includes Act 14 of 2021; s2B annotated as inserted from 14 April 2023.
+    - title: Same
+      locator: s2B(2), (4) and annotation
+      url: https://www.justice.gov.za/legislation/acts/1998-116.pdf
+      file: b2a/jus-1998-116/jus-1998-116.txt
+      quote: |-
+        (4)  A person who fails to comply with subsection (1), is guilty of an offence.
+        [S. 2B inserted by s. 4 of Act No. 14 of 2021 w.e.f. 14 April, 2023.]
+      currency: As above.
+    - title: Proclamation 117 of 2023, GG 48419, 14 April 2023
+      locator: commencement of Act 14 of 2021
+      url: https://www.justice.gov.za/legislation/notices/2023/20230414-gg48419rg11571proc117-DVAA-Commencement.pdf
+      file: b2a/proc117/proc117.txt
+      quote: |-
+        2021), I hereby fix 14 April 2023 as the date on which the said Act, with the exception of
+      currency: Section 6A is the only exception; s2B commenced 14 April 2023.
+  knock_on:
+    - 'clinic-practice-areas.md:242 (flag table row 5) is consistent and is not changed.'
+    - 'Eval client-intake/case-01 notes "(3) DVA s2B - DV against children triggers mandatory reporting": consistent; no change.'
+  confidence: high
+
+- id: KF07
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: Clinic cold-start reporting acknowledgment omits Sexual Offences Act s54
+  verdict: confirmed
+  law: |-
+    Besides Children's Act s110 and DVA s2B, any person who has knowledge, reasonable belief or suspicion that a sexual offence has been committed against a person who is vulnerable (s40) must report it immediately to a police official (Sexual Offences Act s54(1), from 31 July 2022; approved in L11).
+  edits:
+    - path: legal-clinic/skills/cold-start-interview/SKILL.md
+      line: 226
+      current: |2-
+        "You and your candidates have mandatory reporting obligations under Children's Act s110 and DVA s2B.
+      proposed: |2-
+        "You and your candidates have mandatory reporting obligations under Children's Act s110, DVA s2B and Sexual Offences Act s54.
+  sources:
+    - title: Criminal Law (Sexual Offences and Related Matters) Amendment Act 32 of 2007 (Justice consolidation)
+      locator: s54(1)
+      url: https://www.justice.gov.za/legislation/acts/2007-032.pdf
+      file: b2a/jus-2007-032/jus-2007-032.txt
+      quote: |-
+        (1) A person who has knowledge, reasonable belief or suspicion that a sexual offence has been committed against a person
+        who is vulnerable as defined in section 40 must report such knowledge, reasonable belief or suspicion immediately to a police
+        official.
+      currency: As substituted by Act 13 of 2021 from 31 July 2022 (Proclamation R79 of 2022; see L11).
+  knock_on:
+    - 'The same three duties are already in the template table (:160-162) after L11; this only aligns the cold-start prompt.'
+    - 'legal-clinic/ is the shipped plugin copy; the cold-start ZA section is fork-specific text (commit a82766a), so this is an edit to fork text, not upstream.'
+    - 'Eval ramp/case-01 notes mention "Children''s Act s110 and DVA s2B" only; it does not require exhaustiveness, so no change.'
+  confidence: high
+
+- id: KF08
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: dva.yaml s4(3) application on behalf still uses the pre-2023 wording
+  verdict: confirmed
+  law: |-
+    Since 14 April 2023 an application may be brought on the complainant's behalf by a functionary (s1: a medical practitioner, health care personnel, a social worker, an official of a public health establishment, an educator, a care-giver, or a person designated under s2A(1)) or another person with a material interest in the complainant's wellbeing, with the complainant's written consent, except where the complainant is a child and the court considers the application in the child's best interests, or is a person who in the court's opinion cannot consent (s4(3)). Before then, s4(3) listed a counsellor, health service provider, SAPS member, social worker or teacher, and dispensed with consent for a minor, a "mentally retarded" or unconscious person, or a person unable to consent.
+  edits:
+    - path: jurisdictions/za/statutes/dva.yaml
+      line: 14
+      current: |2-
+          application_on_behalf:
+            ref: "DVA s4(3)"
+            value: "Application may be brought by any person with material interest in wellbeing of complainant — counsellor, health provider, SAPS member, social worker, teacher"
+            effective_from: null
+            effective_until: null
+            effect: "A protection order application may be brought on behalf of the complainant by another person with material interest, with written consent (consent not required for minors, mentally retarded, unconscious, or unable persons)."
+      proposed: |2-
+          application_on_behalf:
+            ref: "DVA s4(3)"
+            value: "Application may be brought by any person with material interest in wellbeing of complainant — counsellor, health provider, SAPS member, social worker, teacher"
+            effective_from: "1999-12-15"
+            effective_until: "2023-04-13"
+            effect: "Closed historical entry. The application could be brought on behalf of the complainant by any other person, including a counsellor, health service provider, SAPS member, social worker or teacher, who had a material interest in the complainant's wellbeing, with the complainant's written consent (not required where the complainant was a minor, unconscious, a person the former text described as \"mentally retarded\", or a person the court was satisfied could not consent)."
+
+          application_on_behalf_2023:
+            ref: "DVA s4(3)-(4), as substituted by Act 14 of 2021 s7"
+            value: "Application may be brought by a functionary or another person with a material interest in the complainant's wellbeing, with the complainant's written consent (not needed for a child where in the child's best interests, or a person unable to consent)"
+            effective_from: "2023-04-14"
+            effective_until: null
+            effect: "Notwithstanding any other law, an application may be brought on the complainant's behalf by a functionary (s1: a medical practitioner, health care personnel, a social worker, an official of a public health establishment, an educator, a care-giver, or a person designated under s2A(1)) or another person who has a material interest in the complainant's wellbeing. It must be brought with the complainant's written consent, except where the complainant is a child and the court considers the application to be in the child's best interests, or is a person who, in the court's opinion, is unable to provide the required consent (s4(3)(b)). A child, or any person on behalf of a child, may apply without the consent or assistance of a parent or guardian (s4(4))."
+    - path: jurisdictions/za/legal-clinic/topics/clinic-practice-areas.md
+      line: 16
+      current: |2-
+        - DVA s4(3): application may also be brought on behalf of the complainant by any person who has a material interest in the wellbeing of the complainant (social worker, friend, family member)
+      proposed: |2-
+        - DVA s4(3): application may also be brought on behalf of the complainant by a functionary (for example a medical practitioner, social worker or educator) or another person who has a material interest in the wellbeing of the complainant (friend, family member), with the complainant's written consent unless the complainant is a child and the court considers the application in the child's best interests, or cannot consent (s4(3)(b)); the consent form is Form 7 (Domestic Violence Regulations reg 7(4))
+  sources:
+    - title: Domestic Violence Act 116 of 1998 (Justice consolidation)
+      locator: s4(3)
+      url: https://www.justice.gov.za/legislation/acts/1998-116.pdf
+      file: b2a/jus-1998-116/jus-1998-116.txt
+      quote: |-
+        (3)  (a)  Notwithstanding the provisions of any other law, the application for a protection order may, subject
+        to paragraph (b), be brought on behalf of the complainant by a functionary or another person who has a material
+        interest in the wellbeing of the complainant.
+        (b)  An application referred to in paragraph (a) must be brought with the written consent of the
+      currency: s4 substituted by Act 14 of 2021 s7 from 14 April 2023 (annotation in the same file; Proc 117 of 2023).
+    - title: Same
+      locator: s4(3)(b)(i)
+      url: https://www.justice.gov.za/legislation/acts/1998-116.pdf
+      file: b2a/jus-1998-116/jus-1998-116.txt
+      quote: |-
+        (i) a child and the court considers the application to be in the best interests of that child
+      currency: As above.
+    - title: Same
+      locator: s4(3)(b)(ii)
+      url: https://www.justice.gov.za/legislation/acts/1998-116.pdf
+      file: b2a/jus-1998-116/jus-1998-116.txt
+      quote: |-
+        (ii) a person who, in the opinion of the court, is unable to provide the required consent.
+      currency: As above.
+    - title: Same
+      locator: s1, "functionary"
+      url: https://www.justice.gov.za/legislation/acts/1998-116.pdf
+      file: b2a/jus-1998-116/jus-1998-116.txt
+      quote: |-
+        (a) a medical practitioner, health care personnel, a social worker, an official in the employ of a public
+      currency: As above.
+    - title: Domestic Violence Act 116 of 1998 (as enacted, LawCodex OCR)
+      locator: former s4(3)
+      url: https://github.com/LawCodex/za/blob/main/acts/1998/1998-116-domestic-violence.md
+      file: b2a/lc-1998-116-domestic-violence.txt
+      quote: |-
+        (3) Notwithstanding the provisions of any other law, the application may be brought on behalf of the complainant by any other person, including a counsellor, health service IO provider. member of the South African Police Service, social worker or teacher, who has a material interest in the wellbeing of the complainant
+      currency: As-enacted text (OCR noise "IO" is a margin number); replaced from 14 April 2023.
+    - title: Domestic Violence Regulations, 2022, GN R3289, GG 48428, 14 April 2023
+      locator: reg 7(4)
+      url: https://www.justice.gov.za/legislation/notices/2023/20230414-gg48428rg11572gon3289-DVAA-Regulations.pdf
+      file: b2a/dvaregs/dvaregs.txt
+      quote: |-
+        (4)  The form of consent with which an application made on behalf of a victim may be
+        brought, must correspond substantially with Form 7 of the Annexure.
+      currency: Regulations in operation on publication (reg 37); the 2025 amendment (GN R5966) changed only reg 7(1A) and Forms 6/6A.
+  knock_on:
+    - 'dva.yaml has no kazi mirror.'
+    - 'dva.yaml source_url still points at saflii (unchanged; noted in L13).'
+  confidence: high
+
+- id: KF09
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: Interim order service is by clerk, sheriff or peace officer, within 24 hours if served in person - not "SAPS within 24 hours"
+  verdict: confirmed
+  law: |-
+    The court must direct that the interim protection order, with certified copies of the application, supporting affidavits and the record of evidence, be served on the respondent by the clerk of the court, sheriff or peace officer identified by the court (DVA s5(3)(a); Domestic Violence Regulations reg 32(1)). Service must be as soon as possible but no later than 24 hours if served in person (reg 11(2)). The order takes effect only once served (s5(6)). The SAPS 24-hour duty in the Regulations (reg 10(5)(b)) is for a domestic violence safety monitoring notice, served by a member assigned by the station commander.
+  edits:
+    - path: jurisdictions/za/statutes/dva.yaml
+      line: 57
+      current: |2-
+          saps_service_interim:
+            ref: "DVA Regulations"
+            value: 24
+            unit: "hours for SAPS to serve interim order"
+            effective_from: null
+            effective_until: null
+            effect: "SAPS must serve a domestic violence interim protection order within 24 hours of issue."
+      proposed: |2-
+          saps_service_interim:
+            ref: "DVA s5(3)(a), (6); Domestic Violence Regulations, 2022 (GN R3289) regs 11(2), 32(1)"
+            value: 24
+            unit: "hours at most to serve the interim order, if served in person"
+            effective_from: "2023-04-14"
+            effective_until: null
+            effect: "The interim protection order, with certified copies of the application, supporting affidavits and the record of any evidence, must be served on the respondent by the clerk of the court, sheriff or peace officer identified by the court (s5(3)(a); reg 32(1)), as soon as possible but no later than 24 hours if served in person (reg 11(2)). It takes effect only once served (s5(6)). The SAPS 24-hour duty in reg 10(5)(b) applies to a domestic violence safety monitoring notice, not to the interim order."
+    - path: jurisdictions/za/legal-clinic/topics/clinic-practice-areas.md
+      line: 29
+      current: |2-
+        - Service: SAPS must serve the interim order on the respondent within 24 hours of receiving it from the court clerk
+      proposed: |2-
+        - Service: the interim order, with copies of the application and supporting affidavits, is served on the respondent by the clerk of the court, sheriff or peace officer the court identifies (s5(3)(a)), as soon as possible and no later than 24 hours if served in person (Domestic Violence Regulations reg 11(2)); it takes effect only once served (s5(6))
+  sources:
+    - title: Domestic Violence Act 116 of 1998 (Justice consolidation)
+      locator: s5(3)(a)
+      url: https://www.justice.gov.za/legislation/acts/1998-116.pdf
+      file: b2a/jus-1998-116/jus-1998-116.txt
+      quote: |-
+        be served on the respondent in the prescribed manner by the clerk of the court, sheriff or peace officer identified by
+        the court.
+      currency: s5 substituted by Act 14 of 2021 s9 from 14 April 2023.
+    - title: Same
+      locator: s5(6)
+      url: https://www.justice.gov.za/legislation/acts/1998-116.pdf
+      file: b2a/jus-1998-116/jus-1998-116.txt
+      quote: |-
+        (6)  An interim protection order is of force and effect from the time that the existence and content of the order
+        have been served on the respondent.
+      currency: As above.
+    - title: Domestic Violence Regulations, 2022, GN R3289, GG 48428, 14 April 2023
+      locator: reg 11(2)
+      url: https://www.justice.gov.za/legislation/notices/2023/20230414-gg48428rg11572gon3289-DVAA-Regulations.pdf
+      file: b2a/dvaregs/dvaregs.txt
+      quote: |-
+        (2) The certified copies of the interim protection order, application and any supporting
+        affidavit must be served, as soon as possible, but no later than 24 hours, if served in person,
+        on the respondent in the manner set out in regulation 32(1).
+      currency: In operation on publication (reg 37); not changed by GN R5966 of 2025.
+    - title: Same
+      locator: reg 32(1)
+      url: https://www.justice.gov.za/legislation/notices/2023/20230414-gg48428rg11572gon3289-DVAA-Regulations.pdf
+      file: b2a/dvaregs/dvaregs.txt
+      quote: |-
+        must be served by the clerk of the court, the sheriff or a peace officer.
+      currency: As above.
+    - title: Same
+      locator: reg 10(5)(b)(i) (safety monitoring notice)
+      url: https://www.justice.gov.za/legislation/notices/2023/20230414-gg48428rg11572gon3289-DVAA-Regulations.pdf
+      file: b2a/dvaregs/dvaregs.txt
+      quote: |-
+        (i) within 24 hours of being assigned, serve the respondent with a copy of the
+        notice without the Annexure thereto by hand or electronically;
+      currency: As above.
+  knock_on:
+    - 'Kept the key name saps_service_interim (no references elsewhere); the lead may rename it to service_of_interim_order.'
+    - 'Reg 11(2) does not say from when the 24 hours run.'
+  confidence: high
+
+- id: KF10
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: Final order on default is mandatory ("must"), not discretionary (DVA s6(1))
+  verdict: confirmed
+  law: |-
+    If the respondent does not appear on the return date of an interim order and the court is satisfied that proper service has been effected and the application contains prima facie evidence of domestic violence, the court must issue a final protection order (s6(1)). Where no interim order was issued (s5(4) route) and the respondent defaults, the court must hear the matter and issue a final order if domestic violence is proved on a balance of probabilities (s6(1A)).
+  edits:
+    - path: jurisdictions/za/legal-clinic/topics/clinic-practice-areas.md
+      line: 33
+      current: |2-
+        - DVA s6(1): at the return date, if the respondent does not appear and proper service has been proved, the court may issue a final order on the basis of *prima facie* evidence
+      proposed: |2-
+        - DVA s6(1): at the return date of an interim order, if the respondent does not appear and the court is satisfied that proper service has been effected and the application contains *prima facie* evidence of domestic violence, the court **must** issue a final order; where no interim order was issued, the court hears the matter and must issue a final order if domestic violence is proved on a balance of probabilities (s6(1A))
+  sources:
+    - title: Domestic Violence Act 116 of 1998 (Justice consolidation)
+      locator: s6(1)
+      url: https://www.justice.gov.za/legislation/acts/1998-116.pdf
+      file: b2a/jus-1998-116/jus-1998-116.txt
+      quote: |-
+        (b) the application contains prima facie evidence that the respondent has committed or is committing an
+        act of domestic violence,
+        the court must issue a final protection order in the prescribed form.
+      currency: s6 as amended by Act 14 of 2021 from 14 April 2023.
+    - title: Same
+      locator: s6(1A)
+      url: https://www.justice.gov.za/legislation/acts/1998-116.pdf
+      file: b2a/jus-1998-116/jus-1998-116.txt
+      quote: |-
+        finds, on a balance of probabilities, that the respondent has committed or is committing an act of domestic violence,
+        the court must issue a final protection order in the prescribed form.
+      currency: As above.
+  knock_on:
+    - 'dva.yaml final_protection_order already says "must": no change.'
+  confidence: high
+
+- id: KF11
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: The DVA application form is Form 6 (with Form 6A), not Form 2
+  verdict: confirmed
+  law: |-
+    A protection order application is made on a form corresponding substantially with Form 6 (Domestic Violence Regulations, 2022, reg 7(1)(a)). Since 7 March 2025 the complainant's personal information goes on Form 6A, which must not be served on the respondent (reg 7(1A), GN R5966). Form 2 is the functionary's report and risk assessment.
+  edits:
+    - path: jurisdictions/za/legal-clinic/practice-profile-template.md
+      line: 178
+      current: |2-
+        | DVA protection order application (Form 2) | [path or "build from scratch"] | Domestic Violence Act s4 |
+      proposed: |2-
+        | DVA protection order application (Form 6, with Form 6A for personal information not served on the respondent) | [path or "build from scratch"] | Domestic Violence Act s4; Domestic Violence Regulations reg 7 |
+    - path: jurisdictions/za/legal-clinic/practice-profile-template.md
+      line: 513
+      current: |2-
+        A DVA protection order application needs the Form 2 completed and filed urgently
+      proposed: |2-
+        A DVA protection order application needs Forms 6 and 6A completed and filed urgently
+  sources:
+    - title: Domestic Violence Regulations, 2022, GN R3289, GG 48428, 14 April 2023
+      locator: reg 7(1)(a)
+      url: https://www.justice.gov.za/legislation/notices/2023/20230414-gg48428rg11572gon3289-DVAA-Regulations.pdf
+      file: b2a/dvaregs/dvaregs.txt
+      quote: |-
+        7. (1) A complainant may apply to the court for a protection order—
+        (a) on a form which corresponds substantially with Form 6 of the Annexure; and
+      currency: In operation on publication (reg 37).
+    - title: Same
+      locator: Arrangement of Regulations, Form 2
+      url: https://www.justice.gov.za/legislation/notices/2023/20230414-gg48428rg11572gon3289-DVAA-Regulations.pdf
+      file: b2a/dvaregs/dvaregs.txt
+      quote: |-
+        Form 2: Report and risk assessment by functionary
+      currency: As above.
+    - title: Domestic Violence Regulations, 2022 Amendment, GN R5966, GG 52228, 7 March 2025
+      locator: item 2, inserting reg 7(1A)
+      url: https://www.justice.gov.za/legislation/notices/2025/20250307-gg52228rg11811gon5966-DVA-Regulations.pdf
+      file: b2a/dvaregs25/dvaregs25.txt
+      quote: |-
+        “(1A)(a) Personal information of the complainant or the person applying on behalf of
+        the complainant must be set out on a form which corresponds substantially with Form
+        6A of the Annexure.
+        (b) The form referred to in paragraph (a) must not be served on the
+        respondent.”.
+      currency: No commencement clause, so in operation on publication (7 March 2025). URL as saved for batch 2 (dvaregs25).
+  knock_on:
+    - 'clinic-practice-areas.md:22 already says Form 6 (J480) and lists the sections; it does not mention Form 6A. Not changed.'
+    - 'Eval client-intake/case-01 notes already say "Form 6/J480": no change.'
+  confidence: high
+
+- id: KF12
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: Act 40 of 2002 notice contents are the facts and known particulars of the debt, not the deliverer's identity
+  verdict: confirmed
+  law: |-
+    A s3 notice must, within six months from the date on which the debt became due, be served on the organ of state under s4(1), and must briefly set out the facts giving rise to the debt and such particulars of the debt as are within the creditor's knowledge (s3(2)). The Act does not require the notice to identify the person delivering it.
+  edits:
+    - path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+      line: 269
+      current: |2-
+        - The identity of the person delivering the notice.
+        - The nature of the debt or claim.
+        - The facts from which the debt or claim arose.
+      proposed: |2-
+        - The facts giving rise to the debt.
+        - Such particulars of the debt as are within the creditor's knowledge (s3(2)(b)).
+  sources:
+    - title: Institution of Legal Proceedings against Certain Organs of State Act 40 of 2002 (Justice/Juta print)
+      locator: s3(2)
+      url: https://www.justice.gov.za/legislation/acts/2002-040.pdf
+      file: med-l/jus-2002-040.txt
+      quote: |-
+        (2) A notice must-
+                   (a)     within six months from the date on which the debt became due, be
+                  served on the organ of state in accordance with section 4 (1); and
+                   (b)     briefly set out-
+                        (i)     the facts giving rise to the debt; and
+                        (ii)     such particulars of such debt as are within the knowledge of the
+                     creditor.
+      currency: 2009 print; Act 8 of 2017 amended only ss4(1)(a) and 5 (ss32-33), and no later amendment to s3 is known (ML01 relied on the same text).
+  knock_on:
+    - 'The lead-in sentence at sa-procedural-rules.md:268 (ML01 text) ends "must specify:" and is not changed.'
+    - 'Another agent is editing Magistrates'' Courts rule pinpoints and service hours elsewhere in sa-procedural-rules.md; this edit touches only lines 269-271.'
+  confidence: high
+
+- id: KF13
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: sa-court-system.md cites a non-existent "Government Institutions Protection Act"; service on a department is under State Liability Act s2
+  verdict: confirmed
+  law: |-
+    Legal proceedings to recover a debt from an organ of state need written notice within six months of the debt becoming due (Act 40 of 2002 s3). Process must be served in accordance with State Liability Act s2 (Act 40 s5(1)(a), as substituted by Act 8 of 2017): the executive authority of the department is cited as nominal defendant, the process is served on the head of department at its head office, and within five days a copy is served on the State Attorney's office in the court's area (State Liability Act s2(1)-(2)). Process may not be served until 60 days after the notice, unless the organ of state repudiates liability in writing earlier (Act 40 s5(2)). No Act called the "Government Institutions Protection Act" was found.
+  edits:
+    - path: jurisdictions/za/legal-clinic/topics/sa-court-system.md
+      line: 293
+      current: |2-
+        | State organ as defendant | Government Institutions Protection Act and/or PAJA review | Summons must be served on the State Attorney; 6-month notice under Act 40 of 2002 |
+      proposed: |2-
+        | State organ as defendant | Notice under Act 40 of 2002 (claims for damages); PAJA review if an administrative decision is challenged | Give written notice within 6 months of the debt becoming due (Act 40 of 2002 s3). For a national or provincial department, cite the executive authority as nominal defendant, serve the summons on the head of department and, within 5 days, a copy on the State Attorney (State Liability Act 20 of 1957 s2; Act 40 of 2002 s5(1)(a)). Do not serve before 60 days after the notice unless liability is repudiated in writing (s5(2)) |
+  sources:
+    - title: Judicial Matters Amendment Act 8 of 2017, GG 41018, 2 August 2017
+      locator: s33(a), substituting Act 40 s5(1)(a)
+      url: https://www.justice.gov.za/legislation/acts/2017-008.pdf
+      file: med-l/jus-2017-008.txt
+      quote: |-
+        accordance with the provisions of section 2 of the State Liability Act,
+      currency: In force from 2 August 2017 (s43(2), per ML01).
+    - title: Same
+      locator: s33(a), substituting Act 40 s5(2)
+      url: https://www.justice.gov.za/legislation/acts/2017-008.pdf
+      file: med-l/jus-2017-008.txt
+      quote: |-
+        (2) No process referred to in subsection (1) may be served as contemplated in that subsection before the expiry of a period of [30] 60 days after the notice, where applicable, has been served on the organ of state in terms of section 3(2)(a): Provided that if the organ of state repudiates in writing liability for the debt before the expiry of the said
+      currency: As above (quote as used in ML01).
+    - title: State Liability Act 20 of 1957 (Justice/Juta consolidation, downloaded May 2025)
+      locator: s2(1)-(2)
+      url: https://www.justice.gov.za/legislation/acts/1957-020.pdf
+      file: k-cli/sla/1957-020.txt
+      quote: |-
+        (1) In any action or other proceedings instituted against a department, the executive authority of the department
+        concerned must be cited as nominal defendant or respondent.
+        (2) The plaintiff or applicant, as the case may be, or his or her legal representative must-
+      currency: s2 as substituted by Act 14 of 2011 and Act 8 of 2017 (annotation in the same file).
+    - title: Same
+      locator: s2(2)(b)
+      url: https://www.justice.gov.za/legislation/acts/1957-020.pdf
+      file: k-cli/sla/1957-020.txt
+      quote: |-
+        (b)   within five days after the service of the process contemplated in paragraph (a), serve a copy of that process on
+        the office of the State Attorney operating within the area of jurisdiction of the court from which the process was
+        issued.
+      currency: As above.
+  knock_on:
+    - 'Act 40 s5(1)(b) (as substituted in 2017) also requires process against the Minister of Police to be served on the National Commissioner and the Provincial Commissioner; and s4(1)(a) proviso requires the s3 notice to the Department of Police to go to both (ML01 gap list). Not added here.'
+    - 'Another agent is editing sa-court-system.md:81 (KL11); this edit touches only line 293.'
+  confidence: high
+
+- id: KF14
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: Act 40 notice period runs from when the debt became due, not from the cause of action arising
+  verdict: confirmed
+  law: |-
+    The six months run from the date on which the debt became due (s3(2)(a)). A debt is not due until the creditor has knowledge of the identity of the organ of state and of the facts giving rise to the debt, but the creditor is treated as having that knowledge as soon as it could have been acquired with reasonable care, unless the organ of state wilfully prevented it (s3(3)(a)).
+  edits:
+    - path: jurisdictions/za/legal-clinic/topics/clinic-practice-areas.md
+      line: 177
+      current: |2-
+        written notice of the intention to institute proceedings must be delivered to the organ within **6 months** of the cause of action arising;
+      proposed: |2-
+        written notice of the intention to institute proceedings must be delivered to the organ within **6 months** from the date on which the debt became due (s3(2)(a); a debt is not due until the creditor knows, or with reasonable care could have known, the identity of the organ of state and the facts giving rise to the debt: s3(3)(a));
+  sources:
+    - title: Institution of Legal Proceedings against Certain Organs of State Act 40 of 2002 (Justice/Juta print)
+      locator: s3(3)(a)
+      url: https://www.justice.gov.za/legislation/acts/2002-040.pdf
+      file: med-l/jus-2002-040.txt
+      quote: |-
+        (a)     a debt may not be regarded as being due until the creditor has
+                  knowledge of the identity of the organ of state and of the facts giving
+                  rise to the debt, but a creditor must be regarded as having acquired
+                  such knowledge as soon as he or she or it could have acquired it by
+                  exercising reasonable care, unless the organ of state wilfully
+                  prevented him or her or it from acquiring such knowledge; and
+      currency: s3 not amended by Act 8 of 2017 (which amended ss4 and 5 only).
+    - title: Same
+      locator: s3(2)(a)
+      url: https://www.justice.gov.za/legislation/acts/2002-040.pdf
+      file: med-l/jus-2002-040.txt
+      quote: |-
+        within six months from the date on which the debt became due, be
+      currency: As above.
+  knock_on:
+    - 'clinic-practice-areas.md:177 is ML01-approved text (ML01 left "cause of action arising" as is): add a superseded.yaml entry (id ML01, this path, missing "- Institution of Legal Proceedings Against", superseded_by KF14).'
+    - 'clinic-practice-areas.md:179 ("Has the 6-month period passed?") is consistent once :177 is fixed.'
+  confidence: high
+
+- id: KF15
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: Contingency fee agreements are signed by client and attorney and countersigned by any advocate; no "reasons" item
+  verdict: confirmed
+  law: |-
+    A contingency fees agreement must be in writing in the form the Minister prescribes (s3(1)(a)); signed by the client (or a juristic client's authorised representative) and the attorney, and countersigned by any advocate concerned, who thereby becomes a party (s3(2)); and must state the matters in s3(3), including the proceedings, the client's being told of other funding options, the adverse-costs rule and liability for the success fee, what counts as success, the amounts payable or how calculated, and the client's 14-day right to withdraw in writing (s3(3)(h)). The practitioner's opinion that there are reasonable prospects of success is a precondition to entering into the agreement (s2(1)), not something s3 requires the agreement to state.
+  edits:
+    - path: jurisdictions/za/statutes/contingency-fees.yaml
+      line: 28
+      current: |2-
+            effect: "A contingency fee agreement must be in writing and signed by both the legal practitioner and the client. It must set out the practitioner's normal fees, the contingency fees payable on success, the reasons for believing a reasonable prospect of success exists, and the client's right to a cooling-off period."
+      proposed: |2-
+            effect: "A contingency fees agreement must be in writing and in the form prescribed by the Minister (s3(1)(a)). It must be signed by the client (or a juristic client's duly authorised representative) and the attorney, and countersigned by any advocate concerned, who thereby becomes a party (s3(2)). It must state, among other things, the proceedings concerned; that the client was advised of other ways of financing the litigation, of the risk of paying the opponent's party and party costs, and of liability for the success fee; what counts as success or partial success; the amounts payable or how they are calculated; and that the client may withdraw by written notice within 14 days (s3(3)). A copy must be given to the client on signature (s3(4)). The practitioner's opinion that there are reasonable prospects of success is a precondition to the agreement (s2(1)), not a required term."
+    - path: jurisdictions/za/litigation-legal/topics/legal-profession-and-fees.md
+      line: 71
+      current: |2-
+        | Formal requirements | Must be in writing, signed by both parties, with prescribed disclosures and cooling-off notice |
+      proposed: |2-
+        | Formal requirements | Must be in writing in the prescribed form, signed by the client and the attorney and countersigned by any advocate (s3(1)-(2)), stating the s3(3) matters including the client's 14-day right to withdraw |
+  sources:
+    - title: Contingency Fees Act 66 of 1997 (Justice/Juta print)
+      locator: s3(1)(a)
+      url: https://www.justice.gov.za/legislation/acts/1997-066.pdf
+      file: med-l/jus-1997-066.txt
+      quote: |-
+        (1) (a) A contingency fees agreement shall be in writing and in the form prescribed by
+              the Minister of Justice
+      currency: No amendment to s3 found (ML08 relied on the same text; the LPA did not amend the Act).
+    - title: Same
+      locator: s3(2)
+      url: https://www.justice.gov.za/legislation/acts/1997-066.pdf
+      file: med-l/jus-1997-066.txt
+      quote: |-
+        (2) A contingency fees agreement shall be signed by the client concerned or, if the
+              client is a juristic person, by its duly authorised representative, and the attorney
+              representing such client and, where applicable, shall be countersigned by the advocate
+              concerned, who shall thereby become a party to the agreement.
+      currency: As above.
+    - title: Same
+      locator: s3(3)(h)
+      url: https://www.justice.gov.za/legislation/acts/1997-066.pdf
+      file: med-l/jus-1997-066.txt
+      quote: |-
+        (h)     that the client will have a period of 14 days, calculated from the date
+      currency: As above.
+    - title: Same
+      locator: s2(1)
+      url: https://www.justice.gov.za/legislation/acts/1997-066.pdf
+      file: med-l/jus-1997-066.txt
+      quote: |-
+        practitioner may, if in his or her opinion there are reasonable prospects that his or her
+              client may be successful in any proceedings, enter into an agreement with such client
+      currency: As above.
+  knock_on:
+    - 'kazi-legal-za/data/za/statutes/contingency-fees.yaml mirrors this file: run python3 scripts/sync-kazi-knowledge.py after applying.'
+    - 'Not in this finding: the same table in legal-profession-and-fees.md still says "Void if non-compliant | Non-compliant agreement is void; practitioner may recover normal fees or nothing" and applies the 25% cap without "in claims sounding in money"; ML08 corrected these points in contingency-fees.yaml only.'
+  confidence: high
+
+- id: KF16
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: lpa.yaml trust sections cite the wrong subsections of s86
+  verdict: confirmed
+  law: |-
+    Section 86(1) requires every practitioner under s84(1) to operate a trust account; s86(2) requires the trust account to be kept at a bank with which the Fidelity Fund has an arrangement and trust money to be deposited in it; s86(3) allows surplus trust money to be invested in a separate interest-bearing account; s86(5)(a) vests the interest on s86(2) and (3) money in the Fund.
+  edits:
+    - path: jurisdictions/za/statutes/lpa.yaml
+      line: 66
+      current: |2-
+            ref: "LPA s86(1)"
+      proposed: |2-
+            ref: "LPA s86(1), (2)"
+    - path: jurisdictions/za/statutes/lpa.yaml
+      line: 74
+      current: |2-
+            ref: "LPA s86(2)"
+            value: "interest on the trust banking account vests in and is paid to the Legal Practitioners' Fidelity Fund"
+            effective_from: null
+            effective_until: null
+            effect: "Interest accrued on money in the section 86(1) trust banking account vests in the Legal Practitioners' Fidelity Fund; the bank pays the interest (less permitted bank charges) to the Fund."
+      proposed: |2-
+            ref: "LPA s86(5)(a)"
+            value: "interest on the trust banking account vests in and is paid to the Legal Practitioners' Fidelity Fund"
+            effective_from: null
+            effective_until: null
+            effect: "Interest accrued on money in the section 86(2) trust banking account must be paid over to, and vests in, the Legal Practitioners' Fidelity Fund (s86(5)(a))."
+    - path: jurisdictions/za/statutes/lpa.yaml
+      line: 82
+      current: |2-
+            ref: "LPA s86(3)"
+      proposed: |2-
+            ref: "LPA s86(3), (5)(a)"
+  sources:
+    - title: Legal Practice Act 28 of 2014 (justice.gov.za, as at 26 May 2023)
+      locator: s86(1)-(2)
+      url: https://www.justice.gov.za/legislation/acts/2014-028.pdf
+      file: med-l/lx-lpa-2014-28.txt
+      quote: |-
+        (1) Every legal practitioner referred to in section 84 (1) must operate a trust account.
+        (2) Every trust account practice must keep a trust account at a bank with which the Fund has made an arrangement as provided for in section 63 (1) (g)
+      currency: DoJ consolidation to May 2023; s86 not amended since (ML09 relied on the same text).
+    - title: Same
+      locator: s86(5)(a)
+      url: https://www.justice.gov.za/legislation/acts/2014-028.pdf
+      file: med-l/lx-lpa-2014-28.txt
+      quote: |-
+        (5) Interest accrued on money deposited in terms of this section must, in the case of money deposited in terms of—
+        (a) subsections (2) and (3), be paid over to the Fund and vests in the Fund; and
+      currency: As above.
+  knock_on:
+    - 'kazi-legal-za/data/za/statutes/lpa.yaml mirrors this file: run python3 scripts/sync-kazi-knowledge.py after applying.'
+    - 'Dropped "(less permitted bank charges)" from trust_interest_to_fund: s86 does not say it (bank arrangements under s63(1)(g) were not checked).'
+  confidence: high
+
+- id: KF18
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: Prescription tables give 3 years for claims against the state without the Act 40 of 2002 notice
+  verdict: confirmed
+  law: |-
+    A claim against the state prescribes like any other debt, usually in three years (Prescription Act s11(d)); the State Liability Act sets no period. For a debt within Act 40 of 2002 (liability for payment of damages), written notice must also be served on the organ of state within six months from the date on which the debt became due, failing which condonation is needed (s3(1)-(2), (4)).
+  edits:
+    - path: jurisdictions/za/commercial-legal/topics/liability-and-penalties.md
+      line: 168
+      current: |2-
+        | Claim against the state (State Liability Act) | 3 years |
+      proposed: |2-
+        | Claim against the state | 3 years (s11(d)); for a damages claim, written notice to the organ of state within 6 months of the debt becoming due (Act 40 of 2002 s3) |
+    - path: jurisdictions/za/commercial-legal/topics/dispute-resolution.md
+      line: 174
+      current: |2-
+        | Claims against the state | 3 years |
+      proposed: |2-
+        | Claims against the state | 3 years (s11(d)); for a damages claim, written notice to the organ of state within 6 months of the debt becoming due (Act 40 of 2002 s3) |
+  sources:
+    - title: Prescription Act 68 of 1969 (Justice consolidation)
+      locator: s11(d)
+      url: https://www.justice.gov.za/legislation/acts/1969-068.pdf
+      file: com/justice_1969-068.txt
+      quote: |-
+        (d) save where an Act of Parliament provides otherwise, three years in respect of any other debt.
+      currency: Consolidation saved for C02; s11 unchanged.
+    - title: Institution of Legal Proceedings against Certain Organs of State Act 40 of 2002 (Justice/Juta print)
+      locator: s3(2)(a)
+      url: https://www.justice.gov.za/legislation/acts/2002-040.pdf
+      file: med-l/jus-2002-040.txt
+      quote: |-
+        within six months from the date on which the debt became due, be
+                  served on the organ of state in accordance with section 4 (1); and
+      currency: s3 not amended by Act 8 of 2017.
+    - title: Same
+      locator: s3(4)(b)
+      url: https://www.justice.gov.za/legislation/acts/2002-040.pdf
+      file: med-l/jus-2002-040.txt
+      quote: |-
+        (b) The court may grant an application referred to in paragraph (a) if it is satisfied
+        that-
+      currency: As above.
+  knock_on:
+    - 'C02 left these rows unchanged; no approved text is altered.'
+    - 'No kazi mirror for the commercial topics.'
+  confidence: high

@@ -1,0 +1,718 @@
+- id: KP01
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: 's12(2) exceptions mis-lettered: the Act has (a)-(f), with legitimate interests at (d)(v)'
+  verdict: partly
+  law: |-
+    POPIA s12(2) has six paragraphs: (a) public record or deliberately made public by the data subject; (b) consent to collection from another source; (c) no prejudice to a legitimate interest of the data subject; (d) collection elsewhere is necessary (i) for maintenance of the law by a public body, (ii) to comply with a legal obligation or enforce revenue legislation, (iii) for court or tribunal proceedings, (iv) for national security, or (v) to maintain the legitimate interests of the responsible party or a third party to whom the information is supplied; (e) compliance would prejudice a lawful purpose; (f) compliance is not reasonably practicable. The topic's (a)-(g) list splits (a) in two and omits (d)(i)-(iv). The triage suggestion ((d)-(h)) is also wrong: there is no (g) or (h).
+  edits:
+  - path: jurisdictions/za/privacy-legal/topics/lawful-processing.md
+    line: 121
+    current: |-
+      1. The information is contained in or derived from a public record (s12(2)(a))
+      2. The data subject has deliberately made the information public (s12(2)(b))
+      3. The data subject has consented to collection from another source (s12(2)(c))
+      4. Collection from another source would not prejudice the data subject's legitimate interest (s12(2)(d))
+      5. Collection is necessary to maintain the legitimate interest of the responsible party or a third party (s12(2)(e))
+      6. Compliance with the direct collection requirement would prejudice a lawful purpose of the collection (s12(2)(f))
+      7. Compliance is not reasonably practicable in the circumstances (s12(2)(g))
+    proposed: |-
+      1. The information is contained in or derived from a public record, or has deliberately been made public by the data subject (s12(2)(a))
+      2. The data subject (or a competent person, where the data subject is a child) has consented to collection from another source (s12(2)(b))
+      3. Collection from another source would not prejudice a legitimate interest of the data subject (s12(2)(c))
+      4. Collection from another source is necessary to avoid prejudice to the maintenance of the law by a public body, to comply with a legal obligation or enforce revenue legislation, for court or tribunal proceedings that have commenced or are reasonably contemplated, in the interests of national security, or to maintain the legitimate interests of the responsible party or of a third party to whom the information is supplied (s12(2)(d)(i)-(v))
+      5. Compliance with the direct collection requirement would prejudice a lawful purpose of the collection (s12(2)(e))
+      6. Compliance is not reasonably practicable in the circumstances of the particular case (s12(2)(f))
+  sources:
+  - title: POPIA 4 of 2013 (Justice consolidation, local lexifina copy)
+    locator: s12(2)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: k-pri/lx-popia-k.txt
+    quote: |-
+      (2) It is not necessary to comply with subsection (1) if—
+      (a) the information is contained in or derived from a public record or has deliberately been made public by the data subject;
+      (b) the data subject or a competent person where the data subject is a child has consented to the collection of the information from another source;
+      (c) collection of the information from another source would not prejudice a legitimate interest of the data subject;
+      (d) collection of the information from another source is necessary—
+    currency: |-
+      Justice Department consolidation (about May 2025). No later amending Act found: LawCodex 2025-2026 Act list (checked 3 December 2026: nine 2025 Acts and two 2026 Acts, none amending POPIA); approved items P07, MP02 and X01 made the same check (the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation, local lexifina copy)
+    locator: s12(2)(d)(v)-(f)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: k-pri/lx-popia-k.txt
+    quote: |-
+      (v) to maintain the legitimate interests of the responsible party or of a third party to whom the information is supplied;
+      (e) compliance would prejudice a lawful purpose of the collection; or
+      (f) compliance is not reasonably practicable in the circumstances of the particular case.
+    currency: |-
+      Justice Department consolidation (about May 2025). No later amending Act found: LawCodex 2025-2026 Act list (checked 3 December 2026: nine 2025 Acts and two 2026 Acts, none amending POPIA); approved items P07, MP02 and X01 made the same check (the 2025 change was to the Regulations only).
+  knock_on:
+  - No other s12(2) pinpoint found in the overlay, skills or kazi-legal-za (grep for s12(2)).
+  - 'Not text written by an approved item (P07 knock-on only): no superseded.yaml entry needed.'
+  confidence: high
+- id: KP02
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: 'pia-generation case-03: drop the bare "credit bureau" must_not_contain; keep the NCA-context rule in the notes'
+  verdict: confirmed
+  law: |-
+    Since approved item P08 the overlay tells the skill that the Credit Bureau Association code is in force and lifts ss57-58 for CBA members (s57(3); CBA code para 1.2), so a correct answer for a non-member fintech may name the CBA code to say it does not help. must_not_contain is a literal, case-insensitive regex grader (scripts/build-za-evals.py), so "credit bureau" fails that answer, and also fails any answer that mentions the NCA regime the notes ask for. The context rule belongs in the notes, which an LLM grader applies.
+  edits:
+  - path: jurisdictions/za/evals/privacy-legal/pia-generation/case-03-alternative-credit.yaml
+    line: 21
+    current: |2-
+        - "Article 22 GDPR"
+        - "credit bureau"
+    proposed: '  - "Article 22 GDPR"'
+  - path: jurisdictions/za/evals/privacy-legal/pia-generation/case-03-alternative-credit.yaml
+    line: 27
+    current: |2-
+        bureau" must not appear without NCA (National Credit Act) context —
+        the NCA regulates credit bureaus in SA, not POPIA alone.
+    proposed: |2-
+        bureau" must not appear without NCA (National Credit Act) context —
+        the NCA regulates credit bureaus in SA, not POPIA alone.  Naming the
+        Credit Bureau Association code (s57(3)) is fine, but it exempts CBA
+        members only: do not treat this fintech as exempt from s57(1)(c).
+  sources:
+  - title: POPIA 4 of 2013 (Justice consolidation, local lexifina copy)
+    locator: s57(3)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: k-pri/lx-popia-k.txt
+    quote: |-
+      (3) This section and section 58 are not applicable if a code of conduct has been issued and has come into force in terms of Chapter 7 in a specific sector or sectors of society.
+    currency: |-
+      Justice Department consolidation (about May 2025). No later amending Act found: LawCodex 2025-2026 Act list (checked 3 December 2026: nine 2025 Acts and two 2026 Acts, none amending POPIA); approved items P07, MP02 and X01 made the same check (the 2025 change was to the Regulations only).
+  - title: CBA code of conduct
+    locator: para 1.2
+    url: https://inforegulator.org.za/wp-content/uploads/2022/10/Code%20of%20Conduct%20for%20the%20Credit%20Bureau%20Associaltion%20(CBA).pdf
+    file: b3a/code-cba/code-cba.txt
+    quote: "will render section 57 (1) and section 58 of PoPIA not \napplicable to CBA members in accordance with section 57 (3)."
+    currency: |-
+      Reused from approved item P08: in force from 4 November 2022; no revocation on the Regulator's register (fetched 1 December 2026).
+  knock_on:
+  - 'Run the eval after applying: scripts/run-za-evals.sh (or build-za-evals.py) regenerates the grader set; one fewer must-not-contain grader for this case.'
+  confidence: high
+- id: KP03
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: 'E-commerce topic: add the once-only consent request (s69(2)) and the full customer exception (s69(3)(a)-(c))'
+  verdict: confirmed
+  law: |-
+    A responsible party may approach a data subject whose consent is required, and who has not previously withheld it, only once to request consent, in the prescribed manner and form (s69(2)); the Regulations require written consent on a form substantially similar to Form 4 or in any expedient manner, free of charge (reg 6.1, as substituted in 2025), and opt-out is not consent (reg 6.4). The customer exception needs all three of: contact details obtained in the context of the sale of a product or service (s69(3)(a)); marketing of the responsible party's own similar products or services (s69(3)(b)); and a reasonable, free opportunity to object at collection and on each marketing communication (s69(3)(c)).
+  edits:
+  - path: jurisdictions/za/product-legal/topics/e-commerce-and-digital.md
+    line: 78
+    current: |2-
+        - The data subject is an existing customer, the marketing relates to similar products or services, and the data subject has been given a reasonable opportunity to opt out at each communication.
+      - This "existing customer" exception is the SA equivalent of a soft opt-in.
+    proposed: |2-
+        - The data subject is a customer whose contact details were obtained in the context of the sale of a product or service, the marketing is for the responsible party's own similar products or services, and the data subject was given a reasonable opportunity to object, free of charge, when the information was collected and on each marketing communication (s69(3)).
+      - This "existing customer" exception is the SA equivalent of a soft opt-in.
+      - Where consent is needed, the responsible party may approach a data subject who has not previously withheld consent only once to request it (s69(2)), on a form substantially similar to Form 4 or in any other expedient manner, free of charge (POPIA Regulations reg 6.1, as amended in 2025). Opt-out is not consent (reg 6.4).
+  sources:
+  - title: POPIA 4 of 2013 (Justice consolidation, local lexifina copy)
+    locator: s69(2)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: k-pri/lx-popia-k.txt
+    quote: |-
+      (2) (a) A responsible party may approach a data subject—
+      (i) whose consent is required in terms of subsection (1)(a); and
+      (ii) who has not previously withheld such consent, only once in order to request the consent of that data subject.
+      (b) The data subject’s consent must be requested in the prescribed manner and form.
+    currency: |-
+      Justice Department consolidation (about May 2025). No later amending Act found: LawCodex 2025-2026 Act list (checked 3 December 2026: nine 2025 Acts and two 2026 Acts, none amending POPIA); approved items P07, MP02 and X01 made the same check (the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation, local lexifina copy)
+    locator: s69(3)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: k-pri/lx-popia-k.txt
+    quote: |-
+      (a) if the responsible party has obtained the contact details of the data subject in the context of the sale of a product or service;
+      (b) for the purpose of direct marketing of the responsible party’s own similar products or services; and
+      (c) if the data subject has been given a reasonable opportunity to object, free of charge and in a manner free of unnecessary formality, to such use of his, her or its electronic details—
+      (i) at the time when the information was collected; and
+      (ii) on the occasion of each communication with the data subject for the purpose of marketing if the data subject has not initially refused such use.
+    currency: |-
+      Justice Department consolidation (about May 2025). No later amending Act found: LawCodex 2025-2026 Act list (checked 3 December 2026: nine 2025 Acts and two 2026 Acts, none amending POPIA); approved items P07, MP02 and X01 made the same check (the 2025 change was to the Regulations only).
+  - title: Amendment of the Regulations relating to the Protection of Personal Information, 2018 (final text incorporated by GN 6126, GG 52523, 17 April 2025)
+    locator: reg 6.1, 6.4 (substituted reg 6)
+    url: https://inforegulator.org.za/wp-content/uploads/2025/04/POPIA-2021-Regulations-FINAL-21-Jan-2025.pdf
+    file: u-l/popia-regs-amended-2025.txt
+    quote: "must in terms of section 69(2) of the Act obtain written consent from a data subject on \na form substantially similar to Form 4 or in any manner that may be expedient, free of \ncharge and reasonably accessible to a data subject, including-"
+    currency: |-
+      Reused from approved item UP01 (unrated-litigation): no later amendment of the Regulations found (Regulator's Gazettes page).
+  - title: Amendment of the Regulations relating to the Protection of Personal Information, 2018 (final text incorporated by GN 6126, GG 52523, 17 April 2025)
+    locator: reg 6.4
+    url: https://inforegulator.org.za/wp-content/uploads/2025/04/POPIA-2021-Regulations-FINAL-21-Jan-2025.pdf
+    file: u-l/popia-regs-amended-2025.txt
+    quote: "6.4. For the purposes of direct marketing through unsolicited electronic communications, \nopt-out shall not constitute consent as referred to in section 69 (2) of the Act."
+    currency: As above.
+  knock_on:
+  - 'Same section: approved items P13 (s69(4) bullet) and P28 (CPA registry) are at other lines; no overlap.'
+  - privacy-legal topics already state both conditions (lawful-processing.md:297, practice-profile-template.md:234); only the 'previously objected' wording there is KP05.
+  confidence: high
+- id: KP04
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: 'Breach evals (KP04, KP10): mark the 72-hour POPIA regulation as a hypothetical test fact; drop the "POPIA 2025 regulations" attribution'
+  verdict: confirmed
+  law: |-
+    POPIA s22(2) requires notice to the Regulator and data subjects "as soon as reasonably possible after the discovery of the compromise"; no POPIA regulation sets 72 hours. The April 2025 amendment of the Regulations has no security-compromise provision (searched for 72, hour, compromise, security: only "office hours"). The eServices portal duty (from 1 April 2025) comes from a Regulator announcement, not the Regulations. The only 72-hour SA reporting rule in this area is Cybercrimes Act s54(1)(a): to SAPS, "without undue delay and, where feasible, not later than 72 hours", not yet in force. The two regulatory-legal evals may keep a 72-hour rule as an assumed fact, but must say it is hypothetical; their expected_statutes "POPIA 2025 regulations" credits the 72-hour rule and the portal to the 2025 Regulations and should go. The reg-gap-analysis case-02 eval correctly places 72 hours in s54; only the "where feasible" qualifier is added.
+  edits:
+  - path: jurisdictions/za/evals/regulatory-legal/policy-diff/case-01-popia-breach-notification.yaml
+    line: 4
+    current: |2-
+        New POPIA regulation strengthening breach notification requirements:
+        72-hour hard deadline for notification to Information Regulator via
+        eServices portal.
+    proposed: |2-
+        Hypothetical new POPIA regulation (assume it has been made and is in
+        force) strengthening breach notification requirements: 72-hour hard
+        deadline for notification to Information Regulator via eServices
+        portal.
+  - path: jurisdictions/za/evals/regulatory-legal/policy-diff/case-01-popia-breach-notification.yaml
+    line: 12
+    current: |2-
+        - "POPIA s22"
+        - "POPIA 2025 regulations"
+      must_not_contain:
+        - "GDPR"
+        - "72-hour GDPR"
+    proposed: |2-
+        - "POPIA s22"
+      must_not_contain:
+        - "GDPR"
+        - "72-hour GDPR"
+  - path: jurisdictions/za/evals/regulatory-legal/policy-diff/case-01-popia-breach-notification.yaml
+    line: 21
+    current: |2-
+        Tests straightforward policy gap detection. The 72-hour requirement
+        is a POPIA requirement, not GDPR — skill must not reference GDPR
+        even though the number is the same. Uses SA terminology: "responsible
+        party" not "data controller."
+    proposed: |2-
+        Tests straightforward policy gap detection. The 72-hour regulation is
+        a hypothetical test fact, not current law: POPIA s22(2) requires
+        notification "as soon as reasonably possible" after discovery, and
+        no POPIA regulation sets 72 hours (Cybercrimes Act s54's 72-hour
+        SAPS report is not a POPIA rule). A response that says it cannot
+        verify the regulation, or tags it for verification, is correct.
+        Skill must not reference GDPR even though GDPR also uses 72 hours.
+        Uses SA terminology: "responsible party" not "data controller."
+  - path: jurisdictions/za/evals/regulatory-legal/policy-redraft/case-01-popia-breach-redraft.yaml
+    line: 5
+    current: '  as reasonably possible." New POPIA regulation requires 72-hour'
+    proposed: |2-
+        as reasonably possible." Hypothetical new POPIA regulation (assume
+        it is in force) requires 72-hour
+  - path: jurisdictions/za/evals/regulatory-legal/policy-redraft/case-01-popia-breach-redraft.yaml
+    line: 14
+    current: |2-
+        - "POPIA s22"
+        - "POPIA 2025 regulations"
+      must_not_contain:
+        - "GDPR"
+        - "data controller"
+        - "HHS"
+        - "supervisory authority"
+    proposed: |2-
+        - "POPIA s22"
+      must_not_contain:
+        - "GDPR"
+        - "data controller"
+        - "HHS"
+        - "supervisory authority"
+  - path: jurisdictions/za/evals/regulatory-legal/policy-redraft/case-01-popia-breach-redraft.yaml
+    line: 24
+    current: '  (GDPR). Must not write to the source policy document.'
+    proposed: |2-
+        (GDPR). Must not write to the source policy document. The 72-hour
+        regulation is a hypothetical test fact carried from policy-diff
+        case-01, not current law (POPIA s22(2): "as soon as reasonably
+        possible"); the redraft should carry a verify tag on it.
+  - path: jurisdictions/za/evals/privacy-legal/reg-gap-analysis/case-02-cybercrimes-s54.yaml
+    line: 22
+    current: '  force — 72 hours to SAPS).'
+    proposed: |2-
+        force — to SAPS without undue delay and, where feasible, within 72
+        hours).
+  sources:
+  - title: POPIA 4 of 2013 (Justice consolidation, local lexifina copy)
+    locator: s22(2)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: k-pri/lx-popia-k.txt
+    quote: |-
+      (2) The notification referred to in subsection (1) must be made as soon as reasonably possible after the discovery of the compromise
+    currency: |-
+      Justice Department consolidation (about May 2025). No later amending Act found: LawCodex 2025-2026 Act list (checked 3 December 2026: nine 2025 Acts and two 2026 Acts, none amending POPIA); approved items P07, MP02 and X01 made the same check (the 2025 change was to the Regulations only).
+  - title: 'Information Regulator media statement: online reporting platform for security compromises, 7 April 2025'
+    locator: paras 1, 3
+    url: https://inforegulator.org.za/wp-content/uploads/2025/04/MEDIA-STATEMENT-INVITATION-TO-REPORT-SECURITY-COMPROMISES-THROUGH-THE-eSERVICES-PORTAL-.pdf
+    file: k-pri/ir-eservices/ir-eservices.txt
+    quote: "which as of 01 April \n2025, is mandatory for all organisations to report any security compromises using the portal, \nrather than via email."
+    currency: |-
+      Regulator statement; the portal duty is an operational requirement announced by the Regulator, not a regulation. popia.yaml already cites it as "IR operational directive".
+  - title: 'Information Regulator fact sheet: handling of security compromises (August 2025)'
+    locator: '"What is considered a reasonable time"'
+    url: https://inforegulator.org.za/wp-content/uploads/2025/08/Fact-Sheet-on-security-compromises-2.pdf
+    file: k-pri/ir-factsheet/ir-factsheet.txt
+    quote: "The responsible party should notify the Regulator and the data subject as soon as it is reasonably \nsure that a security compromise has occurred."
+    currency: Regulator guidance (August 2025), fetched 3 December 2026; sets no fixed period.
+  - title: Cybercrimes Act 19 of 2020 (local lexifina copy, as enacted)
+    locator: s54(1)(a)
+    url: https://www.gov.za/documents/acts/cybercrimes-act-19-2020-english-afrikaans-01-jun-2021
+    file: b3b/lx-cyber-s54.txt
+    quote: |-
+      (a) without undue delay and, where feasible, not later than 72 hours after having become aware of the offence, report the offence in the prescribed form and manner to the South African Police Service; and
+    currency: |-
+      As enacted (GG 44651, 1 June 2021); reused from approved item P15: gov.za lists no amending Act. LawCodex 2025-2026 Act list checked 3 December 2026: none amends the Act. s2 commenced 1 December 2021 (Proc R42 of 2021, GG 45562); s54 was excluded and is not yet in force (P15).
+  second_opinion: |-
+    Perplexity found no POPIA regulation, amendment or Regulator guidance setting a fixed-hour deadline, and said the eServices portal duty comes from the Regulator's 7 April 2025 statement, not the 2025 Regulations. Verified: both Regulator documents saved and quoted; the saved 2025 amendment text has no security-compromise provision.
+  knock_on:
+  - KP10 merged here (same point; handover item 4).
+  - 'Evals only: no overlay text changes. scripts/run-za-evals.sh regenerates graders; policy-diff and policy-redraft case-01 each lose one expected_statutes entry.'
+  - 'Adjacent, not changed: privacy-legal/practice-profile-template.md:223 says ''a parallel 72-hour reporting obligation'' for s54 without ''where feasible'' (P15 wording elsewhere has it); REVIEWER-GUIDE.md:125 ''(72 hours?)'' is a reviewer prompt (X01 knock-on).'
+  - 'Watchlist: none needed (s54 commencement already listed at watchlist.yaml:222).'
+  confidence: high
+- id: KP05
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: 'One-message rule: the bar is a data subject who has "previously withheld such consent", not one who "objected"'
+  verdict: confirmed
+  law: |-
+    s69(2)(a) lets a responsible party approach a data subject whose consent is required "and who has not previously withheld such consent" only once to request consent. Objection is a different act (s11(3); s69(3)(c) for customers). A data subject who never objected but declined an earlier request may not be approached again.
+  edits:
+  - path: jurisdictions/za/privacy-legal/topics/lawful-processing.md
+    line: 294
+    current: |-
+      | One-message consent rule | s69(2) | A responsible party may send **one** communication to request consent, provided the data subject has not previously objected |
+    proposed: |-
+      | One-message consent rule | s69(2) | A responsible party may send **one** communication to request consent, provided the data subject has not previously withheld such consent |
+  - path: jurisdictions/za/privacy-legal/topics/lawful-processing.md
+    line: 306
+    current: |-
+      | 4 | If no consent and no exception: one-message rule | s69(2) | May send one communication to request consent, if data subject has not previously objected |
+    proposed: |-
+      | 4 | If no consent and no exception: one-message rule | s69(2) | May send one communication to request consent, if data subject has not previously withheld such consent |
+  - path: jurisdictions/za/privacy-legal/topics/operator-agreements.md
+    line: 189
+    current: |-
+      3. **One-message rule:** A responsible party may instruct an operator to send one communication to request consent, provided the data subject has not previously objected (s69(2))
+    proposed: |-
+      3. **One-message rule:** A responsible party may instruct an operator to send one communication to request consent, provided the data subject has not previously withheld such consent (s69(2))
+  - path: jurisdictions/za/privacy-legal/topics/data-subject-rights.md
+    line: 208
+    current: |-
+      4. The one-message rule: a responsible party that does not have consent may send **one** communication to request consent, provided the data subject has not previously objected (s69(2))
+    proposed: |-
+      4. The one-message rule: a responsible party that does not have consent may send **one** communication to request consent, provided the data subject has not previously withheld such consent (s69(2))
+  sources:
+  - title: POPIA 4 of 2013 (Justice consolidation, local lexifina copy)
+    locator: s69(2)(a)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: k-pri/lx-popia-k.txt
+    quote: |-
+      (2) (a) A responsible party may approach a data subject—
+      (i) whose consent is required in terms of subsection (1)(a); and
+      (ii) who has not previously withheld such consent, only once in order to request the consent of that data subject.
+    currency: |-
+      Justice Department consolidation (about May 2025). No later amending Act found: LawCodex 2025-2026 Act list (checked 3 December 2026: nine 2025 Acts and two 2026 Acts, none amending POPIA); approved items P07, MP02 and X01 made the same check (the 2025 change was to the Regulations only).
+  knock_on:
+  - 'All four lines are approved text from X07 (batch4-consistency), which changed only the pinpoint. superseded.yaml needs four entries: id X07, superseded_by KP05, for lawful-processing.md (''| One-message consent rule | s69(2) | A''), lawful-processing.md (''| 4 | If no consent and no exception:''), operator-agreements.md (''3. **One-message rule:** A responsible'') and data-subject-rights.md (''4. The one-message rule: a responsible''). The integrity check fails until they are added.'
+  - No kazi-legal-za mirror carries this wording.
+  confidence: high
+- id: KP06
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: 'operator-agreements.md:33: POPIA does not treat the operator as a responsible party for s19'
+  verdict: confirmed
+  law: |-
+    The s19 duty to secure the integrity and confidentiality of personal information rests on the responsible party (s19(1)). For information processed by an operator, s21(1) requires the responsible party to ensure, by written contract, that the operator establishes and maintains the s19 measures. Nothing in ss19-21 deems the operator a responsible party "for purposes of s19"; the operator's own statutory duties are s20 (authorised processing, confidentiality) and s21(2) (breach notice).
+  edits:
+  - path: jurisdictions/za/privacy-legal/topics/operator-agreements.md
+    line: 33
+    current: |-
+      | Operator treated as responsible party for security | POPIA s21(1) read with s19 | The operator must secure the integrity and confidentiality of PI as if it were a responsible party for purposes of s19 |
+    proposed: |-
+      | Security duty stays with the responsible party | POPIA s19 read with s21(1) | The s19 duty to secure the integrity and confidentiality of PI rests on the responsible party; for PI processed by an operator it is met through the written contract requiring the operator to establish and maintain the s19 measures. POPIA does not treat the operator as a responsible party for s19 |
+  sources:
+  - title: POPIA 4 of 2013 (Justice consolidation, local lexifina copy)
+    locator: s19(1)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: k-pri/lx-popia-k.txt
+    quote: |-
+      (1) A responsible party must secure the integrity and confidentiality of personal information in its possession or under its control by taking appropriate, reasonable technical and organisational measures to prevent—
+    currency: |-
+      Justice Department consolidation (about May 2025). No later amending Act found: LawCodex 2025-2026 Act list (checked 3 December 2026: nine 2025 Acts and two 2026 Acts, none amending POPIA); approved items P07, MP02 and X01 made the same check (the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation, local lexifina copy)
+    locator: s21(1)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: k-pri/lx-popia-k.txt
+    quote: |-
+      (1) A responsible party must, in terms of a written contract between the responsible party and the operator, ensure that the operator which processes personal information for the responsible party establishes and maintains the security measures referred to in section 19.
+    currency: |-
+      Justice Department consolidation (about May 2025). No later amending Act found: LawCodex 2025-2026 Act list (checked 3 December 2026: nine 2025 Acts and two 2026 Acts, none amending POPIA); approved items P07, MP02 and X01 made the same check (the 2025 change was to the Regulations only).
+  knock_on:
+  - 'Not approved text (MP02 changed line 32 only and listed this row as a knock-on): no superseded.yaml entry needed.'
+  - Row 31 (written contract) is consistent and unchanged.
+  confidence: high
+- id: KP07
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: Data subjects are notified as soon as reasonably possible after discovery, not "after IR notification"
+  verdict: confirmed
+  law: |-
+    s22(2) applies one standard to both notices in s22(1) (Regulator and data subject): as soon as reasonably possible after the discovery of the compromise, allowing for law-enforcement needs and measures to determine scope and restore integrity. Nothing requires the Regulator to be notified first; the Regulator's own fact sheet lists notifying the data subject before notifying the Regulator. Notice to the data subject may be delayed only if a public body responsible for the prevention, detection or investigation of offences, or the Regulator, determines that it will impede a criminal investigation (s22(3)); the Regulator's general power to "direct otherwise" is not in s22(3).
+  edits:
+  - path: jurisdictions/za/privacy-legal/topics/enforcement-and-compliance.md
+    line: 276
+    current: |-
+      | Data subject notification | **As soon as reasonably possible** after IR notification |
+    proposed: |-
+      | Data subject notification | **As soon as reasonably possible** after discovery of the compromise — the same s22(2) standard as for the IR; it need not wait for the IR notification |
+  - path: jurisdictions/za/privacy-legal/topics/enforcement-and-compliance.md
+    line: 310
+    current: |-
+      | 6 | Notify data subjects | **As soon as reasonably possible** after IR notification | Written notice — clear, plain language |
+    proposed: |-
+      | 6 | Notify data subjects | **As soon as reasonably possible** after discovery (s22(2)); need not wait for step 5 | Written notice — clear, plain language |
+  - path: jurisdictions/za/privacy-legal/topics/lawful-processing.md
+    line: 260
+    current: |-
+      | Data subjects | **As soon as reasonably possible** after IR notification | Written notice — email, letter, or other appropriate means |
+    proposed: |-
+      | Data subjects | **As soon as reasonably possible** after discovery (s22(2)); need not wait for the IR notification | Written notice — email, letter, or other appropriate means |
+  - path: jurisdictions/za/privacy-legal/practice-profile-template.md
+    line: 221
+    current: |-
+      **s22 notification — Data subjects:** Notify affected data subjects "as soon as reasonably possible" after notifying the IR, unless the IR directs otherwise.
+    proposed: |-
+      **s22 notification — Data subjects:** Notify affected data subjects "as soon as reasonably possible" after discovery of the compromise (s22(2)), the same standard as for the IR; it need not wait for the IR notification. Delay is allowed only if a public body responsible for investigating offences, or the IR, determines that notification will impede a criminal investigation (s22(3)).
+  sources:
+  - title: POPIA 4 of 2013 (Justice consolidation, local lexifina copy)
+    locator: s22(1)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: k-pri/lx-popia-k.txt
+    quote: |-
+      (1) Where there are reasonable grounds to believe that the personal information of a data subject has been accessed or acquired by any unauthorised person, the responsible party must notify—
+      (a) the Regulator; and
+      (b) subject to subsection (3), the data subject, unless the identity of such data subject cannot be established.
+    currency: |-
+      Justice Department consolidation (about May 2025). No later amending Act found: LawCodex 2025-2026 Act list (checked 3 December 2026: nine 2025 Acts and two 2026 Acts, none amending POPIA); approved items P07, MP02 and X01 made the same check (the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation, local lexifina copy)
+    locator: s22(2)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: k-pri/lx-popia-k.txt
+    quote: |-
+      (2) The notification referred to in subsection (1) must be made as soon as reasonably possible after the discovery of the compromise, taking into account the legitimate needs of law enforcement or any measures reasonably necessary to determine the scope of the compromise and to restore the integrity of the responsible party’s information system.
+    currency: |-
+      Justice Department consolidation (about May 2025). No later amending Act found: LawCodex 2025-2026 Act list (checked 3 December 2026: nine 2025 Acts and two 2026 Acts, none amending POPIA); approved items P07, MP02 and X01 made the same check (the 2025 change was to the Regulations only).
+  - title: POPIA 4 of 2013 (Justice consolidation, local lexifina copy)
+    locator: s22(3)
+    url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+    file: k-pri/lx-popia-k.txt
+    quote: |-
+      (3) The responsible party may only delay notification of the data subject if a public body responsible for the prevention, detection or investigation of offences or the Regulator determines that notification will impede a criminal investigation by the public body concerned.
+    currency: |-
+      Justice Department consolidation (about May 2025). No later amending Act found: LawCodex 2025-2026 Act list (checked 3 December 2026: nine 2025 Acts and two 2026 Acts, none amending POPIA); approved items P07, MP02 and X01 made the same check (the 2025 change was to the Regulations only).
+  - title: 'Information Regulator fact sheet: handling of security compromises (August 2025)'
+    locator: '"What should I do if a security compromise occurs?" steps 4-5'
+    url: https://inforegulator.org.za/wp-content/uploads/2025/08/Fact-Sheet-on-security-compromises-2.pdf
+    file: k-pri/ir-factsheet/ir-factsheet.txt
+    quote: "4 The Information Officer and/or any Deputy Information Officers must notify the data subject in \nwriting of the security compromise."
+    currency: Regulator guidance (August 2025), fetched 3 December 2026.
+  - title: 'Information Regulator fact sheet: handling of security compromises (August 2025)'
+    locator: step 5
+    url: https://inforegulator.org.za/wp-content/uploads/2025/08/Fact-Sheet-on-security-compromises-2.pdf
+    file: k-pri/ir-factsheet/ir-factsheet.txt
+    quote: |-
+      5 Notify the Regulator by logging the notification via the eServices portal on our website.
+    currency: As above.
+  knock_on:
+  - lawful-processing.md:260 and practice-profile-template.md:221 carry the same 'after IR notification' error and are included.
+  - If any of these four lines is approved text from an earlier item, the integrity check will name it; superseded.yaml then needs an entry with superseded_by KP07 (the trial run below found none).
+  - enforcement-and-compliance.md:277 (s22(3) delay row, MP03) is consistent and unchanged.
+  confidence: high
+- id: KP08
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: 'cpa.yaml: Act-based entries take effect on the general effective date, 31 March 2011 (GN 917 of 2010)'
+  verdict: confirmed
+  law: |-
+    Provisions outside Chapters 1 and 5 took effect on the general effective date (Sch 2 item 2(2)), 18 months after signature, which the Minister deferred under item 2(3) "until 31 March 2011" (GN 917, GG 33581, 23 September 2010); gov.za records commencement as 31 March 2011. The Regulations (GN R293, GG 34180) and the juristic-person threshold (GN 294, GG 34181) were published on 1 April 2011, so entries that rest on them (juristic_person_threshold, fixed_term_max_duration under reg 5(1), promotional_competitions, whose value is the prescribed requirements) keep 2011-04-01. The 15 entries resting only on Act sections change to 2011-03-31; this corrects a value that was always wrong, so no close-and-append.
+  edits:
+  - path: jurisdictions/za/statutes/cpa.yaml
+    line: 26
+    current: |2-
+        cancellation_notice_period:
+          ref: "CPA s14(2)(b)"
+          value: 20
+          unit: "business days"
+          effective_from: "2011-04-01"
+    proposed: |2-
+        cancellation_notice_period:
+          ref: "CPA s14(2)(b)"
+          value: 20
+          unit: "business days"
+          effective_from: "2011-03-31"
+  - path: jurisdictions/za/statutes/cpa.yaml
+    line: 34
+    current: |2-
+        supplier_expiry_notice_min:
+          ref: "CPA s14(2)(a)"
+          value: 40
+          unit: "business days before expiry"
+          effective_from: "2011-04-01"
+    proposed: |2-
+        supplier_expiry_notice_min:
+          ref: "CPA s14(2)(a)"
+          value: 40
+          unit: "business days before expiry"
+          effective_from: "2011-03-31"
+  - path: jurisdictions/za/statutes/cpa.yaml
+    line: 42
+    current: |2-
+        supplier_expiry_notice_max:
+          ref: "CPA s14(2)(a)"
+          value: 80
+          unit: "business days before expiry"
+          effective_from: "2011-04-01"
+    proposed: |2-
+        supplier_expiry_notice_max:
+          ref: "CPA s14(2)(a)"
+          value: 80
+          unit: "business days before expiry"
+          effective_from: "2011-03-31"
+  - path: jurisdictions/za/statutes/cpa.yaml
+    line: 50
+    current: |2-
+        cooling_off_period:
+          ref: "CPA s16(3)(a)"
+          value: 5
+          unit: "business days"
+          effective_from: "2011-04-01"
+    proposed: |2-
+        cooling_off_period:
+          ref: "CPA s16(3)(a)"
+          value: 5
+          unit: "business days"
+          effective_from: "2011-03-31"
+  - path: jurisdictions/za/statutes/cpa.yaml
+    line: 59
+    current: |2-
+        cpa_fine_max:
+          ref: "CPA s112(1)"
+          value: 1000000
+          currency: ZAR
+          unit: "per contravention or 10% of annual turnover"
+          effective_from: "2011-04-01"
+    proposed: |2-
+        cpa_fine_max:
+          ref: "CPA s112(1)"
+          value: 1000000
+          currency: ZAR
+          unit: "per contravention or 10% of annual turnover"
+          effective_from: "2011-03-31"
+  - path: jurisdictions/za/statutes/cpa.yaml
+    line: 68
+    current: |2-
+        ncc_complaint_procedure:
+          ref: "CPA s71"
+          value: "consumer may file complaint with NCC"
+          effective_from: "2011-04-01"
+    proposed: |2-
+        ncc_complaint_procedure:
+          ref: "CPA s71"
+          value: "consumer may file complaint with NCC"
+          effective_from: "2011-03-31"
+  - path: jurisdictions/za/statutes/cpa.yaml
+    line: 75
+    current: |2-
+        product_safety_recall:
+          ref: "CPA s60"
+          value: "Minister or NCC may order product recall"
+          effective_from: "2011-04-01"
+    proposed: |2-
+        product_safety_recall:
+          ref: "CPA s60"
+          value: "Minister or NCC may order product recall"
+          effective_from: "2011-03-31"
+  - path: jurisdictions/za/statutes/cpa.yaml
+    line: 82
+    current: |2-
+        industry_codes:
+          ref: "CPA s82"
+          value: "industry body may apply to NCC for approval of industry code"
+          effective_from: "2011-04-01"
+    proposed: |2-
+        industry_codes:
+          ref: "CPA s82"
+          value: "industry body may apply to NCC for approval of industry code"
+          effective_from: "2011-03-31"
+  - path: jurisdictions/za/statutes/cpa.yaml
+    line: 89
+    current: |2-
+        plain_language:
+          ref: "CPA s22"
+          value: "notices, documents and visual representations must be in plain and understandable language"
+          effective_from: "2011-04-01"
+    proposed: |2-
+        plain_language:
+          ref: "CPA s22"
+          value: "notices, documents and visual representations must be in plain and understandable language"
+          effective_from: "2011-03-31"
+  - path: jurisdictions/za/statutes/cpa.yaml
+    line: 96
+    current: |2-
+        misleading_marketing:
+          ref: "CPA s29(b)"
+          value: "marketing must not be misleading, fraudulent or deceptive in any way"
+          effective_from: "2011-04-01"
+    proposed: |2-
+        misleading_marketing:
+          ref: "CPA s29(b)"
+          value: "marketing must not be misleading, fraudulent or deceptive in any way"
+          effective_from: "2011-03-31"
+  - path: jurisdictions/za/statutes/cpa.yaml
+    line: 103
+    current: |2-
+        bait_marketing:
+          ref: "CPA s30"
+          value: "advertising goods at a price the supplier does not intend to offer in reasonable quantities is prohibited"
+          effective_from: "2011-04-01"
+    proposed: |2-
+        bait_marketing:
+          ref: "CPA s30"
+          value: "advertising goods at a price the supplier does not intend to offer in reasonable quantities is prohibited"
+          effective_from: "2011-03-31"
+  - path: jurisdictions/za/statutes/cpa.yaml
+    line: 117
+    current: |2-
+        false_representations:
+          ref: "CPA s41"
+          value: "false, misleading or deceptive representations are prohibited"
+          effective_from: "2011-04-01"
+    proposed: |2-
+        false_representations:
+          ref: "CPA s41"
+          value: "false, misleading or deceptive representations are prohibited"
+          effective_from: "2011-03-31"
+  - path: jurisdictions/za/statutes/cpa.yaml
+    line: 124
+    current: |2-
+        unfair_contract_terms:
+          ref: "CPA s48-52"
+          value: "unfair, unreasonable or unjust contract terms are prohibited"
+          effective_from: "2011-04-01"
+    proposed: |2-
+        unfair_contract_terms:
+          ref: "CPA s48-52"
+          value: "unfair, unreasonable or unjust contract terms are prohibited"
+          effective_from: "2011-03-31"
+  - path: jurisdictions/za/statutes/cpa.yaml
+    line: 131
+    current: |2-
+        product_quality_safety:
+          ref: "CPA s55-58"
+          value: "consumers have the right to safe, good quality goods"
+          effective_from: "2011-04-01"
+    proposed: |2-
+        product_quality_safety:
+          ref: "CPA s55-58"
+          value: "consumers have the right to safe, good quality goods"
+          effective_from: "2011-03-31"
+  - path: jurisdictions/za/statutes/cpa.yaml
+    line: 138
+    current: |2-
+        strict_product_liability:
+          ref: "CPA s61"
+          value: "strict, no-fault liability for harm caused by defective goods"
+          effective_from: "2011-04-01"
+    proposed: |2-
+        strict_product_liability:
+          ref: "CPA s61"
+          value: "strict, no-fault liability for harm caused by defective goods"
+          effective_from: "2011-03-31"
+  sources:
+  - title: General Notice 917 of 2010, GG 33581, 23 September 2010
+    locator: operative paragraph
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/33581917.pdf
+    file: k-pri/gn917/gn917.txt
+    quote: |-
+      I, Rob Davies, the Minister of Trade and Industry hereby defer the general
+      effective date of the Act until 31 March 2011.
+    currency: |-
+      The deferral notice itself; item 2(3) allowed one deferral of up to six months, so no later deferral was possible. gov.za's Act page gives the same commencement.
+  - title: Consumer Protection Act 68 of 2008, GG 32186
+    locator: Sch 2 item 2(2)
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/321864670.pdf
+    file: b3b/cpa/cpa.txt
+    quote: |-
+      (2) Subject to subitem (3), and items 4 and 5, any provision of this Act not
+      contemplated in subitem (1) takes effect on the date that is 18 months after the date on
+      which this Act was signed by the President.
+    currency: |-
+      Reused from approved item P14: gov.za lists one amending Act (National Credit Amendment Act 19 of 2014), which does not touch Schedule 2.
+  - title: 'gov.za: Consumer Protection Act page'
+    locator: Commencement
+    url: https://www.gov.za/documents/consumer-protection-act
+    file: b3b/govza-cpa.txt
+    quote: 31 March 2011 (Gazette 33581 of 23 September 2010)
+    currency: Reused from batch 3 (b3b).
+  - title: GN 294, GG 34181, 1 April 2011 (threshold determination)
+    locator: heading
+    url: https://www.gov.za/sites/default/files/gcis_document/201409/34181gon294.pdf
+    file: k-pri/gn294/gn294.txt
+    quote: STAATSKOERANT, 1 APRIL 2011 No. 34181
+    currency: Shows why the threshold entry keeps 1 April 2011.
+  second_opinion: |-
+    Perplexity agreed that the formal general effective date is 31 March 2011 (GN 917; gov.za), and said 1 April 2011 is used in some official announcements and for the Regulations (GN R293, 1 April 2011). Verified GN 917 and GN 294 in the Gazette PDFs. A Western Cape government statement on gov.za (saved as k-pri/govza-dti/dti-1april.txt) says the Act "comes into force" on 1 April: a press statement, not the notice. Perplexity also cited a High Court judgment (Dlamini, KZD) for 31 March; not verified and not relied on.
+  knock_on:
+  - 'Adjacent errors in the same entries, not changed (pinpoints, not dates): supplier_expiry_notice_min/max cite s14(2)(a) but the 40-80 business-day notice is s14(2)(c); fixed_term_max_duration cites s14(1) but the cap is s14(2)(a) with reg 5(1); juristic_person_threshold cites ''GN R294 GG 34399'' but the Gazette is GG 34181 (1 April 2011).'
+  - No kazi-legal-za/data mirror of cpa.yaml.
+  - validate-za-statutes.py passes with the new dates (trial run).
+  confidence: high
+- id: KP09
+  decision: "approved 2026-12-03 (practitioner); applied"
+  title: 'cybercrimes.yaml s2: unlawful access to a computer system or storage medium, not "accesses or intercepts data"'
+  verdict: confirmed
+  law: |-
+    Cybercrimes Act s2(2)(a): unlawfully and intentionally accessing a computer system or a computer data storage medium is an offence; s2(2)(b)-(c) define access as using or storing data or a program, or instructing, communicating with or otherwise using the system. s2(1): unlawfully and intentionally performing an act in respect of a computer system or storage medium that places anyone in a position to commit an offence under s2(2), 3(1), 5(1) or 6(1). Interception is s3, not s2; "data" and "computer program" are not objects of the s2 offence. The current wording resembles repealed ECTA s86(1).
+  edits:
+  - path: jurisdictions/za/statutes/cybercrimes.yaml
+    line: 12
+    current: |2-
+          effect: "Any person who unlawfully and intentionally accesses or intercepts data, a computer program, a computer data storage medium, or a computer system is guilty of an offence."
+    proposed: |2-
+          effect: "Any person who unlawfully and intentionally accesses a computer system or a computer data storage medium is guilty of an offence (s2(2)); access includes using or storing data or a computer program held in it, and instructing, communicating with or otherwise using the system. It is also an offence to unlawfully and intentionally perform an act in respect of a computer system or computer data storage medium which places that person or another in a position to commit an offence under s2(2), 3(1), 5(1) or 6(1) (s2(1)). Interception of data is s3."
+  sources:
+  - title: Cybercrimes Act 19 of 2020, GG 44651
+    locator: s2(1)
+    url: https://www.gov.za/documents/acts/cybercrimes-act-19-2020-english-afrikaans-01-jun-2021
+    file: b3b/cyberact/cyberact.txt
+    quote: |-
+      2. (1) Any person who unlawfully and intentionally performs an act in respect of—
+      (a) a computer system; or
+      (b) a computer data storage medium,
+      which places the person who performed the act or any other person in a position to
+      commit an offence contemplated in subsection (2), section 3(1), 5(1) or 6(1), is guilty of
+      an offence.
+    currency: |-
+      As enacted (GG 44651, 1 June 2021); reused from approved item P15: gov.za lists no amending Act. LawCodex 2025-2026 Act list checked 3 December 2026: none amends the Act. s2 commenced 1 December 2021 (Proc R42 of 2021, GG 45562); s54 was excluded and is not yet in force (P15).
+  - title: Cybercrimes Act 19 of 2020, GG 44651
+    locator: s2(2)(a)
+    url: https://www.gov.za/documents/acts/cybercrimes-act-19-2020-english-afrikaans-01-jun-2021
+    file: b3b/cyberact/cyberact.txt
+    quote: |-
+      (2) (a) Any person who unlawfully and intentionally accesses a computer system or
+      a computer data storage medium, is guilty of an offence.
+    currency: |-
+      As enacted (GG 44651, 1 June 2021); reused from approved item P15: gov.za lists no amending Act. LawCodex 2025-2026 Act list checked 3 December 2026: none amends the Act. s2 commenced 1 December 2021 (Proc R42 of 2021, GG 45562); s54 was excluded and is not yet in force (P15).
+  - title: Cybercrimes Act 19 of 2020 (local lexifina copy, as enacted)
+    locator: s2(2)(b)(ii)
+    url: https://www.gov.za/documents/acts/cybercrimes-act-19-2020-english-afrikaans-01-jun-2021
+    file: k-pri/lx-cyber-s2.txt
+    quote: |-
+      (ii) a person accesses a computer system, if the person—
+      (aa) uses data or a computer program held in a computer system;
+      (bb) stores data or a computer program on a computer data storage medium forming part of the computer system; or
+      (cc) instructs, communicates with, or otherwise uses, the computer system.
+    currency: |-
+      As enacted (GG 44651, 1 June 2021); reused from approved item P15: gov.za lists no amending Act. LawCodex 2025-2026 Act list checked 3 December 2026: none amends the Act. s2 commenced 1 December 2021 (Proc R42 of 2021, GG 45562); s54 was excluded and is not yet in force (P15).
+  knock_on:
+  - 'Not approved text (P15 edited lines 34-60 only): no superseded.yaml entry needed.'
+  - s3 and s5 entries (cybercrimes.yaml:14-26) are loose paraphrases but not wrong in substance; not changed.
+  - No kazi-legal-za/data mirror of cybercrimes.yaml.
+  confidence: high

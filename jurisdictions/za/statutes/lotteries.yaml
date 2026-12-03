@@ -26,8 +26,8 @@ sections:
     effect: "A promotional competition under CPA s36 is authorised by another law for purposes of Lotteries Act s57(1). The promoter may not require consideration other than the reasonable cost of posting or transmitting an entry (electronic: at most R1.50); a required purchase counts as consideration only if its price is more than the price, excluding discounts, ordinarily charged without the competition (s36(3)(a), (4))."
 
   criminal_penalties:
-    ref: "Lotteries Act s57"
-    value: "fine or imprisonment for contraventions"
+    ref: "Lotteries Act s62"
+    value: "fine or imprisonment, or both"
     effective_from: null
     effective_until: null
-    effect: "Any person convicted of a contravention of the Lotteries Act is liable to a fine or imprisonment, or both, as determined by the court."
+    effect: "A person convicted of an offence under the Lotteries Act (including the general offences in s57 and the National Lottery and sports pool offences in s58) is liable to a fine or imprisonment, or both (s62). The Act states no maximum fine or term."

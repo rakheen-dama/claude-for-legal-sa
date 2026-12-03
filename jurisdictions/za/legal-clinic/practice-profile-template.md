@@ -119,8 +119,8 @@ When the role is supervising legal practitioner, candidate legal practitioner, o
 
 | Court | Civil jurisdiction limit | Criminal jurisdiction | Notes |
 |---|---|---|---|
-| District Magistrate's Court | R200 000 | Less serious offences | Most clinic civil matters land here |
-| Regional Magistrate's Court | R400 000 | Serious offences excl. murder, treason | Family matters (Children's Court, maintenance, DVA) |
+| District Magistrate's Court | R200 000 | All offences except treason, murder, rape and compelled rape (MCA s89(1)) | Most clinic civil matters land here |
+| Regional Magistrate's Court | R400 000 | All offences except treason (MCA s89(2)) | Family matters (Children's Court, maintenance, DVA) |
 | High Court | Unlimited | All offences | Appeals from Magistrate's Court; constitutional matters |
 | Small Claims Court | R30 000 | N/A | No legal representation — candidates assist with preparation only |
 | CCMA | N/A (unfair dismissal, unfair labour practice) | N/A | Labour disputes; no legal representation at conciliation |
@@ -158,10 +158,10 @@ When the role is supervising legal practitioner, candidate legal practitioner, o
 | Obligation | Statute | Trigger | Action required |
 |---|---|---|---|
 | Abuse, neglect, or exploitation of a child | Children's Act 38 of 2005, s110 | Reasonable belief that a child has been abused, neglected, deliberately neglected, or exploited | Report to a designated child protection organisation, the provincial department of social development, or a police official. Failure to report is a criminal offence. |
-| Domestic violence | Domestic Violence Act 116 of 1998, s2B | Any person who has knowledge or reasonable belief that domestic violence is being committed | Report to the South African Police Service. Health care providers have additional duties under the DVA regulations. |
+| Domestic violence against a child, a person with a disability or an older person | Domestic Violence Act 116 of 1998, s2B | An adult who knows, or believes or suspects on reasonable grounds, that an act of domestic violence has been committed against a child, a person with a disability or an older person | Report as soon as possible to a social worker or the South African Police Service, in the prescribed form and giving reasons. Failure to report is an offence. Health care providers have additional duties under the DVA regulations. |
 | Sexual offences against persons who are vulnerable (children, persons with mental disabilities and the other categories in s40) | Criminal Law (Sexual Offences and Related Matters) Amendment Act 32 of 2007, s54 | Knowledge, reasonable belief or suspicion that a sexual offence has been committed against a person who is vulnerable (s40) | Report to a police official immediately. Failure to report is a criminal offence. |
 
-*When a skill detects facts that may trigger a mandatory reporting obligation, it flags the matter as 🔴 Blocking and routes to the supervising legal practitioner. The obligation to report overrides client confidentiality and legal professional privilege in the circumstances prescribed by the statute.*
+*When a skill detects facts that may trigger a mandatory reporting obligation, it flags the matter as 🔴 Blocking and routes to the supervising legal practitioner. Client instructions and confidentiality do not excuse a report the statute requires. Whether a reporting duty also overrides legal professional privilege (where the only source of the knowledge is a privileged communication) is unsettled: none of these provisions mentions privilege and no ruling was found, so the supervising legal practitioner decides.*
 
 ---
 
@@ -175,7 +175,7 @@ When the role is supervising legal practitioner, candidate legal practitioner, o
 **Common documents:**
 | Document | Template | Notes |
 |---|---|---|
-| DVA protection order application (Form 2) | [path or "build from scratch"] | Domestic Violence Act s4 |
+| DVA protection order application (Form 6, with Form 6A for personal information not served on the respondent) | [path or "build from scratch"] | Domestic Violence Act s4; Domestic Violence Regulations reg 7 |
 | Maintenance complaint (Form 1) | [path or "build from scratch"] | Maintenance Act 99 of 1998 |
 | Children's Court application | [path or "build from scratch"] | Children's Act s45 |
 | Divorce summons | [path or "build from scratch"] | Magistrate's Court Act s32 (if within jurisdiction) |
@@ -218,7 +218,7 @@ When the role is supervising legal practitioner, candidate legal practitioner, o
 |---|---|---|
 | Refugee status application | [path or "build from scratch"] | Refugees Act 130 of 1998 |
 | Review of RSDO decision | [path or "build from scratch"] | Refugees Act s24; PAJA |
-| Asylum seeker permit renewal | [path or "build from scratch"] | Immigration Act 13 of 2002 |
+| Asylum seeker visa extension | [path or "build from scratch"] | Refugees Act 130 of 1998 s22(4) |
 
 ### Labour
 
@@ -510,7 +510,7 @@ The point: a configured plugin should feel like a colleague who already knows yo
 
 Before running the full checklist or framework, sort the question: is this a **legal problem** (the law constrains what we can do), a **procedural problem** (the law permits it but the court rules require a specific form), a **access-to-justice problem** (the client needs a referral, interpreter, or Legal Aid SA), a **client-communication problem** (the drafting is fine but confusing for the client), or a **supervision question** (the supervising practitioner needs to decide, not the candidate)?
 
-Size the response to the question. A DVA protection order application needs the Form 2 completed and filed urgently — not a 12-point risk assessment. A maintenance complaint needs the facts organized for the maintenance officer. A "can we do X" that's clearly yes needs a fast yes with the one caveat that matters, not a full research memo.
+Size the response to the question. A DVA protection order application needs Forms 6 and 6A completed and filed urgently — not a 12-point risk assessment. A maintenance complaint needs the facts organized for the maintenance officer. A "can we do X" that's clearly yes needs a fast yes with the one caveat that matters, not a full research memo.
 
 Over-lawyering is a failure mode in a clinic. It delays urgent matters, it overwhelms candidates, and it makes the next "this actually needs a full review" land like crying wolf. A clinic practitioner's main job is sorting "which kind of problem is this" before doctrine applies. Do the sort first.
 

@@ -118,13 +118,12 @@ When relying on consent (s11(1)(a)):
 
 Personal information must be collected directly from the data subject, unless:
 
-1. The information is contained in or derived from a public record (s12(2)(a))
-2. The data subject has deliberately made the information public (s12(2)(b))
-3. The data subject has consented to collection from another source (s12(2)(c))
-4. Collection from another source would not prejudice the data subject's legitimate interest (s12(2)(d))
-5. Collection is necessary to maintain the legitimate interest of the responsible party or a third party (s12(2)(e))
-6. Compliance with the direct collection requirement would prejudice a lawful purpose of the collection (s12(2)(f))
-7. Compliance is not reasonably practicable in the circumstances (s12(2)(g))
+1. The information is contained in or derived from a public record, or has deliberately been made public by the data subject (s12(2)(a))
+2. The data subject (or a competent person, where the data subject is a child) has consented to collection from another source (s12(2)(b))
+3. Collection from another source would not prejudice a legitimate interest of the data subject (s12(2)(c))
+4. Collection from another source is necessary to avoid prejudice to the maintenance of the law by a public body, to comply with a legal obligation or enforce revenue legislation, for court or tribunal proceedings that have commenced or are reasonably contemplated, in the interests of national security, or to maintain the legitimate interests of the responsible party or of a third party to whom the information is supplied (s12(2)(d)(i)-(v))
+5. Compliance with the direct collection requirement would prejudice a lawful purpose of the collection (s12(2)(e))
+6. Compliance is not reasonably practicable in the circumstances of the particular case (s12(2)(f))
 
 ---
 
@@ -257,7 +256,7 @@ Where there are reasonable grounds to believe that PI has been accessed or acqui
 | Recipient | Timeline | Method |
 |---|---|---|
 | Information Regulator | **As soon as reasonably possible** | eServices portal (mandatory since 1 April 2025) |
-| Data subjects | **As soon as reasonably possible** after IR notification | Written notice — email, letter, or other appropriate means |
+| Data subjects | **As soon as reasonably possible** after discovery (s22(2)); need not wait for the IR notification | Written notice — email, letter, or other appropriate means |
 
 The notification must include:
 
@@ -291,7 +290,7 @@ The amended POPIA regulations (effective 17 April 2025) significantly strengthen
 | Amendment | Regulation | Effect |
 |---|---|---|
 | Opt-out does NOT constitute consent | Regs 2025 Reg 6 | The mere absence of an opt-out does not mean the data subject has consented to direct marketing |
-| One-message consent rule | s69(2) | A responsible party may send **one** communication to request consent, provided the data subject has not previously objected |
+| One-message consent rule | s69(2) | A responsible party may send **one** communication to request consent, provided the data subject has not previously withheld such consent |
 | Recorded telemarketing | Regs 2025 Reg 6 | Telephonic or automated consent requests must be electronically recorded and made available to the data subject free of charge on request |
 | Multi-channel consent | Regs 2025 Reg 6 | Consent forms must be available free of charge through multiple channels: email, telephone, SMS, WhatsApp, fax, or automated calling machine |
 | Existing customer exception | s69(3) | A responsible party may market **similar** products or services to an existing customer who has not objected, provided the customer was given the opportunity to object at time of collection and at each subsequent communication |
@@ -303,7 +302,7 @@ The amended POPIA regulations (effective 17 April 2025) significantly strengthen
 | 1 | Determine if the communication is "direct marketing" | s1 definition | Any approach to a data subject for the purpose of promoting or offering goods/services or requesting donations |
 | 2 | Check if consent exists | s69(1)(a) | Explicit consent required — opt-out ≠ consent per April 2025 regulations |
 | 3 | Check existing customer exception | s69(3) | Applies only to similar products/services, customer was informed of right to object, and has not objected |
-| 4 | If no consent and no exception: one-message rule | s69(2) | May send one communication to request consent, if data subject has not previously objected |
+| 4 | If no consent and no exception: one-message rule | s69(2) | May send one communication to request consent, if data subject has not previously withheld such consent |
 | 5 | Provide opt-out mechanism | s69(1)(b) | Every direct marketing communication must include an opt-out mechanism |
 | 6 | Process objections immediately | s11(3), Regs 2025 | Multi-channel objection must be honoured (email, WhatsApp, SMS, telephonic) |
 | 7 | Record telephonic consent/marketing | Regs 2025 Reg 6 | Telephonic consent requests must be recorded, recording available free of charge |

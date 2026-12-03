@@ -37,7 +37,7 @@ sections:
     value: true
     effective_from: "2000-11-30"
     effective_until: null
-    effect: "No court may review administrative action in terms of this Act unless any internal remedy provided for in any other law has first been exhausted. A court may exempt an applicant from this requirement where it is in the interests of justice."
+    effect: "No court may review administrative action in terms of this Act unless any internal remedy provided for in any other law has first been exhausted (s7(2)(a)); if not satisfied that it has been, the court must direct the person to exhaust it first (s7(2)(b)). A court may, in exceptional circumstances and on application by the person concerned, exempt the person from this requirement if it deems it in the interest of justice (s7(2)(c))."
 
   judicial_review_time_limit:
     ref: "PAJA s7(1)"

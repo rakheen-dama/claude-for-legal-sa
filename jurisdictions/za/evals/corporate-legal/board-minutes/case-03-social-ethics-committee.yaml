@@ -9,7 +9,7 @@ input: |
 
 expected_flags:
   - "B-BBEE level drop requires remedial action"
-  - "King IV apply-and-explain reporting required"
+  - "King Code (King V or King IV) apply-and-explain reporting required"
   - "Reg 43(5) prescribed monitoring functions"
 
 expected_statutes:

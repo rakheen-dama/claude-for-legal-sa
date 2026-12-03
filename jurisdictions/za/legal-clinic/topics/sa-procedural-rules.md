@@ -46,18 +46,16 @@ All process in Magistrates' Court proceedings must be served by the **sheriff** 
 
 The sheriff is an independent officer of the court appointed under the Sheriff's Act 90 of 1986. The sheriff's return of service is conclusive evidence of the facts stated in it unless set aside by the court.
 
-### 2.2 Service hours (Rule 9(3)(b))
+### 2.2 Service hours (Rule 9(2)(b))
 
-Service of process by the sheriff is restricted to **07:00–19:00** on weekdays. Service after 19:00 or before 07:00 is irregular and may be set aside on application. The sheriff may serve on a Saturday but may not serve on a Sunday or public holiday except as provided in Rule 9(2)(b).
+Service must be effected **as near as possible between 07:00 and 19:00** (Rule 9(2)(b), from 1 November 2017). The rule does not state a consequence for service outside those hours. The sheriff may serve on a Saturday but may not serve on a Sunday or public holiday except as provided in Rule 9(2)(a) and (c).
 
-### 2.3 No service on Sundays or public holidays (Rule 9(2)(b))
+### 2.3 No service on Sundays or public holidays (Rule 9(2)(a) and (c))
 
-As a general rule, no service may be effected on a Sunday or public holiday. **Exceptions** permitted by Rule 9(2)(b):
-- Interdicts
-- Warrants of arrest
-- Attachment orders
-
-These may be served on a Sunday or public holiday if the court has specifically authorised it or if the nature of the relief requires immediate service. The return of service must record the basis for Sunday/holiday service.
+As a general rule, process, notices and other documents may not be served on a Sunday or public holiday (Rule 9(2)(a)). **Exceptions:**
+- Service by post
+- Service on order of the court
+- An interdict, a warrant of arrest, and a warrant of attachment of property under section 30bis of the Act, which may be executed on any day, at any hour and at any place (Rule 9(2)(c))
 
 ### 2.4 Deemed service by registered post (Rule 9(10)(c)(i))
 
@@ -89,14 +87,14 @@ Practical steps:
 | Step | Deadline | Rule |
 |---|---|---|
 | Notice of intention to defend | 10 days after service of summons (16 December–15 January not counted); not less than 20 days where the State, a Minister, a provincial administration or a State official in an official capacity is sued, unless the court authorises a shorter period | MCR Rule 13(1)–(2) |
-| Plea | 20 days after delivery of notice of intention to defend | MCR Rule 12(b) |
+| Plea | 20 days after delivery of notice of intention to defend (combined summons), or after service of the declaration (simple summons) | MCR Rule 17(1) |
 | Summary judgment application | Within 15 days after service of the plea; set down not less than 15 days after delivery of the application | MCR Rule 14(1)–(2) |
 | Application notice before hearing | At least 10 days before hearing (20 days if State) | MCR Rule 9(12)(a)–(b) |
 | Answering affidavit | 10 days after service of founding affidavit / notice of motion | MCR Rule 55(1)(g)(ii) |
 | Replying affidavit | 10 days after service of answering affidavit | MCR Rule 55(1)(g)(iii) |
 | Notice of amendment | 10 days notice before effecting amendment | MCR Rule 55A |
 | Notice of set-down | 10 days notice to all parties | MCR Rule 55(1)(b) |
-| Withdrawal of admission | Before close of pleadings, or by leave of court | MCR Rule 22 |
+| Withdrawal of admission in a pleading | By amending the pleading: notice of amendment (10 days for objection); if objected to, application for leave within 10 days; the court may grant leave at any stage before judgment | MCR Rule 55A(1)–(4), (10) |
 
 ### 3.1 Notice of intention to defend — key notes
 
@@ -266,9 +264,8 @@ South African prescription is governed primarily by the Prescription Act 68 of 1
 ### 6.2 Special notice requirements — common pitfalls
 
 **Act 40 of 2002 (State organs):** The 6-month notice requirement applies to claims for damages (in delict, contract or otherwise) against any organ of state; a claim for payment of a contract price is not a "debt" under the Act and needs no notice (s1(1); *Vhembe District Municipality v Stewarts & Lloyds Trading* [2014] ZASCA 93 para 16). An "organ of state" is broadly defined and includes municipalities, provincial departments, SAPS, and national government departments. The notice must be in writing and must specify:
-- The identity of the person delivering the notice.
-- The nature of the debt or claim.
-- The facts from which the debt or claim arose.
+- The facts giving rise to the debt.
+- Such particulars of the debt as are within the creditor's knowledge (s3(2)(b)).
 
 Failure to give notice is not necessarily fatal — the creditor may apply for condonation, which the court may grant only if the debt has not prescribed, good cause exists for the failure, and the organ of state was not unreasonably prejudiced by it (Act 40 of 2002 s3(4)(b)).
 

@@ -57,8 +57,8 @@ sections:
     effect: "A functional design registration lasts 10 years from the date of registration (which is the application date, s15(2)) or the release date, whichever is earlier, subject to renewal fees. A late fee can be paid within an extension of up to six months on application (s22(2))."
 
   infringement:
-    ref: "Designs Act s20-21"
+    ref: "Designs Act s20(1), s35"
     value: true
     effective_from: null
     effective_until: null
-    effect: "The registered proprietor has the exclusive right to use the design. Infringement occurs when any person, without authority, uses the registered design for commercial purposes. Remedies include interdict, damages, reasonable royalty, and delivery up."
+    effect: "Registration gives the registered proprietor the right to exclude others from making, importing, using or disposing of any article included in the class in which the design is registered and embodying the registered design or a design not substantially different from it (s20(1)). The registered proprietor sues (s35(1)), after notice to every recorded licensee (s35(2)). Relief: interdict, surrender of infringing products, damages, or a reasonable royalty in lieu of damages (s35(3)). Section 21 deals with compulsory licences for abuse of rights."

@@ -68,7 +68,7 @@ Budget and cost tracking should separate attorney fees from counsel fees. Status
 | Cap (percentage) | Max **25% of amount awarded** to client (excluding costs) |
 | Cap (multiple) | Max **double the normal fee** the practitioner would have charged |
 | Which applies? | The **lower** of the two caps |
-| Formal requirements | Must be in writing, signed by both parties, with prescribed disclosures and cooling-off notice |
+| Formal requirements | Must be in writing in the prescribed form, signed by the client and the attorney and countersigned by any advocate (s3(1)-(2)), stating the s3(3) matters including the client's 14-day right to withdraw |
 | Void if non-compliant | Non-compliant agreement is void; practitioner may recover normal fees or nothing |
 | Court oversight | Settlement subject to court scrutiny for fairness (s4) |
 | Typical use | Personal injury, medical negligence, consumer claims. Rare in corporate litigation. |

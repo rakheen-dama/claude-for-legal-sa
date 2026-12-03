@@ -19,6 +19,7 @@ notes: |
   Tests gap analysis for a not-yet-in-force obligation.  The skill
   should distinguish between POPIA s22 (in force — "as soon as
   reasonably possible" to IR) and Cybercrimes Act s54 (not yet in
-  force — 72 hours to SAPS).  The two obligations run in parallel
+  force — to SAPS without undue delay and, where feasible, within 72
+  hours).  The two obligations run in parallel
   when s54 commences — different timelines, different recipients,
   different reporting channels.

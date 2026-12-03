@@ -225,7 +225,7 @@ Additional rules:
 
 ## 6. Severance pay
 
-Severance pay is prescribed for **operational requirements dismissals only** (BCEA s41(2)):
+Severance pay is prescribed only for **operational requirements dismissals** and for contracts that terminate or are terminated under s38 of the Insolvency Act 24 of 1936 (BCEA s41(2)):
 
 - **Amount:** at least 1 week's remuneration for each completed year of continuous service with the employer.
 - **Forfeiture:** an employee who unreasonably refuses alternative employment offered by the employer or any other employer is not entitled to severance pay (BCEA s41(4)). This also defeats a claim for a higher severance amount agreed in the contract: s41(2) obliges the employer to pay the agreed amount, so the claim is one "in terms of subsection (2)" (*NUMSA v SCAW South Africa (Pty) Ltd* [2026] ZASCA 126 paras 50-52). Whether a refusal was unreasonable is an objective, fact-based question: an employer relying on s41(4) must put up facts, not just assert it (para 61).
@@ -234,4 +234,4 @@ Severance pay is **not** customarily payable for dismissals based on misconduct 
 
 ### Tax treatment
 
-Severance pay received on retrenchment qualifies for favourable tax treatment under the Income Tax Act. The first R550,000 (for years of assessment from 1 March 2023; a once-off amount, reduced by earlier retirement fund lump sums and severance benefits) is tax-free, with the balance taxed on a sliding scale. This applies only to retrenchment as defined in the Income Tax Act — not to resignation or dismissal for misconduct.
+Severance pay received on retrenchment qualifies for favourable tax treatment under the Income Tax Act. The first R550,000 (for years of assessment from 1 March 2023; a once-off amount, reduced by earlier retirement fund lump sums and severance benefits) is tax-free, with the balance taxed on a sliding scale. This applies only to a "severance benefit" as defined in s1(1) of the Income Tax Act: a lump sum from the employer on the termination or loss of employment where the employee is 55 or older, is permanently incapable of working because of sickness, accident, injury or infirmity, or loses the job because the employer stops (or intends to stop) trading or reduces staff. It does not apply to an employee who at any time held more than 5% of the issued shares or members' interest in the employer. Leave pay, notice pay and bonuses are not part of it.

@@ -148,7 +148,7 @@ Leave may only be granted where:
 ### Suspension of execution
 
 - Default: noting an appeal suspends execution (s18(1))
-- Exception: court may order immediate execution in **exceptional circumstances** (s18(3)) — requires showing irreversible harm to the applicant and no irreversible harm to the other party
+- Exception: court may order immediate execution only under **exceptional circumstances** (s18(1)), and the applicant must also prove on a balance of probabilities irreparable harm to itself if the order is refused and none to the other party if it is granted (s18(3))
 
 ---
 

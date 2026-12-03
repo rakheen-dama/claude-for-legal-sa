@@ -273,7 +273,7 @@ The amended regulations require the compliance framework to be **"continuously i
 | When to notify | Where there are reasonable grounds to believe PI has been accessed or acquired by an unauthorised person |
 | Who decides | The responsible party — the operator must notify the responsible party, who decides on IR and data subject notification |
 | IR notification | **As soon as reasonably possible** via eServices portal (mandatory since 1 April 2025) |
-| Data subject notification | **As soon as reasonably possible** after IR notification |
+| Data subject notification | **As soon as reasonably possible** after discovery of the compromise — the same s22(2) standard as for the IR; it need not wait for the IR notification |
 | May delay notification | Only notification of the data subject, and only if a public body responsible for the prevention, detection or investigation of offences, or the IR, determines that notification will impede a criminal investigation by that public body (s22(3)). Notification of the IR is not covered by s22(3) |
 
 ### eServices portal — mandatory since 1 April 2025
@@ -307,7 +307,7 @@ The notification to the IR and data subjects must include:
 | 3 | Convene response team | Within hours | IO, IT security, legal, communications, business unit |
 | 4 | Determine if notification required | Same day | "Reasonable grounds to believe" — low threshold |
 | 5 | Notify IR via eServices portal | **As soon as reasonably possible** | Complete the portal form with all available information |
-| 6 | Notify data subjects | **As soon as reasonably possible** after IR notification | Written notice — clear, plain language |
+| 6 | Notify data subjects | **As soon as reasonably possible** after discovery (s22(2)); need not wait for step 5 | Written notice — clear, plain language |
 | 7 | Consider SAPS notification | If applicable | Cybercrimes Act s54 (when in force) — 72 hours for ESPs/FIs. Financial institutions listed in Joint Standard 2 of 2024: notify the PA or FSCA within 24 hours of classifying the incident as material (section 8A) |
 | 8 | Document and review | Post-incident | Record the incident, response, lessons learned; update breach response plan |
 | 9 | Report to IO | Post-incident | IO must include in compliance monitoring and report to head of organisation |

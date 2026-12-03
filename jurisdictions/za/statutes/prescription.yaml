@@ -87,4 +87,4 @@ sections:
     effective_from: null
     effective_until: null
     effect: "Service on the debtor of any process whereby the creditor claims payment of the debt interrupts prescription (s15(1)). Issuing process alone is insufficient — service must occur. Unless the debtor acknowledges liability, the interruption lapses and prescription is deemed never to have been interrupted if the creditor does not successfully prosecute the claim under that process to final judgment, or abandons the judgment, or the judgment is set aside (s15(2)). If the claim is so prosecuted, prescription runs afresh from the day the judgment becomes executable (s15(4)). If the debtor acknowledges liability and the claim is not prosecuted to final judgment, prescription runs afresh from the acknowledgement, or from any postponed due date (s15(3))."
-    note: "Service must be effected without culpable delay after issue. If summons is issued close to the prescription date but not served, the claim may still prescribe."
+    note: "Only service interrupts: if summons is issued close to the prescription date but not served before prescription is completed, the claim may still prescribe."

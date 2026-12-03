@@ -171,7 +171,7 @@ Prescription extinguishes the right to institute legal proceedings after the app
 | Other contractual debts (including a claim to deliver goods, render services or transfer property) | 3 years (s11(d)) |
 | Debt arising from a bill of exchange, other negotiable instrument or notarial contract | 6 years (s11(c)) |
 | Interdict, declaratory order or other claim | Not exempt by form. Prescribes as a debt only if the claim, read by the legal provision it rests on, enforces an obligation to pay money, deliver goods or render services; otherwise s11 does not apply (*Makate v Vodacom* [2016] ZACC 13 paras 92–93; *Off-Beat Holiday Club* [2017] ZACC 15 paras 32–34, 53) |
-| Claims against the state | 3 years |
+| Claims against the state | 3 years (s11(d)); for a damages claim, written notice to the organ of state within 6 months of the debt becoming due (Act 40 of 2002 s3) |
 | Mortgage bond or judgment debt | 30 years |
 
 ### When prescription begins to run (s12)

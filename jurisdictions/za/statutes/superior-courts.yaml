@@ -32,14 +32,14 @@ sections:
     value: true
     effective_from: "2013-08-23"
     effective_until: null
-    effect: "The operation and execution of a decision which is the subject of an application for leave to appeal or of an appeal is suspended pending the decision of the application or appeal, unless the court orders otherwise."
+    effect: "The operation and execution of a decision which is the subject of an application for leave to appeal or of an appeal is suspended pending the decision of the application or appeal, unless the court under exceptional circumstances orders otherwise (subject to s18(2) and (3))."
 
   execution_suspension_exception:
-    ref: "Superior Courts Act s18(3)"
-    value: "exceptional circumstances"
+    ref: "Superior Courts Act s18(1)-(3)"
+    value: "exceptional circumstances and irreparable harm"
     effective_from: "2013-08-23"
     effective_until: null
-    effect: "A court may only order that the operation or execution of a decision is not suspended if exceptional circumstances exist, and the applicant would suffer irreversible harm if the order is not made, and the other party would not suffer irreversible harm if the order is made."
+    effect: "A court may order otherwise than s18(1) or (2) provides only under exceptional circumstances (s18(1)-(2)), and only if the party who applied for that order also proves on a balance of probabilities that it will suffer irreparable harm if the order is not made and that the other party will not suffer irreparable harm if it is made (s18(3))."
 
   interlocutory_order_not_suspended:
     ref: "Superior Courts Act s18(2)"

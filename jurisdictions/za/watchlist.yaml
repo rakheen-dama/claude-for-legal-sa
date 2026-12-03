@@ -343,6 +343,21 @@ items:
     next_check: "2026-12-14"
     check_trigger: "LPC Rules comment deadline (14 December 2026), named in the status"
 
+  - item: "LPA regulations 4A and 4B (community service hours): implementation postponed by the LPC and referred back to the Department of Justice (GN R3778, GG 49104, 11 August 2023)"
+    type: regulation
+    status: "In operation since 11 August 2023, but the LPC postponed implementation (notices of 5 December 2023 and 2 December 2024) and on 21 July 2025 referred the regulations back to the Department of Justice. No implementation date or amendment found; the draft Legal Practice Amendment Bill, 2026 (GG 55166) would revise the community service provisions"
+    expected_effect: >
+      Candidate legal practitioners would have to record at least 8 hours and practising legal
+      practitioners at least 40 hours of community service a year. Until the LPC announces an
+      implementation date or the regulations are amended, treat the hours as not yet enforced.
+    affected_statutes:
+      - lpa
+    affected_topics: []
+    source_url: "https://www.justice.gov.za/legislation/notices/2023/20230811-gg49104rg11614gon3778-LPA-Regulations.pdf"
+    last_checked: "2026-12-03"
+    next_check: "2027-03-03"
+    check_trigger: "No date announced; check LPC notices quarterly"
+
   - item: "National Artificial Intelligence Policy (draft GN 3880, GG 54477, withdrawn by GenN 3978, GG 54840, 12 June 2026)"
     type: consultation
     status: "Draft withdrawn in its entirety on 12 June 2026. DCDT 2026/27 Annual Performance Plan: an expert review panel to re-draft it for submission to Cabinet. No new draft at 2 December 2026"
@@ -593,7 +608,7 @@ items:
 
   - item: "FIC Act s30 cash-conveyance reporting (ss30, 54, 55 and 70 in effect 1 July 2026; Proc 317, GG 54783)"
     type: commencement
-    status: "Commenced 1 July 2026 (Proc 317, GG 54783, 5 June 2026; R100 000 threshold in GN R7577, GG 54820). Not yet in fica.yaml: promote (UC03), then mark 'Enacted — promoted to fica.yaml'. Replaces the unsupported 'further amendment provisions eff 1 Jan 2026' entry: no FIC Act commencement on that date was found"
+    status: "Enacted — promoted to fica.yaml#cash_conveyance_reporting (effective 2026-07-01). Commenced 1 July 2026 (Proc 317, GG 54783, 5 June 2026; R100 000 threshold in GN R7577, GG 54820). Replaces the unsupported 'further amendment provisions eff 1 Jan 2026' entry: no FIC Act commencement on that date was found"
     expected_effect: >
       A person conveying cash or bearer negotiable instruments of R100 000 or more (or the
       foreign-currency equivalent) into or out of the Republic must report it on demand to

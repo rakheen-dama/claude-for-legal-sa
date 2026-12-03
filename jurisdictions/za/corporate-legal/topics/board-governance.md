@@ -1,6 +1,6 @@
 # Board Governance — South African Framework
 
-This overlay covers corporate governance under the Companies Act 71 of 2008 — board authority, meetings, written resolutions, director duties and liability, statutory committees, and King IV. It is loaded by board-minutes and written-consent when jurisdiction = ZA.
+This overlay covers corporate governance under the Companies Act 71 of 2008 — board authority, meetings, written resolutions, director duties and liability, statutory committees, and the King Code (King V; King IV for earlier years). It is loaded by board-minutes and written-consent when jurisdiction = ZA.
 
 ---
 
@@ -42,12 +42,12 @@ King V (released 31 October 2025) replaces King IV for financial years starting 
 ### Calling a meeting
 
 - Directors may collectively determine the time and place for meetings.
-- **Any director** may call a board meeting at any time (s73(1)).
-- The MOI may prescribe specific notice requirements; in the absence of MOI provisions, reasonable notice must be given.
+- A director **authorised by the board** may call a board meeting at any time, and must call one if required by at least two directors (or 25% of the directors where the board has 12 or more members); the MOI may set a different number or percentage for that requirement (s73(1)-(2)).
+- The board may determine the form and time of notice, subject to the MOI or rules, but no meeting may be convened without notice to all directors (s73(4)). Unless the MOI provides otherwise, a meeting may proceed despite defective notice if all directors acknowledge receipt, are present or waive notice (s73(5)(a)).
 
 ### Quorum
 
-The quorum for a board meeting is a **majority of the directors** (s73(5)), unless the MOI provides otherwise. The MOI may set a higher or lower quorum, but the quorum may not be less than the number required to ensure that at least one director is present if there are fewer than three directors.
+Unless the MOI provides otherwise, a **majority of the directors** must be present before a vote may be called at a board meeting (s73(5)(b)). The MOI may set a higher or lower quorum; s73 sets no minimum for it, so read the MOI.
 
 ### Voting
 
@@ -81,7 +81,7 @@ Section 74 permits directors to take decisions **other than at a meeting** by wa
 ### Requirements
 
 1. **Written consent of a majority** of directors (unless the MOI provides otherwise), given in person or by electronic communication, **provided each director has received notice** of the matter to be decided — s74(1).
-2. **Effective** when the last required signature is obtained.
+2. **Adopted** when the last consent needed for the required majority is given. Like any board resolution it must be dated and sequentially numbered, and is effective as of its date unless it states otherwise (s73(7)); s74 does not fix the moment itself.
 3. **Same legal effect** as a resolution passed at a properly constituted board meeting.
 4. **Multiple copies** — each signatory may sign a different copy of the resolution; the copies together constitute the resolution.
 5. **Minutes book** — the resolution must be entered in the company's minutes book.
@@ -160,7 +160,7 @@ The standard in s76(3)(c) is both **objective** (reasonable person carrying out 
 A director satisfies the obligations of s76(3)(b) (best interests) and (c) (care, skill and diligence) if the director (s76(4)(a)); the rule does not cover the s76(3)(a) duty of good faith and proper purpose:
 
 1. Took reasonably diligent steps to become informed about the matter.
-2. Had no personal financial interest in the matter (or complied with s75).
+2. Had no **material** personal financial interest in the subject matter of the decision, and no reasonable basis to know that any related person had a personal financial interest in it (or complied with s75 for that interest).
 3. Had a rational basis for believing, and did believe, that the decision was in the best interests of the company.
 
 ### Common law duties (not abolished)
@@ -224,9 +224,11 @@ A director may give the board a standing written notice of the nature and extent
 
 **Section 77(3)** — a director is liable for any loss, damages, or costs sustained by the company as a direct or indirect consequence of the director having:
 
-- Acted in the name of the company, signed anything on behalf of the company, or purported to bind the company despite knowing that they lacked the authority to do so.
-- Acquiesced in the carrying on of the company's business in a reckless manner, or with intent to defraud.
-- Signed, consented to, or authorised financial statements that are materially false or misleading.
+- Acted in the name of the company, signed anything on behalf of the company, or purported to bind the company or authorise action on its behalf, despite knowing that they lacked the authority to do so (s77(3)(a)).
+- Acquiesced in the carrying on of the company's business despite knowing that it was being conducted recklessly, with gross negligence, with intent to defraud any person or for any fraudulent purpose (s77(3)(b), read with s22(1)).
+- Been a party to an act or omission by the company despite knowing that it was calculated to defraud a creditor, employee or shareholder, or had another fraudulent purpose (s77(3)(c)).
+- Signed, consented to, or authorised the publication of financial statements that were false or misleading in a material respect, or of a prospectus or s101 statement containing an untrue statement, despite knowing it (s77(3)(d)).
+- Been present at a meeting, or taken part in a s74 decision, and failed to vote against listed unlawful acts, such as an unauthorised share issue, prohibited financial assistance or a distribution contrary to s46 (s77(3)(e)).
 
 ### Joint and several liability
 
@@ -364,7 +366,7 @@ The King IV Report on Corporate Governance for South Africa (2016) replaces King
 
 ### Application
 
-| Company type | King IV status |
+| Company type | King Code status |
 |---|---|
 | JSE-listed | **Mandatory** via JSE Listings Requirements (main board para 5.7(a); AltX Part 5.3 only, para 5.8(a)) |
 | State-owned companies | **Mandatory** via PFMA and DPE governance framework |

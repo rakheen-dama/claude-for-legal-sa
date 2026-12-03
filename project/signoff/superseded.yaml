@@ -37,3 +37,48 @@
   missing: "status: \"Not assented to. Constitutional"
   superseded_by: UW01
   reason: UW01 (unrated-watchlist) changed the status text of the Copyright Amendment Bill entry (Parliament Proceedings on Bills, 2 December 2026 check date).
+- id: C05
+  path: jurisdictions/za/statutes/precca.yaml
+  missing: "value: \"directors, partners, CEOs, senior"
+  superseded_by: KC06
+  reason: KC06 (k-commercial) restated the s34(4) list of persons in positions of authority, including public-sector officers.
+- id: X07
+  path: jurisdictions/za/privacy-legal/topics/lawful-processing.md
+  missing: "| One-message consent rule | s69(2) |"
+  superseded_by: KP05
+  reason: KP05 (k-privacy) aligned the one-message rule with the s69(2) words "has not previously withheld such consent".
+- id: X07
+  path: jurisdictions/za/privacy-legal/topics/lawful-processing.md
+  missing: "| 4 | If no consent and no exception:"
+  superseded_by: KP05
+  reason: KP05 (k-privacy) aligned the one-message rule with the s69(2) words "has not previously withheld such consent".
+- id: X07
+  path: jurisdictions/za/privacy-legal/topics/operator-agreements.md
+  missing: "3. **One-message rule:** A responsible"
+  superseded_by: KP05
+  reason: KP05 (k-privacy) aligned the one-message rule with the s69(2) words "has not previously withheld such consent".
+- id: X07
+  path: jurisdictions/za/privacy-legal/topics/data-subject-rights.md
+  missing: "4. The one-message rule: a responsible"
+  superseded_by: KP05
+  reason: KP05 (k-privacy) aligned the one-message rule with the s69(2) words "has not previously withheld such consent".
+- id: ME02
+  path: jurisdictions/za/employment-legal/topics/dismissal.md
+  missing: "Severance pay is prescribed for **operational"
+  superseded_by: KE03
+  reason: KE03 (k-employment) added Insolvency Act s38 terminations to the BCEA s41(2) severance sentence.
+- id: ME11
+  path: jurisdictions/za/evals/employment-legal/worker-classification/case-01-contractor-control.yaml
+  missing: "- \"BCEA s1\" - \"BCEA s200A\""
+  superseded_by: KE05
+  reason: KE05 (k-employment) replaced the non-existent "BCEA s200A" with LRA s200A / BCEA s83A.
+- id: ML01
+  path: jurisdictions/za/legal-clinic/topics/clinic-practice-areas.md
+  missing: "- Institution of Legal Proceedings Against"
+  superseded_by: KF14
+  reason: KF14 (k-clinic) corrected when the Act 40 of 2002 notice period runs (from the date the debt became due).
+- id: UW07
+  path: jurisdictions/za/watchlist.yaml
+  missing: "status: \"Commenced 1 July 2026 (Proc 317,"
+  superseded_by: KC23
+  reason: KC23 (k-commercial) recorded that the FICA s30 cash-conveyance entry has been promoted to fica.yaml, as UW07 asked.

@@ -127,7 +127,7 @@ AI-generated output does not attract legal professional privilege in South Afric
 
 1. **Legal advice privilege cannot attach** — AI is not a qualified legal adviser. It is not an admitted attorney or advocate acting in a professional capacity. A communication from an AI tool is not a communication from a legal adviser.
 2. **Litigation privilege argument is weak** — even where AI output is generated for use in litigation, privilege requires a communication between the principal and a third party. AI output is not a communication from a third party in the legal sense.
-3. **Copyright uncertainty** — SA copyright law requires a human author (*Copyright Act 98 of 1978 s1*). The legal status of AI-generated work is uncertain, which has knock-on implications for the characterisation of such output as a "document" for discovery purposes.
+3. **Copyright uncertainty** — The Copyright Act has no express human-author rule: for a computer-generated work, the author is the person by whom the arrangements necessary for its creation were undertaken (*Copyright Act 98 of 1978 s1(1)*, "author" para (h)). No SA court has applied this to generative AI, so the legal status of AI-generated work is uncertain, which has knock-on implications for the characterisation of such output as a "document" for discovery purposes.
 
 ### 4.2 When Privilege May Attach to AI-Assisted Work
 

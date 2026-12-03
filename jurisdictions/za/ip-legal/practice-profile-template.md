@@ -403,7 +403,7 @@ The log is per-plugin, not per-matter, so a cite verified for one matter doesn't
 
 **Duration:** Life of author plus 50 years for literary, musical, and artistic works other than photographs (not life+70). Films, photographs and computer programs: 50 years from being made available to the public with consent or first published, whichever is longer, failing which from making (s3(2)(b)). Sound recordings: 50 years from first publication (s3(2)(c)).
 
-**Moral rights (Copyright Act s20):** Right of paternity (claim authorship) and integrity (object to distortion/mutilation). Moral rights cannot be assigned, only waived by consent. Include moral rights consent in IP contracts.
+**Moral rights (Copyright Act s20):** Right of paternity (claim authorship) and integrity (object to distortion/mutilation). Moral rights cannot be assigned; s20 does not provide for waiver and no court has decided whether they can be waived. Include the author's written consent to the intended uses and modifications, with an undertaking not to assert the rights, in IP contracts.
 
 **Ownership:** Employer owns copyright in works made in the course of employment (Copyright Act s21(1)(d)), subject to contrary agreement. Independent contractors: no automatic vesting in the commissioner — written assignment required (s22(3)) — except the works listed in s21(1)(c) (photographs, painted or drawn portraits, gravures, films, sound recordings) and computer programs whose making the commissioner controlled (s1(1) "author" para (i)). Payment does not by itself give ownership of other works.
 

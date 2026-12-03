@@ -85,7 +85,7 @@ A CIPC register search alone is insufficient for clearance. Additional checks ar
 
 TMA s35 gives effect to South Africa's Paris Convention obligations (Article 6bis).
 
-**Effect:** A mark entitled to protection under the Paris Convention as a well-known trade mark is protected in South Africa **even if it is not registered** and **even if the owner has no local business presence**, provided the mark is well known in the relevant sector of the SA public.
+**Effect:** A mark entitled to protection under the Paris Convention as a well-known trade mark is protected in South Africa **even if it is not registered** and **even if the owner has no local business or goodwill**, but only if it is well known in SA, judged by the relevant sector of the public (s35(1A)), as the mark of a national of a convention country or of a person domiciled in, or with a real and effective industrial or commercial establishment in, a convention country (s35(1)). The proprietor can restrain use of a reproduction, imitation or translation of the mark only on goods or services **identical or similar** to those for which it is well known, and only where the use is **likely to cause deception or confusion** (s35(3)). Against dissimilar goods, only a registered well-known mark helps (s34(1)(c)).
 
 **What s35 enables:**
 - Infringement actions against SA users of conflicting marks

@@ -13,7 +13,7 @@ Applications for protection orders are governed by the Domestic Violence Act 116
 **Standing and application:**
 
 - DVA s4: any complainant may apply for a protection order at the Magistrate's Court in the jurisdiction where the complainant or respondent ordinarily resides, or where the domestic violence occurred
-- DVA s4(3): application may also be brought on behalf of the complainant by any person who has a material interest in the wellbeing of the complainant (social worker, friend, family member)
+- DVA s4(3): application may also be brought on behalf of the complainant by a functionary (for example a medical practitioner, social worker or educator) or another person who has a material interest in the wellbeing of the complainant (friend, family member), with the complainant's written consent unless the complainant is a child and the court considers the application in the child's best interests, or cannot consent (s4(3)(b)); the consent form is Form 7 (Domestic Violence Regulations reg 7(4))
 - DVA s4(5): **URGENT** — the court may consider the application outside court hours or on a non-court day if a reasonable belief exists that the complainant is suffering or may suffer harm if it is not dealt with immediately; the application may then be submitted directly to the court (s4(1)(b)(ii))
 
 **Interim protection order:**
@@ -26,11 +26,11 @@ Applications for protection orders are governed by the Domestic Violence Act 116
   4. Urgency (why immediate order is needed)
   5. Terms sought (specific prohibitions, exclusion from home, surrender of firearms)
 - DVA s5(5): return date must be at least 10 days after service on the respondent; respondent may anticipate the return date on 24 hours' notice
-- Service: SAPS must serve the interim order on the respondent within 24 hours of receiving it from the court clerk
+- Service: the interim order, with copies of the application and supporting affidavits, is served on the respondent by the clerk of the court, sheriff or peace officer the court identifies (s5(3)(a)), as soon as possible and no later than 24 hours if served in person (Domestic Violence Regulations reg 11(2)); it takes effect only once served (s5(6))
 
 **Final protection order:**
 
-- DVA s6(1): at the return date, if the respondent does not appear and proper service has been proved, the court may issue a final order on the basis of *prima facie* evidence
+- DVA s6(1): at the return date of an interim order, if the respondent does not appear and the court is satisfied that proper service has been effected and the application contains *prima facie* evidence of domestic violence, the court **must** issue a final order; where no interim order was issued, the court hears the matter and must issue a final order if domestic violence is proved on a balance of probabilities (s6(1A))
 - If the respondent appears, the matter is heard and evidence is tested
 
 **Enforcement:**
@@ -40,7 +40,7 @@ Applications for protection orders are governed by the Domestic Violence Act 116
 
 **Mandatory reporting:**
 
-- DVA s2B: any person who suspects domestic violence has been committed against a child, person with disabilities, or older person must immediately report this to a social worker or a member of SAPS; failure to report is an offence
+- DVA s2B (from 14 April 2023): an **adult** who knows, or believes or suspects on reasonable grounds, that an act of domestic violence has been committed against a child, a person with a disability or an older person **must** report it as soon as possible to a social worker or SAPS, in the prescribed form and giving reasons; a good-faith report attracts no civil, criminal or disciplinary liability, and failure to report is an offence
 
 ---
 
@@ -174,7 +174,7 @@ Common law clinic delict matters include motor vehicle accidents, assault by SAP
 
 **Notice requirements for state organs — CRITICAL:**
 
-- Institution of Legal Proceedings Against Certain Organs of State Act 40 of 2002 s3: before a summons may be issued against an **organ of state**, written notice of the intention to institute proceedings must be delivered to the organ within **6 months** of the cause of action arising; failure to give notice bars the claim unless the court condones the non-compliance (s3(4)(b): only where the debt has not prescribed, good cause is shown and the organ of state was not unreasonably prejudiced)
+- Institution of Legal Proceedings Against Certain Organs of State Act 40 of 2002 s3: before a summons may be issued against an **organ of state**, written notice of the intention to institute proceedings must be delivered to the organ within **6 months** from the date on which the debt became due (s3(2)(a); a debt is not due until the creditor knows, or with reasonable care could have known, the identity of the organ of state and the facts giving rise to the debt: s3(3)(a)); failure to give notice bars the claim unless the court condones the non-compliance (s3(4)(b): only where the debt has not prescribed, good cause is shown and the organ of state was not unreasonably prejudiced)
 - Organs of state affected: SAPS (police brutality / wrongful arrest), provincial and national government hospitals (medical negligence), municipalities (negligent road maintenance, service delivery failures)
 - Clinic must check: Is the opposing party a State organ? Has the 6-month period passed? If close to expiry, serve notice immediately even if claim details are not fully quantified
 
@@ -208,7 +208,7 @@ Refugees Act 130 of 1998 governs the right to asylum and the status of refugees 
 1. Person enters South Africa (lawfully or unlawfully) and wishes to apply for asylum
 2. Must present to a Refugee Reception Office (RRO) as soon as practicable — the Standing Committee for Refugee Affairs (SCRA) and Refugee Appeals Authority (RAA, which replaced the Refugee Appeal Board) operate independently
 3. DVR (Department of Home Affairs): asylum seeker is interviewed by a Refugee Status Determination Officer (RSDO)
-4. Refugees Act s22: an **asylum seeker permit** (Section 22 permit) is issued pending determination; the permit authorises the holder to remain in South Africa and to seek employment
+4. Refugees Act s22: an **asylum seeker visa** (Section 22 visa; a "permit" before 1 January 2020) is issued pending determination; it allows the holder to sojourn in South Africa temporarily, subject to its conditions, and may be extended until the application is decided (s22(1), (4)). The right to work is not automatic: it is endorsed only after an assessment of whether the applicant can sustain themselves and their dependants, and not if they can or if UNHCR or a charity provides shelter and basic necessities (s22(6)–(8); Refugees Regulations reg 12(5)); the employer must lodge a letter of employment within 14 days, and the right is revoked if employment is not proved after six months (s22(9), (11))
 5. s24B: if the application is rejected as unfounded (s24(3)(c)), the applicant may appeal to the Refugee Appeals Authority within **10 working days** of receipt of the rejection letter (Refugees Regulations reg 16(1)(a)); a late appeal needs a condonation application, and without an appeal the RSDO's decision becomes final (reg 16(2)–(3)). If rejected as manifestly unfounded, abusive or fraudulent (s24(3)(b)), there is no s24B appeal: the SCRA must review the decision (s24A)
 6. If appeal fails, judicial review under the Promotion of Administrative Justice Act 3 of 2000 (PAJA) in the High Court is available
 

@@ -25,7 +25,7 @@ sections:
     value: true
     effective_from: "1999-04-23"
     effective_until: null
-    effect: "A contingency fee agreement must be in writing and signed by both the legal practitioner and the client. It must set out the practitioner's normal fees, the contingency fees payable on success, the reasons for believing a reasonable prospect of success exists, and the client's right to a cooling-off period."
+    effect: "A contingency fees agreement must be in writing and in the form prescribed by the Minister (s3(1)(a)). It must be signed by the client (or a juristic client's duly authorised representative) and the attorney, and countersigned by any advocate concerned, who thereby becomes a party (s3(2)). It must state, among other things, the proceedings concerned; that the client was advised of other ways of financing the litigation, of the risk of paying the opponent's party and party costs, and of liability for the success fee; what counts as success or partial success; the amounts payable or how they are calculated; and that the client may withdraw by written notice within 14 days (s3(3)). A copy must be given to the client on signature (s3(4)). The practitioner's opinion that there are reasonable prospects of success is a precondition to the agreement (s2(1)), not a required term."
 
   void_agreements:
     ref: "Contingency Fees Act s2(1); Price Waterhouse Coopers Inc v National Potato Co-operative Ltd (SCA 448/02, 1 June 2004) para 41"

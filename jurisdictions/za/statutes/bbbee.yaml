@@ -12,12 +12,12 @@ sections:
     effect: "Every organ of state and public entity must apply relevant codes of good practice when developing and implementing a preferential procurement policy."
 
   fronting_prohibition:
-    ref: "B-BBEE Act s13F"
+    ref: "B-BBEE Act s1 (definition of 'fronting practice'), s13O(1)(d)"
     value: true
     effective_from: "2014-10-24"
     effective_until: null
     effect: "Fronting practices are prohibited. A B-BBEE initiative in which black persons are discouraged from substantially participating, economic benefits do not flow to black people in the specified ratios, or terms were not negotiated at arm's length, constitutes fronting."
-    note: "Fronting is a criminal offence. Contracts awarded on false B-BBEE information may be cancelled."
+    note: "Knowingly engaging in a fronting practice is a criminal offence (s13O(1)(d)). A contract or authorisation awarded on false B-BBEE information knowingly furnished may be cancelled by the organ of state or public entity (s13A)."
 
   eme_threshold:
     ref: "B-BBEE Codes of Good Practice, Statement 000"
@@ -78,11 +78,11 @@ sections:
     note: "See the note to preferential_procurement_80_20_2023."
 
   commission_investigation:
-    ref: "B-BBEE Act s13F"
+    ref: "B-BBEE Act s13F(1)(c)-(d), s13J, s13K"
     value: "B-BBEE Commission may investigate fronting practices"
     effective_from: "2014-10-24"
     effective_until: null
-    effect: "B-BBEE Commission may investigate any person suspected of a fronting practice on own initiative or on receipt of a complaint — may summon persons and require production of documents"
+    effect: "B-BBEE Commission may, on its own initiative or on receipt of a complaint in the prescribed form, investigate any matter arising from the application of the Act, including any B-BBEE initiative, and may find whether an initiative involves a fronting practice (s13J(1), (3)). During an investigation it may summon any person to be questioned or to produce documents (s13K(1))."
 
   fronting_offence:
     ref: "B-BBEE Act s13O(1)"
