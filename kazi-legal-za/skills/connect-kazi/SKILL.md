@@ -56,6 +56,14 @@ gated `propose_task`). Those additionally need:
    Code, or the connector UI in Claude Desktop / claude.ai). This runs the OAuth flow. Confirm by
    calling the **`kazi_ping`** tool — a successful ping means the token resolved to a member.
 
+   If `kazi_ping` returns the error code **`forbidden`**, the user is signed in but their Kazi role
+   does not hold **MCP access**. Owners and admins have it; any other member needs it granted. Tell the
+   user to ask their firm's Kazi admin for MCP access (Settings → Firm → Roles, through a custom role,
+   or the member's capability overrides on the Team page), then run this skill again. Do not retry in
+   a loop or work around it. A later `forbidden` from another tool or resource means the role lacks
+   that area's permission: for example, reading `kazi://firm-profile` in step 5 needs **AI Management**,
+   and filing and task proposals need **MCP write**, each granted the same way.
+
 4. **Consent.** Remind the user that client PII will flow into their Claude context. Confirm POPIA
    data-egress consent is granted in Kazi. If a tool returns a consent error, stop and point them to
    Kazi Settings → Integrations → MCP — do not work around it.
