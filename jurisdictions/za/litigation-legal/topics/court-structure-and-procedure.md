@@ -62,19 +62,21 @@ Jurisdiction where:
 
 | Phase | Key rules | Typical timeline |
 |---|---|---|
-| 1. Issue summons | Uniform Rule 17 (combined summons) | — |
-| 2. Service | Rule 4 (personal, domicilium, substituted, edictal) | Within prescribed period after issue |
+| 1. Issue summons | Uniform Rule 17(2): simple summons for a debt or liquidated demand; combined summons, with particulars of claim, for any other claim | — |
+| 2. Service | Rule 4 (personal, domicilium; court directions for substituted service, Rule 4(2)); Rule 5 (edictal citation: service outside the Republic, with the court's leave) | Rules 4 and 5 set no period after issue; serve before the claim prescribes (section 7) |
 | 3. Notice of intention to defend | Rule 19 | 10 court days after service; not less than 20 days where the State, a Minister, Premier or MEC, or a State official in an official capacity is sued (Rule 19(2)) |
-| 4. Plea (and counterclaim if any) | Rule 22 | 20 court days after notice to defend |
-| 5. Replication (if counterclaim) | Rule 25 | 15 court days after plea |
-| 6. Close of pleadings | Automatic when last pleading is filed | — |
+| 4. Plea (and counterclaim if any) | Rule 22(1) | Combined summons: 20 court days after delivery of the notice of intention to defend. Simple summons: 20 court days after service of the declaration, which is due within 15 court days of receiving the notice of intention to defend (Rule 20(1)) |
+| 5. Replication (where necessary) and plea to any counterclaim | Rule 25(1); no replication is needed for a bare denial or joinder of issue (Rule 25(2)) | 15 court days after service of the plea. A replication not delivered in time is barred automatically, without notice (Rule 26) |
+| 6. Close of pleadings | Rule 29(1) | When issue is joined with no new matter and no further pleading; when the last day for a replication or later pleading passes without one; on written agreement filed with the registrar; or when the court declares pleadings closed |
 | 7. Discovery | Rule 35 (list-based; see discovery-and-evidence.md) | After close of pleadings |
-| 8. Pre-trial conference | Rule 37 / 37A (judicial case management in some divisions) | Court-directed |
-| 9. Set down for trial | Rule 5 (notice of set-down) | After pre-trial complete |
+| 8. Set down for trial | Rule 29(2)(b) (notice of set-down) | Within 10 court days of the registrar's notice of the allocated trial date, by the party that applied for it |
+| 9. Pre-trial conference | Rule 37, or Rule 37A (judicial case management, in the categories the Judge President determines) | Rule 37: the plaintiff appoints a date within 10 court days of receiving notice of the trial date; conference not later than 30 court days before the hearing; minutes filed not later than 25 court days before trial. Rule 37A: no trial until a case management judge certifies the case trial-ready |
 | 10. Trial | Oral evidence, cross-examination | Court allocates dates |
 | 11. Judgment | Court delivers (sometimes reserved) | Days to months after trial |
 
 **Mediation (Rule 41A):** Serve a Rule 41A notice (agree to or oppose mediation) with every summons or notice of motion; a defendant or respondent serves its notice by its plea or answering affidavit at the latest (Uniform Rule 41A(2)). **Gauteng Division:** no civil trial date is allocated without a mediator's report, or a joint minute or Umpire's direction that the dispute cannot be mediated (Judge President's Mediation Directive of 22 April 2025, as amended 27 October 2025 and 25 November 2026). An unanswered Rule 41A notice is followed by a Rule 30A notice and an application for a default judgment roll date (Protocol para 4.9A). Check the division's current directive before requesting a trial date.
+
+**16 December to 15 January (actions):** These days, both inclusive, are not counted in the 10 days for a notice of intention to defend (Rule 19(1) proviso; Rule 19(2), the State period, does not repeat it). For pleadings, the Rule 26 proviso leaves out the same days only "for the purposes of this rule", that is, barring. The party who must plead should diarise the un-extended date. The opposing party must leave these days out before serving a notice of bar or treating a bar as effective. Do not rely on either proviso for any other step, such as a summary judgment application (Rule 32(2)(a)) or discovery.
 
 ### Application (motion) proceedings (applicant/respondent)
 
@@ -82,13 +84,15 @@ Jurisdiction where:
 |---|---|
 | 1. Notice of motion + founding affidavit | Rule 6 |
 | 2. Service | Rule 4 |
-| 3. Answering affidavit | Rule 6(5)(b) — typically 15 court days |
-| 4. Replying affidavit | Rule 6(5)(c) — typically 10 court days |
+| 3. Notice of intention to oppose, then answering affidavit | Notice by the day stated in the notice of motion, not less than 10 court days after service (Rule 6(5)(b)(iii); 15 where the State, a Minister, Deputy Minister, MEC, provincial administration or State official is the respondent, Rule 6(13)). Answering affidavit within 15 court days of notifying the applicant of the intention to oppose (Rule 6(5)(d)(ii)) |
+| 4. Replying affidavit | Within 10 court days of service of the answering affidavit (Rule 6(5)(e)). Further affidavits only with the court's leave |
 | 5. Heads of argument | Practice directives (vary by division) |
-| 6. Set down and hearing | — |
+| 6. Set down and hearing | Unopposed: notice of set down to the registrar before noon on the court day but one before the hearing (Rule 6(5)(c)). Opposed: the applicant applies to the registrar for a date within five court days of delivering the replying affidavit or, if none, of the expiry of the time for it (Rule 6(5)(f)(ii)); if it does not, the respondent may. Whoever obtains the date gives the other party written notice of it within five court days of the registrar's notification (Rule 6(5)(f)(iii)). Check the division's directives |
 | 7. Judgment | — |
 
-**Urgent applications:** Rule 6(12) — applicant must show urgency and that ordinary time periods would defeat the object of the application.
+**21 December to 7 January (applications):** These days, both inclusive, are not counted in the time for a notice of intention to oppose or for any affidavit under Rule 6(5) (provisos (aa) and (bb) to Rule 6(5)(b)(iii)). They are counted in urgent applications (Rule 6(12)) and Rule 43 applications. The longer exclusion for actions (16 December to 15 January) does not apply to applications.
+
+**Urgent applications:** Rule 6(12) — the supporting affidavit must set out explicitly the circumstances that make the matter urgent and why the applicant could not be afforded substantial redress at a hearing in due course (Rule 6(12)(b)).
 
 **Filing and service (e-justice):** From 30 January 2026 "deliver" means serve on all parties and file the original through the e-justice system (Court Online) or the conventional method (rule 1, GN R6975). The system applies where it is in operation (rule 1A); between registered users, service other than by the sheriff must go through it (rule 1B(17)). Divisional directives set the details: North West has required e-filing and e-service exclusively since 13 April 2026; KwaZulu-Natal requires Court Online for all cases issued from 1 April 2025.
 
@@ -100,9 +104,9 @@ Jurisdiction where:
 |---|---|---|
 | **Judgment on the merits** (for/against plaintiff) | Final determination. Creates res judicata. | No — final |
 | **Absolution from the instance** | Plaintiff failed to make prima facie case at close of plaintiff's case. Dismissal without prejudice. | Yes — subject to prescription. May re-institute with better evidence. |
-| **Default judgment** | Defendant failed to defend. Granted under Rule 12 (actions) or Rule 27 (Magistrates'). | Defendant may apply for rescission under Rule 42 / Rule 31(2)(b). |
-| **Summary judgment** | Granted on liquidated claims or clear debts under Rule 32. | Defendant may apply for leave to defend. |
-| **Consent judgment** | Parties agree to terms recorded as a court order (Rule 40). | No — binding as order of court. |
+| **Default judgment** | Defendant did not deliver a notice of intention to defend, or did not deliver a plea after a notice of bar (Rule 26). High Court: Uniform Rule 31(5) (registrar; debt or liquidated demand) or Rule 31(2)(a) (court; other claims). Magistrates' Courts: Magistrates' Courts Rule 12. | Defendant may apply to set it aside. High Court: within 20 court days of acquiring knowledge of the judgment, on good cause (Rule 31(2)(b)); for a judgment granted by the registrar, reconsideration by the court within 20 court days of knowledge (Rule 31(5)(d)); Rule 42 (e.g. erroneously granted in the party's absence; no period in the rule; apply within a reasonable time); or the common law, within a reasonable time. Magistrates' Courts: within 20 court days of obtaining knowledge (Magistrates' Courts Rule 49(1)); knowledge is presumed 10 court days after the judgment was granted unless the applicant proves otherwise (Rule 49(2), GN R632). |
+| **Summary judgment** | Only for a claim on a liquid document, for a liquidated amount in money, for delivery of specified movable property or for ejectment (Rule 32(1)). The plaintiff applies after the plea, within 15 court days of its delivery (Rule 32(2)(a)); the hearing is not less than 15 court days after delivery of the application (Rule 32(2)(c)). | Before judgment, the defendant gives security or shows a bona fide defence by affidavit delivered five court days before the hearing (Rule 32(3)); the court must then give leave to defend (Rule 32(7)). |
+| **Consent judgment** | Parties agree to terms recorded as a court order. A defendant may also confess the claim (Rule 31(1); not divorce or nullity actions), and a party to a signed written settlement that has not been carried out may apply for judgment in its terms on at least five court days' notice (Rule 41(4)). | No — binding as order of court. |
 | **Interdict (interim or final)** | Prohibitory or mandatory order. SA equivalent of injunction. | Interim interdicts may be discharged on return day. |
 
 ---
@@ -141,13 +145,13 @@ Leave may only be granted where:
 
 1. Apply to the court that gave the judgment — within **15 court days** of the order, or of later full reasons (Uniform Rule 49(1)(b)); only weekends and public holidays are excluded, recess days count
 2. If refused → apply to the SCA within **one month** of the refusal (s17(2)(b)); special leave against a Division's appeal decision, within one month of that decision (s17(3))
-3. If SCA refuses → may petition ConCourt if a constitutional issue arises
+3. If SCA refuses → may apply to the Constitutional Court for leave, on a constitutional matter or an arguable point of law of general public importance (Constitution s167(3)(b)). Lodge within 15 court days of the order appealed against or, where the President of the SCA has refused leave, of the order refusing leave (Constitutional Court Rules, rule 19(2)); 17 December to 15 January is not counted unless the Court has directed or ordered delivery within that period (practice direction stamped 11 December 2025). Rules read in the version issued 29 October 2021, still the one on the Court's website on 25 December 2026: check for later amendments
 
 **Security for appeal costs:** From 3 July 2026 security is no longer automatic. A party wanting security must apply, on good cause, to the court granting leave or the court of appeal; the registrar (or clerk) fixes the amount only if the court orders security (Uniform Rule 49(13), GN R7532; Magistrates' Courts Rule 51(4), GN R7530).
 
 ### Suspension of execution
 
-- Default: noting an appeal suspends execution (s18(1))
+- Default: once an application for leave to appeal or a notice of appeal is lodged with the registrar in terms of the rules, the operation and execution of the decision is suspended (s18(1), (5)). An interlocutory order without the effect of a final judgment is not suspended (s18(2))
 - Exception: court may order immediate execution only under **exceptional circumstances** (s18(1)), and the applicant must also prove on a balance of probabilities irreparable harm to itself if the order is refused and none to the other party if it is granted (s18(3))
 
 ---
