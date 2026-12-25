@@ -48,7 +48,7 @@ Plugins are at 1.0.9; kazi-legal-za is at 0.2.5 (after PR #22). The overlay is s
   8. Add `decision: "approved <date> (practitioner); applied"` to each item and tick the boxes in the rendered sheet.
 - **Version bump:** any change to shipped files (overlay, statutes, templates, plugin skills) needs a `plugin.json` version bump, or installs never update. Check 7 enforces it against `origin/main`. Re-sync the Kazi mirror if a mirrored statute changes.
 - **Replacing approved text** needs a new approved item plus a `superseded.yaml` entry (`id`, `path`, `superseded_by`, `missing` prefix, `reason`). Check 11 fails otherwise.
-- **Never fetch saflii.org or lawlibrary.org.za** with any agent (both reserve against AI use). Put no user or project names in external queries.
+- **Never fetch saflii.org, lawlibrary.org.za or pmg.org.za** with any agent (they restrict AI use or block Anthropic's crawlers). Copies the user downloads may be read. Put no user or project names in external queries.
 - **Git:**
   - Work on a branch in a worktree: `git worktree add -b <branch> ../claude-for-legal-sa-<name> main`, then `ln -s <main checkout>/project/signoff/.sources <worktree>/project/signoff/.sources`.
   - `gh pr create` needs `--repo rakheen-dama/claude-for-legal-sa`; otherwise it targets the upstream parent.
