@@ -1,0 +1,132 @@
+- id: MO01
+  decision: "approved 2026-12-25 (practitioner); applied"
+  title: 'Plea to a counterclaim: 20 court days and a notice of bar, not 15 and an automatic bar'
+  verdict: confirmed
+  law: 'A plea to a claim in reconvention is a rule 22 plea: 20 court days, and a bar only after a rule 26 notice. This was the basis on which the rule 30A application failed (paras 19-27).'
+  edits:
+  - path: jurisdictions/za/litigation-legal/topics/court-structure-and-procedure.md
+    line: 69
+    current: '| 5. Replication (where necessary) and plea to any counterclaim | Rule 25(1); no replication is needed for a bare denial or joinder of issue (Rule 25(2)) | 15 court days after service of the plea. A replication not delivered in time is barred automatically, without notice (Rule 26) |'
+    proposed: '| 5. Replication (where necessary) | Rule 25(1); no replication is needed for a bare denial or joinder of issue (Rule 25(2)) | 15 court days after service of the plea. A replication not delivered in time is barred automatically, without notice (Rule 26) |
+
+      | 5a. Plea to any counterclaim | Rule 25(1) read with Rule 22(1) | 20 court days, and barred only after a notice of bar (*ABSA Bank Ltd v Mosima* [2023] ZAGPPHC 682 paras 19-26; single judge). Rule 25(1) can be read as giving 15, so the party who must plead should diarise 15 |'
+  sources:
+  - title: ABSA Bank Ltd v Mosima [2023] ZAGPPHC 682 (17 August 2023; copy supplied by the practitioner, read by OCR and by eye)
+    locator: para 21
+    url: https://www.saflii.org/za/cases/ZAGPPHC/2023/682.pdf
+    file: mo/mosima-ocr.txt
+    quote: to do so within a period of 20 days.
+    currency: No contrary decision found on 25 December 2026; marked not reportable and not of interest to other judges.
+  - title: ABSA Bank Ltd v Mosima [2023] ZAGPPHC 682 (17 August 2023; copy supplied by the practitioner, read by OCR and by eye)
+    locator: para 24
+    url: https://www.saflii.org/za/cases/ZAGPPHC/2023/682.pdf
+    file: mo/mosima-ocr.txt
+    quote: accordingly there is no automatic bar as the defendants argue.
+    currency: No contrary decision found on 25 December 2026; marked not reportable and not of interest to other judges.
+  second_opinion: Perplexity found no decision going the other way. It is a single-judge decision, and the words of rule 25(1) can be read as 15 days.
+  knock_on:
+  - Replaces part of HC07.
+  - Magistrates' Courts rule 21(1) has the same structure, but no overlay text states a period for it.
+  confidence: high
+- id: MO02
+  decision: "approved 2026-12-25 (practitioner); applied"
+  title: 'December exclusion (High Court): Mosima read; effect on the plea period unsettled'
+  verdict: confirmed
+  law: 'Para 7 and footnote 3 leave out 16 December to 15 January when computing the 20 days for a plea. Both sides left the days out and the result turned on the absence of a notice of bar (para 26). Shikwambana para 9 is also not decisive: counsel had abandoned the point (para 5.1) and the application failed on the merits (para 17). Nu-Shop para 5 leaves the days out of the five-day notice of bar, which confirms the existing barring advice.'
+  edits:
+  - path: jurisdictions/za/litigation-legal/topics/court-structure-and-procedure.md
+    line: 79
+    current: For pleadings, the Rule 26 proviso leaves out the same days only "for the purposes of this rule", that is, barring.
+    proposed: 'For pleadings, the Rule 26 proviso leaves out the same days "for the purposes of this rule" (barring). Whether it also extends the pleading period itself is not settled: *ABSA Bank Ltd v Mosima* [2023] ZAGPPHC 682 para 7 left the days out when computing the last day for a plea, and *Absa Bank Ltd v Shikwambana* [2016] ZANCHC 3 para 9 reads "any pleading" broadly, but neither decision turned on the point.'
+  sources:
+  - title: ABSA Bank Ltd v Mosima [2023] ZAGPPHC 682 (17 August 2023; copy supplied by the practitioner, read by OCR and by eye)
+    locator: footnote 3
+    url: https://www.saflii.org/za/cases/ZAGPPHC/2023/682.pdf
+    file: mo/mosima-ocr.txt
+    quote: excluded from the calculation of time for the delivery of pleadings.
+    currency: No contrary decision found on 25 December 2026; marked not reportable and not of interest to other judges.
+  - title: ABSA Bank Ltd v Mosima [2023] ZAGPPHC 682 (17 August 2023; copy supplied by the practitioner, read by OCR and by eye)
+    locator: para 7
+    url: https://www.saflii.org/za/cases/ZAGPPHC/2023/682.pdf
+    file: mo/mosima-ocr.txt
+    quote: the last day for the filing of
+    currency: No contrary decision found on 25 December 2026; marked not reportable and not of interest to other judges.
+  - &id001
+    title: Absa Bank Ltd v Shikwambana [2016] ZANCHC 3
+    locator: para 9
+    url: https://www.saflii.org/za/cases/ZANCHC/2016/3.pdf
+    file: mo/3.txt
+    quote: Summary judgments were not made an exception.
+    currency: Copy supplied by the practitioner, read 25 December 2026.
+  - title: Nu-Shop Holdings (Pty) Ltd v Kasle Properties (Pty) Ltd [2024] ZAKZDHC 51 (reportable)
+    locator: para 5
+    url: https://www.saflii.org/za/cases/ZAKZDHC/2024/51.pdf
+    file: mo/51.txt
+    quote: defendant’s plea before the bar came into effect was 18 January 2023.
+    currency: Copy supplied by the practitioner, read 25 December 2026.
+  second_opinion: 'Read in full: Mosima, Nu-Shop, Shikwambana, Lotts and both Faku judgments. Perplexity found no contrary decision on a plea.'
+  knock_on:
+  - Replaces part of HC03; the diary instruction is unchanged.
+  confidence: high
+- id: MO03
+  decision: "approved 2026-12-25 (practitioner); applied"
+  title: 'December exclusion (clinic): Mosima is no longer unread'
+  verdict: confirmed
+  law: As MO02.
+  edits:
+  - path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+    line: 24
+    current: a High Court decision on the matching Uniform Rule 26 proviso is reported to have left these days out when computing a plea date (*ABSA Bank Ltd v Mosima* [2023] ZAGPPHC 682; not read, so verify before relying on it).
+    proposed: on the matching Uniform Rule 26 proviso, *ABSA Bank Ltd v Mosima* [2023] ZAGPPHC 682 para 7 left these days out when computing the last day for a plea, but the decision did not turn on the point.
+  sources:
+  - title: ABSA Bank Ltd v Mosima [2023] ZAGPPHC 682 (17 August 2023; copy supplied by the practitioner, read by OCR and by eye)
+    locator: footnote 3
+    url: https://www.saflii.org/za/cases/ZAGPPHC/2023/682.pdf
+    file: mo/mosima-ocr.txt
+    quote: excluded from the calculation of time for the delivery of pleadings.
+    currency: No contrary decision found on 25 December 2026; marked not reportable and not of interest to other judges.
+  knock_on:
+  - Replaces part of HC21; the diary instruction is unchanged.
+  confidence: high
+- id: MO04
+  decision: "approved 2026-12-25 (practitioner); applied"
+  title: 'Summary judgment over the December break: the decisions conflict'
+  verdict: confirmed
+  law: Shikwambana and Sugarberry leave the days out; Lotts does not. Faku (paras 19-21, 34) calls the issue open and grants leave to the Full Court on it. Sugarberry was not read; it is described in Faku paras 15-16, which records that leave to appeal against it was granted.
+  edits:
+  - path: jurisdictions/za/litigation-legal/topics/court-structure-and-procedure.md
+    line: 79
+    current: Do not rely on either proviso for any other step, such as a summary judgment application (Rule 32(2)(a)) or discovery.
+    proposed: 'Do not rely on either proviso for any other step, such as discovery. For a summary judgment application (Rule 32(2)(a)) the decisions conflict on whether any December exclusion applies: *Shikwambana* para 9 says yes (Rule 26); *Lotts v NMI Durban South Motors (Pty) Ltd* [2024] ZAWCHC 268 para 22.1 says no (Rule 6(5)(b)(iii)). Leave to appeal to the Full Court on the point was granted in *Standard Bank v Faku* (GP case 78050/17, 22 July 2026). Until it is settled, count every court day and deliver within the 15; if late, apply for condonation.'
+  sources:
+  - *id001
+  - title: Lotts v NMI Durban South Motors (Pty) Ltd [2024] ZAWCHC 268
+    locator: para 22.1
+    url: https://www.saflii.org/za/cases/ZAWCHC/2024/268.pdf
+    file: mo/268.txt
+    quote: The dies non does not find application for summary judgment applications.
+    currency: Copy supplied by the practitioner, read 25 December 2026.
+  - &id002
+    title: Standard Bank v Faku, leave to appeal (GP case 78050/17, 22 July 2026)
+    locator: para 34
+    url: https://www.saflii.org/za/cases/ZAGPPHC/2026/811.pdf
+    file: mo/811.txt
+    quote: The divergent approaches adopted in Shikwambana and Sugarberry on
+    currency: Copy supplied by the practitioner, read 25 December 2026.
+  knock_on:
+  - Replaces part of HC03; the safe advice (count every court day) is unchanged.
+  confidence: high
+- id: MO05
+  decision: "approved 2026-12-25 (practitioner); applied"
+  title: 'Watchlist: Faku appeal to the Full Court'
+  verdict: confirmed
+  law: Leave to appeal was granted on 22 July 2026 on three timing questions and their effect on the orders.
+  edits:
+  - path: jurisdictions/za/watchlist.yaml
+    line: 609
+    current: '  - item: "FIC Act s30 cash-conveyance reporting (ss30, 54, 55 and 70 in effect 1 July 2026; Proc 317, GG 54783)"'
+    proposed: "  - item: \"Standard Bank v Faku (GP case 78050/17): appeal to the Full Court on the December exclusion and summary judgment\"\n    type: case\n    status: \"Leave to appeal granted 22 July 2026, limited to whether the application was in time, whether the December exclusion applied and whether condonation was needed. No appeal judgment found at 25 December 2026\"\n    expected_effect: >\n      Would settle for Gauteng whether days in the December break are left out of the\n      15 court days for a summary judgment application (decisions conflict: Shikwambana\n      and Sugarberry leave them out, Lotts does not). Until then the overlay says to count\n      every court day.\n    affected_statutes: []\n    affected_topics:\n      - litigation-legal/topics/court-structure-and-procedure.md\n    source_url: \"https://www.saflii.org/za/cases/ZAGPPHC/2026/811.pdf\"\n    last_checked: \"2026-12-25\"\n    next_check: \"2027-03-24\"\n    check_trigger: \"Routine 90-day status check: Full Court judgment in Faku, or an appeal judgment in Sugarberry (North West)\"\n\n  - item: \"FIC Act s30 cash-conveyance reporting (ss30, 54, 55 and 70 in effect 1 July 2026; Proc 317, GG 54783)\""
+  sources:
+  - *id002
+  knock_on: []
+  confidence: high

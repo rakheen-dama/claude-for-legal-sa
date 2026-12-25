@@ -97,3 +97,18 @@
   missing: "status: \"Proposed for comment: Rules by"
   superseded_by: HC22
   reason: HC22 (hc-rules) corrected the Code comment date to 14 December 2026 (GoN 4267, GG 55754).
+- id: HC03
+  path: jurisdictions/za/litigation-legal/topics/court-structure-and-procedure.md
+  missing: "**16 December to 15 January (actions):**"
+  superseded_by: MO02
+  reason: MO02 and MO04 (mo-mosima) added Mosima, Shikwambana, Lotts and Faku once read; the diary instruction is unchanged.
+- id: HC07
+  path: jurisdictions/za/litigation-legal/topics/court-structure-and-procedure.md
+  missing: "| 5. Replication (where necessary) and plea"
+  superseded_by: MO01
+  reason: MO01 (mo-mosima) split off the plea to a counterclaim, 20 court days and a notice of bar under Mosima paras 19-26.
+- id: HC21
+  path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+  missing: "(barring). Whether it extends every pleading"
+  superseded_by: MO03
+  reason: MO03 (mo-mosima) replaced "not read" with what Mosima para 7 says.

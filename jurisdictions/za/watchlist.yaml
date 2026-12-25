@@ -606,6 +606,22 @@ items:
     next_check: "2027-03-02"
     check_trigger: "Routine 90-day status check"
 
+  - item: "Standard Bank v Faku (GP case 78050/17): appeal to the Full Court on the December exclusion and summary judgment"
+    type: case
+    status: "Leave to appeal granted 22 July 2026, limited to whether the application was in time, whether the December exclusion applied and whether condonation was needed. No appeal judgment found at 25 December 2026"
+    expected_effect: >
+      Would settle for Gauteng whether days in the December break are left out of the
+      15 court days for a summary judgment application (decisions conflict: Shikwambana
+      and Sugarberry leave them out, Lotts does not). Until then the overlay says to count
+      every court day.
+    affected_statutes: []
+    affected_topics:
+      - litigation-legal/topics/court-structure-and-procedure.md
+    source_url: "https://www.saflii.org/za/cases/ZAGPPHC/2026/811.pdf"
+    last_checked: "2026-12-25"
+    next_check: "2027-03-24"
+    check_trigger: "Routine 90-day status check: Full Court judgment in Faku, or an appeal judgment in Sugarberry (North West)"
+
   - item: "FIC Act s30 cash-conveyance reporting (ss30, 54, 55 and 70 in effect 1 July 2026; Proc 317, GG 54783)"
     type: commencement
     status: "Enacted — promoted to fica.yaml#cash_conveyance_reporting (effective 2026-07-01). Commenced 1 July 2026 (Proc 317, GG 54783, 5 June 2026; R100 000 threshold in GN R7577, GG 54820). Replaces the unsupported 'further amendment provisions eff 1 Jan 2026' entry: no FIC Act commencement on that date was found"
