@@ -66,6 +66,63 @@ sections:
     effective_until: null
     effect: "A credit provider may not enter into a credit agreement unless it has first given the consumer a pre-agreement statement and a quotation (s92(1)-(2)). Documents that must be delivered to a consumer must be in the prescribed form or, if none is prescribed, in plain language that an ordinary consumer can understand without undue effort (s64)."
 
+  enforcement_notice:
+    ref: "NCA s129(1)-(2), s130(3)-(4)"
+    value: "written notice of default, proposing referral, before any legal proceedings to enforce a credit agreement"
+    effective_from: "2007-06-01"
+    effective_until: null
+    effect: "If the consumer is in default, the credit provider may not commence legal proceedings to enforce the credit agreement before giving written notice that draws the default to the consumer's notice and proposes that the consumer refer the agreement to a debt counsellor, alternative dispute resolution agent, consumer court or ombud with jurisdiction, with the intent that the parties resolve any dispute or agree on a plan to bring payments up to date (s129(1)(a), (b)(i)), and before meeting the s130 requirements (s129(1)(b)(ii)). Where the agreement is under debt review, the notice is a s86(10) notice: only if the consumer is in default, at least 60 business days after the application, and not once the application is filed in a court or the Tribunal (s86(10)(a)-(b), Act 19 of 2014 s26); meanwhile s88(3) bars litigation. Subsection (1) does not apply to an agreement subject to a debt restructuring order, or to court proceedings that could result in one (s129(2)). If the notice was not properly given, the court must adjourn the matter and set out the steps to complete before it resumes (s130(4)(b))."
+    note: "The notice must state the actual amount of the arrears (Amardien v Registrar of Deeds [2018] ZACC 47 paras 61, 64). It applies to incidental credit agreements (s5(1)(g): Chapter 6 Part C) and is not among the parts disapplied for juristic persons (s6), but the Act itself does not apply to the agreements excluded by s4. Act 7 of 2019 s20 would add the National Credit Regulator (debt intervention) to the referral list; not in operation as at December 2026."
+
+  business_day_count:
+    ref: "NCA s2(5)"
+    value: "exclude the day of the first event; include the day of the second; exclude public holidays, Saturdays and Sundays"
+    effective_from: "2006-06-01"
+    effective_until: null
+    effect: "When the Act provides a number of business days between two events, exclude the day on which the first event occurs, include the day on or by which the second is to occur, and exclude any public holiday, Saturday or Sunday that falls on or between those days."
+
+  enforcement_minimum_default:
+    ref: "NCA s130(1)"
+    value: 20
+    unit: "business days in default"
+    effective_from: "2007-06-01"
+    effective_until: null
+    effect: "A credit provider may approach the court to enforce a credit agreement only if, at that time, the consumer is in default and has been in default under that agreement for at least 20 business days, and the s130(1)(a)-(c) conditions are also met."
+    note: "Separate from the 10 business days in enforcement_notice_waiting_period; both must be met when the court is approached. Exception: s130(2) (shortfall after the property has been sold under an instalment agreement, secured loan or lease)."
+
+  enforcement_notice_waiting_period:
+    ref: "NCA s130(1)(a)-(c), as amended by Act 19 of 2014 s33"
+    value: 10
+    unit: "business days since the notice was delivered"
+    effective_from: "2007-06-01"
+    effective_until: null
+    effect: "At least 10 business days must have elapsed since the credit provider delivered the s129(1) notice (or the s86(10) notice) to the consumer (s130(1)(a)). For a s129(1) notice the consumer must also have not responded, or have responded by rejecting the credit provider's proposals (s130(1)(b)). For an instalment agreement, secured loan or lease, the consumer must not have surrendered the property under s127 (s130(1)(c))."
+    note: "The text sets two minimum periods and does not say that one follows the other, so on its words they may overlap; no appellate decision on that point was found. A notice sent before default is not a s129 notice (s129(1): 'If the consumer is in default'). The 10 days run from delivery, not from posting. Cautious practice, not a rule: for registered mail, count from the later of arrival at the consumer's post office and the first notification to the consumer, and issue only after the tenth business day has ended. The 2014 amendment (13 March 2015) only corrected the reference to s86(10), formerly s86(9)."
+
+  enforcement_notice_delivery:
+    ref: "NCA s129(5)-(7), added by Act 19 of 2014 s32"
+    value: "registered mail, or delivery to an adult person at the location the consumer designated"
+    effective_from: "2015-03-13"
+    effective_until: null
+    effect: "The s129(1)(a) notice must be delivered to the consumer by registered mail or to an adult person at the location designated by the consumer (s129(5)). The consumer must indicate the preferred manner of delivery in writing (s129(6)). Proof of delivery is satisfied by written confirmation by the postal service or its authorised agent of delivery to the relevant post office or postal agency, or by the signature or identifying mark of the adult recipient (s129(7))."
+    note: "Use whichever of the two manners the consumer chose in writing (s129(6); Kubyana v Standard Bank [2014] ZACC 1 para 32). Before 13 March 2015 s129 did not say how to deliver (ss65(2), 96 and 168 were read instead). Sebola v Standard Bank [2012] ZACC 11 para 87 then required proof of registered despatch to the consumer's address and that the notice reached the appropriate post office; Kubyana para 54 also listed proof that the post office notified the consumer. How far the Kubyana steps survive s129(7)(a), and whether e-mail alone can suffice, is not settled by any appellate decision found."
+
+  default_remedy_by_consumer:
+    ref: "NCA s129(3)-(4), as amended by Act 19 of 2014 s32"
+    value: "consumer may remedy the default by paying overdue amounts, prescribed default administration charges and reasonable enforcement costs"
+    effective_from: "2015-03-13"
+    effective_until: null
+    effect: "At any time before the credit provider has cancelled the agreement, the consumer may remedy the default by paying all overdue amounts, the prescribed default administration charges and the reasonable costs of enforcing the agreement up to the time the default was remedied (s129(3)). The credit provider may not re-instate or revive the agreement after the sale of property under an attachment order or a s127 surrender, the execution of any other court order enforcing the agreement, or its termination under s123 (s129(4))."
+    note: "From 1 June 2007 to 12 March 2015 s129(3) let the consumer re-instate the agreement, and s129(4) limited the consumer. On that text Nkata v FirstRand Bank [2016] ZACC 12 (majority) held that only the arrear instalments, not the accelerated debt, are payable (para 108), that re-instatement happens by operation of law (para 105), and that legal costs are due only once reasonable, agreed or taxed, and on due notice (para 123). It did not decide the amended wording."
+
+  act_application:
+    ref: "NCA s1, s4(1)-(2), s5(1)-(2), s6, s8(5), s9(4); GN 713 GG 28893"
+    value: "every credit agreement between parties at arm's length, except those excluded by s4(1)"
+    effective_from: "2006-06-01"
+    effective_until: null
+    effect: "The Act does not apply where the consumer is the state, an organ of state, or a juristic person whose asset value or annual turnover, together with that of all related juristic persons, equalled or exceeded R1 million when the agreement was made (s4(1)(a)), or a smaller juristic person under a large agreement (s4(1)(b)): a mortgage agreement, or any other credit transaction except a pawn transaction or credit guarantee with a principal debt of R250 000 or more (s9(4)). It applies to a credit guarantee only to the extent that it applies to the principal credit facility or credit transaction (s4(2)(c), s8(5)). An incidental credit agreement (s1) is an account for goods or services on which a fee, charge or interest became payable when it was not paid by a set date, or which quotes a lower price for payment by a set date and a higher price after it; it is deemed made 20 business days after the late charge or higher price first applies, unless the account is fully paid before then (s5(2))."
+    note: "'Juristic person' includes a partnership, association or other body of persons, and a trust with three or more individual trustees or a juristic trustee, but not a stokvel (s1). For a juristic person within the Act, s6 disapplies Chapter 4 Parts C and D, s89(2)(b), s90(2)(o) and Chapter 5 Part C, but not ss129-130 (Chapter 6 Part C). Section 4(1)(c)-(d) also excludes the Reserve Bank as credit provider and approved foreign credit providers. Thresholds applied in The Profit Hub v Zuwon Consultants [2026] ZASCA 88 para 29. Whether an account on which only mora interest is claimed is incidental credit was not confirmed in any appellate decision."
+
   reckless_credit_assessment:
     ref: "NCA s80-81"
     value: "credit provider must conduct an affordability assessment before granting credit"

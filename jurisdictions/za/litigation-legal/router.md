@@ -28,15 +28,15 @@ customize:
 
 demand-draft:
   topics: [demands-and-settlement, elements-and-claims]
-  statutes: [prescription, state-liability, prescribed-rate-of-interest]
+  statutes: [prescription, state-liability, prescribed-rate-of-interest, nca]
 
 demand-intake:
   topics: [demands-and-settlement]
-  statutes: [prescription, state-liability, prescribed-rate-of-interest]
+  statutes: [prescription, state-liability, prescribed-rate-of-interest, nca]
 
 demand-received:
   topics: [demands-and-settlement, elements-and-claims]
-  statutes: [prescription, arbitration, prescribed-rate-of-interest]
+  statutes: [prescription, arbitration, prescribed-rate-of-interest, nca]
 
 deposition-prep:
   topics: [discovery-and-evidence]
@@ -56,7 +56,7 @@ matter-close:
 
 matter-intake:
   topics: [court-structure-and-procedure, legal-profession-and-fees, risk-and-disclosure]
-  statutes: [prescription, magistrates-courts, arbitration, state-liability]
+  statutes: [prescription, magistrates-courts, arbitration, state-liability, nca]
 
 oc-status:
   topics: [legal-profession-and-fees]
