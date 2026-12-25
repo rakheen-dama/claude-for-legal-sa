@@ -24,11 +24,11 @@ client-intake:
 
 draft:
   topics: [clinic-practice-areas, sa-court-system, sa-procedural-rules]
-  statutes: [dva, maintenance, childrens-act, criminal-procedure, magistrates-courts, state-liability]
+  statutes: [dva, maintenance, childrens-act, criminal-procedure, magistrates-courts, state-liability, nca]
 
 deadlines:
   topics: [sa-procedural-rules, sa-court-system]
-  statutes: [prescription, dva, magistrates-courts, state-liability]
+  statutes: [prescription, dva, magistrates-courts, state-liability, nca]
 
 research-start:
   topics: [sa-legal-research, sa-court-system]

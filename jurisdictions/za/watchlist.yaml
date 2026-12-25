@@ -622,6 +622,29 @@ items:
     next_check: "2027-03-24"
     check_trigger: "Routine 90-day status check: Full Court judgment in Faku, or an appeal judgment in Sugarberry (North West)"
 
+  - item: "National Credit Amendment Act 7 of 2019 (debt intervention; GG 42653)"
+    type: commencement
+    status: "Not in operation: commences on a date fixed by the President by proclamation (s32). No proclamation found, and the gov.za page for the Act lists no commencement date, at 25 December 2026"
+    expected_effect: >
+      Section 129 notice: s129(1)(a) would also have to propose referral to the National
+      Credit Regulator for debt intervention; s129(4) would also bar re-instatement after
+      execution of a Tribunal order or where the Tribunal has extinguished the debt; and a
+      court would have to dismiss proceedings where the whole debt was extinguished (new
+      s130(5)). Generally: debt intervention for low-income consumers with unsecured debt
+      up to R50 000 (new ss86A, 87A), possible compulsory credit life insurance (s106), and
+      new offences, including selling or collecting prescribed debt (s157B). Most of it would
+      apply to existing agreements (s31). Until it commences, ss129-130 stand as amended by
+      Act 19 of 2014.
+    affected_statutes:
+      - nca
+    affected_topics:
+      - litigation-legal/topics/demands-and-settlement.md
+      - legal-clinic/topics/clinic-practice-areas.md
+    source_url: "https://www.gov.za/documents/acts/national-credit-amendment-act-7-2019-english-isizulu-19-aug-2019"
+    last_checked: "2026-12-25"
+    next_check: "2027-03-24"
+    check_trigger: "Routine 90-day status check: commencement proclamation"
+
   - item: "FIC Act s30 cash-conveyance reporting (ss30, 54, 55 and 70 in effect 1 July 2026; Proc 317, GG 54783)"
     type: commencement
     status: "Enacted — promoted to fica.yaml#cash_conveyance_reporting (effective 2026-07-01). Commenced 1 July 2026 (Proc 317, GG 54783, 5 June 2026; R100 000 threshold in GN R7577, GG 54820). Replaces the unsupported 'further amendment provisions eff 1 Jan 2026' entry: no FIC Act commencement on that date was found"
