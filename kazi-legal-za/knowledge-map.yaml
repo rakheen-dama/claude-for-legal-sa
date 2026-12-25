@@ -33,7 +33,7 @@ skills:
 
   fee-note-run:
     status: built
-    mcp: [list_matters, get_unbilled_time, get_matter, firm-profile]
+    mcp: [list_matters, get_unbilled_time, get_matter, get_client, firm-profile]
     za_knowledge:
       - contingency-fees.yaml#fee_cap_percentage
       - contingency-fees.yaml#formal_requirements
@@ -42,7 +42,7 @@ skills:
 
   trust-reconciliation:
     status: built
-    mcp: [get_trust_balance, list_trust_transactions, list_matters]
+    mcp: [list_trust_accounts, get_trust_balance, list_trust_transactions, list_matters]
     za_knowledge:
       - lpa.yaml#fidelity_fund_certificate
       - lpa.yaml#trust_banking_account
@@ -55,7 +55,7 @@ skills:
 
   fica-gap-review:
     status: built
-    mcp: [list_compliance_gaps, get_client, get_matter]
+    mcp: [list_compliance_gaps, list_clients, get_client, get_matter]
     za_knowledge:
       - fica.yaml#customer_due_diligence
       - fica.yaml#beneficial_ownership
@@ -64,12 +64,12 @@ skills:
 
   matter-brief:
     status: built
-    mcp: [get_matter, get_matter_activity, search_documents]
+    mcp: [get_matter, get_client, get_matter_activity, search_documents]
     za_knowledge: []
 
   kazi-bridge:
     status: built
-    mcp: [get_matter, search_documents, get_document_url, get_matter_activity]
+    mcp: [get_matter, get_client, list_matters, search_documents, get_document_url, get_matter_activity]
     za_knowledge: []
 
   intake-triage:
@@ -85,7 +85,7 @@ skills:
   # skills carry only light SA grounding (advisory prescription awareness for phrasing
   # proposed-task dates) — they are workflow skills, not statute-drafting skills.
   # propose_task's reach is deliberately limited to these two skills; do not retrofit
-  # it into the five read-only/draft-only skills above.
+  # it into the six read-only/draft-only skills above.
   file-email:
     status: built
     mcp: [resolve_matter_by_email, file_correspondence, attach_document, propose_task]

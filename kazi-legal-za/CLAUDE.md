@@ -9,7 +9,7 @@ Rules for every skill, command, and agent in this plugin:
 1. READ configuration from that path. Not from this file.
 2. If that file does not exist or still contains [PLACEHOLDER] markers, STOP before doing substantive
    work. Say: "This plugin needs setup before it can give you useful output. Run
-   /kazi-legal-za:connect-kazi — it connects to your firm's Kazi tenant, confirms data-egress consent,
+   /kazi-legal-za:connect-kazi — it connects to your firm's Kazi tenant, confirms the connector is on,
    and learns your house style. Without it, outputs will be generic and may not match how your practice
    actually works." Do NOT proceed with placeholder or default configuration. The only skill that runs
    without setup is /kazi-legal-za:connect-kazi itself.
@@ -56,16 +56,17 @@ proposed against by anything this plugin produces. The correspondence write-back
 - **Signed in as:** [PLACEHOLDER — member name + Kazi role, e.g. "Alice Mokoena / Attorney"]
 - **Your role sees:** [PLACEHOLDER — the matters/clients your Kazi capabilities permit. The MCP server
   enforces this server-side; you only see what your role allows.]
-- **Data-egress consent (POPIA):** [PLACEHOLDER — GRANTED / NOT GRANTED. Enable in Kazi Settings →
-  Integrations → MCP before any client data flows into Claude.]
+- **MCP connector (firm acknowledgement of data egress, POPIA):** [PLACEHOLDER — ON / OFF. The steps are in
+  Kazi Settings → Connections → MCP; no client data flows into Claude until it is on.]
 - **MCP write enablement:** [PLACEHOLDER — ENABLED / NOT ENABLED / ⚪ not yet confirmed. Required only
   for `file-email` and `correspondence-digest` (correspondence filing + the gated `propose_task`);
-  distinct from the read capability, under the same POPIA consent. Confirmed on the first successful
+  a permission on the member's Kazi role, distinct from MCP access. Confirmed on the first successful
   `/kazi-legal-za:file-email`.]
 
 ## Firm house style
 
-*Loaded from the `kazi://firm-profile` resource by connect-kazi; edit here to override.*
+*Practice areas, house style and fee notes are loaded from the `kazi://firm-profile` resource by
+connect-kazi; you supply the rest. Edit here to override.*
 
 - **Fee-note style:** [PLACEHOLDER — narrative vs itemised; LSSA / party-and-party vs
   attorney-and-client default; VAT number; rounding convention]

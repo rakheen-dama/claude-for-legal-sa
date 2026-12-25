@@ -13,8 +13,9 @@
 >   (idempotent on `messageId`) and `attach_document` (two-phase presigned upload), plus the read helper
 >   `resolve_matter_by_email`. Phase 82 added correspondence **read-back** (`list_correspondence`,
 >   `get_correspondence`).
-> - `propose_task`'s reach is **deliberately limited** to the two correspondence skills. The other five
->   skills stay read-only/draft-only — do **not** retrofit `propose_task` (or any write) into them.
+> - `propose_task`'s reach is **deliberately limited** to the two correspondence skills. The other six
+>   working skills stay read-only/draft-only — do **not** retrofit `propose_task` (or any write) into them.
+> - An e-mail has at most one open proposal, and a gate nobody approves expires after 72 hours.
 > - The principle below still holds exactly: a proposal creates a PENDING gate; approval happens only in
 >   Kazi; trust is never a write/proposal target.
 >
@@ -70,7 +71,8 @@ the trust-account practitioner's sign-off. This is a hard line, not a v2 backlog
    tools; a member who can't perform the action in Kazi can't propose it over MCP.
 4. **Audit.** Every proposal and its disposition is logged ("AI-suggested (via MCP) → attorney-approved
    / rejected", with actor + timestamp), reusing the existing `ai.specialist.*` / `mcp.*` audit family.
-5. **Consent.** Write proposals require the same (or a stricter) POPIA egress/enablement posture as reads.
+5. **Data egress.** Write proposals require the same (or a stricter) POPIA egress/enablement posture as reads.
+   As shipped: the connector is on for the firm, and the member's role holds **MCP write**.
 6. **Idempotency / dedupe.** Re-running a skill must not create duplicate pending gates for the same
    proposed action.
 
