@@ -33,14 +33,17 @@ your Kazi connection and house style." The only skill that runs without setup is
 
 - **No matter id** → org-wide: a list of active clients with unbilled work — `{customerId, customerName,
   amountMinor, currency}` per client, time **plus expenses**, first 50 only (`truncated`). **Always pass both
-  `periodFrom` and `periodTo`** (ISO dates): without them the list comes back empty even when work is
-  unbilled. For "all unbilled", use a wide range ending today. The list covers:
+  `periodFrom` and `periodTo`** (ISO dates, both inclusive): on older Kazi versions a call without dates
+  comes back empty even when work is unbilled. For "all unbilled", use a wide range ending today. The list covers:
   - **one currency** — the firm's default unless you pass `currency`;
   - **only clients whose lifecycle status is `ACTIVE`** — check any other client matter by matter;
-  - **at most 200 clients** — above that it returns `response_too_large`: narrow the period.
+  - **at most 200 clients** — above that it returns `response_too_large`: narrow the period;
+  - **no legal disbursements** (sheriff's, counsel's and similar fees).
 - **With a matter (project) id** → that matter only: `{totalAmountMinor, currency, entryCount}`, **time only**
-  and **all dates** (the period is ignored). So matter totals need not add up to the client's figure; say so
-  when they differ.
+  (no expenses or disbursements) and **all dates** (the period and currency are ignored). So matter totals need
+  not add up to the client's figure; say so when they differ.
+- **Always tell the lawyer** that disbursements, and expenses on a matter draft, are not in the figures and must
+  be added in Kazi before the fee note is finalised. Never present the total as the full amount owed.
 
 So this skill drafts **matter-level** fee-note narratives and totals. It **cannot itemise individual
 time entries** — that detail is not exposed over MCP. State this in the draft and tell the user to
@@ -114,7 +117,7 @@ skipped, and the explicit "itemise + finalise in Kazi" handoff.
 
 Matter:        [name] · [workType] · status [status]
 Period:        all unbilled time on the matter (Kazi does not split a matter by period over MCP)
-Unbilled:      [R total]  ([entryCount] time entries)   [kazi MCP]
+Unbilled time: [R total]  ([entryCount] time entries)   [kazi MCP]
 
 Narrative:
 [2–4 sentence professional fee narrative in the firm's house style describing the
@@ -125,6 +128,7 @@ Narrative:
                      written agreement on the prescribed form required.  [jurisdictions/za]
 
 Notes: line-item time-entry detail is not available over MCP — itemise in Kazi.
+       Time only: expenses and disbursements are NOT included. Add them in Kazi before finalising.
 ```
 
 End with:
@@ -133,6 +137,7 @@ End with:
 ## Fee-note run summary
 - Matters drafted: [n]   ·   Total unbilled drafted: [R]
 - Skipped (no unbilled): [list]
+- Not included: legal disbursements, and expenses on matter drafts. Add them in Kazi before finalising.
 - Not covered: currencies other than [currency]; clients not `ACTIVE` unless checked by matter; [clients
   beyond the first 50, or the period not run]
 - Next: review each draft, itemise in Kazi, finalise and send.
