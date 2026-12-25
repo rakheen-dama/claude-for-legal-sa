@@ -7,8 +7,8 @@ new-matter triage. It also **files correspondence**: file an email into the righ
 what needs a reply. A lawyer reviews each draft and commits the result back into Kazi.
 
 **Bring your own Claude — Kazi provides the grounded context.** Your firm's own Claude subscription pays
-the token bill; Kazi just exposes your data over MCP, with per-user authorisation, POPIA egress consent,
-and a full audit trail.
+the token bill; Kazi just exposes your data over MCP, with per-user authorisation, a POPIA data-egress
+acknowledgement by the firm, and a full audit trail.
 
 > **Mostly read + draft, with bounded correspondence write-back.** The fee-note / trust / FICA / brief /
 > triage skills never write to Kazi — every output is a draft for attorney review. Two correspondence
@@ -21,7 +21,7 @@ and a full audit trail.
 
 | Skill | Does | Status |
 |---|---|---|
-| `/kazi-legal-za:connect-kazi` | Connect, confirm consent, load house style, write config | ✅ |
+| `/kazi-legal-za:connect-kazi` | Connect, confirm the connector is on, load house style, write config | ✅ |
 | `/kazi-legal-za:fee-note-run` | Draft fee notes from unbilled time (house style + contingency caps) | ✅ |
 | `/kazi-legal-za:fica-gap-review` | Identify missing FICA/KYC docs, draft the client request | ✅ |
 | `/kazi-legal-za:matter-brief` | Plain-language, client-ready matter status update | ✅ |
@@ -39,28 +39,31 @@ and a full audit trail.
 
 ## Prerequisites
 
-1. **A Kazi tenant** with the MCP connector enabled (Kazi Settings → Integrations → MCP), and **POPIA
-   data-egress consent granted**. Without consent the server returns no client data.
+1. **A Kazi tenant** with the MCP connector switched on (Kazi Settings → Connections → MCP). An owner first
+   records the firm's AI transfer basis and confirms its Claude business plan (Settings → Connections → AI
+   data protection), then the firm accepts the **data-egress acknowledgement**. Until then the server
+   returns no client data.
 2. **A Claude client** that supports remote MCP over HTTP with OAuth: Claude Code, Claude Desktop, or
-   claude.ai.
+   claude.ai, on a Claude Team or Enterprise plan, or the API under commercial terms. Kazi asks the firm to
+   confirm this.
 3. **Your tenant's MCP endpoint**, e.g. `https://yourfirm.heykazi.com/mcp`.
-4. **For the correspondence skills only:** **MCP write enabled** for your member (Kazi Settings →
-   Integrations → MCP) — a stricter posture than read-only, under the same POPIA consent. The read-and-
-   draft skills don't need it. Filing attachments via `file-email` also needs a client that can perform
+4. **For the correspondence skills only:** **MCP write enabled** for your member (a permission on your Kazi
+   role, Settings → Firm → Roles; owners and admins have it) — a stricter posture than read-only. The
+   read-and-draft skills don't need it. Filing attachments via `file-email` also needs a client that can perform
    an HTTP upload (Claude Code, via `curl`) and the attachment as a local file; on the bare paste path
    the email body files fine and you attach documents in Kazi.
 
 ## Install & connect
 
 1. Install this plugin from the `claude-for-legal-sa` marketplace (`/plugin`).
-2. Point it at your tenant by setting the `KAZI_MCP_URL` environment variable to your MCP endpoint:
+2. In Claude Code, point it at your tenant by setting the `KAZI_MCP_URL` environment variable to your MCP endpoint:
 
    ```bash
    export KAZI_MCP_URL="https://yourfirm.heykazi.com/mcp"
    ```
 
-   Set it wherever your Claude client reads environment from (your shell profile for Claude Code, or the
-   client's MCP settings for Desktop/claude.ai).
+   Set it in your shell profile. In Claude Desktop or claude.ai, add your endpoint as a custom connector
+   instead ([below](#claude-desktop--claudeai-vs-claude-code)).
 3. Run the connection diagnostic (no sign-in needed — it proves the server is up and OAuth-protected):
 
    ```bash
@@ -76,15 +79,15 @@ and a full audit trail.
    /kazi-legal-za:connect-kazi
    ```
 
-   It confirms the ping, checks consent, loads your firm's house style, and writes your practice profile
+   It confirms the ping, checks the connector is on, loads your firm's house style, and writes your practice profile
    to `~/.claude/plugins/config/claude-for-legal/kazi-legal-za/CLAUDE.md` (survives plugin updates).
 
 ## First run — a walkthrough
 
 Once connected, a typical first session:
 
-1. **Confirm the link.** `/kazi-legal-za:connect-kazi` → "Connected to <firm> as <you> (<role>). Consent:
-   GRANTED." If consent is not granted, enable it in Kazi Settings → Integrations → MCP first.
+1. **Confirm the link.** `/kazi-legal-za:connect-kazi` → "Connected to <firm> as <you> (<role>). Connector:
+   ON." If it is off, Kazi Settings → Connections → MCP shows the missing step.
 2. **Draft this month's fee notes.** `/kazi-legal-za:fee-note-run` → it lists clients with unbilled time,
    you pick some, and it drafts a fee note per matter in your house style. **Review, itemise, and
    finalise each one in Kazi** — the drafts are matter-level (line items live in Kazi).
@@ -94,24 +97,24 @@ Once connected, a typical first session:
    from the matter's recent activity. Edit and send from Kazi.
 5. **Triage a new enquiry.** `/kazi-legal-za:intake-triage "debt claim, R180k, against an existing
    client"` → possible conflicts, likely forum, prescription clock, fee options.
-6. **Screen the trust account.** `/kazi-legal-za:trust-reconciliation <trust-account-id>` → a read-only
-   anomaly screen (debit balances, odd movements). **Not** a formal reconciliation, and its statutory
-   refs are pending attorney sign-off — see the skill's caveat.
+6. **Screen the trust account.** `/kazi-legal-za:trust-reconciliation` → a read-only anomaly screen
+   (debit balances, odd movements) of the firm's default trust account, or the one you name. **Not** a
+   formal reconciliation, and its statutory refs are pending attorney sign-off — see the skill's caveat.
 7. **Use your other legal skills on Kazi data.** `/kazi-legal-za:kazi-bridge "contract-review on matter
    Acme MSA"` → pulls the document from Kazi and runs the upstream `commercial-legal` review on it.
 
 ### Close the correspondence loop (the write-back skills)
 
-Enable **MCP write** for your member in Kazi Settings → Integrations → MCP first, then:
+Get **MCP write** on your Kazi role first (Settings → Firm → Roles), then:
 
 8. **File an email.** Forward or paste a client email and run `/kazi-legal-za:file-email`. It resolves
    the sender to a client + matter (asking you to disambiguate if needed), **files** it as
    correspondence, uploads any attachments, and — if the email implies a dated action — **proposes a
    task**. Re-running the same email is safe (it reports "already filed").
 9. **Approve the follow-up in Kazi.** The proposed task is a **PENDING gate** — open it in Kazi and
-   approve; only then is the task created and linked to the correspondence. Claude never creates it.
+   approve within 72 hours; only then is the task created and linked to the correspondence. Claude never creates it.
 10. **Digest what's filed.** `/kazi-legal-za:correspondence-digest "Acme lease renewal"` → across the
-    matter's filed correspondence: what's awaiting a reply, what's gone quiet, and deadlines stated in
+    matter's filed correspondence: what may need a reply, what's gone quiet, and deadlines stated in
     the bodies (optionally proposed as tasks, same approve-in-Kazi gate). It reads what's **filed** in
     Kazi, not your live mailbox.
 
@@ -121,8 +124,10 @@ Trust is never written or proposed against.
 
 ### Claude Desktop / claude.ai vs Claude Code
 
-The OAuth connect UX differs slightly: in **Claude Code** you add/authorise the server with `/mcp`; in
-**Claude Desktop / claude.ai** you add it through the connectors UI. Either way the underlying flow is
+The OAuth connect UX differs slightly: in **Claude Code** you authorise the server with `/mcp`; in **Claude
+Desktop / claude.ai** you add Kazi as a **custom connector** and enter your firm's own MCP endpoint (the
+same URL as in step 2). On Team and Enterprise plans an Owner adds it for the organisation (Organization
+settings > Connectors) and each member then connects. Either way the underlying flow is
 the same RFC 9728 protected-resource discovery + authorization-code/PKCE. `connect-kazi` walks you
 through whichever client you're in.
 
@@ -130,8 +135,13 @@ through whichever client you're in.
 
 - **Per-user authorisation.** Your bearer token resolves to your Kazi member + role + capabilities
   server-side. You see only what your Kazi role lets you see — the plugin can't widen that.
-- **POPIA consent.** Client data only flows after your firm grants egress consent in Kazi; revoking it
-  is one click and the server stops returning data.
+- **POPIA acknowledgement.** Client data only flows after your firm accepts the data-egress acknowledgement
+  in Kazi; revoking it stops the server returning data on the next call. It is not your clients' consent.
+- **Masked and withheld.** Kazi masks identifiers (ID, bank, tax, phone, e-mail) and marks withheld content as
+  `{"withheld": …}`. The exception is a document opened by link, which arrives whole and unmasked; the
+  skills tell you before they fetch one.
+- **"None found" is not a clearance.** You get what this connection can see. Confirm in Kazi, above all for
+  conflicts.
 - **Read + write audit trail.** Every MCP read is logged in Kazi; every correspondence write
   (`mcp.write.*` — filed email, attached document, proposed task) is logged too, so the firm has a
   POPIA-defensible record of what AI touched — and proposed — for which client.
@@ -139,7 +149,7 @@ through whichever client you're in.
   write is enabled. Filing is direct and audited; tasks are only **proposed** (a PENDING gate approved
   in Kazi). No skill writes to the trust ledger.
 - **SA-grounded.** Drafts cite South African statute knowledge from the `claude-for-legal-sa` overlay
-  (`jurisdictions/za/...`) — FICA, the Legal Practice Act, LSSA tariffs — not generic boilerplate.
+  (`jurisdictions/za/...`) — FICA, the Legal Practice Act, the Contingency Fees Act — not generic boilerplate.
 
 ## Troubleshooting
 

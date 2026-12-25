@@ -6,7 +6,7 @@ marketplace gap, so the knowledge a skill needs must live here.)
 
 | Path | What | Edit? |
 |---|---|---|
-| `mcp-catalogue.json` | The Kazi MCP read catalogue (tools + resources) the skills may call. Mirrors the Phase 78 backend. | By hand, when the backend catalogue changes. |
+| `mcp-catalogue.json` | The Kazi MCP catalogue (every tool + resource on the server, reads and the three correspondence writes). Mirrors the Kazi backend. | By hand, when the backend catalogue changes. |
 | `za/statutes/*.yaml` | **Generated.** Copies of the `jurisdictions/za` statute files cited in `../knowledge-map.yaml`. | **No — generated.** Run `scripts/sync-kazi-knowledge.py`. |
 
 ## Regenerating the bundled statutes
