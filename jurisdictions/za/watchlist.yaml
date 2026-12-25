@@ -162,9 +162,9 @@ items:
       - bbbee
     affected_topics: []
     source_url: "https://www.gov.za/sites/default/files/gcis_document/202601/54032gon3743_0.pdf"
-    last_checked: "2026-12-02"
-    next_check: "2026-12-13"
-    check_trigger: "Close of 30 days' comment on the draft B-BBEE Regulations (from 13 November 2026, per the status; computed date)"
+    last_checked: "2026-12-25"
+    next_check: "2027-01-29"
+    check_trigger: "Monthly check, no date announced: the dtic told Parliament on 18 November 2026 that comments on the draft Codes were analysed and being considered for the final gazette; comment on the draft Regulations closed 13 December 2026. No final text or extension found at 25 December 2026"
 
   - item: "Prevention and Combating of Corrupt Activities Amendment Bill [B19-2026] (private member's Bill)"
     type: bill
@@ -339,9 +339,9 @@ items:
       - lpc-rules
     affected_topics: []
     source_url: "https://www.gov.za/sites/default/files/gcis_document/202611/55718-gen4256.pdf"
-    last_checked: "2026-12-02"
-    next_check: "2026-12-14"
-    check_trigger: "LPC Rules comment deadline (14 December 2026), named in the status"
+    last_checked: "2026-12-25"
+    next_check: "2027-03-24"
+    check_trigger: "Comment closed 14 December 2026 for the Rules and the Code (GoN 4267, GG 55754, corrects the 30 November date in the Code notices). No final notice found at 25 December 2026. The LPC's November 2025 draft of rule 1.20 was made final on 17 April 2026, so check in late March"
 
   - item: "LPA regulations 4A and 4B (community service hours): implementation postponed by the LPC and referred back to the Department of Justice (GN R3778, GG 49104, 11 August 2023)"
     type: regulation
