@@ -1,4 +1,4 @@
-# Handover: South African overlay for claude-for-legal-sa (as at 2026-12-03)
+# Handover: South African overlay for claude-for-legal-sa (as at 2026-12-25)
 
 Read this first, then `CLAUDE.md` (repo rules), `tasks/todo.md` (open items) and `jurisdictions/za/README.md` (status, "How this stays current").
 
@@ -16,7 +16,7 @@ The nine plugins with an SA overlay (commercial, corporate, employment, ip, lega
 
 The user is a South African practitioner with deep employment-law knowledge. They also own a separate SA practice-management SaaS (Kazi). They approve every legal correction themselves.
 
-## What was done (Nov 30 - Dec 3, 2026), all merged to main
+## What was done (Nov 30 - Dec 25, 2026), all merged to main
 
 | PR | Merge commit | What |
 |---|---|---|
@@ -26,8 +26,16 @@ The user is a South African practitioner with deep employment-law knowledge. The
 | #17 | 7468c3f | Overlay block: closed (historical) statute entries are history only |
 | #18 | 3946b39 | Unrated law changes since July 2026 (VAT, King V, FICA s30, court rules, etc.) and watchlist rebuilt (38 entries) |
 | #19 | 5d71919 | Keep-current: due dates + `za-due.py`, approved-text integrity check, eval runner, CI workflow |
+| #22, #23 | 14b6d8e, 4b140f8 | LOW audit rows and knock-ons (K batch); eval reasons, EV01, EV02 |
+| #25 | 7ac00d7 | Watchlist: B-BBEE and LPC drafts re-checked |
+| #26, #29 | 0e0954f, f44ce41 | kazi-legal-za 0.2.7 and 0.2.8: matches the current Kazi MCP server; fee-note drafts say what the figures leave out |
+| #27 | 408cddf | Court rules: 21 corrections (`hc-rules.yaml`) |
+| #28 | c073175 | Counterclaim pleas and the December exclusion after *Mosima* (`mo-mosima.yaml`) |
+| #30 | d7926a0 | National Credit Act s129 notice and waiting periods (`nca-s129.yaml`) |
+| #31 | 2e59365 | pmg.org.za added to the sites agents must never fetch |
+| #32 | 569e78f | National Credit Act interest caps and charges on overdue accounts (`int-interest.yaml`) |
 
-Plugins are at 1.0.9; kazi-legal-za is at 0.2.5 (after PR #22). The overlay is still labelled "Draft, under verification", deliberately.
+Versions (after PR #32): legal-clinic and litigation-legal 1.0.13; commercial-legal and privacy-legal 1.0.12; the other five SA plugins 1.0.11; kazi-legal-za 0.2.8. The overlay is still labelled "Draft, under verification", deliberately.
 
 **Evidence trail:**
 - `project/za-audit-2026-11-30.md`: the original audit (leads, not law).
@@ -77,15 +85,10 @@ Plugins are at 1.0.9; kazi-legal-za is at 0.2.5 (after PR #22). The overlay is s
 
 ## Open items (most important first)
 
-1. **Expect a red weekly CI run on Mon 14 Dec 2026.** The watchlist item for the draft B-BBEE Regulations is due 2026-12-13. To clear it:
-   1. Run `/za-statute-refresh`.
-   2. Re-check the item's status.
-   3. Set a new `next_check` and `check_trigger`.
-   4. If any approved text changes, record it through a sign-off item.
-   - Next due: the B-BBEE Regulations (13 Dec 2026); LPC rules comment (14 Dec 2026); NMW 2027 comment (11 Jan 2027); VAT Bill B34-2026 (15 Jan 2027); prescribed rate after the 28 Jan 2027 SARB MPC (29 Jan 2027).
-2. **Wrong eval note:** fixed in the K batch (KE01, PR #22).
-3. **Paid eval smoke re-run** (about $2.00-2.40), awaiting user approval, after item 2: `bash scripts/run-za-evals.sh all --case 'termination-review--case-01*' --case 'demand-draft--case-03*' --case 'dsar-response--case-01*' --max-cost-usd 3`. Then consider a wider run, plugin by plugin, with approval. Expect more wrong case notes; they surface as NOTE.
-4. **LOW audit rows and knock-on notes:** done in the K batch (PR #22, `project/signoff/k-sheet.md`, 76 items approved 2026-12-03), including the King IV, "BCEA s200A", HPCSA and 72-hour leftovers. The coverage gaps it deferred, plus Scalabrini [2026] ZACC 30 and DVA s2B, are listed at the end of `project/signoff/k-register.md`.
+1. **Next due dates:** NMW 2027 comment (11 Jan 2027); VAT Bill B34-2026 (15 Jan 2027); B-BBEE drafts and the prescribed rate after the SARB MPC (29 Jan 2027); LPC draft rules, Act 7 of 2019 and the *Faku* appeal (24 Mar 2027). `python3 scripts/za-due.py` lists them. An overdue item turns the Monday run red.
+2. **Judgments the practitioner still has to supply:** *Maphosa* [2026] ZALAC 9 and *Naidoo* [2026] ZALAC 20 (they replace third-party copies behind UE03: re-verify that item when they arrive), and *MTN v Sugarberry* [2023] ZANWHC 3 (December exclusion). Agents read copies the practitioner downloads; they never fetch SAFLII.
+3. **Paid eval run**, awaiting a budget (about $0.60-0.90 a case). Only a three-case smoke run exists since the December corrections. Start with litigation-legal, whose rules changed most: `bash scripts/run-za-evals.sh litigation-legal --max-cost-usd N`. Never run it without approval.
+4. **kazi-legal-za has not been run against a live tenant**, and has no evals. Its skills were checked against the server's code only.
 5. **Lower-confidence approved items to re-verify when official copies appear:**
    - P27: SCA leave in DBE v Information Regulator rests on a party statement and press; confirm with the SCA registry.
    - UE03: the LAC fixed-term cases were read on a third-party site and are cited by case number.
@@ -95,7 +98,7 @@ Plugins are at 1.0.9; kazi-legal-za is at 0.2.5 (after PR #22). The overlay is s
    - Three watchlist statuses flagged unverified.
 6. **Phase 2 and 3 in `tasks/todo.md`:**
    - `verified_against` metadata on statute sections;
-   - quote verification against pinned primary text in CI;
+   - quote verification in CI (possible by hand now with the source library, below);
    - the integrity check's remaining edge case (an edit's first and last piece are pinned on one side only);
    - an SA overlay for `ai-governance-legal`;
    - a Laws.Africa licence for consolidated BCEA, EEA, LRA, Competition, IP and tax text (SAFLII and LawLibrary are off-limits);
@@ -105,7 +108,17 @@ Plugins are at 1.0.9; kazi-legal-za is at 0.2.5 (after PR #22). The overlay is s
    - The `CLAAssistant` check fails on every PR. No branch protection requires it, and it hasn't been investigated.
    - Users with existing SA profiles must run `/<plugin>:cold-start-interview --redo` to pick up the profile block changes from 1.0.3 and 1.0.6.
 
+## Source library
+
+A separate private repo, `za-law-library` (local: `~/Projects/za-law-library`, run by its own session), holds the source texts with their provenance. From any folder:
+- `library verify --doc <path under .sources, id or URL> --quote "..."`: is this quote really there? Use it for every quote in a new sheet.
+- `library lookup "NCA s 129"`: finds the text, says which version it is, and lists held laws that later changed it (`amended_by`, `wider_changes`). An empty list means nothing held says so, not that the section is unamended.
+- `library stale`: approved quotes changed by a later held law. KC01 (NCA ss150, 151) was the only real find; #32 refreshed its evidence, so the library needs to re-import the sign-off sources.
+It is read-only for this repo, except `stale --accept`. Report problems to its session.
+
 ## Where else context lives
+
+- Private handover for the work shared with the Kazi product: `~/Projects/2026/kazi-legal-working/HANDOVER.md`. **This repo is public: Kazi's text and that file's content never go in it.**
 
 - Claude's auto-memory for this project (`~/.claude/projects/-Users-rakheendama-Projects-2026-claude-for-legal-sa/memory/`): `za-audit-2026-11.md` and others.
 - `jurisdictions/za/ARCHITECTURE.md`: overlay mechanics, the checks, and the eval runner.

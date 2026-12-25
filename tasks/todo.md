@@ -48,3 +48,10 @@ Status: Phase 0 done on branch `fix/za-overlay-delivery` except the open items b
 ## Checked by hand this session
 Install test and symlink fix; BCEA s41 vs LRA; LRA s191(1)(b), (5); POPIA ss12, 17, 21, 25, 35, 107, 109; PAIA ss75, 77A; PAJA s7; Prescription ss11-13; Companies Act ss45(2A), 60, 94, 164; CPA s16(1). By web search only: Small Claims R30 000, repo 7.25%, [2026] ZACC 37, [2026] ZACC 26, DBE.
 Everything else in the audit file is agent-reported.
+
+## Session 2026-12-25 (PRs 25-32)
+- [x] Overdue watchlist items; plugin sync with Kazi; court rules; *Mosima*; NCA s129; NCA interest caps. Each legal change approved by the practitioner first.
+- [x] Source library built in its own repo and tested from here (see `tasks/HANDOVER.md`).
+- [ ] Open items: see "Open items" in `tasks/HANDOVER.md`.
+- Lesson: check a surprising test result before reporting it. A 100% failure rate on 25 December was a fault in the test, not in the tool.
+- Lesson: a YAML load and dump drops comments. Keep header notes when a sheet is rewritten by script.
