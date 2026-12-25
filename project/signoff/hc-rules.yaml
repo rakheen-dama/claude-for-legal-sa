@@ -1,4 +1,5 @@
 - id: HC01
+  decision: "approved 2026-12-25 (practitioner); applied"
   title: 'Opposing, answering and replying affidavits: wrong paragraphs cited, trigger dates missing'
   verdict: confirmed
   law: |-
@@ -50,6 +51,7 @@
   - No approved text is touched
   confidence: high
 - id: HC02
+  decision: "approved 2026-12-25 (practitioner); applied"
   title: 'Default judgment: wrong rules for granting it, and rescission route incomplete'
   verdict: confirmed
   law: |-
@@ -139,6 +141,7 @@
   - No approved text is touched
   confidence: high
 - id: HC03
+  decision: "approved 2026-12-25 (practitioner); applied"
   title: 'Actions: 16 December to 15 January exclusion missing'
   verdict: confirmed
   law: |-
@@ -190,6 +193,7 @@
   question: |-
     Keep the cautious wording (whoever must plead diarises the un-extended date), as in approved L05? Or read ABSA v Mosima first and, if it extends the plea period itself, change both places? Recommended: keep the cautious wording now, since diarising the earlier date is safe for the party who must plead. The text also tells the opposing party to leave the days out before barring.
 - id: HC04
+  decision: "approved 2026-12-25 (practitioner); applied"
   title: 'Applications: 21 December to 7 January exclusion missing'
   verdict: confirmed
   law: |-
@@ -218,6 +222,7 @@
   - 'Stands apart from HC03: one can be approved without the other, but the last sentence assumes HC03'
   confidence: high
 - id: HC05
+  decision: "approved 2026-12-25 (practitioner); applied"
   title: 'Clinic topic, High Court applications: 5 court days notice is wrong; answering period and urgency wrongly stated'
   verdict: confirmed
   law: |-
@@ -303,6 +308,7 @@
   - 'Adjacent, not fixed: section 4.4 of the same file says rule 43 matters are decided "without oral evidence, by a judge in chambers"; rule 43(4) provides for a summary hearing before the court and rule 43(5) lets it hear evidence. Its list also includes use of the matrimonial home, which rule 43(1) does not'
   confidence: high
 - id: HC06
+  decision: "approved 2026-12-25 (practitioner); applied"
   title: 'Clinic deadline table: Magistrates'' Courts answering affidavit runs from the notice to oppose, not from service'
   verdict: confirmed
   law: |-
@@ -364,6 +370,7 @@
   - The three rows sit next to approved KL02 and L15 rows, which are unchanged
   confidence: high
 - id: HC07
+  decision: "approved 2026-12-25 (practitioner); applied"
   title: Replication is not limited to cases with a counterclaim
   verdict: confirmed
   law: |-
@@ -403,6 +410,7 @@
   - 'discovery-and-evidence.md section 5 lists "summons → plea → replication" without the limit: correct, no change'
   confidence: high
 - id: HC08
+  decision: "approved 2026-12-25 (practitioner); applied"
   title: 'Summary judgment: grounds, timing and defendant''s response wrong or missing'
   verdict: confirmed
   law: |-
@@ -455,6 +463,7 @@
   - 'elements-and-claims.md:115 (Rule 32, narrower scope): correct, no change'
   confidence: high
 - id: HC09
+  decision: "approved 2026-12-25 (practitioner); applied"
   title: 'Pre-trial conference and set-down: Rule 5 is edictal citation; order and time limits wrong'
   verdict: confirmed
   law: |-
@@ -518,6 +527,7 @@
   - HC15 and HC16 correct the same point in two other topics
   confidence: high
 - id: HC10
+  decision: "approved 2026-12-25 (practitioner); applied"
   title: 'Consent judgment: Rule 40 is legal assistance to indigent persons'
   verdict: confirmed
   law: |-
@@ -557,6 +567,7 @@
   - The first sentence cites no rule because none of the Uniform Rules read prescribes how an agreed order is recorded at a hearing
   confidence: high
 - id: HC11
+  decision: "approved 2026-12-25 (practitioner); applied"
   title: Close of pleadings is not automatic on the last pleading being filed
   verdict: confirmed
   law: |-
@@ -587,6 +598,7 @@
   - Extra error, not in the leads. It matters because discovery (rule 35(1)) runs from close of pleadings
   confidence: high
 - id: HC12
+  decision: "approved 2026-12-25 (practitioner); applied"
   title: Summons and plea rows cover combined summonses only
   verdict: partly
   law: |-
@@ -631,6 +643,7 @@
   - Extra point, not in the leads
   confidence: high
 - id: HC13
+  decision: "approved 2026-12-25 (practitioner); applied"
   title: 'Service row: no prescribed period in the rules; edictal citation is Rule 5'
   verdict: partly
   law: |-
@@ -661,6 +674,7 @@
   - Extra error, not in the leads. The absence of a period comes from reading rules 4 and 5 in full; GN R6975 inserts rules 1A and 1B and amends rule 4A, not rule 4 or 5
   confidence: medium
 - id: HC14
+  decision: "approved 2026-12-25 (practitioner); applied"
   title: 'Set-down of applications: no rule given'
   verdict: partly
   law: |-
@@ -700,6 +714,7 @@
   - Addition rather than correction; the row was blank, not wrong
   confidence: high
 - id: HC15
+  decision: "approved 2026-12-25 (practitioner); applied"
   title: 'Commercial topic timeline: plea trigger, discovery period and pre-trial convening'
   verdict: partly
   law: |-
@@ -771,6 +786,7 @@
   - Approved rows UL09 (notice of intention to defend) and UL01 (trial date) sit on either side and are unchanged
   confidence: high
 - id: HC16
+  decision: "approved 2026-12-25 (practitioner); applied"
   title: 'Discovery topic: the plaintiff convenes the Rule 37 conference'
   verdict: partly
   law: |-
@@ -811,6 +827,7 @@
   - practice-profile-template.md:518 ("mandatory (in practice)") understates rule 37 but gives no wrong rule or time; left
   confidence: high
 - id: HC17
+  decision: "approved 2026-12-25 (practitioner); applied"
   title: 'Suspension pending appeal: starts with the application for leave; interlocutory orders are not suspended'
   verdict: partly
   law: |-
@@ -852,6 +869,7 @@
   - The "Test" list in section 6 leaves out s17(1)(b)-(c); not changed
   confidence: high
 - id: HC18
+  decision: "approved 2026-12-25 (practitioner); applied"
   title: Constitutional Court leave is not limited to constitutional issues
   verdict: partly
   law: |-
@@ -900,6 +918,7 @@
   - This line is the unchanged anchor of approved UL03; the integrity check still passes (tested), so no superseded.yaml entry is needed
   confidence: medium
 - id: HC19
+  decision: "approved 2026-12-25 (practitioner); applied"
   title: 'Urgent applications: test restated in the words of Rule 6(12)(b)'
   verdict: partly
   law: |-
@@ -924,6 +943,7 @@
   - This line is the unchanged anchor of approved UL03; the integrity check still passes (tested), so no superseded.yaml entry is needed
   confidence: high
 - id: HC20
+  decision: "approved 2026-12-25 (practitioner); applied"
   title: 'Absolution and the remaining rows of sections 3 to 6: checked, no change'
   verdict: rejected
   law: |-
@@ -956,6 +976,7 @@
   - Only HC21 (L05) and HC22 (UW28) replace approved text; both need superseded.yaml entries on approval
   confidence: high
 - id: HC21
+  decision: "approved 2026-12-25 (practitioner); applied"
   title: Approved L05 sentence "no authority has been located" on the December exclusion is out of date
   verdict: partly
   law: |-
@@ -991,6 +1012,7 @@
   question: |-
     Can you read ABSA v Mosima [2023] ZAGPPHC 682? If it does leave the days out of the plea period, "not read" can be removed. Recommended: approve the cautious text now and check the judgment later.
 - id: HC22
+  decision: "approved 2026-12-25 (practitioner); applied"
   title: 'Watchlist: comment date for the LPC draft Code changes corrected to 14 December 2026'
   verdict: confirmed
   law: |-

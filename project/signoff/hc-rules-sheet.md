@@ -1,6 +1,6 @@
 # Sign-off sheet
 
-Tick one box per item. Nothing is applied until you decide.
+All items approved by the practitioner on 25 December 2026 ("approve all") and applied.
 
 | ID | Item | Finding | Confidence | Question for you |
 |---|---|---|---|---|
@@ -75,7 +75,7 @@ Tick one box per item. Nothing is applied until you decide.
 
 **Also affects:** HC05 corrects the same periods in the legal-clinic topic; No approved text is touched
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -158,7 +158,7 @@ Notes:
 
 **Second opinions:** Perplexity said the registrar's judgment is reconsidered under rule 31(5)(d), that rule 31(2)(b) belongs to court-granted judgments, and that rule 42 and the common law remain open. The rule text supports the first two. It also said no appellate judgment settles whether rule 31(2)(b) can be used against a registrar's judgment; the proposed text therefore assigns rule 31(5)(d) to registrar judgments without saying it is the only route. The common-law period was verified in Smith para 26 (and Ekurhuleni v Rohlandt 2025 (1) SA 1 (CC) para 88, saved as hc/rohlandt2024.txt). A second reviewer asked for the words apply within a reasonable time on rule 42 and the rule 49(2) presumption: both verified and adopted. Rule 49(2) says 10 days; rule 2(2) makes them court days. Of Perplexity's High Court citations only Nkata was opened.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -209,7 +209,7 @@ Notes:
 
 **Question for you:** Keep the cautious wording (whoever must plead diarises the un-extended date), as in approved L05? Or read ABSA v Mosima first and, if it extends the plea period itself, change both places? Recommended: keep the cautious wording now, since diarising the earlier date is safe for the party who must plead. The text also tells the opposing party to leave the days out before barring.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -240,7 +240,7 @@ Notes:
 
 **Second opinions:** Perplexity read the proviso as covering answering and replying affidavits and found no judgment on it. That follows from the text: "for the purposes of this subrule" refers to subrule (5), which contains paragraphs (d) and (e).
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -325,7 +325,7 @@ Notes:
 
 **Also affects:** Extra error, not in the leads; Adjacent, not fixed: section 4.4 of the same file says rule 43 matters are decided "without oral evidence, by a judge in chambers"; rule 43(4) provides for a summary hearing before the court and rule 43(5) lets it hear evidence. Its list also includes use of the matrimonial home, which rule 43(1) does not
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -387,7 +387,7 @@ Notes:
 
 **Second opinions:** The first draft could not find rule 55(11). A second reviewer supplied GN R842 of 2019; the English page images were read, the row adopted and the currency note corrected.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -428,7 +428,7 @@ Notes:
 
 **Second opinions:** Perplexity noted (citing ABSA v Mosima, not verified) that a plea in reconvention is not barred automatically. The proposed text claims automatic barring for a replication only.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -479,7 +479,7 @@ Notes:
 
 **Also affects:** Same treatment as approved L15 for Magistrates' Courts Rule 14; L15's note said this row was silent on timing; elements-and-claims.md:115 (Rule 32, narrower scope): correct, no change
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -540,7 +540,7 @@ Notes:
 
 **Second opinions:** Perplexity confirmed rule 29(2)(b) for set-down. It denied that notice of the trial date triggers the rule 37(2)(a) conference; that is wrong: rule 37(2)(a) is addressed to "a plaintiff who receives the notice contemplated in subrule (1)", which is notice of the trial date.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -581,7 +581,7 @@ Notes:
 
 **Second opinions:** Perplexity confirmed rules 31(1) and 41(4).
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -614,7 +614,7 @@ Notes:
 
 **Also affects:** Extra error, not in the leads. It matters because discovery (rule 35(1)) runs from close of pleadings
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -660,7 +660,7 @@ Notes:
 
 **Also affects:** Matches approved KL02 (Magistrates' Courts plea row); Extra point, not in the leads
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -693,7 +693,7 @@ Notes:
 
 **Also affects:** Extra error, not in the leads. The absence of a period comes from reading rules 4 and 5 in full; GN R6975 inserts rules 1A and 1B and amends rule 4A, not rule 4 or 5
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -734,7 +734,7 @@ Notes:
 
 **Second opinions:** A second reviewer asked for the written-notice step: verified in rule 6(5)(f)(iii) and adopted.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -805,7 +805,7 @@ Notes:
 
 **Also affects:** Extra error, not in the leads; Approved rows UL09 (notice of intention to defend) and UL01 (trial date) sit on either side and are unchanged
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -846,7 +846,7 @@ Notes:
 
 **Second opinions:** A second reviewer asked for "defended action" instead of "matter": adopted. Rule 37(1) speaks of "the trial date of an action" and rule 37A(1)(a) of "defended actions".
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -887,7 +887,7 @@ Notes:
 
 **Second opinions:** A second reviewer asked for the words "in terms of the rules": they are in s18(5); adopted.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -934,7 +934,7 @@ Notes:
 
 **Second opinions:** The first draft could not open the Court's rules. A second reviewer supplied the time limit: verified and adopted, with "the President of the SCA" because rule 1 defines "President" that way. The rule's days are court days (rule 1). Perplexity and a web search found no amendment after October 2021; neither proves there is none. The practice direction was found on the Court's own rules page and added.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -961,7 +961,7 @@ Notes:
 
 **Also affects:** Extra error, not in the leads. Matches confidentiality-and-restraint.md:150; This line is the unchanged anchor of approved UL03; the integrity check still passes (tested), so no superseded.yaml entry is needed
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -993,7 +993,7 @@ Notes:
 
 **Also affects:** Search of the rest of jurisdictions/za (topics, templates, statutes, evals) for the same wrong citations: the wrong rule numbers (Rule 5, 12, 27, 40, 6(5)(b)/(c)) appear only in court-structure-and-procedure.md. The same subjects are wrongly stated in sa-procedural-rules.md (HC05, HC06), dispute-resolution.md (HC15) and discovery-and-evidence.md (HC16). No eval, statute file or cold-start skill repeats them; evals/litigation-legal/matter-close/case-02-absolution.yaml is correct; Kazi mirror: none of the edited topics is mirrored in kazi-legal-za/data; Only HC21 (L05) and HC22 (UW28) replace approved text; both need superseded.yaml entries on approval
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1030,7 +1030,7 @@ Notes:
 
 **Question for you:** Can you read ABSA v Mosima [2023] ZAGPPHC 682? If it does leave the days out of the plea period, "not read" can be removed. Recommended: approve the cautious text now and check the judgment later.
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 
@@ -1063,7 +1063,7 @@ Notes:
 
 **Also affects:** Replaces approved UW28 text. On approval add to project/signoff/superseded.yaml: id UW28; path jurisdictions/za/watchlist.yaml; missing "status: \"Proposed for comment: Rules by"; superseded_by HC22; reason "HC22 (hc-rules) corrected the Code comment date to 14 December 2026 (GoN 4267, GG 55754)"; The check_trigger of the same entry already gives the corrected date (PR 25); no change
 
-- [ ] Approve  - [ ] Approve with changes  - [ ] Reject
+- [x] Approve  - [ ] Approve with changes  - [ ] Reject
 
 Notes:
 

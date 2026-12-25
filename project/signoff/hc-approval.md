@@ -1,6 +1,6 @@
 # Court-rule corrections: approval page (25 December 2026)
 
-22 items, highest risk first. The edits are in the branch but not committed. Sources and exact wording: [hc-rules-sheet.md](hc-rules-sheet.md). "URC" is the Uniform Rules, "MCR" the Magistrates' Courts Rules; days are court days.
+22 items, highest risk first. Approved and applied. Sources and exact wording: [hc-rules-sheet.md](hc-rules-sheet.md). "URC" is the Uniform Rules, "MCR" the Magistrates' Courts Rules; days are court days.
 
 | ID | Now | Proposed | Why |
 |---|---|---|---|
@@ -30,18 +30,18 @@
 ## Decisions
 
 1. **HC03 and HC21: the December exclusion.** Keep the cautious rule (whoever must plead diarises the un-extended date)? **Recommended: yes.** *ABSA v Mosima* [2023] ZAGPPHC 682 may extend the plea period itself, but no copy we may read was found. If you can read it, tell us what it holds.
-   - [ ] Keep the cautious rule  - [ ] Wait for the judgment
+   - [x] Keep the cautious rule  - [ ] Wait for the judgment
 2. **HC18: the Constitutional Court time limit.** State the 15 days with a "check for later amendments" note? **Recommended: yes.** The rules on the Court's website are the October 2021 version; no later amendment was found.
-   - [ ] State it with the note  - [ ] Leave the time limit out
+   - [x] State it with the note  - [ ] Leave the time limit out
 3. **HC21 and HC22 replace wording you approved earlier (L05, UW28).** Allow it? **Recommended: yes.** One automated check fails until you do.
-   - [ ] Allow both  - [ ] Keep the old wording
+   - [x] Allow both  - [ ] Keep the old wording
 
 **What we could not check:** court-rule notices after 7 December 2026 (the last date on the Department of Justice list).
 
 ## Approval
 
-- [ ] **Approve all with the recommended answers**
+- [x] **Approve all with the recommended answers**
 
-Exceptions (IDs and changes): ______________________________________________
+Exceptions (IDs and changes): none
 
-Name and date: ______________________________________________
+Decision: "approve all", given by the practitioner in session on 25 December 2026

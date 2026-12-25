@@ -87,3 +87,13 @@
   missing: "- \"Confirmation is free of charge; only a"
   superseded_by: EV01
   reason: EV01 (ev-evals) made the written-estimate expectation conditional on a fee being charged (s23(3)) and recorded that none has been prescribed.
+- id: L05
+  path: jurisdictions/za/legal-clinic/topics/sa-procedural-rules.md
+  missing: "- Diarise the un-extended date and work"
+  superseded_by: HC21
+  reason: HC21 (hc-rules) replaced "no authority has been located" with a reported, unread High Court decision; the diary instruction is unchanged.
+- id: UW28
+  path: jurisdictions/za/watchlist.yaml
+  missing: "status: \"Proposed for comment: Rules by"
+  superseded_by: HC22
+  reason: HC22 (hc-rules) corrected the Code comment date to 14 December 2026 (GoN 4267, GG 55754).
