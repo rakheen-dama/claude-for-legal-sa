@@ -21,7 +21,7 @@ Examples:
 Rule 21B(3) provides that, for the purposes of that rule, the days from **16 December to 15 January** (both dates inclusive) are not counted in the time allowed for the delivery of any **pleading**. Rule 13(1) separately excludes the same days from the 10 days allowed for a notice of intention to defend.
 
 **Practical effect:**
-- Diarise the un-extended date and work to it. Rule 21B(3) applies "for the purposes of this rule" (barring) and no authority has been located on whether it extends every pleading period, so treat it as protection against barring only. Rule 13(1) is not limited in that way.
+- Diarise the un-extended date and work to it. Rule 21B(3) applies "for the purposes of this rule" (barring). Whether it extends every pleading period is not settled here: a High Court decision on the matching Uniform Rule 26 proviso is reported to have left these days out when computing a plea date (*ABSA Bank Ltd v Mosima* [2023] ZAGPPHC 682; not read, so verify before relying on it). Treat the exclusion as protection against barring only. Rule 13(1) is not limited in that way.
 - To work out the bar-protection date, skip the excluded days: whatever part of the period is unexpired on 15 December is counted from the first court day after 15 January. It is not simply the first day after the exclusion.
 - Example: notice of intention to defend (combined summons) is delivered on Tuesday 1 December 2026. Diarise the plea for Thursday 31 December 2026 (20 court days, un-extended). For barring, ten of the 20 court days fall on 2–15 December, counting resumes on Monday 18 January 2027 and the period ends on Friday 29 January 2027.
 - Attorneys must build December deadlines into their diary before taking on new matters in November.
@@ -90,10 +90,11 @@ Practical steps:
 | Plea | 20 days after delivery of notice of intention to defend (combined summons), or after service of the declaration (simple summons) | MCR Rule 17(1) |
 | Summary judgment application | Within 15 days after service of the plea; set down not less than 15 days after delivery of the application | MCR Rule 14(1)–(2) |
 | Application notice before hearing | At least 10 days before hearing (20 days if State) | MCR Rule 9(12)(a)–(b) |
-| Answering affidavit | 10 days after service of founding affidavit / notice of motion | MCR Rule 55(1)(g)(ii) |
-| Replying affidavit | 10 days after service of answering affidavit | MCR Rule 55(1)(g)(iii) |
+| Answering affidavit | 10 days after notifying the applicant of the intention to oppose | MCR Rule 55(1)(g)(ii) |
+| Replying affidavit | 10 days after service of answering affidavit | MCR Rule 55(1)(h)(ii) |
+| 21 December to 7 January | Not counted for any notice or affidavit under rule 55, except urgent applications (rule 55(5)) and rule 58 | MCR Rule 55(11) |
 | Notice of amendment | 10 days notice before effecting amendment | MCR Rule 55A |
-| Notice of set-down | 10 days notice to all parties | MCR Rule 55(1)(b) |
+| Notice of the hearing date (opposed application) | Not less than 10 days before the date allocated | MCR Rule 55(1)(j)(iv) |
 | Withdrawal of admission in a pleading | By amending the pleading: notice of amendment (10 days for objection); if objected to, application for leave within 10 days; the court may grant leave at any stage before judgment | MCR Rule 55A(1)–(4), (10) |
 
 ### 3.1 Notice of intention to defend — key notes
@@ -123,17 +124,18 @@ All applications in the High Court are brought by notice of motion (Rule 6(1)), 
 
 ### 4.2 Service of notice of motion (Rule 6(5))
 
-The notice of motion must be served on all respondents at least **5 court days** before the date of the hearing. "Court days" excludes Saturdays, Sundays, and public holidays.
+The notice of motion must give each respondent a day, not less than **10 court days** after service, by which to give notice of intention to oppose, and must state that if no notice is given the application will be set down on a stated day, also not less than 10 court days after service (Rule 6(5)(b)(iii)). Where the State, a Minister, Deputy Minister, MEC, provincial administration or State official is the respondent, the period is not less than 15 court days unless the court authorises a shorter one (Rule 6(13)). "Court days" excludes Saturdays, Sundays, and public holidays.
 
-For urgent applications, the applicant must obtain a shorter time period from the duty judge and file a certificate of urgency explaining:
+In urgent applications the court may dispense with the ordinary forms and service (Rule 6(12)(a)). The founding affidavit must set out explicitly why the matter is urgent and why the applicant could not be afforded substantial redress at a hearing in due course (Rule 6(12)(b)). Check the division's directives for any certificate of urgency and for how to approach the duty judge. Explain:
 - Why the matter is urgent.
 - What the applicant stands to lose if not heard urgently.
 - Whether the urgency was self-created.
 
 ### 4.3 Answering and replying affidavits (Rule 6(5)(d)–(e))
 
-- **Answering affidavit:** The respondent must deliver an answering affidavit within the time specified in the notice of motion or as directed by the court.
-- **Replying affidavit:** The applicant may deliver a replying affidavit within the time specified or 10 days after service of the answering affidavit.
+- **Answering affidavit:** The respondent must deliver an answering affidavit within 15 court days of notifying the applicant of the intention to oppose (Rule 6(5)(d)(ii)).
+- **Replying affidavit:** The applicant may deliver a replying affidavit within 10 court days of service of the answering affidavit (Rule 6(5)(e)). Further affidavits need the court's leave.
+- **21 December to 7 January:** These days are not counted for a notice of intention to oppose or an affidavit, except in urgent and Rule 43 applications (Rule 6(5)(b)(iii), provisos (aa) and (bb)).
 - **Rule in Plascon-Evans:** Where there is a dispute of fact on the papers, the court must generally accept the respondent's version unless it is clearly untenable, implausible, or contradicted by undisputed facts.
 
 ### 4.4 Interim relief in matrimonial matters (Rule 43)

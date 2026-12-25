@@ -113,7 +113,7 @@ Electronic evidence (emails, messages, database records) is admissible under:
 
 ## 5. Pre-trial conference (Rule 37)
 
-Mandatory in most divisions. The presiding officer or registrar convenes parties to:
+Mandatory in every defended action not under judicial case management. The plaintiff convenes it by notice within 10 court days of receiving notice of the trial date, and it is held not later than 30 court days before the hearing (Rule 37(2)(a), (3)(a)). The parties:
 - Narrow the issues in dispute
 - Agree on facts and documents not in dispute
 - Identify witnesses each party intends to call
