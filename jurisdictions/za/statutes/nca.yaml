@@ -44,12 +44,22 @@ sections:
     effect: "The National Consumer Tribunal may impose an administrative fine not exceeding R1 million or 10 percent of the respondent's annual turnover in the preceding financial year, whichever is the greater, for contraventions of the National Credit Act."
 
   interest_rate_caps:
-    ref: "NCA s105, Regulations Table A"
+    ref: "NCA s101(1)(d), s105; National Credit Regulations reg 42(1) Table A, as substituted by GN R1080 GG 39379"
     value: "maximum interest rates and fees prescribed by regulation for each credit type"
     effective_from: "2016-05-06"
     effective_until: null
-    effect: "Maximum prescribed interest rates apply to different categories of credit agreement: mortgage agreements (RR + 12%), credit facilities (RR + 14%), unsecured credit transactions (RR + 21%), short-term credit transactions (5% per month), and other credit agreements (RR + 17%). Fees are separately capped."
-    note: "RR = repo rate; rates effective per 2016 regulations — verify current amounts"
+    effect: "Maximum interest rates, where RR is the ruling South African Reserve Bank repurchase rate: mortgage agreements RR + 12% per year; credit facilities RR + 14% per year; unsecured credit transactions RR + 21% per year; developmental credit agreements (small business and low income housing) RR + 27% per year; short-term transactions 5% per month on the first loan and 3% per month on subsequent loans within a calendar year; other credit agreements RR + 17% per year; incidental credit agreements 2% per month. Fees are separately capped (regs 42(2) to 44); no initiation fee may be charged on an incidental credit agreement (Table B)."
+    gazette_date: "2015-11-06"
+    note: "RR moves with the repo rate, so work out the yearly caps from the current rate. The 2% and 5% or 3% monthly caps are fixed. No later amendment of Table A was found as at 25 December 2026, but the dtic is revising the National Credit Regulations, so check before relying on a figure. The caps rest on Chapter 5 Part C, which s6(d) disapplies where the consumer is a juristic person."
+
+  incidental_credit_late_charges:
+    ref: "NCA s5(1)(e), s5(2)-(3), s101(1)(d) and (f)-(g), s103(5); National Credit Regulations reg 39(1), reg 42(1) Table A"
+    value: 2
+    unit: "percent per month (maximum interest)"
+    effective_from: "2007-06-01"
+    effective_until: null
+    effect: "A supplier may charge a late fee or interest on an overdue account for goods or services only if it disclosed the amount or the basis, and the consumer accepted it, on or before the date of supply (s5(3)(b)). On an incidental credit agreement it may charge only interest, default administration charges and collection costs, within the prescribed maximums (s5(3)(a)); interest may not exceed 2% per month. The total of these charges that accrues while the consumer is in default may not exceed the unpaid balance of the principal debt at the time of default (s103(5)). The agreement is deemed made 20 business days after the first late charge, unless the account is fully paid before then (s5(2))."
+    note: "Section 129 applies before suing (see enforcement_notice). For a juristic person within the Act, s6(d) disapplies Chapter 5 Part C (ss100-106); whether the 2% maximum still binds through s5(3)(a) was not confirmed in any decision found, so treat 2% as the ceiling. Agreements outside the Act (s4(1)) have no fixed maximum. Where services run over a period, get the term accepted at the outset: a term first stated on the invoice is too late (s5(3)(b)). If no interest was agreed, see prescribed-rate-of-interest.yaml."
 
   credit_marketing_advertising:
     ref: "NCA s74-76"
